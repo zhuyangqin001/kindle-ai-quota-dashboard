@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T04:50:58.373+08:00",
+  "updatedAt": "2026-11-29T05:01:10.567+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.1,
-    "feelsLikeC": 6.9,
-    "humidity": 90,
-    "windKph": 11.1,
+    "tempC": 9.2,
+    "feelsLikeC": 6.8,
+    "humidity": 89,
+    "windKph": 11.6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T04:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T04:50:58.374+08:00",
+    "observedAt": "2026-11-29T05:00:00.000+08:00",
+    "fetchedAt": "2026-11-29T05:01:10.567+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-11-28T22:34:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T04:50:55.847+08:00",
+    "fetchedAt": "2026-11-29T05:01:07.897+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T04:50:56.639+08:00",
+      "fetchedAt": "2026-11-29T05:01:08.688+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T09:50:58.000+08:00"
+          "resetAt": "2026-11-29T10:01:10.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-06T04:50:58.000+08:00"
+          "resetAt": "2026-12-06T05:01:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T04:50:56.642+08:00",
+      "fetchedAt": "2026-11-29T05:01:08.692+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T04:50:56.652+08:00",
+      "fetchedAt": "2026-11-29T05:01:08.702+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T04:50:56.652+08:00",
+      "fetchedAt": "2026-11-29T05:01:08.703+08:00",
       "error": "未启用",
       "disabled": true
     }
