@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-28T23:55:08.237+08:00",
+  "updatedAt": "2026-11-29T00:05:20.873+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 11.1,
-    "feelsLikeC": 10.4,
+    "tempC": 10.9,
+    "feelsLikeC": 10.1,
     "humidity": 83,
-    "windKph": 1.9,
+    "windKph": 2.3,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-28T23:45:00.000+08:00",
-    "fetchedAt": "2026-11-28T23:55:08.237+08:00",
+    "observedAt": "2026-11-29T00:00:00.000+08:00",
+    "fetchedAt": "2026-11-29T00:05:20.873+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
+        "publishedAt": "2026-11-28T23:58:22.000+08:00"
+      },
       {
         "title": "中国队晋级2027年世界棒球12强赛正赛",
         "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国际乒联成都混团世界杯签表出炉",
         "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739452.shtml",
         "publishedAt": "2026-11-28T22:17:36.000+08:00"
-      },
-      {
-        "title": "2027澳网亚太区外卡赛收官 施晗斩获女单正赛外卡",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739453.shtml",
-        "publishedAt": "2026-11-28T22:17:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-28T23:55:05.715+08:00",
+    "fetchedAt": "2026-11-29T00:05:17.987+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-28T23:55:06.516+08:00",
+      "fetchedAt": "2026-11-29T00:05:18.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-05T23:55:08.000+08:00"
+          "resetAt": "2026-12-06T00:05:20.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-28T23:55:06.519+08:00",
+      "fetchedAt": "2026-11-29T00:05:18.767+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-28T23:55:06.529+08:00",
+      "fetchedAt": "2026-11-29T00:05:18.776+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-28T23:55:06.530+08:00",
+      "fetchedAt": "2026-11-29T00:05:18.777+08:00",
       "error": "未启用",
       "disabled": true
     }
