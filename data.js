@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T00:25:45.678+08:00",
+  "updatedAt": "2026-11-29T00:35:58.180+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.7,
-    "feelsLikeC": 9.8,
-    "humidity": 84,
-    "windKph": 2.7,
-    "windDir": "东南风",
+    "tempC": 10.4,
+    "feelsLikeC": 9.3,
+    "humidity": 85,
+    "windKph": 3.3,
+    "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T00:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T00:25:45.678+08:00",
+    "observedAt": "2026-11-29T00:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T00:35:58.180+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
+        "publishedAt": "2026-11-29T00:29:54.000+08:00"
+      },
+      {
+        "title": "美方被曝正施压以色列落实加沙停火协议",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+        "publishedAt": "2026-11-29T00:28:16.000+08:00"
+      },
       {
         "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
         "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "水利部：强化防范应对极端性水旱灾害",
         "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
         "publishedAt": "2026-11-28T22:34:43.000+08:00"
-      },
-      {
-        "title": "香港举行2026年度勋衔颁授典礼 3人获颁大紫荆勋章",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739451.shtml",
-        "publishedAt": "2026-11-28T22:17:40.000+08:00"
-      },
-      {
-        "title": "国际乒联成都混团世界杯签表出炉",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739452.shtml",
-        "publishedAt": "2026-11-28T22:17:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T00:25:42.914+08:00",
+    "fetchedAt": "2026-11-29T00:35:55.566+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T00:25:43.712+08:00",
+      "fetchedAt": "2026-11-29T00:35:56.364+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-06T00:25:45.000+08:00"
+          "resetAt": "2026-12-06T00:35:58.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T00:25:43.716+08:00",
+      "fetchedAt": "2026-11-29T00:35:56.367+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T00:25:43.727+08:00",
+      "fetchedAt": "2026-11-29T00:35:56.377+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T00:25:43.728+08:00",
+      "fetchedAt": "2026-11-29T00:35:56.377+08:00",
       "error": "未启用",
       "disabled": true
     }
