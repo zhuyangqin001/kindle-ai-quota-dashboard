@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T09:46:55.311+08:00",
+  "updatedAt": "2026-11-29T09:57:07.538+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-29T09:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T09:46:55.311+08:00",
+    "fetchedAt": "2026-11-29T09:57:07.538+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "前十个月物流需求向新 新动能支撑明显",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml",
+        "publishedAt": "2026-11-29T09:52:14.000+08:00"
+      },
+      {
+        "title": "“双子星”联盟AE18航线首航厦门港",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739498.shtml",
+        "publishedAt": "2026-11-29T09:51:08.000+08:00"
+      },
+      {
+        "title": "20家海外华文媒体代表踏访南方丝路侨乡 解码和顺侨韵",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739492.shtml",
+        "publishedAt": "2026-11-29T09:50:50.000+08:00"
+      },
+      {
+        "title": "福建漳州：转变作风 把全会精神落到民生一线 山东青岛：党建引领 服务企业更好发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739497.shtml",
+        "publishedAt": "2026-11-29T09:48:58.000+08:00"
+      },
+      {
         "title": "2026年海上丝绸之路国际文化旅游节在福州开幕",
         "url": "https://www.chinanews.com.cn/ydyl/2026/11-29/10739490.shtml",
         "publishedAt": "2026-11-29T09:44:38.000+08:00"
-      },
-      {
-        "title": "广西古镇腊味飘香 游客寻味“舌尖上的乡愁”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739489.shtml",
-        "publishedAt": "2026-11-29T09:44:06.000+08:00"
-      },
-      {
-        "title": "西安交通大学举办第八届“金色梧桐节”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739488.shtml",
-        "publishedAt": "2026-11-29T09:43:40.000+08:00"
-      },
-      {
-        "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739494.shtml",
-        "publishedAt": "2026-11-29T09:41:10.000+08:00"
-      },
-      {
-        "title": "湾区立潮头 亚太共扬帆（观沧海）",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739491.shtml",
-        "publishedAt": "2026-11-29T09:39:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T09:46:52.644+08:00",
+    "fetchedAt": "2026-11-29T09:57:04.891+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T09:46:53.312+08:00",
+      "fetchedAt": "2026-11-29T09:57:05.718+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T09:46:53.315+08:00",
+      "fetchedAt": "2026-11-29T09:57:05.722+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T09:46:53.325+08:00",
+      "fetchedAt": "2026-11-29T09:57:05.733+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T09:46:53.326+08:00",
+      "fetchedAt": "2026-11-29T09:57:05.733+08:00",
       "error": "未启用",
       "disabled": true
     }
