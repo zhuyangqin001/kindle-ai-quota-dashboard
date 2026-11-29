@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T06:51:55.575+08:00",
+  "updatedAt": "2026-11-30T07:02:05.998+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.3,
-    "feelsLikeC": 5.6,
-    "humidity": 97,
-    "windKph": 5.5,
+    "tempC": 7.4,
+    "feelsLikeC": 5.8,
+    "humidity": 96,
+    "windKph": 5.4,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T06:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T06:51:55.575+08:00",
+    "observedAt": "2026-11-30T07:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T07:02:05.998+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "11月30日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/11-30/10739803.shtml",
+        "publishedAt": "2026-11-30T06:52:51.000+08:00"
+      },
       {
         "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
         "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "巴基斯坦航天员齐尚·阿里已经出舱",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
         "publishedAt": "2026-11-30T06:18:00.000+08:00"
-      },
-      {
-        "title": "“天宫”的神秘礼物揭晓！",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
-        "publishedAt": "2026-11-30T06:11:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T06:51:53.071+08:00",
+    "fetchedAt": "2026-11-30T07:02:03.812+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T06:51:53.820+08:00",
+      "fetchedAt": "2026-11-30T07:02:04.155+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T11:51:55.000+08:00"
+          "resetAt": "2026-11-30T12:02:05.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T06:51:53.823+08:00",
+      "fetchedAt": "2026-11-30T07:02:04.157+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T06:51:53.833+08:00",
+      "fetchedAt": "2026-11-30T07:02:04.162+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T06:51:53.833+08:00",
+      "fetchedAt": "2026-11-30T07:02:04.162+08:00",
       "error": "未启用",
       "disabled": true
     }
