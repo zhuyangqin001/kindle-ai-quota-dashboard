@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T09:06:07.145+08:00",
+  "updatedAt": "2026-11-29T09:16:19.186+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.8,
-    "feelsLikeC": 11.1,
-    "humidity": 68,
-    "windKph": 6.4,
+    "tempC": 13.5,
+    "feelsLikeC": 11.9,
+    "humidity": 66,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T09:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T09:06:07.145+08:00",
+    "observedAt": "2026-11-29T09:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T09:16:19.186+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "俄媒：俄罗斯堪察加半岛发生6.2级地震",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml",
+        "publishedAt": "2026-11-29T09:06:22.000+08:00"
+      },
+      {
+        "title": "不幸确诊“胃癌之王”，只因忽视这些早期信号！",
+        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739481.shtml",
+        "publishedAt": "2026-11-29T09:00:24.000+08:00"
+      },
       {
         "title": "美国纽约举行第100届梅西百货感恩节大游行",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211908.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "海南自贸港封关近一年 整体运行平稳有序",
         "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml",
         "publishedAt": "2026-11-29T08:45:59.000+08:00"
-      },
-      {
-        "title": "多所高校探索建设无手机自习室 “主动隔绝”手机为何受热捧？",
-        "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739478.shtml",
-        "publishedAt": "2026-11-29T08:44:21.000+08:00"
-      },
-      {
-        "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739476.shtml",
-        "publishedAt": "2026-11-29T08:35:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T09:06:04.451+08:00",
+    "fetchedAt": "2026-11-29T09:16:16.580+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T09:06:05.265+08:00",
+      "fetchedAt": "2026-11-29T09:16:17.376+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T09:06:05.269+08:00",
+      "fetchedAt": "2026-11-29T09:16:17.380+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T09:06:05.278+08:00",
+      "fetchedAt": "2026-11-29T09:16:17.390+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T09:06:05.279+08:00",
+      "fetchedAt": "2026-11-29T09:16:17.390+08:00",
       "error": "未启用",
       "disabled": true
     }
