@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T18:47:49.064+08:00",
+  "updatedAt": "2026-11-29T18:58:00.571+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-29T18:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T18:47:49.064+08:00",
+    "fetchedAt": "2026-11-29T18:58:00.571+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（友城故事）福州与国际友城共探历史遗产保护传承路径",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739694.shtml",
+        "publishedAt": "2026-11-29T18:48:33.000+08:00"
+      },
+      {
+        "title": "非遗大会将首次在中国举办 “中餐”等申报项目接受评审",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739696.shtml",
+        "publishedAt": "2026-11-29T18:47:05.000+08:00"
+      },
       {
         "title": "“冰雪专线”联通林海雪原 伊春铁力打造冬季旅游集散地",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739638.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "新一届云南省委领导班子亮相",
         "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739695.shtml",
         "publishedAt": "2026-11-29T18:38:29.000+08:00"
-      },
-      {
-        "title": "新一届湖南省委常委选举产生",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739693.shtml",
-        "publishedAt": "2026-11-29T18:36:29.000+08:00"
-      },
-      {
-        "title": "厦门：传统民俗“送王船”举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739683.shtml",
-        "publishedAt": "2026-11-29T18:30:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T18:47:46.407+08:00",
+    "fetchedAt": "2026-11-29T18:57:58.107+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T18:47:47.155+08:00",
+      "fetchedAt": "2026-11-29T18:57:58.818+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T18:47:47.158+08:00",
+      "fetchedAt": "2026-11-29T18:57:58.821+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T18:47:47.168+08:00",
+      "fetchedAt": "2026-11-29T18:57:58.830+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T18:47:47.168+08:00",
+      "fetchedAt": "2026-11-29T18:57:58.830+08:00",
       "error": "未启用",
       "disabled": true
     }
