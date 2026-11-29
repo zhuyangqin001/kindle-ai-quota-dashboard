@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T14:02:06.209+08:00",
+  "updatedAt": "2026-11-29T14:12:18.568+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-29T14:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T14:02:06.209+08:00",
+    "fetchedAt": "2026-11-29T14:12:18.568+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "近500名粤港澳青少年剑客齐聚江门“以赛会友”",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739572.shtml",
+        "publishedAt": "2026-11-29T14:04:18.000+08:00"
+      },
+      {
+        "title": "斯诺克英锦赛：常冰玉赢下“中国德比”率先晋级16强",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739559.shtml",
+        "publishedAt": "2026-11-29T14:03:20.000+08:00"
+      },
+      {
+        "title": "2026萨马兰奇杯气排球超级精英总决赛宜宾启幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739558.shtml",
+        "publishedAt": "2026-11-29T14:01:18.000+08:00"
+      },
+      {
+        "title": "第十届“强网杯”全国网络安全挑战赛线下总决赛河南郑州开赛",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739556.shtml",
+        "publishedAt": "2026-11-29T14:00:46.000+08:00"
+      },
+      {
         "title": "全国200名水上项目好手齐聚广州逐波竞速",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739554.shtml",
         "publishedAt": "2026-11-29T13:59:58.000+08:00"
-      },
-      {
-        "title": "历时5个多月、700余场比赛 2026上海市街镇足球超级联赛落幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739553.shtml",
-        "publishedAt": "2026-11-29T13:59:26.000+08:00"
-      },
-      {
-        "title": "2026国际友谊小姐全球总决赛颁奖盛典在四川成都举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739550.shtml",
-        "publishedAt": "2026-11-29T13:51:39.000+08:00"
-      },
-      {
-        "title": "最强厄尔尼诺来袭，你爱吃的“它”明年或将涨价",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739568.shtml",
-        "publishedAt": "2026-11-29T13:48:41.000+08:00"
-      },
-      {
-        "title": "习言道｜在延安的窑洞里，读懂红色初心",
-        "url": "http://www.chinanews.com.cn/gn/shipin/2026/11-29/news1076297.shtml",
-        "publishedAt": "2026-11-29T13:44:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T14:02:03.440+08:00",
+    "fetchedAt": "2026-11-29T14:12:15.831+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T14:02:04.248+08:00",
+      "fetchedAt": "2026-11-29T14:12:16.647+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T19:02:06.000+08:00"
+          "resetAt": "2026-11-29T19:12:18.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T14:02:04.252+08:00",
+      "fetchedAt": "2026-11-29T14:12:16.651+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T14:02:04.261+08:00",
+      "fetchedAt": "2026-11-29T14:12:16.660+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T14:02:04.262+08:00",
+      "fetchedAt": "2026-11-29T14:12:16.661+08:00",
       "error": "未启用",
       "disabled": true
     }
