@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T02:57:26.100+08:00",
+  "updatedAt": "2026-11-30T03:07:37.733+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.7,
-    "feelsLikeC": 6.4,
+    "tempC": 7.6,
+    "feelsLikeC": 6.3,
     "humidity": 97,
-    "windKph": 3.8,
+    "windKph": 3.6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T02:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T02:57:26.100+08:00",
+    "observedAt": "2026-11-30T03:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T03:07:37.733+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml",
+        "publishedAt": "2026-11-30T02:57:27.000+08:00"
+      },
       {
         "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
         "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "张明敏香港首办个人演唱会 唱响《我的中国心》",
         "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml",
         "publishedAt": "2026-11-29T22:47:52.000+08:00"
-      },
-      {
-        "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
-        "publishedAt": "2026-11-29T22:33:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T02:57:23.554+08:00",
+    "fetchedAt": "2026-11-30T03:07:35.262+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T02:57:24.303+08:00",
+      "fetchedAt": "2026-11-30T03:07:36.006+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T07:57:25.000+08:00"
+          "resetAt": "2026-11-30T08:07:37.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T02:57:24.306+08:00",
+      "fetchedAt": "2026-11-30T03:07:36.009+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T02:57:24.315+08:00",
+      "fetchedAt": "2026-11-30T03:07:36.018+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T02:57:24.316+08:00",
+      "fetchedAt": "2026-11-30T03:07:36.019+08:00",
       "error": "未启用",
       "disabled": true
     }
