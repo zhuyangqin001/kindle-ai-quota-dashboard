@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-29T12:20:03.035+08:00",
+  "updatedAt": "2026-11-29T12:30:14.800+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.2,
-    "feelsLikeC": 19.2,
-    "humidity": 53,
-    "windKph": 3.7,
+    "tempC": 19.5,
+    "feelsLikeC": 19.3,
+    "humidity": 52,
+    "windKph": 4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T12:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T12:20:03.036+08:00",
+    "observedAt": "2026-11-29T12:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T12:30:14.800+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml",
+        "publishedAt": "2026-11-29T12:26:43.000+08:00"
+      },
+      {
+        "title": "20余名缅甸华裔青年博主在云南普洱探寻茶咖交融文旅新貌",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739540.shtml",
+        "publishedAt": "2026-11-29T12:25:49.000+08:00"
+      },
       {
         "title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
@@ -33,19 +43,9 @@
         "title": "受厄尔尼诺与洪灾双重冲击 南非水果出口承压",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739533.shtml",
         "publishedAt": "2026-11-29T12:10:32.000+08:00"
-      },
-      {
-        "title": "巴西帕尔梅拉斯队第四次夺得南美解放者杯冠军",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739530.shtml",
-        "publishedAt": "2026-11-29T12:10:02.000+08:00"
-      },
-      {
-        "title": "美国加州突发5级地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml",
-        "publishedAt": "2026-11-29T12:07:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T12:20:00.314+08:00",
+    "fetchedAt": "2026-11-29T12:30:12.228+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T12:20:01.129+08:00",
+      "fetchedAt": "2026-11-29T12:30:12.936+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T12:20:01.133+08:00",
+      "fetchedAt": "2026-11-29T12:30:12.938+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T12:20:01.144+08:00",
+      "fetchedAt": "2026-11-29T12:30:12.950+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T12:20:01.144+08:00",
+      "fetchedAt": "2026-11-29T12:30:12.950+08:00",
       "error": "未启用",
       "disabled": true
     }
