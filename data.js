@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T20:40:01.040+08:00",
+  "updatedAt": "2026-11-29T20:50:12.539+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 13,
-    "feelsLikeC": 12.1,
-    "humidity": 82,
-    "windKph": 6.2,
+    "tempC": 12.8,
+    "feelsLikeC": 11.8,
+    "humidity": 83,
+    "windKph": 6.1,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T20:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T20:40:01.040+08:00",
+    "observedAt": "2026-11-29T20:45:00.000+08:00",
+    "fetchedAt": "2026-11-29T20:50:12.539+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "罗文当选河北省委书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739731.shtml",
-        "publishedAt": "2026-11-29T20:28:01.000+08:00"
+        "title": "财经调查丨饮水工程糊涂账 四个部门竟有四种说法",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739742.shtml",
+        "publishedAt": "2026-11-29T20:46:52.000+08:00"
       },
       {
-        "title": "黑龙江省气象台发布道路结冰和降雪预报",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739729.shtml",
-        "publishedAt": "2026-11-29T20:20:38.000+08:00"
+        "title": "在产业结构变化中强信心",
+        "url": "https://www.chinanews.com.cn/ll/2026/11-29/10739740.shtml",
+        "publishedAt": "2026-11-29T20:44:44.000+08:00"
       },
       {
-        "title": "东西问·兰花奖丨亚当·福斯特：斯诺夫妇为鉴，美中人民之间的理解永远值得追求",
-        "url": "https://www.chinanews.com.cn/dxw/2026/11-29/10739713.shtml",
-        "publishedAt": "2026-11-29T20:14:10.000+08:00"
+        "title": "宁夏银川：山野间飘起“咖啡香”",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739735.shtml",
+        "publishedAt": "2026-11-29T20:39:39.000+08:00"
       },
       {
-        "title": "聚焦文明互鉴，中外学者共探平等对话与共同发展之道",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739723.shtml",
-        "publishedAt": "2026-11-29T20:03:52.000+08:00"
+        "title": "《思想的闪电：马克思的预言》新书研讨会在京举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739736.shtml",
+        "publishedAt": "2026-11-29T20:37:35.000+08:00"
       },
       {
-        "title": "中国·余姚2026四明山越野赛圆满收官",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739720.shtml",
-        "publishedAt": "2026-11-29T20:02:06.000+08:00"
+        "title": "迎接智能时代 中国青少年科技教育工作者协会发布首个五年规划",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739734.shtml",
+        "publishedAt": "2026-11-29T20:34:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T20:39:58.505+08:00",
+    "fetchedAt": "2026-11-29T20:50:09.987+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T20:39:59.238+08:00",
+      "fetchedAt": "2026-11-29T20:50:10.732+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T20:39:59.241+08:00",
+      "fetchedAt": "2026-11-29T20:50:10.735+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T20:39:59.251+08:00",
+      "fetchedAt": "2026-11-29T20:50:10.744+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T20:39:59.251+08:00",
+      "fetchedAt": "2026-11-29T20:50:10.745+08:00",
       "error": "未启用",
       "disabled": true
     }
