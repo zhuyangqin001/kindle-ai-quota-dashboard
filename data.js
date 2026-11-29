@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T16:24:58.866+08:00",
+  "updatedAt": "2026-11-29T16:35:11.957+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.4,
-    "feelsLikeC": 19,
-    "humidity": 56,
-    "windKph": 2.8,
+    "tempC": 18.7,
+    "feelsLikeC": 18.4,
+    "humidity": 60,
+    "windKph": 2.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T16:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T16:24:58.866+08:00",
+    "observedAt": "2026-11-29T16:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T16:35:11.958+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“血压升高”标准更新了 如何预防、自测记住这几点",
+        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739637.shtml",
+        "publishedAt": "2026-11-29T16:23:42.000+08:00"
+      },
+      {
+        "title": "400多款文创产品亮相青海西宁",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739630.shtml",
+        "publishedAt": "2026-11-29T16:23:12.000+08:00"
+      },
       {
         "title": "南京大屠杀幸存者缺席的家祭：记忆传承永不停止",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739611.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“00后”全职跑马拉松：路难走但坚定向前跑",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739601.shtml",
         "publishedAt": "2026-11-29T16:06:23.000+08:00"
-      },
-      {
-        "title": "休戚与共 血脉相连——西藏推进中华民族共同体建设综述",
-        "url": "https://www.chinanews.com.cn/mz/2026/11-29/10739628.shtml",
-        "publishedAt": "2026-11-29T15:59:22.000+08:00"
-      },
-      {
-        "title": "四川眉山三苏祠红墙黛瓦映金黄",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739619.shtml",
-        "publishedAt": "2026-11-29T15:56:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T16:24:56.180+08:00",
+    "fetchedAt": "2026-11-29T16:35:09.302+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T16:24:56.934+08:00",
+      "fetchedAt": "2026-11-29T16:35:10.062+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T21:24:58.000+08:00"
+          "resetAt": "2026-11-29T21:35:11.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T16:24:56.937+08:00",
+      "fetchedAt": "2026-11-29T16:35:10.066+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T16:24:56.946+08:00",
+      "fetchedAt": "2026-11-29T16:35:10.076+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T16:24:56.947+08:00",
+      "fetchedAt": "2026-11-29T16:35:10.076+08:00",
       "error": "未启用",
       "disabled": true
     }
