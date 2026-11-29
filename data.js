@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T22:01:36.403+08:00",
+  "updatedAt": "2026-11-29T22:11:48.754+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-29T22:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T22:01:36.403+08:00",
+    "fetchedAt": "2026-11-29T22:11:48.755+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "广西第十一届残运会暨第六届特奥会首金诞生",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739771.shtml",
+        "publishedAt": "2026-11-29T22:03:58.000+08:00"
+      },
+      {
+        "title": "【百万庄小课堂】冰雪季当心：寒冷环境警惕代谢“收支错位”",
+        "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml",
+        "publishedAt": "2026-11-29T22:02:15.000+08:00"
+      },
+      {
+        "title": "圭亚那：在“世界针灸周”遇见“中国”",
+        "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739768.shtml",
+        "publishedAt": "2026-11-29T22:00:40.000+08:00"
+      },
+      {
+        "title": "成都混团世界杯开赛 国际乒联主席谈赛制发展与赛事前景",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739766.shtml",
+        "publishedAt": "2026-11-29T21:59:04.000+08:00"
+      },
+      {
         "title": "短道速滑世巡赛上海站收官 荷兰队获5金成最大赢家",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml",
         "publishedAt": "2026-11-29T21:56:22.000+08:00"
-      },
-      {
-        "title": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
-        "publishedAt": "2026-11-29T21:55:30.000+08:00"
-      },
-      {
-        "title": "中俄经贸往来升温 专家建议延伸产业链合作",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
-        "publishedAt": "2026-11-29T21:52:13.000+08:00"
-      },
-      {
-        "title": "四川阿坝县文旅推介走进广州 对接大湾区客源市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
-        "publishedAt": "2026-11-29T21:50:17.000+08:00"
-      },
-      {
-        "title": "韩红获颁香港“行政长官社区服务奖状”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739761.shtml",
-        "publishedAt": "2026-11-29T21:40:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T22:01:33.780+08:00",
+    "fetchedAt": "2026-11-29T22:11:46.186+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T22:01:34.536+08:00",
+      "fetchedAt": "2026-11-29T22:11:46.934+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T22:01:34.540+08:00",
+      "fetchedAt": "2026-11-29T22:11:46.937+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T22:01:34.549+08:00",
+      "fetchedAt": "2026-11-29T22:11:46.947+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T22:01:34.549+08:00",
+      "fetchedAt": "2026-11-29T22:11:46.947+08:00",
       "error": "未启用",
       "disabled": true
     }
