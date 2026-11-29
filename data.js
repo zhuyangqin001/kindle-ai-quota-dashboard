@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T17:05:46.720+08:00",
+  "updatedAt": "2026-11-29T17:15:58.488+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 17.2,
-    "feelsLikeC": 17.1,
-    "humidity": 67,
-    "windKph": 3.1,
+    "tempC": 16.6,
+    "feelsLikeC": 16.3,
+    "humidity": 69,
+    "windKph": 3.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T17:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T17:05:46.720+08:00",
+    "observedAt": "2026-11-29T17:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T17:15:58.488+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "菲律宾航空一架客机因故障紧急降落 马尼拉机场跑道临时关闭",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739644.shtml",
+        "publishedAt": "2026-11-29T17:00:58.000+08:00"
+      },
+      {
+        "title": "（经济观察）一条运河的流量，如何变成广西的产业增量？",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739643.shtml",
+        "publishedAt": "2026-11-29T16:58:27.000+08:00"
+      },
       {
         "title": "川渝特高压交流工程四川段完成首次“体检”",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739602.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "初冬时节 南京莫愁湖色彩斑斓铺展园林画卷",
         "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739642.shtml",
         "publishedAt": "2026-11-29T16:42:55.000+08:00"
-      },
-      {
-        "title": "中原首个“量超智融合计算系统”上线",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739632.shtml",
-        "publishedAt": "2026-11-29T16:33:16.000+08:00"
-      },
-      {
-        "title": "12月新规，一起来看",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml",
-        "publishedAt": "2026-11-29T16:28:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T17:05:44.260+08:00",
+    "fetchedAt": "2026-11-29T17:15:55.788+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T17:05:44.888+08:00",
+      "fetchedAt": "2026-11-29T17:15:56.526+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T22:05:46.000+08:00"
+          "resetAt": "2026-11-29T22:15:58.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T17:05:44.891+08:00",
+      "fetchedAt": "2026-11-29T17:15:56.530+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T17:05:44.901+08:00",
+      "fetchedAt": "2026-11-29T17:15:56.540+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T17:05:44.901+08:00",
+      "fetchedAt": "2026-11-29T17:15:56.540+08:00",
       "error": "未启用",
       "disabled": true
     }
