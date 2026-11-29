@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T23:53:50.525+08:00",
+  "updatedAt": "2026-11-30T00:04:02.217+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.9,
-    "feelsLikeC": 8.1,
-    "humidity": 98,
-    "windKph": 2.4,
+    "tempC": 8.7,
+    "feelsLikeC": 7.9,
+    "humidity": 99,
+    "windKph": 2.3,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T23:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T23:53:50.525+08:00",
+    "observedAt": "2026-11-30T00:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T00:04:02.217+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
+        "publishedAt": "2026-11-29T23:52:04.000+08:00"
+      },
       {
         "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
         "publishedAt": "2026-11-29T22:33:50.000+08:00"
-      },
-      {
-        "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
-        "publishedAt": "2026-11-29T22:31:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T23:53:47.908+08:00",
+    "fetchedAt": "2026-11-30T00:03:59.659+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T23:53:48.645+08:00",
+      "fetchedAt": "2026-11-30T00:04:00.342+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T04:53:50.000+08:00"
+          "resetAt": "2026-11-30T05:04:02.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T23:53:48.649+08:00",
+      "fetchedAt": "2026-11-30T00:04:00.345+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T23:53:48.658+08:00",
+      "fetchedAt": "2026-11-30T00:04:00.355+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T23:53:48.658+08:00",
+      "fetchedAt": "2026-11-30T00:04:00.355+08:00",
       "error": "未启用",
       "disabled": true
     }
