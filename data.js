@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T12:30:14.800+08:00",
+  "updatedAt": "2026-11-29T12:40:27.581+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-29T12:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T12:30:14.800+08:00",
+    "fetchedAt": "2026-11-29T12:40:27.581+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "长征六号丙遥三运载火箭发射成功",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739546.shtml",
+        "publishedAt": "2026-11-29T12:32:43.000+08:00"
+      },
+      {
+        "title": "国际乒联混团世界杯中国队取得“开门红”",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739545.shtml",
+        "publishedAt": "2026-11-29T12:30:25.000+08:00"
+      },
       {
         "title": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
         "publishedAt": "2026-11-29T12:18:04.000+08:00"
-      },
-      {
-        "title": "1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739541.shtml",
-        "publishedAt": "2026-11-29T12:16:08.000+08:00"
-      },
-      {
-        "title": "受厄尔尼诺与洪灾双重冲击 南非水果出口承压",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739533.shtml",
-        "publishedAt": "2026-11-29T12:10:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T12:30:12.228+08:00",
+    "fetchedAt": "2026-11-29T12:40:24.968+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T12:30:12.936+08:00",
+      "fetchedAt": "2026-11-29T12:40:25.716+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T12:30:12.938+08:00",
+      "fetchedAt": "2026-11-29T12:40:25.720+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T12:30:12.950+08:00",
+      "fetchedAt": "2026-11-29T12:40:25.730+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T12:30:12.950+08:00",
+      "fetchedAt": "2026-11-29T12:40:25.730+08:00",
       "error": "未启用",
       "disabled": true
     }
