@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T21:41:13.000+08:00",
+  "updatedAt": "2026-11-29T21:51:24.769+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 11.9,
-    "feelsLikeC": 11,
-    "humidity": 86,
-    "windKph": 5.3,
+    "tempC": 11.5,
+    "feelsLikeC": 10.6,
+    "humidity": 88,
+    "windKph": 4.9,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T21:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T21:41:13.001+08:00",
+    "observedAt": "2026-11-29T21:45:00.000+08:00",
+    "fetchedAt": "2026-11-29T21:51:24.769+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "韩红获颁香港“行政长官社区服务奖状”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739761.shtml",
+        "publishedAt": "2026-11-29T21:40:07.000+08:00"
+      },
       {
         "title": "“人工智能 +” 战略：一道加法题，云南怎么做？",
         "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
         "publishedAt": "2026-11-29T21:23:04.000+08:00"
-      },
-      {
-        "title": "“我们衢州见”2026中美民间友好交流活动在北京举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739755.shtml",
-        "publishedAt": "2026-11-29T21:22:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T21:41:09.956+08:00",
+    "fetchedAt": "2026-11-29T21:51:22.020+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T21:41:10.703+08:00",
+      "fetchedAt": "2026-11-29T21:51:22.741+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T21:41:10.706+08:00",
+      "fetchedAt": "2026-11-29T21:51:22.744+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T21:41:10.715+08:00",
+      "fetchedAt": "2026-11-29T21:51:22.753+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T21:41:10.716+08:00",
+      "fetchedAt": "2026-11-29T21:51:22.754+08:00",
       "error": "未启用",
       "disabled": true
     }
