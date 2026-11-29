@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T11:08:35.080+08:00",
+  "updatedAt": "2026-11-29T11:18:48.407+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 17.4,
-    "feelsLikeC": 17.7,
-    "humidity": 60,
-    "windKph": 0.4,
-    "windDir": "西南风",
+    "tempC": 17.9,
+    "feelsLikeC": 18.1,
+    "humidity": 59,
+    "windKph": 1.1,
+    "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T11:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T11:08:35.080+08:00",
+    "observedAt": "2026-11-29T11:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T11:18:48.407+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "香江观澜：国际刑警组织全体大会首度“落子”，中国香港为何受青睐？",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739522.shtml",
+        "publishedAt": "2026-11-29T11:16:25.000+08:00"
+      },
+      {
+        "title": "多地公交不再逢站必停 “响应式停靠”如何提升公交效率",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739523.shtml",
+        "publishedAt": "2026-11-29T11:09:43.000+08:00"
+      },
       {
         "title": "星火照亮征程 军旅舞剧《我是一个兵》南昌首演",
         "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml",
@@ -30,22 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-11-29T10:59:08.000+08:00"
       },
       {
-        "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739515.shtml",
-        "publishedAt": "2026-11-29T10:53:48.000+08:00"
-      },
-      {
-        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739513.shtml",
-        "publishedAt": "2026-11-29T10:47:51.000+08:00"
-      },
-      {
-        "title": "警惕慢病叠加带状疱疹感染风险：“带状疱疹科普·声入万家行动”在北京启动",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739512.shtml",
-        "publishedAt": "2026-11-29T10:38:31.000+08:00"
+        "title": "军旅舞剧《我是一个兵》南昌首演 献礼建军百年",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211926.shtml",
+        "publishedAt": "2026-11-29T10:56:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T11:08:32.485+08:00",
+    "fetchedAt": "2026-11-29T11:18:45.001+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T11:08:33.243+08:00",
+      "fetchedAt": "2026-11-29T11:18:45.817+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T11:08:33.247+08:00",
+      "fetchedAt": "2026-11-29T11:18:45.821+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T11:08:33.257+08:00",
+      "fetchedAt": "2026-11-29T11:18:45.831+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T11:08:33.257+08:00",
+      "fetchedAt": "2026-11-29T11:18:45.831+08:00",
       "error": "未启用",
       "disabled": true
     }
