@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T10:48:10.005+08:00",
+  "updatedAt": "2026-11-29T10:58:22.907+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-29T10:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T10:48:10.005+08:00",
+    "fetchedAt": "2026-11-29T10:58:22.907+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739513.shtml",
+        "publishedAt": "2026-11-29T10:47:51.000+08:00"
+      },
       {
         "title": "警惕慢病叠加带状疱疹感染风险：“带状疱疹科普·声入万家行动”在北京启动",
         "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739512.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "气温波动 脑卒中患者增多 抓住4.5小时黄金救治时间",
         "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739509.shtml",
         "publishedAt": "2026-11-29T10:21:44.000+08:00"
-      },
-      {
-        "title": "“南客北上”，“冰雪+”释放消费热动能",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739508.shtml",
-        "publishedAt": "2026-11-29T10:18:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T10:48:07.251+08:00",
+    "fetchedAt": "2026-11-29T10:58:20.313+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T10:48:08.050+08:00",
+      "fetchedAt": "2026-11-29T10:58:21.108+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T10:48:08.054+08:00",
+      "fetchedAt": "2026-11-29T10:58:21.111+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T10:48:08.064+08:00",
+      "fetchedAt": "2026-11-29T10:58:21.121+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T10:48:08.064+08:00",
+      "fetchedAt": "2026-11-29T10:58:21.122+08:00",
       "error": "未启用",
       "disabled": true
     }
