@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T06:21:20.518+08:00",
+  "updatedAt": "2026-11-30T06:31:32.011+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.4,
-    "feelsLikeC": 5.7,
+    "tempC": 7.3,
+    "feelsLikeC": 5.6,
     "humidity": 96,
-    "windKph": 5.9,
+    "windKph": 5.7,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T06:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T06:21:20.518+08:00",
+    "observedAt": "2026-11-30T06:30:00.000+08:00",
+    "fetchedAt": "2026-11-30T06:31:32.011+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739800.shtml",
+        "publishedAt": "2026-11-30T06:18:32.000+08:00"
+      },
+      {
+        "title": "巴基斯坦航天员齐尚·阿里已经出舱",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
+        "publishedAt": "2026-11-30T06:18:00.000+08:00"
+      },
       {
         "title": "“天宫”的神秘礼物揭晓！",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "来自香港的航天员黎家盈正在出舱",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739796.shtml",
         "publishedAt": "2026-11-30T06:08:01.000+08:00"
-      },
-      {
-        "title": "多地中小学探索推迟到校时间 取消早读让孩子多睡一会儿",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739795.shtml",
-        "publishedAt": "2026-11-30T06:07:57.000+08:00"
-      },
-      {
-        "title": "神舟二十三号返回任务指令长张志远已经出舱",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739794.shtml",
-        "publishedAt": "2026-11-30T06:02:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T06:21:18.152+08:00",
+    "fetchedAt": "2026-11-30T06:31:29.606+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T06:21:18.740+08:00",
+      "fetchedAt": "2026-11-30T06:31:30.315+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T11:21:20.000+08:00"
+          "resetAt": "2026-11-30T11:31:31.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T06:21:18.743+08:00",
+      "fetchedAt": "2026-11-30T06:31:30.317+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T06:21:18.753+08:00",
+      "fetchedAt": "2026-11-30T06:31:30.326+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T06:21:18.753+08:00",
+      "fetchedAt": "2026-11-30T06:31:30.326+08:00",
       "error": "未启用",
       "disabled": true
     }
