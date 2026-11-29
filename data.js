@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T13:51:53.666+08:00",
+  "updatedAt": "2026-11-29T14:02:06.209+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20.4,
+    "tempC": 20.5,
     "feelsLikeC": 19.7,
     "humidity": 49,
-    "windKph": 4,
+    "windKph": 3.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T13:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T13:51:53.667+08:00",
+    "observedAt": "2026-11-29T14:00:00.000+08:00",
+    "fetchedAt": "2026-11-29T14:02:06.209+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国天基云技术验证双星成功发射 在轨验证天基信息服务体系建设",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
-        "publishedAt": "2026-11-29T13:44:33.000+08:00"
+        "title": "全国200名水上项目好手齐聚广州逐波竞速",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739554.shtml",
+        "publishedAt": "2026-11-29T13:59:58.000+08:00"
       },
       {
-        "title": "大额存单新规来了！起存门槛降到10万",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739557.shtml",
-        "publishedAt": "2026-11-29T13:30:50.000+08:00"
+        "title": "历时5个多月、700余场比赛 2026上海市街镇足球超级联赛落幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739553.shtml",
+        "publishedAt": "2026-11-29T13:59:26.000+08:00"
       },
       {
-        "title": "歼-35A将首次真机静态展示！释放怎样的信号？",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
-        "publishedAt": "2026-11-29T13:23:34.000+08:00"
+        "title": "2026国际友谊小姐全球总决赛颁奖盛典在四川成都举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739550.shtml",
+        "publishedAt": "2026-11-29T13:51:39.000+08:00"
       },
       {
-        "title": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
-        "publishedAt": "2026-11-29T13:17:27.000+08:00"
+        "title": "最强厄尔尼诺来袭，你爱吃的“它”明年或将涨价",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739568.shtml",
+        "publishedAt": "2026-11-29T13:48:41.000+08:00"
       },
       {
-        "title": "加快培育新材料领域人才力量",
-        "url": "https://www.chinanews.com.cn/ll/2026/11-29/10739549.shtml",
-        "publishedAt": "2026-11-29T13:01:03.000+08:00"
+        "title": "习言道｜在延安的窑洞里，读懂红色初心",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2026/11-29/news1076297.shtml",
+        "publishedAt": "2026-11-29T13:44:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T13:51:51.140+08:00",
+    "fetchedAt": "2026-11-29T14:02:03.440+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T13:51:51.948+08:00",
+      "fetchedAt": "2026-11-29T14:02:04.248+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T18:51:53.000+08:00"
+          "resetAt": "2026-11-29T19:02:06.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T13:51:51.952+08:00",
+      "fetchedAt": "2026-11-29T14:02:04.252+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T13:51:51.961+08:00",
+      "fetchedAt": "2026-11-29T14:02:04.261+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T13:51:51.962+08:00",
+      "fetchedAt": "2026-11-29T14:02:04.262+08:00",
       "error": "未启用",
       "disabled": true
     }
