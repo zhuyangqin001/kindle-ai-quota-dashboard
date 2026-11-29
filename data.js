@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T10:17:32.634+08:00",
+  "updatedAt": "2026-11-29T10:27:44.927+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-29T10:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T10:17:32.634+08:00",
+    "fetchedAt": "2026-11-29T10:27:44.927+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“南客北上”，“冰雪+”释放消费热动能",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739508.shtml",
+        "publishedAt": "2026-11-29T10:18:18.000+08:00"
+      },
+      {
+        "title": "没痛感不代表安全 专家提示这些症状或是早期胃癌危险信号",
+        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739507.shtml",
+        "publishedAt": "2026-11-29T10:17:44.000+08:00"
+      },
+      {
+        "title": "岭南邱氏脾胃流派传承工作室在穗揭牌 梳理岭南湿热病机",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739504.shtml",
+        "publishedAt": "2026-11-29T10:16:34.000+08:00"
+      },
       {
         "title": "冬季寒潮来袭 这份预防冻伤和冻伤正确处理方法请收藏↓",
         "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739506.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "金观平：稳资本市场就是稳发展大局",
         "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml",
         "publishedAt": "2026-11-29T10:04:11.000+08:00"
-      },
-      {
-        "title": "2026-2027羽超联赛常规赛：厦门银行胜瑞昌李宁羽球学院",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739493.shtml",
-        "publishedAt": "2026-11-29T10:02:39.000+08:00"
-      },
-      {
-        "title": "新疆伊宁六星街：奏响民族团结最美和声",
-        "url": "https://www.chinanews.com.cn/mz/2026/11-29/10739503.shtml",
-        "publishedAt": "2026-11-29T10:00:41.000+08:00"
-      },
-      {
-        "title": "校园限定美景 东南大学“最美200米”梧桐景观如约登场",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739495.shtml",
-        "publishedAt": "2026-11-29T09:59:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T10:17:29.862+08:00",
+    "fetchedAt": "2026-11-29T10:27:42.291+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T10:17:30.677+08:00",
+      "fetchedAt": "2026-11-29T10:27:43.047+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T10:17:30.680+08:00",
+      "fetchedAt": "2026-11-29T10:27:43.050+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T10:17:30.690+08:00",
+      "fetchedAt": "2026-11-29T10:27:43.066+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T10:17:30.690+08:00",
+      "fetchedAt": "2026-11-29T10:27:43.066+08:00",
       "error": "未启用",
       "disabled": true
     }
