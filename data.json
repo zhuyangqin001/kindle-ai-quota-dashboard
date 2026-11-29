@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:32:41.286+08:00",
+  "updatedAt": "2026-11-30T07:42:53.256+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T07:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T07:32:41.287+08:00",
+    "fetchedAt": "2026-11-30T07:42:53.256+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "休息日5小时不回工作消息被开除，“在线待命”的边界在哪？",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739811.shtml",
+        "publishedAt": "2026-11-30T07:32:32.000+08:00"
+      },
+      {
+        "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739808.shtml",
+        "publishedAt": "2026-11-30T07:26:59.000+08:00"
+      },
+      {
+        "title": "“10元快剪”走红，“小生意”何以越做越大？",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml",
+        "publishedAt": "2026-11-30T07:26:45.000+08:00"
+      },
+      {
         "title": "AI正悄悄“接管”作业，家长“管不管”？",
         "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml",
         "publishedAt": "2026-11-30T07:21:37.000+08:00"
       },
       {
-        "title": "也门胡塞武装宣布打击沙特多个目标",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739804.shtml",
-        "publishedAt": "2026-11-30T07:09:16.000+08:00"
-      },
-      {
-        "title": "11月30日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/11-30/10739803.shtml",
-        "publishedAt": "2026-11-30T06:52:51.000+08:00"
-      },
-      {
-        "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
-        "publishedAt": "2026-11-30T06:43:53.000+08:00"
-      },
-      {
-        "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
-        "publishedAt": "2026-11-30T06:22:22.000+08:00"
+        "title": "专访香港管弦乐团行政总裁：想让港乐成为全球最伟大表演者们的家",
+        "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-30/news1076344.shtml",
+        "publishedAt": "2026-11-30T07:19:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T07:32:38.650+08:00",
+    "fetchedAt": "2026-11-30T07:42:50.620+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T07:32:39.405+08:00",
+      "fetchedAt": "2026-11-30T07:42:51.356+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T12:32:41.000+08:00"
+          "resetAt": "2026-11-30T12:42:53.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T07:32:39.409+08:00",
+      "fetchedAt": "2026-11-30T07:42:51.360+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T07:32:39.418+08:00",
+      "fetchedAt": "2026-11-30T07:42:51.369+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T07:32:39.418+08:00",
+      "fetchedAt": "2026-11-30T07:42:51.370+08:00",
       "error": "未启用",
       "disabled": true
     }
