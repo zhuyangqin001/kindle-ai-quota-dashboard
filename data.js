@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T18:37:37.322+08:00",
+  "updatedAt": "2026-11-29T18:47:49.064+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 14.3,
-    "feelsLikeC": 13.3,
-    "humidity": 72,
-    "windKph": 6,
+    "tempC": 14.1,
+    "feelsLikeC": 13.1,
+    "humidity": 73,
+    "windKph": 5.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T18:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T18:37:37.322+08:00",
+    "observedAt": "2026-11-29T18:45:00.000+08:00",
+    "fetchedAt": "2026-11-29T18:47:49.064+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“冰雪专线”联通林海雪原 伊春铁力打造冬季旅游集散地",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739638.shtml",
+        "publishedAt": "2026-11-29T18:44:25.000+08:00"
+      },
+      {
+        "title": "2027年度国考公共科目笔试举行 270.4万人参加",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739697.shtml",
+        "publishedAt": "2026-11-29T18:41:47.000+08:00"
+      },
+      {
+        "title": "新一届云南省委领导班子亮相",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739695.shtml",
+        "publishedAt": "2026-11-29T18:38:29.000+08:00"
+      },
+      {
+        "title": "新一届湖南省委常委选举产生",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739693.shtml",
+        "publishedAt": "2026-11-29T18:36:29.000+08:00"
+      },
+      {
         "title": "厦门：传统民俗“送王船”举行",
         "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739683.shtml",
         "publishedAt": "2026-11-29T18:30:22.000+08:00"
-      },
-      {
-        "title": "尘封多年“法帖之祖”迎新展陈空间 肃府本刻石亮相甘博",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739679.shtml",
-        "publishedAt": "2026-11-29T18:28:24.000+08:00"
-      },
-      {
-        "title": "巴基斯坦宣布：向沙特阿拉伯派遣部队",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739689.shtml",
-        "publishedAt": "2026-11-29T18:25:02.000+08:00"
-      },
-      {
-        "title": "解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739682.shtml",
-        "publishedAt": "2026-11-29T18:24:42.000+08:00"
-      },
-      {
-        "title": "美媒曝：伊朗曾用“星链”协助打击美军，马斯克怒了",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739688.shtml",
-        "publishedAt": "2026-11-29T18:23:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T18:37:34.712+08:00",
+    "fetchedAt": "2026-11-29T18:47:46.407+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T18:37:35.414+08:00",
+      "fetchedAt": "2026-11-29T18:47:47.155+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T18:37:35.418+08:00",
+      "fetchedAt": "2026-11-29T18:47:47.158+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T18:37:35.427+08:00",
+      "fetchedAt": "2026-11-29T18:47:47.168+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T18:37:35.427+08:00",
+      "fetchedAt": "2026-11-29T18:47:47.168+08:00",
       "error": "未启用",
       "disabled": true
     }
