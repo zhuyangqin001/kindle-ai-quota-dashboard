@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T13:11:04.734+08:00",
+  "updatedAt": "2026-11-29T13:21:17.085+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.9,
-    "feelsLikeC": 19.6,
+    "tempC": 20.1,
+    "feelsLikeC": 19.7,
     "humidity": 50,
     "windKph": 4.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-29T13:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T13:11:04.734+08:00",
+    "observedAt": "2026-11-29T13:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T13:21:17.085+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
+        "publishedAt": "2026-11-29T13:17:27.000+08:00"
+      },
       {
         "title": "加快培育新材料领域人才力量",
         "url": "https://www.chinanews.com.cn/ll/2026/11-29/10739549.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml",
         "publishedAt": "2026-11-29T12:26:43.000+08:00"
-      },
-      {
-        "title": "20余名缅甸华裔青年博主在云南普洱探寻茶咖交融文旅新貌",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739540.shtml",
-        "publishedAt": "2026-11-29T12:25:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T13:11:02.006+08:00",
+    "fetchedAt": "2026-11-29T13:21:14.550+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-29T13:11:02.832+08:00",
+      "fetchedAt": "2026-11-29T13:21:15.221+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T18:11:04.000+08:00"
+          "resetAt": "2026-11-29T18:21:16.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T13:11:02.836+08:00",
+      "fetchedAt": "2026-11-29T13:21:15.225+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T13:11:02.846+08:00",
+      "fetchedAt": "2026-11-29T13:21:15.235+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T13:11:02.846+08:00",
+      "fetchedAt": "2026-11-29T13:21:15.235+08:00",
       "error": "未启用",
       "disabled": true
     }
