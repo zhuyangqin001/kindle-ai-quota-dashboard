@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:02:51.045+08:00",
+  "updatedAt": "2026-11-30T16:13:03.153+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T16:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T16:02:51.045+08:00",
+    "fetchedAt": "2026-11-30T16:13:03.154+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国风舞剧《永乐未央》四度进京 以艺术活化芮城千年文脉",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740116.shtml",
-        "publishedAt": "2026-11-30T15:50:17.000+08:00"
+        "title": "从指尖到田间：一张“小保单”的乡土抵达",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740121.shtml",
+        "publishedAt": "2026-11-30T16:06:36.000+08:00"
       },
       {
-        "title": "“会运动”更要“吃对饭”，金龙鱼丰益堂以赛事场景探索大健康新表达",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740114.shtml",
-        "publishedAt": "2026-11-30T15:48:35.000+08:00"
+        "title": "中国农业发展银行北京市分行副行长马瑜接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740084.shtml",
+        "publishedAt": "2026-11-30T16:01:35.000+08:00"
       },
       {
-        "title": "中国驻棉兰总领馆提醒领区中国公民注意防范火山喷发及洪涝等自然灾害",
-        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10740075.shtml",
-        "publishedAt": "2026-11-30T15:45:58.000+08:00"
+        "title": "印度总理莫迪：毒品成瘾已成印度青年面临的一大挑战",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740120.shtml",
+        "publishedAt": "2026-11-30T16:00:01.000+08:00"
       },
       {
-        "title": "市场监管总局公布5起打击劣质低价典型案例",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740094.shtml",
-        "publishedAt": "2026-11-30T15:42:46.000+08:00"
+        "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740089.shtml",
+        "publishedAt": "2026-11-30T15:57:59.000+08:00"
       },
       {
-        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关情况",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740105.shtml",
-        "publishedAt": "2026-11-30T15:40:12.000+08:00"
+        "title": "全球具身智能黑客松深圳站：选手两天提交150个复杂任务",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740118.shtml",
+        "publishedAt": "2026-11-30T15:57:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T16:02:48.115+08:00",
+    "fetchedAt": "2026-11-30T16:13:00.482+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T16:02:48.870+08:00",
+      "fetchedAt": "2026-11-30T16:13:01.228+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T21:02:50.000+08:00"
+          "resetAt": "2026-11-30T21:13:03.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T16:02:48.873+08:00",
+      "fetchedAt": "2026-11-30T16:13:01.231+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T16:02:48.882+08:00",
+      "fetchedAt": "2026-11-30T16:13:01.241+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T16:02:48.883+08:00",
+      "fetchedAt": "2026-11-30T16:13:01.241+08:00",
       "error": "未启用",
       "disabled": true
     }
