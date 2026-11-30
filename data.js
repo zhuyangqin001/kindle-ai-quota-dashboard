@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T19:57:26.915+08:00",
+  "updatedAt": "2026-11-30T20:07:38.829+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16,
-    "feelsLikeC": 15,
-    "humidity": 70,
-    "windKph": 7.9,
+    "tempC": 15.8,
+    "feelsLikeC": 14.8,
+    "humidity": 71,
+    "windKph": 7.4,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T19:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T19:57:26.915+08:00",
+    "observedAt": "2026-11-30T20:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T20:07:38.829+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "南京市教育部门拓宽职教“出海”通道 多单位与韩国岭南大学签署合作计划",
-        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10740233.shtml",
-        "publishedAt": "2026-11-30T19:53:24.000+08:00"
+        "title": "福建海警位金门附近海域依法开展常态执法巡查",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740239.shtml",
+        "publishedAt": "2026-11-30T20:03:30.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）河南固始：小银针织就“归雁”共富路",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740221.shtml",
-        "publishedAt": "2026-11-30T19:52:42.000+08:00"
+        "title": "河南平顶山港一阶段提档升级工程开工",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740226.shtml",
+        "publishedAt": "2026-11-30T20:02:56.000+08:00"
       },
       {
-        "title": "新修订《苏州市阳澄湖水源水质保护条例》将于12月1日起施行",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740219.shtml",
-        "publishedAt": "2026-11-30T19:48:47.000+08:00"
+        "title": "奈雪的茶回应网传创始人资不抵税：为不实信息",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740240.shtml",
+        "publishedAt": "2026-11-30T20:01:58.000+08:00"
       },
       {
-        "title": "10月中国新能源重卡市场渗透率达57%",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740216.shtml",
-        "publishedAt": "2026-11-30T19:47:59.000+08:00"
+        "title": "济南三年新增学位10万余个 夯实基础教育“底盘”",
+        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10740225.shtml",
+        "publishedAt": "2026-11-30T20:01:52.000+08:00"
       },
       {
-        "title": "受权发布｜跨境赌博防治条例",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740232.shtml",
-        "publishedAt": "2026-11-30T19:38:05.000+08:00"
+        "title": "许子东香港谈文学：“诗在你的身体里”",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740224.shtml",
+        "publishedAt": "2026-11-30T20:00:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T19:57:24.173+08:00",
+    "fetchedAt": "2026-11-30T20:07:36.147+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T19:57:24.907+08:00",
+      "fetchedAt": "2026-11-30T20:07:36.602+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-11-30T22:27:10.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-11-30T22:27:09.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T19:57:24.910+08:00",
+      "fetchedAt": "2026-11-30T20:07:36.605+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:57:24.920+08:00",
+      "fetchedAt": "2026-11-30T20:07:36.610+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:57:24.920+08:00",
+      "fetchedAt": "2026-11-30T20:07:36.610+08:00",
       "error": "未启用",
       "disabled": true
     }
