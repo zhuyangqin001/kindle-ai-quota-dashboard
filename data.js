@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T13:50:12.322+08:00",
+  "updatedAt": "2026-11-30T14:00:24.905+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24.5,
-    "feelsLikeC": 23,
-    "humidity": 35,
-    "windKph": 7.2,
+    "tempC": 24.6,
+    "feelsLikeC": 22.8,
+    "humidity": 34,
+    "windKph": 7.7,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T13:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T13:50:12.322+08:00",
+    "observedAt": "2026-11-30T14:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T14:00:24.905+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026电影贺岁档开启 “跟着电影游中国”海外放映启动",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740015.shtml",
-        "publishedAt": "2026-11-30T13:42:42.000+08:00"
+        "title": "收购在校生实名账号开设空壳店铺虚假引流 3名嫌疑人落网",
+        "url": "https://www.chinanews.com.cn/fz/2026/11-30/10740030.shtml",
+        "publishedAt": "2026-11-30T13:51:46.000+08:00"
       },
       {
-        "title": "湖北一中学通报“学生购买演出服穿完退货”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740017.shtml",
-        "publishedAt": "2026-11-30T13:37:05.000+08:00"
+        "title": "金价大幅回调引银行密集预警，黄金资产如何科学配置？",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740029.shtml",
+        "publishedAt": "2026-11-30T13:50:06.000+08:00"
       },
       {
-        "title": "网络直播间里热闹相亲竟是剧本诈骗 26人被刑拘",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740023.shtml",
-        "publishedAt": "2026-11-30T13:36:17.000+08:00"
+        "title": "A股科技板块又爆发：科创综指涨超6%，科创50涨超5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740028.shtml",
+        "publishedAt": "2026-11-30T13:49:06.000+08:00"
       },
       {
-        "title": "国际刑警组织第94届全体大会在香港开幕",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212050.shtml",
-        "publishedAt": "2026-11-30T13:31:25.000+08:00"
+        "title": "视频丨二十四节气申遗成功十周年：四时有序 文明不息",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740012.shtml",
+        "publishedAt": "2026-11-30T13:46:00.000+08:00"
       },
       {
-        "title": "广东省新增11款已完成登记的生成式人工智能服务",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739981.shtml",
-        "publishedAt": "2026-11-30T13:26:25.000+08:00"
+        "title": "跨省参保记录都可以查到吗？到哪里查询？",
+        "url": "https://www.chinanews.com.cn/life/2026/11-30/10740027.shtml",
+        "publishedAt": "2026-11-30T13:45:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T13:50:09.665+08:00",
+    "fetchedAt": "2026-11-30T14:00:21.763+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T13:50:10.427+08:00",
+      "fetchedAt": "2026-11-30T14:00:22.515+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T18:50:12.000+08:00"
+          "resetAt": "2026-11-30T19:00:24.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T13:50:10.430+08:00",
+      "fetchedAt": "2026-11-30T14:00:22.518+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T13:50:10.440+08:00",
+      "fetchedAt": "2026-11-30T14:00:22.528+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T13:50:10.440+08:00",
+      "fetchedAt": "2026-11-30T14:00:22.528+08:00",
       "error": "未启用",
       "disabled": true
     }
