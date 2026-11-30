@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T16:53:56.705+08:00",
+  "updatedAt": "2026-11-30T17:04:09.434+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20,
-    "feelsLikeC": 19.2,
-    "humidity": 53,
-    "windKph": 5.3,
+    "tempC": 19.1,
+    "feelsLikeC": 18.6,
+    "humidity": 56,
+    "windKph": 4.1,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T16:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T16:53:56.705+08:00",
+    "observedAt": "2026-11-30T17:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T17:04:09.434+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "济南一高中为女足设立荣誉展馆 传承“铿锵玫瑰”精神",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740141.shtml",
-        "publishedAt": "2026-11-30T16:50:22.000+08:00"
+        "title": "非遗大会首次在我国举办 将审议64项非遗申报",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740152.shtml",
+        "publishedAt": "2026-11-30T17:00:26.000+08:00"
       },
       {
-        "title": "穿越符号——马里尼字形视觉艺术展在济南开展",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740137.shtml",
-        "publishedAt": "2026-11-30T16:50:08.000+08:00"
+        "title": "新规明日施行！网售重点工业产品有了质量硬规矩",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740151.shtml",
+        "publishedAt": "2026-11-30T16:59:22.000+08:00"
       },
       {
-        "title": "泰国前总理、前国会主席高度评价华侨华人所作贡献",
-        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10740136.shtml",
-        "publishedAt": "2026-11-30T16:50:02.000+08:00"
+        "title": "学习贯彻五中全会精神·板报微课堂⑩：阳光物业守护群众安居梦",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740150.shtml",
+        "publishedAt": "2026-11-30T16:58:46.000+08:00"
       },
       {
-        "title": "新疆举办首届眼镜行业职业技能竞赛",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740135.shtml",
-        "publishedAt": "2026-11-30T16:49:44.000+08:00"
+        "title": "机构鱼龙混杂 陪诊师考证竟被诱导当“号贩子”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740148.shtml",
+        "publishedAt": "2026-11-30T16:56:30.000+08:00"
       },
       {
-        "title": "2026第二十三届中国并购年会在西安举行 聚焦并购生态构建与产业新机遇",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740134.shtml",
-        "publishedAt": "2026-11-30T16:49:12.000+08:00"
+        "title": "中国共产党如何引领中国创造发展奇迹",
+        "url": "https://www.chinanews.com.cn/ll/2026/11-30/10740147.shtml",
+        "publishedAt": "2026-11-30T16:55:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T16:53:53.978+08:00",
+    "fetchedAt": "2026-11-30T17:04:05.689+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T16:53:54.671+08:00",
+      "fetchedAt": "2026-11-30T17:04:06.423+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T21:53:56.000+08:00"
+          "resetAt": "2026-11-30T22:04:08.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T16:53:54.674+08:00",
+      "fetchedAt": "2026-11-30T17:04:06.426+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T16:53:54.683+08:00",
+      "fetchedAt": "2026-11-30T17:04:06.436+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T16:53:54.684+08:00",
+      "fetchedAt": "2026-11-30T17:04:06.436+08:00",
       "error": "未启用",
       "disabled": true
     }
