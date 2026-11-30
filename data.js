@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T10:56:43.740+08:00",
+  "updatedAt": "2026-11-30T11:06:56.852+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 18.6,
-    "feelsLikeC": 18,
-    "humidity": 56,
-    "windKph": 5.1,
+    "tempC": 19.4,
+    "feelsLikeC": 19,
+    "humidity": 54,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T10:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T10:56:43.740+08:00",
+    "observedAt": "2026-11-30T11:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T11:06:56.853+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "婴幼儿背带（袋）国家标准12月1日起将实施",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739946.shtml",
+        "publishedAt": "2026-11-30T10:59:45.000+08:00"
+      },
+      {
+        "title": "韩国一中学发生持刀袭击事件：校外人员闯入办公室行凶致3人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739945.shtml",
+        "publishedAt": "2026-11-30T10:53:31.000+08:00"
+      },
+      {
+        "title": "知识获取方式变了，大学课堂怎么变",
+        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739944.shtml",
+        "publishedAt": "2026-11-30T10:51:44.000+08:00"
+      },
       {
         "title": "群里敢说，教室沉默：学生只是“社恐”吗",
         "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739941.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "防蓝光眼镜能预防近视？叶黄素喷雾能护眼？……是真是假？",
         "url": "https://www.chinanews.com.cn/life/2026/11-30/10739942.shtml",
         "publishedAt": "2026-11-30T10:48:12.000+08:00"
-      },
-      {
-        "title": "由“林公堤”“林公井”想到的（金台随笔）",
-        "url": "https://www.chinanews.com.cn/ll/2026/11-30/10739921.shtml",
-        "publishedAt": "2026-11-30T10:43:26.000+08:00"
-      },
-      {
-        "title": "选课季，大学生在“求”一门什么样的课",
-        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739938.shtml",
-        "publishedAt": "2026-11-30T10:41:50.000+08:00"
-      },
-      {
-        "title": "“想要一个深圳”背后的创新之道（人民时评）",
-        "url": "https://www.chinanews.com.cn/ll/2026/11-30/10739929.shtml",
-        "publishedAt": "2026-11-30T10:40:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T10:56:41.028+08:00",
+    "fetchedAt": "2026-11-30T11:06:53.675+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T10:56:41.745+08:00",
+      "fetchedAt": "2026-11-30T11:06:54.406+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T10:56:41.749+08:00",
+      "fetchedAt": "2026-11-30T11:06:54.409+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T10:56:41.758+08:00",
+      "fetchedAt": "2026-11-30T11:06:54.419+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T10:56:41.758+08:00",
+      "fetchedAt": "2026-11-30T11:06:54.419+08:00",
       "error": "未启用",
       "disabled": true
     }
