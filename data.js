@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T10:15:56.246+08:00",
+  "updatedAt": "2026-11-30T10:26:08.137+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T10:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T10:15:56.246+08:00",
+    "fetchedAt": "2026-11-30T10:26:08.137+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739899.shtml",
-        "publishedAt": "2026-11-30T10:09:12.000+08:00"
+        "title": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739898.shtml",
+        "publishedAt": "2026-11-30T10:19:43.000+08:00"
       },
       {
-        "title": "“统战”怎么就成了台湾社会的“原罪”？——张凌赫被骂中的“麦卡锡效应”",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739900.shtml",
-        "publishedAt": "2026-11-30T10:08:24.000+08:00"
+        "title": "11月份中国制造业采购经理指数为49.4%",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739889.shtml",
+        "publishedAt": "2026-11-30T10:18:01.000+08:00"
       },
       {
-        "title": "142家公司现金分红总额近200亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739897.shtml",
-        "publishedAt": "2026-11-30T10:08:08.000+08:00"
+        "title": "水、电、治安：南非约堡新市长上任“三把火”",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739809.shtml",
+        "publishedAt": "2026-11-30T10:17:37.000+08:00"
       },
       {
-        "title": "男篮世预赛中国队不敌黎巴嫩队",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212005.shtml",
-        "publishedAt": "2026-11-30T10:05:57.000+08:00"
+        "title": "多名男子在高铁静音车厢打“掼蛋” 12306回应",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739906.shtml",
+        "publishedAt": "2026-11-30T10:17:13.000+08:00"
       },
       {
-        "title": "只报单价不讲总价、低价引流诱单……中消协：警惕上门维修计价陷阱",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739895.shtml",
-        "publishedAt": "2026-11-30T10:05:44.000+08:00"
+        "title": "创想大咖汇，年度第55个矩阵项目→",
+        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739879.shtml",
+        "publishedAt": "2026-11-30T10:13:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T10:15:53.271+08:00",
+    "fetchedAt": "2026-11-30T10:26:05.573+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T10:15:54.015+08:00",
+      "fetchedAt": "2026-11-30T10:26:06.308+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T10:15:54.018+08:00",
+      "fetchedAt": "2026-11-30T10:26:06.311+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T10:15:54.028+08:00",
+      "fetchedAt": "2026-11-30T10:26:06.321+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T10:15:54.028+08:00",
+      "fetchedAt": "2026-11-30T10:26:06.321+08:00",
       "error": "未启用",
       "disabled": true
     }
