@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T15:52:39.016+08:00",
+  "updatedAt": "2026-11-30T16:02:51.045+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.3,
-    "feelsLikeC": 21.8,
-    "humidity": 41,
-    "windKph": 8.7,
+    "tempC": 22.7,
+    "feelsLikeC": 21.4,
+    "humidity": 43,
+    "windKph": 8.1,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T15:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T15:52:39.017+08:00",
+    "observedAt": "2026-11-30T16:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T16:02:51.045+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国风舞剧《永乐未央》四度进京 以艺术活化芮城千年文脉",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740116.shtml",
+        "publishedAt": "2026-11-30T15:50:17.000+08:00"
+      },
+      {
+        "title": "“会运动”更要“吃对饭”，金龙鱼丰益堂以赛事场景探索大健康新表达",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740114.shtml",
+        "publishedAt": "2026-11-30T15:48:35.000+08:00"
+      },
+      {
+        "title": "中国驻棉兰总领馆提醒领区中国公民注意防范火山喷发及洪涝等自然灾害",
+        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10740075.shtml",
+        "publishedAt": "2026-11-30T15:45:58.000+08:00"
+      },
       {
         "title": "市场监管总局公布5起打击劣质低价典型案例",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740094.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关情况",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740105.shtml",
         "publishedAt": "2026-11-30T15:40:12.000+08:00"
-      },
-      {
-        "title": "中方回应西班牙大选结果：愿推动中西全面战略伙伴关系稳定发展",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740111.shtml",
-        "publishedAt": "2026-11-30T15:39:28.000+08:00"
-      },
-      {
-        "title": "A股连续大涨，成交额再破2万亿",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740112.shtml",
-        "publishedAt": "2026-11-30T15:38:50.000+08:00"
-      },
-      {
-        "title": "“2026中国企业500强”发布 千亿级企业扩容",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740110.shtml",
-        "publishedAt": "2026-11-30T15:38:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T15:52:36.372+08:00",
+    "fetchedAt": "2026-11-30T16:02:48.115+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T15:52:37.099+08:00",
+      "fetchedAt": "2026-11-30T16:02:48.870+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T20:52:38.000+08:00"
+          "resetAt": "2026-11-30T21:02:50.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T15:52:37.103+08:00",
+      "fetchedAt": "2026-11-30T16:02:48.873+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T15:52:37.112+08:00",
+      "fetchedAt": "2026-11-30T16:02:48.882+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T15:52:37.113+08:00",
+      "fetchedAt": "2026-11-30T16:02:48.883+08:00",
       "error": "未启用",
       "disabled": true
     }
