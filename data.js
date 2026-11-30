@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T22:00:00.013+08:00",
+  "updatedAt": "2026-11-30T22:10:13.140+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.4,
-    "feelsLikeC": 11.7,
-    "humidity": 88,
-    "windKph": 5.5,
+    "tempC": 12,
+    "feelsLikeC": 11.4,
+    "humidity": 89,
+    "windKph": 5.1,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T21:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T22:00:00.013+08:00",
+    "observedAt": "2026-11-30T22:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T22:10:13.140+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "王沪宁主持召开全国政协主席会议",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212140.shtml",
+        "publishedAt": "2026-11-30T22:01:17.000+08:00"
+      },
+      {
+        "title": "墨西哥发生6.8级地震",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740312.shtml",
+        "publishedAt": "2026-11-30T21:59:12.000+08:00"
+      },
+      {
+        "title": "民生调查局 | 警惕！你的关注、点赞和收藏正在被交易",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740310.shtml",
+        "publishedAt": "2026-11-30T21:55:12.000+08:00"
+      },
       {
         "title": "《2026贸易与发展报告》：全球贸易呈“选择性碎片化”趋势",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740309.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "低税率下，海南自贸港这两项税收涨幅超20%",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740294.shtml",
         "publishedAt": "2026-11-30T21:49:38.000+08:00"
-      },
-      {
-        "title": "报告：中央企业研发投入已连续四年突破万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740306.shtml",
-        "publishedAt": "2026-11-30T21:46:54.000+08:00"
-      },
-      {
-        "title": "北京出台工作方案促旅行服务出口和入境消费",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740307.shtml",
-        "publishedAt": "2026-11-30T21:46:10.000+08:00"
-      },
-      {
-        "title": "17.7万名外卖骑手成食品安全监督员 8.4万个问题线索被核查处置",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740308.shtml",
-        "publishedAt": "2026-11-30T21:45:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T21:59:57.426+08:00",
+    "fetchedAt": "2026-11-30T22:10:10.472+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T21:59:58.173+08:00",
+      "fetchedAt": "2026-11-30T22:10:11.200+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T21:59:58.177+08:00",
+      "fetchedAt": "2026-11-30T22:10:11.203+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T21:59:58.186+08:00",
+      "fetchedAt": "2026-11-30T22:10:11.212+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T21:59:58.186+08:00",
+      "fetchedAt": "2026-11-30T22:10:11.213+08:00",
       "error": "未启用",
       "disabled": true
     }
