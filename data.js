@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T07:21:18.613+08:00",
+  "updatedAt": "2026-12-01T07:31:30.645+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.2,
-    "feelsLikeC": 7.7,
-    "humidity": 93,
-    "windKph": 6.5,
+    "tempC": 9.6,
+    "feelsLikeC": 8.1,
+    "humidity": 92,
+    "windKph": 6.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T07:21:18.613+08:00",
+    "observedAt": "2026-12-01T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T07:31:30.646+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "以军在加沙地带南部开火，已致2死17伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740361.shtml",
+        "publishedAt": "2026-12-01T07:23:16.000+08:00"
+      },
+      {
+        "title": "涉嫌非法接受竞选资助 法国前总统萨科齐二审被判5年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740360.shtml",
+        "publishedAt": "2026-12-01T07:20:37.000+08:00"
+      },
       {
         "title": "特朗普祝贺西班牙人民党胜选，再批桑切斯政府",
         "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740359.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "伊朗恰巴哈尔发生恐怖袭击事件",
         "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740356.shtml",
         "publishedAt": "2026-12-01T06:54:46.000+08:00"
-      },
-      {
-        "title": "中欧绿碳科学发展与科学普及研讨会在德国慕尼黑开幕",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740354.shtml",
-        "publishedAt": "2026-12-01T06:54:00.000+08:00"
-      },
-      {
-        "title": "德国民众镜头里的中国：从亲身体验到融入日常",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740353.shtml",
-        "publishedAt": "2026-12-01T06:50:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T07:21:16.041+08:00",
+    "fetchedAt": "2026-12-01T07:31:28.086+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T07:21:16.794+08:00",
+      "fetchedAt": "2026-12-01T07:31:28.828+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T12:21:18.000+08:00"
+          "resetAt": "2026-12-01T12:31:30.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T07:21:16.797+08:00",
+      "fetchedAt": "2026-12-01T07:31:28.831+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T07:21:16.807+08:00",
+      "fetchedAt": "2026-12-01T07:31:28.840+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T07:21:16.807+08:00",
+      "fetchedAt": "2026-12-01T07:31:28.840+08:00",
       "error": "未启用",
       "disabled": true
     }
