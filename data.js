@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T18:46:01.805+08:00",
+  "updatedAt": "2026-11-30T18:56:13.671+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T18:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T18:46:01.805+08:00",
+    "fetchedAt": "2026-11-30T18:56:13.671+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "文化观察：旧标尺失效新技术潮起 青年影人该去往何方？",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740181.shtml",
-        "publishedAt": "2026-11-30T18:32:07.000+08:00"
+        "title": "黄海湿地监测到东方白鹳118只 “高空哨兵”助力科技护鸟",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740189.shtml",
+        "publishedAt": "2026-11-30T18:44:44.000+08:00"
       },
       {
-        "title": "2026辽宁菱镁产业大会在沈阳召开",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-30/10740183.shtml",
-        "publishedAt": "2026-11-30T18:15:57.000+08:00"
+        "title": "昆玉铁路扩改项目打通关键节点 中老铁路运能加速补强",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10740188.shtml",
+        "publishedAt": "2026-11-30T18:43:16.000+08:00"
       },
       {
-        "title": "韩媒：韩国前总理韩德洙因渎职罪一审被判3年",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740182.shtml",
-        "publishedAt": "2026-11-30T18:15:10.000+08:00"
+        "title": "功能品质双提升 湖北仙人渡镇绘就精致集镇建设新画卷",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740186.shtml",
+        "publishedAt": "2026-11-30T18:41:50.000+08:00"
       },
       {
-        "title": "12月5日起国内航线燃油附加费调整",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740180.shtml",
-        "publishedAt": "2026-11-30T18:12:52.000+08:00"
+        "title": "锚定4万亿培育三个“千亿级” 云南将奋起补齐工业短板",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740185.shtml",
+        "publishedAt": "2026-11-30T18:41:46.000+08:00"
       },
       {
-        "title": "亚太地区非遗国际培训中心活动已惠及45个国家和地区",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740178.shtml",
-        "publishedAt": "2026-11-30T18:09:56.000+08:00"
+        "title": "柏林中国文化中心举办2026年结业典礼",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740192.shtml",
+        "publishedAt": "2026-11-30T18:41:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T18:45:59.120+08:00",
+    "fetchedAt": "2026-11-30T18:56:11.081+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T18:45:59.870+08:00",
+      "fetchedAt": "2026-11-30T18:56:11.817+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T22:27:10.000+08:00"
+          "resetAt": "2026-11-30T22:27:09.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T18:45:59.873+08:00",
+      "fetchedAt": "2026-11-30T18:56:11.820+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T18:45:59.882+08:00",
+      "fetchedAt": "2026-11-30T18:56:11.829+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T18:45:59.882+08:00",
+      "fetchedAt": "2026-11-30T18:56:11.829+08:00",
       "error": "未启用",
       "disabled": true
     }
