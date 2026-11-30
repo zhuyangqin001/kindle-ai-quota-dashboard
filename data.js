@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T20:07:38.829+08:00",
+  "updatedAt": "2026-11-30T20:17:50.867+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15.8,
-    "feelsLikeC": 14.8,
-    "humidity": 71,
-    "windKph": 7.4,
+    "tempC": 15.5,
+    "feelsLikeC": 14.5,
+    "humidity": 72,
+    "windKph": 7.2,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T20:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T20:07:38.829+08:00",
+    "observedAt": "2026-11-30T20:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T20:17:50.867+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740242.shtml",
+        "publishedAt": "2026-11-30T20:07:44.000+08:00"
+      },
       {
         "title": "福建海警位金门附近海域依法开展常态执法巡查",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740239.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "济南三年新增学位10万余个 夯实基础教育“底盘”",
         "url": "https://www.chinanews.com.cn/edu/2026/11-30/10740225.shtml",
         "publishedAt": "2026-11-30T20:01:52.000+08:00"
-      },
-      {
-        "title": "许子东香港谈文学：“诗在你的身体里”",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740224.shtml",
-        "publishedAt": "2026-11-30T20:00:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T20:07:36.147+08:00",
+    "fetchedAt": "2026-11-30T20:17:48.006+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T20:07:36.602+08:00",
+      "fetchedAt": "2026-11-30T20:17:48.739+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T20:07:36.605+08:00",
+      "fetchedAt": "2026-11-30T20:17:48.742+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:07:36.610+08:00",
+      "fetchedAt": "2026-11-30T20:17:48.751+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:07:36.610+08:00",
+      "fetchedAt": "2026-11-30T20:17:48.751+08:00",
       "error": "未启用",
       "disabled": true
     }
