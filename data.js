@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T09:24:55.872+08:00",
+  "updatedAt": "2026-11-30T09:35:08.531+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 13,
-    "feelsLikeC": 12.2,
-    "humidity": 77,
-    "windKph": 3.6,
+    "tempC": 14,
+    "feelsLikeC": 13.2,
+    "humidity": 73,
+    "windKph": 4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T09:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T09:24:55.873+08:00",
+    "observedAt": "2026-11-30T09:30:00.000+08:00",
+    "fetchedAt": "2026-11-30T09:35:08.531+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "明天起，这些新规将影响你的生活",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739836.shtml",
-        "publishedAt": "2026-11-30T09:18:41.000+08:00"
+        "title": "大连外国语大学欧美同学会召开第三次会员大会",
+        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739838.shtml",
+        "publishedAt": "2026-11-30T09:29:04.000+08:00"
       },
       {
-        "title": "通苏嘉甬高铁全线隧道顺利贯通",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739835.shtml",
-        "publishedAt": "2026-11-30T09:17:21.000+08:00"
+        "title": "23只ETF集中获批 权益类产品供给提速",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739848.shtml",
+        "publishedAt": "2026-11-30T09:28:06.000+08:00"
       },
       {
-        "title": "【中新画报】跟着候鸟飞“阅”大美河山",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211989.shtml",
-        "publishedAt": "2026-11-30T09:15:08.000+08:00"
+        "title": "香港媒体高度关注航天员黎家盈返回地球",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739846.shtml",
+        "publishedAt": "2026-11-30T09:26:54.000+08:00"
       },
       {
-        "title": "三星堆金面具“掉渣” 用前沿技术为文物找“病根”寻“解药”",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10739832.shtml",
-        "publishedAt": "2026-11-30T09:14:45.000+08:00"
+        "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739834.shtml",
+        "publishedAt": "2026-11-30T09:26:08.000+08:00"
       },
       {
-        "title": "外媒关注中国粮食丰收与农业科技创新——中国“粮”方惠及世界",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739831.shtml",
-        "publishedAt": "2026-11-30T09:12:39.000+08:00"
+        "title": "大连金普新区建言献策联谊会成功换届",
+        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739844.shtml",
+        "publishedAt": "2026-11-30T09:25:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T09:24:53.260+08:00",
+    "fetchedAt": "2026-11-30T09:35:05.687+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T09:24:54.003+08:00",
+      "fetchedAt": "2026-11-30T09:35:06.431+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T09:24:54.006+08:00",
+      "fetchedAt": "2026-11-30T09:35:06.434+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T09:24:54.015+08:00",
+      "fetchedAt": "2026-11-30T09:35:06.443+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T09:24:54.015+08:00",
+      "fetchedAt": "2026-11-30T09:35:06.444+08:00",
       "error": "未启用",
       "disabled": true
     }
