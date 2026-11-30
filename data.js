@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T12:18:24.047+08:00",
+  "updatedAt": "2026-11-30T12:28:36.736+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T12:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T12:18:24.047+08:00",
+    "fetchedAt": "2026-11-30T12:28:36.736+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "联合国教科文组织第21届非遗大会在厦门举办 李书磊宣读习近平主席贺信并发表主旨演讲",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739998.shtml",
+        "publishedAt": "2026-11-30T12:21:11.000+08:00"
+      },
       {
         "title": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739997.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "教育部发布《素养框架》，培养学生安全、规范应用人工智能",
         "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739984.shtml",
         "publishedAt": "2026-11-30T11:50:12.000+08:00"
-      },
-      {
-        "title": "国际著名小提琴家姚珏携香港弦乐团奏响海口",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-30/10739991.shtml",
-        "publishedAt": "2026-11-30T11:49:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T12:18:21.537+08:00",
+    "fetchedAt": "2026-11-30T12:28:33.422+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T12:18:22.162+08:00",
+      "fetchedAt": "2026-11-30T12:28:34.173+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T12:18:22.164+08:00",
+      "fetchedAt": "2026-11-30T12:28:34.176+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T12:18:22.172+08:00",
+      "fetchedAt": "2026-11-30T12:28:34.185+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T12:18:22.172+08:00",
+      "fetchedAt": "2026-11-30T12:28:34.186+08:00",
       "error": "未启用",
       "disabled": true
     }
