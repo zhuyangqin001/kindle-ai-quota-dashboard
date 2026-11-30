@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T10:05:44.179+08:00",
+  "updatedAt": "2026-11-30T10:15:56.246+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16,
-    "feelsLikeC": 15.2,
-    "humidity": 65,
-    "windKph": 4.7,
+    "tempC": 16.9,
+    "feelsLikeC": 16.1,
+    "humidity": 62,
+    "windKph": 5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T10:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T10:05:44.179+08:00",
+    "observedAt": "2026-11-30T10:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T10:15:56.246+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“翼起船政——中国航空工业从船政起飞”主题展览开幕 多件展品首次面向中国公众亮相",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739869.shtml",
-        "publishedAt": "2026-11-30T10:00:06.000+08:00"
+        "title": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739899.shtml",
+        "publishedAt": "2026-11-30T10:09:12.000+08:00"
       },
       {
-        "title": "226支队伍获奖 2026EDA精英挑战赛全国总决赛收官",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739863.shtml",
-        "publishedAt": "2026-11-30T09:58:34.000+08:00"
+        "title": "“统战”怎么就成了台湾社会的“原罪”？——张凌赫被骂中的“麦卡锡效应”",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739900.shtml",
+        "publishedAt": "2026-11-30T10:08:24.000+08:00"
       },
       {
-        "title": "多地出台实施细则 房企融资渠道进一步拓宽",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739888.shtml",
-        "publishedAt": "2026-11-30T09:57:56.000+08:00"
+        "title": "142家公司现金分红总额近200亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739897.shtml",
+        "publishedAt": "2026-11-30T10:08:08.000+08:00"
       },
       {
-        "title": "圭亚那：留华骨科医生携手中国医疗队开展手术",
-        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10739860.shtml",
-        "publishedAt": "2026-11-30T09:57:14.000+08:00"
+        "title": "男篮世预赛中国队不敌黎巴嫩队",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212005.shtml",
+        "publishedAt": "2026-11-30T10:05:57.000+08:00"
       },
       {
-        "title": "国常会释放鲜明信号 资本市场稳市机制再升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739886.shtml",
-        "publishedAt": "2026-11-30T09:56:04.000+08:00"
+        "title": "只报单价不讲总价、低价引流诱单……中消协：警惕上门维修计价陷阱",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739895.shtml",
+        "publishedAt": "2026-11-30T10:05:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T10:05:41.565+08:00",
+    "fetchedAt": "2026-11-30T10:15:53.271+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T10:05:42.301+08:00",
+      "fetchedAt": "2026-11-30T10:15:54.015+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T10:05:42.304+08:00",
+      "fetchedAt": "2026-11-30T10:15:54.018+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T10:05:42.314+08:00",
+      "fetchedAt": "2026-11-30T10:15:54.028+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T10:05:42.314+08:00",
+      "fetchedAt": "2026-11-30T10:15:54.028+08:00",
       "error": "未启用",
       "disabled": true
     }
