@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T15:22:02.785+08:00",
+  "updatedAt": "2026-11-30T15:32:14.756+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24,
-    "feelsLikeC": 22,
-    "humidity": 36,
-    "windKph": 9.6,
+    "tempC": 23.7,
+    "feelsLikeC": 21.9,
+    "humidity": 38,
+    "windKph": 9,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T15:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T15:22:02.785+08:00",
+    "observedAt": "2026-11-30T15:30:00.000+08:00",
+    "fetchedAt": "2026-11-30T15:32:14.756+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本民众抗议高市扩军政策：日本正偏离和平发展轨道",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740086.shtml",
-        "publishedAt": "2026-11-30T15:10:35.000+08:00"
+        "title": "外交部：愿推动中西全面战略伙伴关系稳定发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740102.shtml",
+        "publishedAt": "2026-11-30T15:24:19.000+08:00"
       },
       {
-        "title": "泰山脚下，“新”力量为何大有可为?",
-        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10740083.shtml",
-        "publishedAt": "2026-11-30T15:09:20.000+08:00"
+        "title": "全国工商联在北京召开民营企业加强基础研究座谈会",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740101.shtml",
+        "publishedAt": "2026-11-30T15:22:13.000+08:00"
       },
       {
-        "title": "在“未来之国”巴西寻找茨威格",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740067.shtml",
-        "publishedAt": "2026-11-30T15:07:42.000+08:00"
+        "title": "江苏江阴港开通至澳大利亚集装箱新航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740098.shtml",
+        "publishedAt": "2026-11-30T15:20:55.000+08:00"
       },
       {
-        "title": "“中国人民大学—宝安区科技金融创新计划”启动",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740085.shtml",
-        "publishedAt": "2026-11-30T15:07:20.000+08:00"
+        "title": "收藏！12月电影片单来了→",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740100.shtml",
+        "publishedAt": "2026-11-30T15:19:57.000+08:00"
       },
       {
-        "title": "A股收评：大涨日，超4900只个股飘红，三大指数集体收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740088.shtml",
-        "publishedAt": "2026-11-30T15:06:58.000+08:00"
+        "title": "中国官方将学生人工智能素养纳入教育质量评估体系",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740096.shtml",
+        "publishedAt": "2026-11-30T15:19:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T15:22:00.055+08:00",
+    "fetchedAt": "2026-11-30T15:32:12.073+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T15:22:00.781+08:00",
+      "fetchedAt": "2026-11-30T15:32:12.830+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T20:22:02.000+08:00"
+          "resetAt": "2026-11-30T20:32:14.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T15:22:00.784+08:00",
+      "fetchedAt": "2026-11-30T15:32:12.834+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T15:22:00.793+08:00",
+      "fetchedAt": "2026-11-30T15:32:12.843+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T15:22:00.794+08:00",
+      "fetchedAt": "2026-11-30T15:32:12.843+08:00",
       "error": "未启用",
       "disabled": true
     }
