@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-30T19:37:02.702+08:00",
+  "updatedAt": "2026-11-30T19:47:14.712+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.2,
-    "feelsLikeC": 15.1,
+    "tempC": 16,
+    "feelsLikeC": 15,
     "humidity": 70,
-    "windKph": 8.9,
+    "windKph": 7.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T19:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T19:37:02.702+08:00",
+    "observedAt": "2026-11-30T19:45:00.000+08:00",
+    "fetchedAt": "2026-11-30T19:47:14.712+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "受权发布｜跨境赌博防治条例",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740232.shtml",
+        "publishedAt": "2026-11-30T19:38:05.000+08:00"
+      },
+      {
+        "title": "受权发布丨中华人民共和国国务院令 第852号",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740229.shtml",
+        "publishedAt": "2026-11-30T19:33:45.000+08:00"
+      },
+      {
+        "title": "东西问丨从香蜜湖畔到天宫星海，中国持续扩大开放的脚步坚定有力",
+        "url": "https://www.chinanews.com.cn/dxw/2026/11-30/10740223.shtml",
+        "publishedAt": "2026-11-30T19:30:19.000+08:00"
+      },
+      {
+        "title": "李强签署国务院令 公布《跨境赌博防治条例》",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740228.shtml",
+        "publishedAt": "2026-11-30T19:23:34.000+08:00"
+      },
+      {
         "title": "水利部：十年来中国河湖面貌发生历史性改善",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740202.shtml",
         "publishedAt": "2026-11-30T19:22:18.000+08:00"
-      },
-      {
-        "title": "第十届中国金融科技学年会（2026）在深圳举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740214.shtml",
-        "publishedAt": "2026-11-30T19:22:02.000+08:00"
-      },
-      {
-        "title": "瑞丽江畔中缅边民风情展演巡游展示“胞波”情深",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-30/10740193.shtml",
-        "publishedAt": "2026-11-30T19:20:34.000+08:00"
-      },
-      {
-        "title": "前NBA榜眼贾巴里·帕克加盟深圳男篮",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740212.shtml",
-        "publishedAt": "2026-11-30T19:17:36.000+08:00"
-      },
-      {
-        "title": "江苏时尚体育周落幕：四城接力 时尚赛事轮番登场",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740218.shtml",
-        "publishedAt": "2026-11-30T19:16:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T19:37:00.072+08:00",
+    "fetchedAt": "2026-11-30T19:47:12.152+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T19:37:00.829+08:00",
+      "fetchedAt": "2026-11-30T19:47:12.885+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T19:37:00.832+08:00",
+      "fetchedAt": "2026-11-30T19:47:12.888+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:37:00.842+08:00",
+      "fetchedAt": "2026-11-30T19:47:12.898+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:37:00.842+08:00",
+      "fetchedAt": "2026-11-30T19:47:12.899+08:00",
       "error": "未启用",
       "disabled": true
     }
