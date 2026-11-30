@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T07:41:45.196+08:00",
+  "updatedAt": "2026-12-01T07:51:57.173+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.6,
-    "feelsLikeC": 8.1,
-    "humidity": 92,
-    "windKph": 6.9,
+    "tempC": 10.1,
+    "feelsLikeC": 8.7,
+    "humidity": 89,
+    "windKph": 7,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T07:41:45.196+08:00",
+    "observedAt": "2026-12-01T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T07:51:57.173+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习言道｜对群众反映强烈的网络乱象，要敢于亮剑、重拳出击",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740358.shtml",
+        "publishedAt": "2026-12-01T07:41:33.000+08:00"
+      },
       {
         "title": "直-20F、歼-35A、运-20B……多种硬核装备集结珠海，本届中国航展看点满满",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740364.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "以军在加沙地带南部开火，已致2死17伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740361.shtml",
         "publishedAt": "2026-12-01T07:23:16.000+08:00"
-      },
-      {
-        "title": "涉嫌非法接受竞选资助 法国前总统萨科齐二审被判5年",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740360.shtml",
-        "publishedAt": "2026-12-01T07:20:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T07:41:42.643+08:00",
+    "fetchedAt": "2026-12-01T07:51:54.520+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T07:41:43.313+08:00",
+      "fetchedAt": "2026-12-01T07:51:55.257+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T12:41:45.000+08:00"
+          "resetAt": "2026-12-01T12:51:57.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T07:41:43.316+08:00",
+      "fetchedAt": "2026-12-01T07:51:55.260+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T07:41:43.326+08:00",
+      "fetchedAt": "2026-12-01T07:51:55.269+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T07:41:43.326+08:00",
+      "fetchedAt": "2026-12-01T07:51:55.269+08:00",
       "error": "未启用",
       "disabled": true
     }
