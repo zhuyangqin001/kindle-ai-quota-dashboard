@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T04:48:13.961+08:00",
+  "updatedAt": "2026-12-01T04:58:26.490+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T04:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T04:48:13.961+08:00",
+    "fetchedAt": "2026-12-01T04:58:26.490+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-11-30T23:06:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T04:48:11.318+08:00",
+    "fetchedAt": "2026-12-01T04:58:23.609+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T04:48:12.061+08:00",
+      "fetchedAt": "2026-12-01T04:58:24.374+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T09:48:13.000+08:00"
+          "resetAt": "2026-12-01T09:58:26.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T04:48:12.064+08:00",
+      "fetchedAt": "2026-12-01T04:58:24.378+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T04:48:12.074+08:00",
+      "fetchedAt": "2026-12-01T04:58:24.388+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T04:48:12.074+08:00",
+      "fetchedAt": "2026-12-01T04:58:24.388+08:00",
       "error": "未启用",
       "disabled": true
     }
