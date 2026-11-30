@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:48:59.992+08:00",
+  "updatedAt": "2026-11-30T12:59:11.848+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T12:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T12:48:59.992+08:00",
+    "fetchedAt": "2026-11-30T12:59:11.848+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（粤港澳大湾区）粤港澳大湾区首个“华龙一号”项目上网电量超100亿千瓦时",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740002.shtml",
+        "publishedAt": "2026-11-30T12:48:05.000+08:00"
+      },
       {
         "title": "全球首个技贸措施评议人员能力提升国际标准正式发布",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740003.shtml",
@@ -38,14 +43,9 @@
         "title": "航天员张志远、黎家盈、齐尚·阿里平安抵达北京",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739999.shtml",
         "publishedAt": "2026-11-30T12:30:44.000+08:00"
-      },
-      {
-        "title": "联合国教科文组织第21届非遗大会在厦门举办 李书磊宣读习近平主席贺信并发表主旨演讲",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739998.shtml",
-        "publishedAt": "2026-11-30T12:21:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T12:48:57.407+08:00",
+    "fetchedAt": "2026-11-30T12:59:09.257+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T12:48:58.173+08:00",
+      "fetchedAt": "2026-11-30T12:59:10.004+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T12:48:58.176+08:00",
+      "fetchedAt": "2026-11-30T12:59:10.007+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T12:48:58.185+08:00",
+      "fetchedAt": "2026-11-30T12:59:10.017+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T12:48:58.186+08:00",
+      "fetchedAt": "2026-11-30T12:59:10.017+08:00",
       "error": "未启用",
       "disabled": true
     }
