@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T20:58:39.676+08:00",
+  "updatedAt": "2026-11-30T21:08:54.709+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 14.3,
-    "feelsLikeC": 13.5,
-    "humidity": 79,
-    "windKph": 6.6,
+    "tempC": 13.8,
+    "feelsLikeC": 13.1,
+    "humidity": 81,
+    "windKph": 6.4,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T20:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T20:58:39.676+08:00",
+    "observedAt": "2026-11-30T21:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T21:08:54.709+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关安排",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740250.shtml",
-        "publishedAt": "2026-11-30T20:48:01.000+08:00"
+        "title": "《悦读·家》第八季收官 讲述 “她们的长征” 致敬闽西苏区巾帼力量",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740252.shtml",
+        "publishedAt": "2026-11-30T21:04:36.000+08:00"
       },
       {
-        "title": "雄安新区累计开发面积覆盖225平方公里",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740273.shtml",
-        "publishedAt": "2026-11-30T20:47:49.000+08:00"
+        "title": "深圳国际仲裁院乌鲁木齐中心揭牌",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740251.shtml",
+        "publishedAt": "2026-11-30T21:03:33.000+08:00"
       },
       {
-        "title": "新疆职工长期护理保险参保缴费工作将全面启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740271.shtml",
-        "publishedAt": "2026-11-30T20:46:49.000+08:00"
+        "title": "北京短池世锦赛将启 各国选手期待在“水立方”突破自我",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740247.shtml",
+        "publishedAt": "2026-11-30T21:02:39.000+08:00"
       },
       {
-        "title": "水下机器人、波浪能发电等项目亮相 海洋经济双创决赛展科创力量",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740270.shtml",
-        "publishedAt": "2026-11-30T20:45:57.000+08:00"
+        "title": "四川省自贡市财政局党组书记、局长邵军接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740246.shtml",
+        "publishedAt": "2026-11-30T21:02:03.000+08:00"
       },
       {
-        "title": "2026年四川省机器人产业发展大会在蓉举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740269.shtml",
-        "publishedAt": "2026-11-30T20:45:00.000+08:00"
+        "title": "甘肃白银“农家小院”的灯光",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740245.shtml",
+        "publishedAt": "2026-11-30T20:59:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T20:58:37.115+08:00",
+    "fetchedAt": "2026-11-30T21:08:51.912+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T20:58:37.859+08:00",
+      "fetchedAt": "2026-11-30T21:08:52.550+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T20:58:37.862+08:00",
+      "fetchedAt": "2026-11-30T21:08:52.553+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:58:37.872+08:00",
+      "fetchedAt": "2026-11-30T21:08:52.561+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:58:37.872+08:00",
+      "fetchedAt": "2026-11-30T21:08:52.561+08:00",
       "error": "未启用",
       "disabled": true
     }
