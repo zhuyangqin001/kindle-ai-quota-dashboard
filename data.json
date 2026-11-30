@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:48:27.742+08:00",
+  "updatedAt": "2026-11-30T20:58:39.676+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T20:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T20:48:27.742+08:00",
+    "fetchedAt": "2026-11-30T20:58:39.676+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "打造社工、技能培训双实践基地 山东戒毒系统构建多元共治机制",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740267.shtml",
-        "publishedAt": "2026-11-30T20:43:40.000+08:00"
+        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关安排",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740250.shtml",
+        "publishedAt": "2026-11-30T20:48:01.000+08:00"
       },
       {
-        "title": "海南自贸港政策红利持续释放 海关监管服务提质增效",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740268.shtml",
-        "publishedAt": "2026-11-30T20:42:48.000+08:00"
+        "title": "雄安新区累计开发面积覆盖225平方公里",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740273.shtml",
+        "publishedAt": "2026-11-30T20:47:49.000+08:00"
       },
       {
-        "title": "合蚌高铁将常态化按时速350公里高标运行",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740249.shtml",
-        "publishedAt": "2026-11-30T20:42:34.000+08:00"
+        "title": "新疆职工长期护理保险参保缴费工作将全面启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740271.shtml",
+        "publishedAt": "2026-11-30T20:46:49.000+08:00"
       },
       {
-        "title": "专家学者江西九江共话茶文化传承与传播",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740266.shtml",
-        "publishedAt": "2026-11-30T20:41:06.000+08:00"
+        "title": "水下机器人、波浪能发电等项目亮相 海洋经济双创决赛展科创力量",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740270.shtml",
+        "publishedAt": "2026-11-30T20:45:57.000+08:00"
       },
       {
-        "title": "30国媒体人士走进海南自贸港 关注封关运作进展成效",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740265.shtml",
-        "publishedAt": "2026-11-30T20:40:18.000+08:00"
+        "title": "2026年四川省机器人产业发展大会在蓉举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740269.shtml",
+        "publishedAt": "2026-11-30T20:45:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T20:48:24.351+08:00",
+    "fetchedAt": "2026-11-30T20:58:37.115+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T20:48:25.116+08:00",
+      "fetchedAt": "2026-11-30T20:58:37.859+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T20:48:25.119+08:00",
+      "fetchedAt": "2026-11-30T20:58:37.862+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:48:25.129+08:00",
+      "fetchedAt": "2026-11-30T20:58:37.872+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:48:25.129+08:00",
+      "fetchedAt": "2026-11-30T20:58:37.872+08:00",
       "error": "未启用",
       "disabled": true
     }
