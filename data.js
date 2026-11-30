@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T11:17:10.988+08:00",
+  "updatedAt": "2026-11-30T11:27:23.168+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T11:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T11:17:10.988+08:00",
+    "fetchedAt": "2026-11-30T11:27:23.168+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "四季皆诗，湿地共读！中外青年邂逅最美盐城",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10739948.shtml",
-        "publishedAt": "2026-11-30T11:10:09.000+08:00"
+        "title": "第二届新时代党的基层组织建设研讨会在京举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml",
+        "publishedAt": "2026-11-30T11:20:06.000+08:00"
       },
       {
-        "title": "李家超祝贺神舟二十三号载人飞行任务取得圆满成功",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739952.shtml",
-        "publishedAt": "2026-11-30T11:09:51.000+08:00"
+        "title": "水利部：全面推行河长制十年来累计清理河湖库“四乱”问题31.5万个",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739970.shtml",
+        "publishedAt": "2026-11-30T11:19:32.000+08:00"
       },
       {
-        "title": "全国首个国风机器人剧场首演 成都再添“科技+消费”创新场景",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739958.shtml",
-        "publishedAt": "2026-11-30T11:09:29.000+08:00"
+        "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml",
+        "publishedAt": "2026-11-30T11:18:20.000+08:00"
       },
       {
-        "title": "山西平遥通报“丸子加工点生产环境脏乱”问题",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739947.shtml",
-        "publishedAt": "2026-11-30T11:08:43.000+08:00"
+        "title": "全国近百名选手齐聚深汕特别合作区扬桨竞逐",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739963.shtml",
+        "publishedAt": "2026-11-30T11:17:38.000+08:00"
       },
       {
-        "title": "成都：4万余株银杏树迎来最佳观赏期 市民林间露营、漫步",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-30/10739956.shtml",
-        "publishedAt": "2026-11-30T11:08:11.000+08:00"
+        "title": "交通运输部：1—10月新能源重卡市场渗透率达39.8%",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739962.shtml",
+        "publishedAt": "2026-11-30T11:17:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T11:17:08.205+08:00",
+    "fetchedAt": "2026-11-30T11:27:20.199+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T11:17:08.930+08:00",
+      "fetchedAt": "2026-11-30T11:27:20.947+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T11:17:08.934+08:00",
+      "fetchedAt": "2026-11-30T11:27:20.950+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T11:17:08.943+08:00",
+      "fetchedAt": "2026-11-30T11:27:20.960+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T11:17:08.943+08:00",
+      "fetchedAt": "2026-11-30T11:27:20.960+08:00",
       "error": "未启用",
       "disabled": true
     }
