@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T12:08:12.684+08:00",
+  "updatedAt": "2026-11-30T12:18:24.047+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22,
-    "feelsLikeC": 22.8,
-    "humidity": 49,
-    "windKph": 1,
-    "windDir": "东北风",
+    "tempC": 22.5,
+    "feelsLikeC": 23.3,
+    "humidity": 47,
+    "windKph": 0.5,
+    "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T12:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T12:08:12.684+08:00",
+    "observedAt": "2026-11-30T12:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T12:18:24.047+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739997.shtml",
+        "publishedAt": "2026-11-30T12:05:16.000+08:00"
+      },
       {
         "title": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
         "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国际著名小提琴家姚珏携香港弦乐团奏响海口",
         "url": "https://www.chinanews.com.cn/tp/2026/11-30/10739991.shtml",
         "publishedAt": "2026-11-30T11:49:18.000+08:00"
-      },
-      {
-        "title": "汽车之家广州车展超级直播周观察：见证中国品牌向上，服务用户购车决策",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739993.shtml",
-        "publishedAt": "2026-11-30T11:48:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T12:08:09.647+08:00",
+    "fetchedAt": "2026-11-30T12:18:21.537+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T12:08:10.400+08:00",
+      "fetchedAt": "2026-11-30T12:18:22.162+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T12:08:10.403+08:00",
+      "fetchedAt": "2026-11-30T12:18:22.164+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T12:08:10.412+08:00",
+      "fetchedAt": "2026-11-30T12:18:22.172+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T12:08:10.413+08:00",
+      "fetchedAt": "2026-11-30T12:18:22.172+08:00",
       "error": "未启用",
       "disabled": true
     }
