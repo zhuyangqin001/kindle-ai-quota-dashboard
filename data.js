@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T22:30:37.258+08:00",
+  "updatedAt": "2026-11-30T22:40:49.133+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T22:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T22:30:37.258+08:00",
+    "fetchedAt": "2026-11-30T22:40:49.133+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "欧洲核子研究中心与中国合作机构签约 双方机制性对话重启",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740319.shtml",
-        "publishedAt": "2026-11-30T22:22:42.000+08:00"
+        "title": "西双版纳千年哈尼族服饰迭代“出圈”",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-30/10740330.shtml",
+        "publishedAt": "2026-11-30T22:33:10.000+08:00"
       },
       {
-        "title": "香港首个“算力+生态”国产智算枢纽启动",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740318.shtml",
-        "publishedAt": "2026-11-30T22:21:50.000+08:00"
+        "title": "第60届菲律宾国际义卖会在马尼拉举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740329.shtml",
+        "publishedAt": "2026-11-30T22:32:14.000+08:00"
       },
       {
-        "title": "国际乒联混团世界杯：中国队8比1胜中国香港队",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740317.shtml",
-        "publishedAt": "2026-11-30T22:18:14.000+08:00"
+        "title": "有文化、有运动、有温度 哈尔滨市平房区冰雪季推出多元冰雪产品",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740328.shtml",
+        "publishedAt": "2026-11-30T22:31:34.000+08:00"
       },
       {
-        "title": "金饰克价涨破1100元！业内人士提醒→",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740316.shtml",
-        "publishedAt": "2026-11-30T22:14:29.000+08:00"
+        "title": "哈尔滨：推动“冰雪游”与“工业遗产游”双向赋能",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740327.shtml",
+        "publishedAt": "2026-11-30T22:30:50.000+08:00"
       },
       {
-        "title": "宋涛会见中国国民党副主席张荣恭一行",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740313.shtml",
-        "publishedAt": "2026-11-30T22:07:17.000+08:00"
+        "title": "银川推出40余项冬季文旅活动 邀游客乐享塞上暖冬",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740326.shtml",
+        "publishedAt": "2026-11-30T22:30:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T22:30:34.652+08:00",
+    "fetchedAt": "2026-11-30T22:40:46.481+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T22:30:35.387+08:00",
+      "fetchedAt": "2026-11-30T22:40:47.118+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T03:30:37.000+08:00"
+          "resetAt": "2026-12-01T03:40:48.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T22:30:35.389+08:00",
+      "fetchedAt": "2026-11-30T22:40:47.120+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T22:30:35.397+08:00",
+      "fetchedAt": "2026-11-30T22:40:47.130+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T22:30:35.397+08:00",
+      "fetchedAt": "2026-11-30T22:40:47.130+08:00",
       "error": "未启用",
       "disabled": true
     }
