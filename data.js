@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T19:26:50.382+08:00",
+  "updatedAt": "2026-11-30T19:37:02.702+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.3,
-    "feelsLikeC": 15.2,
+    "tempC": 16.2,
+    "feelsLikeC": 15.1,
     "humidity": 70,
-    "windKph": 9.7,
+    "windKph": 8.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T19:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T19:26:50.382+08:00",
+    "observedAt": "2026-11-30T19:30:00.000+08:00",
+    "fetchedAt": "2026-11-30T19:37:02.702+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "水利部：十年来中国河湖面貌发生历史性改善",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740202.shtml",
+        "publishedAt": "2026-11-30T19:22:18.000+08:00"
+      },
+      {
+        "title": "第十届中国金融科技学年会（2026）在深圳举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740214.shtml",
+        "publishedAt": "2026-11-30T19:22:02.000+08:00"
+      },
+      {
+        "title": "瑞丽江畔中缅边民风情展演巡游展示“胞波”情深",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-30/10740193.shtml",
+        "publishedAt": "2026-11-30T19:20:34.000+08:00"
+      },
       {
         "title": "前NBA榜眼贾巴里·帕克加盟深圳男篮",
         "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740212.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "江苏时尚体育周落幕：四城接力 时尚赛事轮番登场",
         "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740218.shtml",
         "publishedAt": "2026-11-30T19:16:54.000+08:00"
-      },
-      {
-        "title": "福建海警位金门附近海域依法开展常态执法巡查",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740217.shtml",
-        "publishedAt": "2026-11-30T19:14:46.000+08:00"
-      },
-      {
-        "title": "“田野书记”把山乡期盼带上党代会",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740211.shtml",
-        "publishedAt": "2026-11-30T19:11:09.000+08:00"
-      },
-      {
-        "title": "王伟中当选中共内蒙古自治区委员会书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740210.shtml",
-        "publishedAt": "2026-11-30T19:02:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T19:26:47.786+08:00",
+    "fetchedAt": "2026-11-30T19:37:00.072+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T19:26:48.459+08:00",
+      "fetchedAt": "2026-11-30T19:37:00.829+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T19:26:48.462+08:00",
+      "fetchedAt": "2026-11-30T19:37:00.832+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:26:48.471+08:00",
+      "fetchedAt": "2026-11-30T19:37:00.842+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:26:48.472+08:00",
+      "fetchedAt": "2026-11-30T19:37:00.842+08:00",
       "error": "未启用",
       "disabled": true
     }
