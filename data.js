@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T06:09:52.147+08:00",
+  "updatedAt": "2026-12-01T06:20:05.887+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.1,
-    "feelsLikeC": 7.6,
+    "tempC": 9,
+    "feelsLikeC": 7.5,
     "humidity": 94,
     "windKph": 6.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T06:09:52.147+08:00",
+    "observedAt": "2026-12-01T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T06:20:05.888+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-11-30T23:06:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T06:09:49.414+08:00",
+    "fetchedAt": "2026-12-01T06:20:03.053+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T06:09:50.110+08:00",
+      "fetchedAt": "2026-12-01T06:20:03.799+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T11:09:52.000+08:00"
+          "resetAt": "2026-12-01T11:20:05.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T06:09:50.113+08:00",
+      "fetchedAt": "2026-12-01T06:20:03.802+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T06:09:50.122+08:00",
+      "fetchedAt": "2026-12-01T06:20:03.811+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T06:09:50.122+08:00",
+      "fetchedAt": "2026-12-01T06:20:03.812+08:00",
       "error": "未启用",
       "disabled": true
     }
