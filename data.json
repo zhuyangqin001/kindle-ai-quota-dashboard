@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:17:50.867+08:00",
+  "updatedAt": "2026-11-30T20:28:02.865+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T20:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T20:17:50.867+08:00",
+    "fetchedAt": "2026-11-30T20:28:02.865+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740242.shtml",
-        "publishedAt": "2026-11-30T20:07:44.000+08:00"
+        "title": "中国提出到2030年生物制造产值规模较“十四五”末翻一番",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740236.shtml",
+        "publishedAt": "2026-11-30T20:23:43.000+08:00"
       },
       {
-        "title": "福建海警位金门附近海域依法开展常态执法巡查",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740239.shtml",
-        "publishedAt": "2026-11-30T20:03:30.000+08:00"
+        "title": "祁连山“自然课堂”：促人与万物由“共鸣”向“共生”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740231.shtml",
+        "publishedAt": "2026-11-30T20:23:05.000+08:00"
       },
       {
-        "title": "河南平顶山港一阶段提档升级工程开工",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740226.shtml",
-        "publishedAt": "2026-11-30T20:02:56.000+08:00"
+        "title": "特写：平安凯旋在冬夜",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740227.shtml",
+        "publishedAt": "2026-11-30T20:22:33.000+08:00"
       },
       {
-        "title": "奈雪的茶回应网传创始人资不抵税：为不实信息",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740240.shtml",
-        "publishedAt": "2026-11-30T20:01:58.000+08:00"
+        "title": "2026家庭趣跑赛北京首站落地密云 主打不竞速、重体验",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740244.shtml",
+        "publishedAt": "2026-11-30T20:17:43.000+08:00"
       },
       {
-        "title": "济南三年新增学位10万余个 夯实基础教育“底盘”",
-        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10740225.shtml",
-        "publishedAt": "2026-11-30T20:01:52.000+08:00"
+        "title": "宁夏回族自治区银川市人大常委会原党组成员、副主任郝春明被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740191.shtml",
+        "publishedAt": "2026-11-30T20:15:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T20:17:48.006+08:00",
+    "fetchedAt": "2026-11-30T20:28:00.232+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T20:17:48.739+08:00",
+      "fetchedAt": "2026-11-30T20:28:00.961+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T20:17:48.742+08:00",
+      "fetchedAt": "2026-11-30T20:28:00.964+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:17:48.751+08:00",
+      "fetchedAt": "2026-11-30T20:28:00.974+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T20:17:48.751+08:00",
+      "fetchedAt": "2026-11-30T20:28:00.974+08:00",
       "error": "未启用",
       "disabled": true
     }
