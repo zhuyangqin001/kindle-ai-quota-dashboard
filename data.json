@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:00:24.905+08:00",
+  "updatedAt": "2026-11-30T14:10:37.234+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-11-30T14:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T14:00:24.905+08:00",
+    "fetchedAt": "2026-11-30T14:10:37.234+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "收购在校生实名账号开设空壳店铺虚假引流 3名嫌疑人落网",
-        "url": "https://www.chinanews.com.cn/fz/2026/11-30/10740030.shtml",
-        "publishedAt": "2026-11-30T13:51:46.000+08:00"
+        "title": "2026中国公路自行车公开赛总决赛（怒江·泸水）收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740040.shtml",
+        "publishedAt": "2026-11-30T14:08:57.000+08:00"
       },
       {
-        "title": "金价大幅回调引银行密集预警，黄金资产如何科学配置？",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740029.shtml",
-        "publishedAt": "2026-11-30T13:50:06.000+08:00"
+        "title": "奥运会前倒数第二次练兵，国乒需要“归零”起步",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740056.shtml",
+        "publishedAt": "2026-11-30T14:08:05.000+08:00"
       },
       {
-        "title": "A股科技板块又爆发：科创综指涨超6%，科创50涨超5%",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740028.shtml",
-        "publishedAt": "2026-11-30T13:49:06.000+08:00"
+        "title": "香港葵青区体育节收官 凝聚社区力量推广全民运动",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740037.shtml",
+        "publishedAt": "2026-11-30T14:08:05.000+08:00"
       },
       {
-        "title": "视频丨二十四节气申遗成功十周年：四时有序 文明不息",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740012.shtml",
-        "publishedAt": "2026-11-30T13:46:00.000+08:00"
+        "title": "“吾城吾歌”（第四季）启动歌会在深圳唱响",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740038.shtml",
+        "publishedAt": "2026-11-30T14:07:57.000+08:00"
       },
       {
-        "title": "跨省参保记录都可以查到吗？到哪里查询？",
-        "url": "https://www.chinanews.com.cn/life/2026/11-30/10740027.shtml",
-        "publishedAt": "2026-11-30T13:45:48.000+08:00"
+        "title": "助力全民科学素质提升 第十二届全国科普讲解大赛落幕",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740036.shtml",
+        "publishedAt": "2026-11-30T14:07:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T14:00:21.763+08:00",
+    "fetchedAt": "2026-11-30T14:10:34.311+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T14:00:22.515+08:00",
+      "fetchedAt": "2026-11-30T14:10:35.053+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T19:00:24.000+08:00"
+          "resetAt": "2026-11-30T19:10:36.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T14:00:22.518+08:00",
+      "fetchedAt": "2026-11-30T14:10:35.056+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T14:00:22.528+08:00",
+      "fetchedAt": "2026-11-30T14:10:35.065+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T14:00:22.528+08:00",
+      "fetchedAt": "2026-11-30T14:10:35.066+08:00",
       "error": "未启用",
       "disabled": true
     }
