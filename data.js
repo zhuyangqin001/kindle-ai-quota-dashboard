@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T11:58:00.297+08:00",
+  "updatedAt": "2026-11-30T12:08:12.684+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.4,
-    "feelsLikeC": 22,
-    "humidity": 51,
-    "windKph": 2.2,
+    "tempC": 22,
+    "feelsLikeC": 22.8,
+    "humidity": 49,
+    "windKph": 1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T11:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T11:58:00.297+08:00",
+    "observedAt": "2026-11-30T12:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T12:08:12.684+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml",
+        "publishedAt": "2026-11-30T12:00:36.000+08:00"
+      },
       {
         "title": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739995.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "汽车之家广州车展超级直播周观察：见证中国品牌向上，服务用户购车决策",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739993.shtml",
         "publishedAt": "2026-11-30T11:48:20.000+08:00"
-      },
-      {
-        "title": "广州“攀登计划·红雁”赋能多地非公党组织带头人队伍建设",
-        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739990.shtml",
-        "publishedAt": "2026-11-30T11:45:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T11:57:57.322+08:00",
+    "fetchedAt": "2026-11-30T12:08:09.647+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T11:57:58.090+08:00",
+      "fetchedAt": "2026-11-30T12:08:10.400+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T11:57:58.093+08:00",
+      "fetchedAt": "2026-11-30T12:08:10.403+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T11:57:58.103+08:00",
+      "fetchedAt": "2026-11-30T12:08:10.412+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T11:57:58.103+08:00",
+      "fetchedAt": "2026-11-30T12:08:10.413+08:00",
       "error": "未启用",
       "disabled": true
     }
