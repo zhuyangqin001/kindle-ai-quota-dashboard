@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T19:06:26.167+08:00",
+  "updatedAt": "2026-11-30T19:16:38.490+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.5,
-    "feelsLikeC": 15.3,
-    "humidity": 69,
+    "tempC": 16.3,
+    "feelsLikeC": 15.2,
+    "humidity": 70,
     "windKph": 9.7,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-11-30T19:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T19:06:26.168+08:00",
+    "observedAt": "2026-11-30T19:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T19:16:38.490+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "外媒：西班牙首相桑切斯辞去工人社会党总书记职务",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740207.shtml",
-        "publishedAt": "2026-11-30T18:56:25.000+08:00"
+        "title": "“田野书记”把山乡期盼带上党代会",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740211.shtml",
+        "publishedAt": "2026-11-30T19:11:09.000+08:00"
       },
       {
-        "title": "数百只珍稀东方白鹳飞抵广东",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740196.shtml",
-        "publishedAt": "2026-11-30T18:53:03.000+08:00"
+        "title": "王伟中当选中共内蒙古自治区委员会书记",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740210.shtml",
+        "publishedAt": "2026-11-30T19:02:21.000+08:00"
       },
       {
-        "title": "全国逾百名运动员齐聚广州“以赛会友”",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740195.shtml",
-        "publishedAt": "2026-11-30T18:49:52.000+08:00"
+        "title": "全国首部地级市人工智能专项地方性法规将于12月1日起在苏州施行",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740205.shtml",
+        "publishedAt": "2026-11-30T19:02:03.000+08:00"
       },
       {
-        "title": "中国交通运输部：料明年邮轮无目的地海上游基本实现常态化运营",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740194.shtml",
-        "publishedAt": "2026-11-30T18:47:48.000+08:00"
+        "title": "RSG战队问鼎2026烽火世界杯，中国自研搜打撤电竞赛事走向世界舞台",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740199.shtml",
+        "publishedAt": "2026-11-30T18:59:59.000+08:00"
       },
       {
-        "title": "黄海湿地监测到东方白鹳118只 “高空哨兵”助力科技护鸟",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740189.shtml",
-        "publishedAt": "2026-11-30T18:44:44.000+08:00"
+        "title": "东西问丨埃及汉学家叶海亚：中国智慧如何丰富世界现代化路径？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/11-30/10740200.shtml",
+        "publishedAt": "2026-11-30T18:57:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T19:06:23.435+08:00",
+    "fetchedAt": "2026-11-30T19:16:35.917+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-11-30T19:06:24.174+08:00",
+      "fetchedAt": "2026-11-30T19:16:36.630+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T19:06:24.177+08:00",
+      "fetchedAt": "2026-11-30T19:16:36.633+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:06:24.187+08:00",
+      "fetchedAt": "2026-11-30T19:16:36.642+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T19:06:24.187+08:00",
+      "fetchedAt": "2026-11-30T19:16:36.643+08:00",
       "error": "未启用",
       "disabled": true
     }
