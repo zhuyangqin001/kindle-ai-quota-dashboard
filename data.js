@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T09:23:43.252+08:00",
+  "updatedAt": "2026-12-01T09:33:55.496+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15.1,
-    "feelsLikeC": 14.4,
-    "humidity": 69,
+    "tempC": 16,
+    "feelsLikeC": 15.3,
+    "humidity": 66,
     "windKph": 3.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T09:23:43.252+08:00",
+    "observedAt": "2026-12-01T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T09:33:55.496+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（寻味中华｜技艺）苗族银饰：千锤万錾 银上花开",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740391.shtml",
-        "publishedAt": "2026-12-01T09:15:44.000+08:00"
+        "title": "“童心向党 筑梦强国”开明研学公益活动在大连海洋大学启动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740396.shtml",
+        "publishedAt": "2026-12-01T09:24:22.000+08:00"
       },
       {
-        "title": "中央气象台：12月上旬我国大部地区气温较常年同期偏高",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740382.shtml",
-        "publishedAt": "2026-12-01T09:13:28.000+08:00"
+        "title": "大连致公画院揭牌成立",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740392.shtml",
+        "publishedAt": "2026-12-01T09:23:04.000+08:00"
       },
       {
-        "title": "“小城良方”里，有他们真实经历的“投影”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740389.shtml",
-        "publishedAt": "2026-12-01T09:11:05.000+08:00"
+        "title": "74亿元产业链的启示：一枚地理标志果的突围之路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740400.shtml",
+        "publishedAt": "2026-12-01T09:22:44.000+08:00"
       },
       {
-        "title": "3.0版正式生效！东博会如何接招？",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740390.shtml",
-        "publishedAt": "2026-12-01T09:10:01.000+08:00"
+        "title": "项目占比45.3% 民企因何青睐虚拟电厂",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740393.shtml",
+        "publishedAt": "2026-12-01T09:19:54.000+08:00"
       },
       {
-        "title": "“想回东北了”刷屏 年轻人重新打量东北",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740388.shtml",
-        "publishedAt": "2026-12-01T09:07:03.000+08:00"
+        "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740395.shtml",
+        "publishedAt": "2026-12-01T09:19:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T09:23:40.652+08:00",
+    "fetchedAt": "2026-12-01T09:33:52.741+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T09:23:41.388+08:00",
+      "fetchedAt": "2026-12-01T09:33:53.458+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T09:23:41.391+08:00",
+      "fetchedAt": "2026-12-01T09:33:53.461+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T09:23:41.402+08:00",
+      "fetchedAt": "2026-12-01T09:33:53.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T09:23:41.402+08:00",
+      "fetchedAt": "2026-12-01T09:33:53.471+08:00",
       "error": "未启用",
       "disabled": true
     }
