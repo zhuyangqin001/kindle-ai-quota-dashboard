@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T08:32:44.281+08:00",
+  "updatedAt": "2026-12-01T08:42:55.575+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.2,
-    "feelsLikeC": 11,
-    "humidity": 81,
+    "tempC": 12.5,
+    "feelsLikeC": 11.3,
+    "humidity": 79,
     "windKph": 6,
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T08:32:44.281+08:00",
+    "fetchedAt": "2026-12-01T08:42:55.575+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "稳市“不隔夜” 增量政策可期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740380.shtml",
+        "publishedAt": "2026-12-01T08:32:07.000+08:00"
+      },
       {
         "title": "“开盒”：一场看不见的“围猎”",
         "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740379.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "台湾自媒体人频访大陆——“让更多台湾年轻人愿意跨到海峡这边来”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740376.shtml",
         "publishedAt": "2026-12-01T08:19:09.000+08:00"
-      },
-      {
-        "title": "马克龙喊话特朗普：不要“干涉”法国总统选举",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740375.shtml",
-        "publishedAt": "2026-12-01T08:14:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T08:32:41.660+08:00",
+    "fetchedAt": "2026-12-01T08:42:53.031+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T08:32:42.391+08:00",
+      "fetchedAt": "2026-12-01T08:42:53.753+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T08:32:42.394+08:00",
+      "fetchedAt": "2026-12-01T08:42:53.756+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T08:32:42.403+08:00",
+      "fetchedAt": "2026-12-01T08:42:53.766+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T08:32:42.404+08:00",
+      "fetchedAt": "2026-12-01T08:42:53.766+08:00",
       "error": "未启用",
       "disabled": true
     }
