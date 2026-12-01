@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T22:30:12.278+08:00",
+  "updatedAt": "2026-12-01T22:40:24.572+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T22:30:12.278+08:00",
+    "fetchedAt": "2026-12-01T22:40:24.572+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河南一门亲戚三人相继捐献造血干细胞救人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740974.shtml",
-        "publishedAt": "2026-12-01T22:23:40.000+08:00"
+        "title": "浙江天气迎“大回暖” 将冲击12月最高气温纪录",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740991.shtml",
+        "publishedAt": "2026-12-01T22:33:59.000+08:00"
       },
       {
-        "title": "酒泉新观：戈壁的风凭什么造出一座“谷”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740976.shtml",
-        "publishedAt": "2026-12-01T22:22:40.000+08:00"
+        "title": "青海红草莓首次实现出口",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740996.shtml",
+        "publishedAt": "2026-12-01T22:33:13.000+08:00"
       },
       {
-        "title": "新疆昌吉州加速推动AI在千行百业中充分应用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740971.shtml",
-        "publishedAt": "2026-12-01T22:21:20.000+08:00"
+        "title": "香港中医医院再添5项专病服务 丰富中医药诊疗供给",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740994.shtml",
+        "publishedAt": "2026-12-01T22:32:49.000+08:00"
       },
       {
-        "title": "中外嘉宾探访金陵古迹 感受南京千年文脉",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740963.shtml",
-        "publishedAt": "2026-12-01T22:21:10.000+08:00"
+        "title": "港理大举办北都未来论坛 聚焦宜居社区支撑科创人才集聚",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740993.shtml",
+        "publishedAt": "2026-12-01T22:32:11.000+08:00"
       },
       {
-        "title": "中美青少年在江西共植友谊林、切磋匹克球",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740978.shtml",
-        "publishedAt": "2026-12-01T22:21:08.000+08:00"
+        "title": "近半数作品融入AI创作 上海集中展映优秀公益广告作品",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740988.shtml",
+        "publishedAt": "2026-12-01T22:29:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T22:30:09.946+08:00",
+    "fetchedAt": "2026-12-01T22:40:22.170+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T22:30:10.454+08:00",
+      "fetchedAt": "2026-12-01T22:40:22.745+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 5,
+          "usedPct": 15,
           "resetAt": "2026-12-02T02:34:27.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T22:30:10.457+08:00",
+      "fetchedAt": "2026-12-01T22:40:22.748+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T22:30:10.467+08:00",
+      "fetchedAt": "2026-12-01T22:40:22.756+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T22:30:10.467+08:00",
+      "fetchedAt": "2026-12-01T22:40:22.757+08:00",
       "error": "未启用",
       "disabled": true
     }
