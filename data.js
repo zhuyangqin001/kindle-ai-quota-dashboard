@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T17:23:48.265+08:00",
+  "updatedAt": "2026-12-01T17:34:01.361+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.6,
-    "feelsLikeC": 21.3,
-    "humidity": 62,
+    "tempC": 19.9,
+    "feelsLikeC": 20.6,
+    "humidity": 63,
     "windKph": 1.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T17:23:48.265+08:00",
+    "observedAt": "2026-12-01T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T17:34:01.361+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "绥芬河市前10个月货物贸易进出口总值278.5亿元 同比增长26.8%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740749.shtml",
-        "publishedAt": "2026-12-01T17:14:38.000+08:00"
+        "title": "直播：U17世界杯中国VS塞尔维亚 陪国少冲击16强！",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-01/10740762.shtml",
+        "publishedAt": "2026-12-01T17:28:14.000+08:00"
       },
       {
-        "title": "世界共享中餐时刻：中华美食圈粉全球",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740719.shtml",
-        "publishedAt": "2026-12-01T17:14:36.000+08:00"
+        "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740748.shtml",
+        "publishedAt": "2026-12-01T17:24:02.000+08:00"
       },
       {
-        "title": "共享非遗之美 共护多元文脉（今日谈）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740717.shtml",
-        "publishedAt": "2026-12-01T17:14:28.000+08:00"
+        "title": "从绝境到新生，从头越丨“史诗长征”·贵州篇",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740754.shtml",
+        "publishedAt": "2026-12-01T17:24:02.000+08:00"
       },
       {
-        "title": "全面从严治党要“持之以恒” | 读懂二十届五中全会精神①",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740708.shtml",
-        "publishedAt": "2026-12-01T17:14:12.000+08:00"
+        "title": "海南大学通报“机动车与门岗保安亭发生碰撞”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740742.shtml",
+        "publishedAt": "2026-12-01T17:23:28.000+08:00"
       },
       {
-        "title": "北京四中院：过境走私毒品案件呈上升趋势",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740746.shtml",
-        "publishedAt": "2026-12-01T17:14:02.000+08:00"
+        "title": "特写：一场特别的声乐比赛，唱出他们的生命“新”声",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740752.shtml",
+        "publishedAt": "2026-12-01T17:22:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T17:23:45.166+08:00",
+    "fetchedAt": "2026-12-01T17:33:58.668+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T17:23:45.889+08:00",
+      "fetchedAt": "2026-12-01T17:33:59.421+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T22:23:47.000+08:00"
+          "resetAt": "2026-12-01T22:34:01.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T17:23:45.892+08:00",
+      "fetchedAt": "2026-12-01T17:33:59.425+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T17:23:45.903+08:00",
+      "fetchedAt": "2026-12-01T17:33:59.434+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T17:23:45.903+08:00",
+      "fetchedAt": "2026-12-01T17:33:59.435+08:00",
       "error": "未启用",
       "disabled": true
     }
