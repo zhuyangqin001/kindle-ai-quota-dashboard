@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T17:34:01.361+08:00",
+  "updatedAt": "2026-12-01T17:44:13.759+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.9,
-    "feelsLikeC": 20.6,
+    "tempC": 20,
+    "feelsLikeC": 20.5,
     "humidity": 63,
-    "windKph": 1.4,
-    "windDir": "东北风",
+    "windKph": 2.5,
+    "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T17:34:01.361+08:00",
+    "fetchedAt": "2026-12-01T17:44:13.759+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从一席绿叶宴吃懂中餐申遗的底气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740768.shtml",
+        "publishedAt": "2026-12-01T17:32:11.000+08:00"
+      },
       {
         "title": "直播：U17世界杯中国VS塞尔维亚 陪国少冲击16强！",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-01/10740762.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "海南大学通报“机动车与门岗保安亭发生碰撞”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740742.shtml",
         "publishedAt": "2026-12-01T17:23:28.000+08:00"
-      },
-      {
-        "title": "特写：一场特别的声乐比赛，唱出他们的生命“新”声",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740752.shtml",
-        "publishedAt": "2026-12-01T17:22:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T17:33:58.668+08:00",
+    "fetchedAt": "2026-12-01T17:44:10.719+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T17:33:59.421+08:00",
+      "fetchedAt": "2026-12-01T17:44:11.460+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T22:34:01.000+08:00"
+          "resetAt": "2026-12-01T22:43:43.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T17:33:59.425+08:00",
+      "fetchedAt": "2026-12-01T17:44:11.463+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T17:33:59.434+08:00",
+      "fetchedAt": "2026-12-01T17:44:11.472+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T17:33:59.435+08:00",
+      "fetchedAt": "2026-12-01T17:44:11.472+08:00",
       "error": "未启用",
       "disabled": true
     }
