@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T02:25:27.884+08:00",
+  "updatedAt": "2026-12-02T02:35:41.235+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 13.3,
-    "feelsLikeC": 12,
+    "feelsLikeC": 12.1,
     "humidity": 81,
-    "windKph": 8.8,
+    "windKph": 8.6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T02:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T02:25:27.884+08:00",
+    "observedAt": "2026-12-02T02:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T02:35:41.236+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-02T01:18:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T02:25:25.090+08:00",
+    "fetchedAt": "2026-12-02T02:35:38.661+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T02:25:25.859+08:00",
+      "fetchedAt": "2026-12-02T02:35:39.403+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 38,
-          "resetAt": "2026-12-02T02:34:27.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-02T07:35:41.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T02:25:25.862+08:00",
+      "fetchedAt": "2026-12-02T02:35:39.406+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T02:25:25.872+08:00",
+      "fetchedAt": "2026-12-02T02:35:39.416+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T02:25:25.872+08:00",
+      "fetchedAt": "2026-12-02T02:35:39.416+08:00",
       "error": "未启用",
       "disabled": true
     }
