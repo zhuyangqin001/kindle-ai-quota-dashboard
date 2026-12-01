@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T20:58:11.620+08:00",
+  "updatedAt": "2026-12-01T21:08:24.003+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15.6,
-    "feelsLikeC": 15.1,
-    "humidity": 75,
-    "windKph": 5.6,
+    "tempC": 15.2,
+    "feelsLikeC": 14.8,
+    "humidity": 77,
+    "windKph": 5.3,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T20:58:11.620+08:00",
+    "observedAt": "2026-12-01T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-01T21:08:24.003+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "12月1日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-01/10740927.shtml",
+        "publishedAt": "2026-12-01T21:07:04.000+08:00"
+      },
+      {
+        "title": "年代史诗剧《瓦猫》开机 倪妮窦骁领衔国际阵容 诠释烽火爱情",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740926.shtml",
+        "publishedAt": "2026-12-01T21:05:54.000+08:00"
+      },
+      {
+        "title": "菲律宾制造业连续三个月收缩 11月PMI降至七个月来最低",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740888.shtml",
+        "publishedAt": "2026-12-01T21:01:52.000+08:00"
+      },
+      {
+        "title": "“湖南常德石门桔子含致癌物”不实（2026·12·01）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740912.shtml",
+        "publishedAt": "2026-12-01T20:59:16.000+08:00"
+      },
+      {
         "title": "王沪宁会见台企联第七届会员代表大会代表",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212267.shtml",
         "publishedAt": "2026-12-01T20:55:26.000+08:00"
-      },
-      {
-        "title": "师徒穿梭一千公里，中老铁路见真情",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740879.shtml",
-        "publishedAt": "2026-12-01T20:45:03.000+08:00"
-      },
-      {
-        "title": "台股11月累计总开户数创新高 投资人结构年轻化",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740877.shtml",
-        "publishedAt": "2026-12-01T20:43:57.000+08:00"
-      },
-      {
-        "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740891.shtml",
-        "publishedAt": "2026-12-01T20:43:01.000+08:00"
-      },
-      {
-        "title": "气象专家解读近期中国大部地区“异常偏暖”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740889.shtml",
-        "publishedAt": "2026-12-01T20:42:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T20:58:08.788+08:00",
+    "fetchedAt": "2026-12-01T21:08:21.043+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T20:58:09.541+08:00",
+      "fetchedAt": "2026-12-01T21:08:21.726+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T20:58:09.544+08:00",
+      "fetchedAt": "2026-12-01T21:08:21.729+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T20:58:09.553+08:00",
+      "fetchedAt": "2026-12-01T21:08:21.738+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T20:58:09.554+08:00",
+      "fetchedAt": "2026-12-01T21:08:21.739+08:00",
       "error": "未启用",
       "disabled": true
     }
