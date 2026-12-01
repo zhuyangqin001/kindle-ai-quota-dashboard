@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T16:02:02.907+08:00",
+  "updatedAt": "2026-12-01T16:12:15.112+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T16:02:02.907+08:00",
+    "fetchedAt": "2026-12-01T16:12:15.112+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "医院专家号秒空？起底“技术黄牛”抢号产业链",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740651.shtml",
-        "publishedAt": "2026-12-01T15:52:35.000+08:00"
+        "title": "宁夏葡萄酒推行“一瓶一码”溯源 50家以上酒庄将实现数字化升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740668.shtml",
+        "publishedAt": "2026-12-01T15:59:04.000+08:00"
       },
       {
-        "title": "广东气温回升像夏天 广州最高气温超过30℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740670.shtml",
-        "publishedAt": "2026-12-01T15:52:07.000+08:00"
+        "title": "宁夏2030年将建成160家左右葡萄酒庄",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740673.shtml",
+        "publishedAt": "2026-12-01T15:58:05.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）吉林乡村一根钩针“钩”出外贸订单",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740621.shtml",
-        "publishedAt": "2026-12-01T15:52:03.000+08:00"
+        "title": "苏州建设资本市场科技金融实践样本促进上市公司高质量发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740625.shtml",
+        "publishedAt": "2026-12-01T15:56:39.000+08:00"
       },
       {
-        "title": "巴西—中国企业家委员会主席：巴中经贸合作有望迈上新台阶",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-01/10740618.shtml",
-        "publishedAt": "2026-12-01T15:51:57.000+08:00"
+        "title": "广州获广东省第八届民族传统体育运动会团体总分一等奖",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740676.shtml",
+        "publishedAt": "2026-12-01T15:56:37.000+08:00"
       },
       {
-        "title": "外宾在南京体验多语种实时翻译平台：期待中哈开展更多AI领域合作",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-01/10740626.shtml",
-        "publishedAt": "2026-12-01T15:50:41.000+08:00"
+        "title": "江西宜春创新打造涉企维权服务机制",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740662.shtml",
+        "publishedAt": "2026-12-01T15:55:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T16:02:00.259+08:00",
+    "fetchedAt": "2026-12-01T16:12:12.265+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T16:02:01.029+08:00",
+      "fetchedAt": "2026-12-01T16:12:13.010+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T21:02:02.000+08:00"
+          "resetAt": "2026-12-01T21:12:14.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T16:02:01.032+08:00",
+      "fetchedAt": "2026-12-01T16:12:13.013+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T16:02:01.041+08:00",
+      "fetchedAt": "2026-12-01T16:12:13.023+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T16:02:01.042+08:00",
+      "fetchedAt": "2026-12-01T16:12:13.023+08:00",
       "error": "未启用",
       "disabled": true
     }
