@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T07:31:34.867+08:00",
+  "updatedAt": "2026-12-02T07:41:46.953+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T07:31:34.867+08:00",
+    "fetchedAt": "2026-12-02T07:41:46.953+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "酒后从十四楼抛物 未伤到人也要担责",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741067.shtml",
+        "publishedAt": "2026-12-02T07:33:27.000+08:00"
+      },
       {
         "title": "算力超市，让用户省钱又省心",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741066.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "沃伦·巴菲特去世 终年96岁",
         "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741063.shtml",
         "publishedAt": "2026-12-02T07:14:38.000+08:00"
-      },
-      {
-        "title": "如何培养学生做AI的主人",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741062.shtml",
-        "publishedAt": "2026-12-02T07:13:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T07:31:32.146+08:00",
+    "fetchedAt": "2026-12-02T07:41:44.117+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T07:31:32.910+08:00",
+      "fetchedAt": "2026-12-02T07:41:44.843+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T12:31:34.000+08:00"
+          "resetAt": "2026-12-02T12:41:46.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T07:31:32.913+08:00",
+      "fetchedAt": "2026-12-02T07:41:44.845+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T07:31:32.923+08:00",
+      "fetchedAt": "2026-12-02T07:41:44.853+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T07:31:32.923+08:00",
+      "fetchedAt": "2026-12-02T07:41:44.854+08:00",
       "error": "未启用",
       "disabled": true
     }
