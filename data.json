@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T19:56:56.987+08:00",
+  "updatedAt": "2026-12-01T20:07:09.735+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.8,
-    "feelsLikeC": 16.3,
-    "humidity": 70,
+    "tempC": 16.5,
+    "feelsLikeC": 16,
+    "humidity": 71,
     "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T19:56:56.987+08:00",
+    "observedAt": "2026-12-01T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-01T20:07:09.735+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "沈阳：进一步优化城市生态格局 节地生态安葬工作走深走实",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740831.shtml",
-        "publishedAt": "2026-12-01T19:49:20.000+08:00"
+        "title": "印尼10月贸易顺差降至16.5亿美元 油气进口增逾八成",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740842.shtml",
+        "publishedAt": "2026-12-01T20:00:59.000+08:00"
       },
       {
-        "title": "2026中国国际竹产业交易博览会在四川青神开幕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740830.shtml",
-        "publishedAt": "2026-12-01T19:47:48.000+08:00"
+        "title": "初冬时节 湖北襄阳古城引游人",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740851.shtml",
+        "publishedAt": "2026-12-01T19:59:04.000+08:00"
       },
       {
-        "title": "山西省首票应用智能关锁转关业务落地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740829.shtml",
-        "publishedAt": "2026-12-01T19:44:26.000+08:00"
+        "title": "暨南大学澳门高等研究院揭牌 深化粤澳教育科技人才合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740845.shtml",
+        "publishedAt": "2026-12-01T19:57:42.000+08:00"
       },
       {
-        "title": "中央已决定任职，省委书记为何还要经过选举？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740835.shtml",
-        "publishedAt": "2026-12-01T19:43:54.000+08:00"
+        "title": "经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740857.shtml",
+        "publishedAt": "2026-12-01T19:56:58.000+08:00"
       },
       {
-        "title": "内蒙古小城高质量发展的三笔账：产业、生态、民生",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740828.shtml",
-        "publishedAt": "2026-12-01T19:43:06.000+08:00"
+        "title": "规模扩张退潮 房企竞争转向“拼产品、拼运营”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740844.shtml",
+        "publishedAt": "2026-12-01T19:56:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T19:56:53.648+08:00",
+    "fetchedAt": "2026-12-01T20:07:07.055+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T19:56:54.416+08:00",
+      "fetchedAt": "2026-12-01T20:07:07.631+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 63,
+          "usedPct": 68,
           "resetAt": "2026-12-01T22:43:43.000+08:00"
         },
         {
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T19:56:54.420+08:00",
+      "fetchedAt": "2026-12-01T20:07:07.633+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T19:56:54.429+08:00",
+      "fetchedAt": "2026-12-01T20:07:07.638+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T19:56:54.429+08:00",
+      "fetchedAt": "2026-12-01T20:07:07.638+08:00",
       "error": "未启用",
       "disabled": true
     }
