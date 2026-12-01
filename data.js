@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T22:20:01.127+08:00",
+  "updatedAt": "2026-12-01T22:30:12.278+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.9,
-    "feelsLikeC": 13.3,
+    "tempC": 13.7,
+    "feelsLikeC": 13,
     "humidity": 85,
-    "windKph": 6.8,
+    "windKph": 7.4,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T22:20:01.127+08:00",
+    "observedAt": "2026-12-01T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T22:30:12.278+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "破解堵点、激活产业！渔船“木改钢”跑出升级加速度",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740982.shtml",
-        "publishedAt": "2026-12-01T22:13:32.000+08:00"
+        "title": "河南一门亲戚三人相继捐献造血干细胞救人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740974.shtml",
+        "publishedAt": "2026-12-01T22:23:40.000+08:00"
       },
       {
-        "title": "街巷、古寺披金装 长沙银杏迎观赏热潮",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740960.shtml",
-        "publishedAt": "2026-12-01T22:13:18.000+08:00"
+        "title": "酒泉新观：戈壁的风凭什么造出一座“谷”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740976.shtml",
+        "publishedAt": "2026-12-01T22:22:40.000+08:00"
       },
       {
-        "title": "探访四川西昌600余年历史的建昌古城 古韵街巷焕新生",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740959.shtml",
-        "publishedAt": "2026-12-01T22:12:20.000+08:00"
+        "title": "新疆昌吉州加速推动AI在千行百业中充分应用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740971.shtml",
+        "publishedAt": "2026-12-01T22:21:20.000+08:00"
       },
       {
-        "title": "广东侨乡新会迎来茶枝柑采摘加工旺季",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740958.shtml",
-        "publishedAt": "2026-12-01T22:11:36.000+08:00"
+        "title": "中外嘉宾探访金陵古迹 感受南京千年文脉",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740963.shtml",
+        "publishedAt": "2026-12-01T22:21:10.000+08:00"
       },
       {
-        "title": "【好评中国】奔赴山野，看见高质量发展的新赛道",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740981.shtml",
-        "publishedAt": "2026-12-01T22:11:06.000+08:00"
+        "title": "中美青少年在江西共植友谊林、切磋匹克球",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740978.shtml",
+        "publishedAt": "2026-12-01T22:21:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T22:19:55.646+08:00",
+    "fetchedAt": "2026-12-01T22:30:09.946+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T22:19:56.376+08:00",
+      "fetchedAt": "2026-12-01T22:30:10.454+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
+          "usedPct": 5,
           "resetAt": "2026-12-02T02:34:27.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T22:19:56.380+08:00",
+      "fetchedAt": "2026-12-01T22:30:10.457+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T22:19:56.389+08:00",
+      "fetchedAt": "2026-12-01T22:30:10.467+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T22:19:56.390+08:00",
+      "fetchedAt": "2026-12-01T22:30:10.467+08:00",
       "error": "未启用",
       "disabled": true
     }
