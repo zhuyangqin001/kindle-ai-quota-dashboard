@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T17:13:33.129+08:00",
+  "updatedAt": "2026-12-01T17:23:48.265+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.2,
-    "feelsLikeC": 22,
-    "humidity": 60,
+    "tempC": 20.6,
+    "feelsLikeC": 21.3,
+    "humidity": 62,
     "windKph": 1.4,
-    "windDir": "北风",
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T17:13:33.129+08:00",
+    "observedAt": "2026-12-01T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T17:23:48.265+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "安徽保税航油首单落地 国际航线有了“成本减法”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740733.shtml",
-        "publishedAt": "2026-12-01T17:08:39.000+08:00"
+        "title": "绥芬河市前10个月货物贸易进出口总值278.5亿元 同比增长26.8%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740749.shtml",
+        "publishedAt": "2026-12-01T17:14:38.000+08:00"
       },
       {
-        "title": "2026江西青原山武林大会将上演“武术赛+实景闯关+非遗市集”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740745.shtml",
-        "publishedAt": "2026-12-01T17:08:37.000+08:00"
+        "title": "世界共享中餐时刻：中华美食圈粉全球",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740719.shtml",
+        "publishedAt": "2026-12-01T17:14:36.000+08:00"
       },
       {
-        "title": "黄河“双展”联袂呈现八十载治黄史",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740732.shtml",
-        "publishedAt": "2026-12-01T17:07:47.000+08:00"
+        "title": "共享非遗之美 共护多元文脉（今日谈）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740717.shtml",
+        "publishedAt": "2026-12-01T17:14:28.000+08:00"
       },
       {
-        "title": "赵丽宏谈新作《亲爱的人们》：文学是人学",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740729.shtml",
-        "publishedAt": "2026-12-01T17:06:21.000+08:00"
+        "title": "全面从严治党要“持之以恒” | 读懂二十届五中全会精神①",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740708.shtml",
+        "publishedAt": "2026-12-01T17:14:12.000+08:00"
       },
       {
-        "title": "浙江杭州：侨界新生代西湖漫步感受初冬江南",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740734.shtml",
-        "publishedAt": "2026-12-01T17:04:29.000+08:00"
+        "title": "北京四中院：过境走私毒品案件呈上升趋势",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740746.shtml",
+        "publishedAt": "2026-12-01T17:14:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T17:13:30.543+08:00",
+    "fetchedAt": "2026-12-01T17:23:45.166+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T17:13:31.282+08:00",
+      "fetchedAt": "2026-12-01T17:23:45.889+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T22:13:32.000+08:00"
+          "resetAt": "2026-12-01T22:23:47.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T17:13:31.285+08:00",
+      "fetchedAt": "2026-12-01T17:23:45.892+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T17:13:31.295+08:00",
+      "fetchedAt": "2026-12-01T17:23:45.903+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T17:13:31.296+08:00",
+      "fetchedAt": "2026-12-01T17:23:45.903+08:00",
       "error": "未启用",
       "disabled": true
     }
