@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T09:33:55.496+08:00",
+  "updatedAt": "2026-12-01T09:44:08.617+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T09:33:55.496+08:00",
+    "fetchedAt": "2026-12-01T09:44:08.617+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“童心向党 筑梦强国”开明研学公益活动在大连海洋大学启动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740396.shtml",
-        "publishedAt": "2026-12-01T09:24:22.000+08:00"
+        "title": "U17国足刮起“青春风暴” 中国足球青训初见成效",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740406.shtml",
+        "publishedAt": "2026-12-01T09:35:33.000+08:00"
       },
       {
-        "title": "大连致公画院揭牌成立",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740392.shtml",
-        "publishedAt": "2026-12-01T09:23:04.000+08:00"
+        "title": "A股开盘：超4000只个股飘绿，三大指数集体低开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740405.shtml",
+        "publishedAt": "2026-12-01T09:34:27.000+08:00"
       },
       {
-        "title": "74亿元产业链的启示：一枚地理标志果的突围之路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740400.shtml",
-        "publishedAt": "2026-12-01T09:22:44.000+08:00"
+        "title": "12月1日央行开展13970亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740401.shtml",
+        "publishedAt": "2026-12-01T09:33:49.000+08:00"
       },
       {
-        "title": "项目占比45.3% 民企因何青睐虚拟电厂",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740393.shtml",
-        "publishedAt": "2026-12-01T09:19:54.000+08:00"
+        "title": "12月1日人民币对美元中间价报6.7069 上调11个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740398.shtml",
+        "publishedAt": "2026-12-01T09:33:17.000+08:00"
       },
       {
-        "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740395.shtml",
-        "publishedAt": "2026-12-01T09:19:18.000+08:00"
+        "title": "一根毛线，织出全球生意",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740404.shtml",
+        "publishedAt": "2026-12-01T09:32:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T09:33:52.741+08:00",
+    "fetchedAt": "2026-12-01T09:44:06.068+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T09:33:53.458+08:00",
+      "fetchedAt": "2026-12-01T09:44:06.734+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T09:33:53.461+08:00",
+      "fetchedAt": "2026-12-01T09:44:06.736+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T09:33:53.470+08:00",
+      "fetchedAt": "2026-12-01T09:44:06.745+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T09:33:53.471+08:00",
+      "fetchedAt": "2026-12-01T09:44:06.746+08:00",
       "error": "未启用",
       "disabled": true
     }
