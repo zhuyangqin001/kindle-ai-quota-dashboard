@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T11:05:51.137+08:00",
+  "updatedAt": "2026-12-01T11:16:04.714+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.1,
-    "feelsLikeC": 20.7,
-    "humidity": 49,
-    "windKph": 3.8,
+    "tempC": 21.7,
+    "feelsLikeC": 21.5,
+    "humidity": 47,
+    "windKph": 3.9,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T11:05:51.137+08:00",
+    "observedAt": "2026-12-01T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T11:16:04.714+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "最高检发布6件未成年人民事权益保护典型案例",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740453.shtml",
+        "publishedAt": "2026-12-01T11:06:02.000+08:00"
+      },
+      {
+        "title": "最高法发布第六批老年人权益保护典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740440.shtml",
+        "publishedAt": "2026-12-01T11:03:34.000+08:00"
+      },
+      {
+        "title": "锚定“白色石油”价格支点 一份锂积蓄新能源产业发展势能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740484.shtml",
+        "publishedAt": "2026-12-01T11:03:20.000+08:00"
+      },
       {
         "title": "河南省政协港澳台侨和外事委员会原副主任张春香被开除党籍",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740436.shtml",
@@ -28,24 +43,9 @@
         "title": "年内港股IPO募资总额 已突破4000亿港元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740480.shtml",
         "publishedAt": "2026-12-01T10:57:51.000+08:00"
-      },
-      {
-        "title": "北海海关2026年12月份“关领导接待日”公告",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740478.shtml",
-        "publishedAt": "2026-12-01T10:56:09.000+08:00"
-      },
-      {
-        "title": "韩国发生森林火灾致478名居民紧急疏散，李在明发声",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740464.shtml",
-        "publishedAt": "2026-12-01T10:55:05.000+08:00"
-      },
-      {
-        "title": "以三重之稳托举中长期资金入市",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740474.shtml",
-        "publishedAt": "2026-12-01T10:53:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T11:05:48.524+08:00",
+    "fetchedAt": "2026-12-01T11:16:01.165+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T11:05:49.231+08:00",
+      "fetchedAt": "2026-12-01T11:16:01.919+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T11:05:49.234+08:00",
+      "fetchedAt": "2026-12-01T11:16:01.922+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T11:05:49.244+08:00",
+      "fetchedAt": "2026-12-01T11:16:01.931+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T11:05:49.244+08:00",
+      "fetchedAt": "2026-12-01T11:16:01.932+08:00",
       "error": "未启用",
       "disabled": true
     }
