@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T11:56:53.822+08:00",
+  "updatedAt": "2026-12-01T12:07:06.244+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22.8,
-    "feelsLikeC": 22.7,
-    "humidity": 45,
-    "windKph": 4.2,
+    "tempC": 23.2,
+    "feelsLikeC": 23.2,
+    "humidity": 43,
+    "windKph": 4.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T11:56:53.822+08:00",
+    "observedAt": "2026-12-01T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-01T12:07:06.244+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“长征”为名，永不止步（人民论坛）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740520.shtml",
-        "publishedAt": "2026-12-01T11:47:56.000+08:00"
+        "title": "一箭三星 力箭一号运载火箭首次海上机动发射成功",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740527.shtml",
+        "publishedAt": "2026-12-01T12:04:25.000+08:00"
       },
       {
-        "title": "协同有效打好宏观政策“组合拳”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740517.shtml",
-        "publishedAt": "2026-12-01T11:47:46.000+08:00"
+        "title": "中国气象局：12月上旬中国大部气温较常年同期异常偏高",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740526.shtml",
+        "publishedAt": "2026-12-01T12:03:27.000+08:00"
       },
       {
-        "title": "拾光纪·读者、受众在哪里，“宣传报道的触角就要伸向哪里”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740512.shtml",
-        "publishedAt": "2026-12-01T11:47:26.000+08:00"
+        "title": "中国最高法发布典型案例 涉及严惩涉老电信网络诈骗",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740525.shtml",
+        "publishedAt": "2026-12-01T12:00:05.000+08:00"
       },
       {
-        "title": "感染了HIV≠得了艾滋病 很多人至今没分清",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740522.shtml",
-        "publishedAt": "2026-12-01T11:42:26.000+08:00"
+        "title": "四大方向发力！《铁路标准化发展“十五五”规划》发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740505.shtml",
+        "publishedAt": "2026-12-01T11:54:08.000+08:00"
       },
       {
-        "title": "云南谋求新跨越 这手“明牌”如何出新出彩？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740511.shtml",
-        "publishedAt": "2026-12-01T11:35:31.000+08:00"
+        "title": "A股午评：超3900只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740524.shtml",
+        "publishedAt": "2026-12-01T11:51:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T11:56:51.299+08:00",
+    "fetchedAt": "2026-12-01T12:07:03.191+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T11:56:52.023+08:00",
+      "fetchedAt": "2026-12-01T12:07:03.904+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T11:56:52.026+08:00",
+      "fetchedAt": "2026-12-01T12:07:03.907+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T11:56:52.035+08:00",
+      "fetchedAt": "2026-12-01T12:07:03.915+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T11:56:52.036+08:00",
+      "fetchedAt": "2026-12-01T12:07:03.915+08:00",
       "error": "未启用",
       "disabled": true
     }
