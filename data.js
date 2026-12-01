@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T15:41:39.004+08:00",
+  "updatedAt": "2026-12-01T15:51:50.887+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 24.8,
-    "feelsLikeC": 24.8,
-    "humidity": 44,
-    "windKph": 3,
+    "tempC": 24.6,
+    "feelsLikeC": 24.9,
+    "humidity": 46,
+    "windKph": 2.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T15:41:39.005+08:00",
+    "observedAt": "2026-12-01T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T15:51:50.887+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国空间站第十一批科学实验样品顺利返回并交付研究",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740658.shtml",
-        "publishedAt": "2026-12-01T15:32:48.000+08:00"
+        "title": "第四届湾区传播论坛把脉主流媒体国际传播能力建设",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740627.shtml",
+        "publishedAt": "2026-12-01T15:48:09.000+08:00"
       },
       {
-        "title": "虎林大米推介会走进昆明 拓展西南市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740610.shtml",
-        "publishedAt": "2026-12-01T15:32:02.000+08:00"
+        "title": "全国约200名匹克球精英运动员广州“以球会友”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740628.shtml",
+        "publishedAt": "2026-12-01T15:46:17.000+08:00"
       },
       {
-        "title": "中方决定将对49国单免政策延长至2028年12月31日",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740657.shtml",
-        "publishedAt": "2026-12-01T15:31:42.000+08:00"
+        "title": "南航广州往来加德满都航线增班 明年1月起每日三班",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740663.shtml",
+        "publishedAt": "2026-12-01T15:44:01.000+08:00"
       },
       {
-        "title": "外交部：坚决反对美方抹黑中国营商环境",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740656.shtml",
-        "publishedAt": "2026-12-01T15:30:48.000+08:00"
+        "title": "中国外交部：坚决反对美方抹黑中国营商环境",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740667.shtml",
+        "publishedAt": "2026-12-01T15:42:55.000+08:00"
       },
       {
-        "title": "中方决定将对法国等49国单方面免签政策延长至2028年12月31日",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740655.shtml",
-        "publishedAt": "2026-12-01T15:29:52.000+08:00"
+        "title": "“中餐”申遗成功！盘点被中餐圈粉的外国政要",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740665.shtml",
+        "publishedAt": "2026-12-01T15:40:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T15:41:35.510+08:00",
+    "fetchedAt": "2026-12-01T15:51:48.523+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T15:41:36.235+08:00",
+      "fetchedAt": "2026-12-01T15:51:48.906+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T20:41:38.000+08:00"
+          "resetAt": "2026-12-01T20:51:50.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:41:36.239+08:00",
+      "fetchedAt": "2026-12-01T15:51:48.908+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:41:36.248+08:00",
+      "fetchedAt": "2026-12-01T15:51:48.913+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:41:36.248+08:00",
+      "fetchedAt": "2026-12-01T15:51:48.913+08:00",
       "error": "未启用",
       "disabled": true
     }
