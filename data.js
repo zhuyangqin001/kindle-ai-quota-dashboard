@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T12:17:18.270+08:00",
+  "updatedAt": "2026-12-01T12:27:31.252+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T12:17:18.270+08:00",
+    "fetchedAt": "2026-12-01T12:27:31.253+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国成功发射天罡系统01组卫星",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212199.shtml",
+        "publishedAt": "2026-12-01T12:11:14.000+08:00"
+      },
       {
         "title": "一箭三星 力箭一号运载火箭首次海上机动发射成功",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740527.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "四大方向发力！《铁路标准化发展“十五五”规划》发布",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740505.shtml",
         "publishedAt": "2026-12-01T11:54:08.000+08:00"
-      },
-      {
-        "title": "A股午评：超3900只个股飘绿，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740524.shtml",
-        "publishedAt": "2026-12-01T11:51:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T12:17:15.435+08:00",
+    "fetchedAt": "2026-12-01T12:27:28.540+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T12:17:16.167+08:00",
+      "fetchedAt": "2026-12-01T12:27:29.300+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T12:17:16.171+08:00",
+      "fetchedAt": "2026-12-01T12:27:29.303+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T12:17:16.180+08:00",
+      "fetchedAt": "2026-12-01T12:27:29.313+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T12:17:16.181+08:00",
+      "fetchedAt": "2026-12-01T12:27:29.313+08:00",
       "error": "未启用",
       "disabled": true
     }
