@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T19:36:32.348+08:00",
+  "updatedAt": "2026-12-01T19:46:44.049+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.1,
-    "feelsLikeC": 16.7,
-    "humidity": 69,
-    "windKph": 5.6,
+    "tempC": 16.8,
+    "feelsLikeC": 16.3,
+    "humidity": 70,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T19:36:32.348+08:00",
+    "observedAt": "2026-12-01T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T19:46:44.049+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "今晚，中国U17男足为创造历史而战！",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740855.shtml",
+        "publishedAt": "2026-12-01T19:39:43.000+08:00"
+      },
+      {
+        "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212263.shtml",
+        "publishedAt": "2026-12-01T19:35:26.000+08:00"
+      },
       {
         "title": "宁夏举办志愿服务主题宣传交流活动",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740821.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "报告：2026年中国游戏市场实际销售收入有望超3700亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740817.shtml",
         "publishedAt": "2026-12-01T19:28:05.000+08:00"
-      },
-      {
-        "title": "东西问丨从好好吃饭到天下大同，“中餐”申遗成功并非偶然",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-01/10740787.shtml",
-        "publishedAt": "2026-12-01T19:27:03.000+08:00"
-      },
-      {
-        "title": "粤港将签东江水供水新协议 基本水价3年间每年减1.27%",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740816.shtml",
-        "publishedAt": "2026-12-01T19:25:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T19:36:30.095+08:00",
+    "fetchedAt": "2026-12-01T19:46:41.537+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T19:36:30.641+08:00",
+      "fetchedAt": "2026-12-01T19:46:42.268+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 60,
+          "usedPct": 63,
           "resetAt": "2026-12-01T22:43:43.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 18,
+          "usedPct": 19,
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T19:36:30.643+08:00",
+      "fetchedAt": "2026-12-01T19:46:42.271+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T19:36:30.651+08:00",
+      "fetchedAt": "2026-12-01T19:46:42.281+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T19:36:30.651+08:00",
+      "fetchedAt": "2026-12-01T19:46:42.281+08:00",
       "error": "未启用",
       "disabled": true
     }
