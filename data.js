@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T11:26:17.053+08:00",
+  "updatedAt": "2026-12-01T11:36:29.794+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.7,
-    "feelsLikeC": 21.5,
-    "humidity": 47,
-    "windKph": 3.9,
+    "tempC": 22.3,
+    "feelsLikeC": 22.1,
+    "humidity": 46,
+    "windKph": 4.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T11:26:17.053+08:00",
+    "observedAt": "2026-12-01T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T11:36:29.794+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南自贸港人工智能产业生态联合创新中心揭牌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740502.shtml",
-        "publishedAt": "2026-12-01T11:18:52.000+08:00"
+        "title": "美军在加勒比海打击“贩毒船”致6人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740518.shtml",
+        "publishedAt": "2026-12-01T11:33:43.000+08:00"
       },
       {
-        "title": "中国人民银行加大逆回购操作力度",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740506.shtml",
-        "publishedAt": "2026-12-01T11:17:54.000+08:00"
+        "title": "《甲醇燃料水上加注作业安全规程》强制性国家标准发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740483.shtml",
+        "publishedAt": "2026-12-01T11:33:27.000+08:00"
       },
       {
-        "title": "黑龙江双鸭山：雪落饶河迎南客 秧歌渔韵醉游人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740503.shtml",
-        "publishedAt": "2026-12-01T11:17:50.000+08:00"
+        "title": "爱尔眼科六度登榜中国服务业企业500强，尽显发展韧性",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740516.shtml",
+        "publishedAt": "2026-12-01T11:32:25.000+08:00"
       },
       {
-        "title": "2026年岭南学术论坛：岭南美术是湾区共同的精神文化标识",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740487.shtml",
-        "publishedAt": "2026-12-01T11:17:50.000+08:00"
+        "title": "古装传奇剧集《两京十五日》海外热播 剧情张力、精良制作获海外观众热议",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740514.shtml",
+        "publishedAt": "2026-12-01T11:32:21.000+08:00"
       },
       {
-        "title": "从浙江“村小”看AI时代乡村教育：如何看见每一个人？",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740486.shtml",
-        "publishedAt": "2026-12-01T11:16:44.000+08:00"
+        "title": "11月份A股回购热度攀升 数量与规模齐增",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740515.shtml",
+        "publishedAt": "2026-12-01T11:31:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T11:26:13.956+08:00",
+    "fetchedAt": "2026-12-01T11:36:27.118+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T11:26:14.702+08:00",
+      "fetchedAt": "2026-12-01T11:36:27.866+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T11:26:14.705+08:00",
+      "fetchedAt": "2026-12-01T11:36:27.869+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T11:26:14.714+08:00",
+      "fetchedAt": "2026-12-01T11:36:27.879+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T11:26:14.715+08:00",
+      "fetchedAt": "2026-12-01T11:36:27.879+08:00",
       "error": "未启用",
       "disabled": true
     }
