@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T08:12:20.479+08:00",
+  "updatedAt": "2026-12-01T08:22:32.404+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.7,
-    "feelsLikeC": 9.3,
-    "humidity": 87,
-    "windKph": 7,
-    "windDir": "东风",
+    "tempC": 11.4,
+    "feelsLikeC": 10.1,
+    "humidity": 84,
+    "windKph": 6.5,
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T08:12:20.479+08:00",
+    "observedAt": "2026-12-01T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T08:22:32.405+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "台湾自媒体人频访大陆——“让更多台湾年轻人愿意跨到海峡这边来”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740376.shtml",
+        "publishedAt": "2026-12-01T08:19:09.000+08:00"
+      },
+      {
+        "title": "马克龙喊话特朗普：不要“干涉”法国总统选举",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740375.shtml",
+        "publishedAt": "2026-12-01T08:14:02.000+08:00"
+      },
+      {
+        "title": "7615个乡村法庭，解好田间地头的纠纷",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740374.shtml",
+        "publishedAt": "2026-12-01T08:13:34.000+08:00"
+      },
+      {
+        "title": "当越来越多特殊儿童走进普通班级 如何给每个孩子“适合的教育”？",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740373.shtml",
+        "publishedAt": "2026-12-01T08:07:14.000+08:00"
+      },
+      {
         "title": "人这一辈子，一定要寻着苏东坡足迹游惠州！",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740371.shtml",
         "publishedAt": "2026-12-01T07:59:00.000+08:00"
-      },
-      {
-        "title": "换轮通关 万里互通——首趟中蒙俄国际旅客列车运行纪实",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212157.shtml",
-        "publishedAt": "2026-12-01T07:50:29.000+08:00"
-      },
-      {
-        "title": "习言道｜对群众反映强烈的网络乱象，要敢于亮剑、重拳出击",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740358.shtml",
-        "publishedAt": "2026-12-01T07:41:33.000+08:00"
-      },
-      {
-        "title": "直-20F、歼-35A、运-20B……多种硬核装备集结珠海，本届中国航展看点满满",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740364.shtml",
-        "publishedAt": "2026-12-01T07:37:46.000+08:00"
-      },
-      {
-        "title": "“公心传薪——钱锺书杨绛伉俪捐赠展”即将在中国国家博物馆开展",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212152.shtml",
-        "publishedAt": "2026-12-01T07:30:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T08:12:17.808+08:00",
+    "fetchedAt": "2026-12-01T08:22:29.980+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T08:12:18.523+08:00",
+      "fetchedAt": "2026-12-01T08:22:30.665+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T08:12:18.525+08:00",
+      "fetchedAt": "2026-12-01T08:22:30.668+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T08:12:18.532+08:00",
+      "fetchedAt": "2026-12-01T08:22:30.676+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T08:12:18.532+08:00",
+      "fetchedAt": "2026-12-01T08:22:30.676+08:00",
       "error": "未启用",
       "disabled": true
     }
