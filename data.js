@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T15:21:12.582+08:00",
+  "updatedAt": "2026-12-01T15:31:25.905+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 24.9,
-    "feelsLikeC": 24.7,
-    "humidity": 42,
-    "windKph": 3.3,
-    "windDir": "北风",
+    "tempC": 24.8,
+    "feelsLikeC": 24.8,
+    "humidity": 44,
+    "windKph": 3,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T15:21:12.582+08:00",
+    "observedAt": "2026-12-01T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T15:31:25.905+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新修订《宁夏回族自治区科学技术普及条例》：破解科普发展堵点",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740602.shtml",
-        "publishedAt": "2026-12-01T15:12:23.000+08:00"
+        "title": "“我的南京”和平主题展在澳门举行",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740609.shtml",
+        "publishedAt": "2026-12-01T15:28:06.000+08:00"
       },
       {
-        "title": "低速行驶≠谨慎驾驶 “龟速车”的隐患到底有多大？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740629.shtml",
-        "publishedAt": "2026-12-01T15:12:15.000+08:00"
+        "title": "日本将“南京大屠杀”展陈资料改为“南京事件” 外交部：历史定论不容歪曲模糊",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740650.shtml",
+        "publishedAt": "2026-12-01T15:26:46.000+08:00"
       },
       {
-        "title": "宁夏“十五五”三农规划出炉：守牢两条底线 做强四大特色农业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740601.shtml",
-        "publishedAt": "2026-12-01T15:09:53.000+08:00"
+        "title": "中国空军歼-16飞抵珠海",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212214.shtml",
+        "publishedAt": "2026-12-01T15:26:02.000+08:00"
       },
       {
-        "title": "《银川市志愿服务促进条例》12月5日施行 志愿服务迈入法治化新阶段",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740599.shtml",
-        "publishedAt": "2026-12-01T15:09:47.000+08:00"
+        "title": "“中餐”列入人类非物质文化遗产代表作名录",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740647.shtml",
+        "publishedAt": "2026-12-01T15:24:56.000+08:00"
       },
       {
-        "title": "A股收评：超3900只个股飘绿，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740619.shtml",
-        "publishedAt": "2026-12-01T15:09:07.000+08:00"
+        "title": "12月1日“农产品批发价格200指数”比昨天上升0.07个点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740630.shtml",
+        "publishedAt": "2026-12-01T15:23:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T15:21:08.392+08:00",
+    "fetchedAt": "2026-12-01T15:31:23.122+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T15:21:08.924+08:00",
+      "fetchedAt": "2026-12-01T15:31:23.875+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T20:21:12.000+08:00"
+          "resetAt": "2026-12-01T20:31:25.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:21:08.926+08:00",
+      "fetchedAt": "2026-12-01T15:31:23.878+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:21:08.932+08:00",
+      "fetchedAt": "2026-12-01T15:31:23.887+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:21:08.932+08:00",
+      "fetchedAt": "2026-12-01T15:31:23.888+08:00",
       "error": "未启用",
       "disabled": true
     }
