@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T21:18:37.814+08:00",
+  "updatedAt": "2026-12-01T21:28:50.738+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T21:18:37.814+08:00",
+    "fetchedAt": "2026-12-01T21:28:50.738+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "开展专项集中整治 江西构建现代化医疗卫生治理体系",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740882.shtml",
-        "publishedAt": "2026-12-01T21:12:20.000+08:00"
+        "title": "重庆发布“渝法护商”体系 法治护航经营主体",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740899.shtml",
+        "publishedAt": "2026-12-01T21:16:49.000+08:00"
       },
       {
-        "title": "从秦东沃土走向全球餐桌 渭南特色农食产品扬帆出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740880.shtml",
-        "publishedAt": "2026-12-01T21:08:38.000+08:00"
+        "title": "巴西东北部枪击案致8死2伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740934.shtml",
+        "publishedAt": "2026-12-01T21:16:21.000+08:00"
       },
       {
-        "title": "12月1日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-01/10740927.shtml",
-        "publishedAt": "2026-12-01T21:07:04.000+08:00"
+        "title": "甲醇双燃料动力滚装船“连荣”轮完成保税绿色甲醇加注作业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740896.shtml",
+        "publishedAt": "2026-12-01T21:16:17.000+08:00"
       },
       {
-        "title": "年代史诗剧《瓦猫》开机 倪妮窦骁领衔国际阵容 诠释烽火爱情",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740926.shtml",
-        "publishedAt": "2026-12-01T21:05:54.000+08:00"
+        "title": "十届“读懂中国”：从认知读懂走向世界共处",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740917.shtml",
+        "publishedAt": "2026-12-01T21:15:39.000+08:00"
       },
       {
-        "title": "菲律宾制造业连续三个月收缩 11月PMI降至七个月来最低",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740888.shtml",
-        "publishedAt": "2026-12-01T21:01:52.000+08:00"
+        "title": "粤桂产销对接 “桂品”加速“入湾”“出海”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740895.shtml",
+        "publishedAt": "2026-12-01T21:14:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T21:18:35.555+08:00",
+    "fetchedAt": "2026-12-01T21:28:48.447+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T21:18:35.878+08:00",
+      "fetchedAt": "2026-12-01T21:28:48.943+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T21:18:35.879+08:00",
+      "fetchedAt": "2026-12-01T21:28:48.946+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T21:18:35.884+08:00",
+      "fetchedAt": "2026-12-01T21:28:48.952+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T21:18:35.884+08:00",
+      "fetchedAt": "2026-12-01T21:28:48.952+08:00",
       "error": "未启用",
       "disabled": true
     }
