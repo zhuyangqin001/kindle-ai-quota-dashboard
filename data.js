@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T15:10:59.099+08:00",
+  "updatedAt": "2026-12-01T15:21:12.582+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 24.9,
-    "feelsLikeC": 24.6,
-    "humidity": 41,
-    "windKph": 3.5,
+    "feelsLikeC": 24.7,
+    "humidity": 42,
+    "windKph": 3.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T15:10:59.099+08:00",
+    "observedAt": "2026-12-01T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T15:21:12.582+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "云岭动态第五十二期",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740584.shtml",
-        "publishedAt": "2026-12-01T15:01:54.000+08:00"
+        "title": "新修订《宁夏回族自治区科学技术普及条例》：破解科普发展堵点",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740602.shtml",
+        "publishedAt": "2026-12-01T15:12:23.000+08:00"
       },
       {
-        "title": "逾千名粤港澳职工齐聚韶关徒步共赏“丹霞”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740582.shtml",
-        "publishedAt": "2026-12-01T15:01:24.000+08:00"
+        "title": "低速行驶≠谨慎驾驶 “龟速车”的隐患到底有多大？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740629.shtml",
+        "publishedAt": "2026-12-01T15:12:15.000+08:00"
       },
       {
-        "title": "广西争饮中国—东盟自贸区3.0版生效实施“头啖汤”",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740570.shtml",
-        "publishedAt": "2026-12-01T14:59:50.000+08:00"
+        "title": "宁夏“十五五”三农规划出炉：守牢两条底线 做强四大特色农业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740601.shtml",
+        "publishedAt": "2026-12-01T15:09:53.000+08:00"
       },
       {
-        "title": "德国两处圣诞市场因安全原因临时关闭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740605.shtml",
-        "publishedAt": "2026-12-01T14:59:04.000+08:00"
+        "title": "《银川市志愿服务促进条例》12月5日施行 志愿服务迈入法治化新阶段",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740599.shtml",
+        "publishedAt": "2026-12-01T15:09:47.000+08:00"
       },
       {
-        "title": "初冬时节 重庆中央公园银杏尽染金黄引游客",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740596.shtml",
-        "publishedAt": "2026-12-01T14:57:14.000+08:00"
+        "title": "A股收评：超3900只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740619.shtml",
+        "publishedAt": "2026-12-01T15:09:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T15:10:56.519+08:00",
+    "fetchedAt": "2026-12-01T15:21:08.392+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T15:10:57.195+08:00",
+      "fetchedAt": "2026-12-01T15:21:08.924+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T20:10:58.000+08:00"
+          "resetAt": "2026-12-01T20:21:12.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:10:57.198+08:00",
+      "fetchedAt": "2026-12-01T15:21:08.926+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:10:57.203+08:00",
+      "fetchedAt": "2026-12-01T15:21:08.932+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:10:57.203+08:00",
+      "fetchedAt": "2026-12-01T15:21:08.932+08:00",
       "error": "未启用",
       "disabled": true
     }
