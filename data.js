@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T23:41:46.113+08:00",
+  "updatedAt": "2026-12-01T23:51:59.857+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 13.4,
-    "feelsLikeC": 12.4,
+    "feelsLikeC": 12.3,
     "humidity": 85,
-    "windKph": 8.8,
+    "windKph": 9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T23:41:46.113+08:00",
+    "observedAt": "2026-12-01T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T23:51:59.857+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "AI内容生态大会：在浙江温州龙湾看见“人”的作用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml",
-        "publishedAt": "2026-12-01T23:30:16.000+08:00"
+        "title": "北京短池世锦赛首日诞生六项世界纪录 中国女队摘一银一铜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741032.shtml",
+        "publishedAt": "2026-12-01T23:48:35.000+08:00"
       },
       {
-        "title": "当文化“新三样”驶入深水区 游戏出海的下半场拼什么？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10741026.shtml",
-        "publishedAt": "2026-12-01T23:29:24.000+08:00"
+        "title": "2026世界闽南语金曲颁奖盛典厦门举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741031.shtml",
+        "publishedAt": "2026-12-01T23:47:55.000+08:00"
       },
       {
-        "title": "\"读懂中国”会场关注AI：为中医药创新提供新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741025.shtml",
-        "publishedAt": "2026-12-01T23:28:38.000+08:00"
+        "title": "2比4，世界杯赛场，U17国足错失历史性突破",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741030.shtml",
+        "publishedAt": "2026-12-01T23:47:19.000+08:00"
       },
       {
-        "title": "故土之情不止于故土——不丹导演在云南执镜电视剧《瓦猫》",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10741024.shtml",
-        "publishedAt": "2026-12-01T23:28:04.000+08:00"
+        "title": "普京：俄近期首要任务是启动新一轮投资周期",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10741033.shtml",
+        "publishedAt": "2026-12-01T23:46:37.000+08:00"
       },
       {
-        "title": "特写：“畲乡山花”，开在共富路上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741023.shtml",
-        "publishedAt": "2026-12-01T23:27:26.000+08:00"
+        "title": "首届超级智能体大赛（中国·广州）各奖项揭晓",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10741028.shtml",
+        "publishedAt": "2026-12-01T23:36:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T23:41:42.575+08:00",
+    "fetchedAt": "2026-12-01T23:51:57.081+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T23:41:43.369+08:00",
+      "fetchedAt": "2026-12-01T23:51:57.753+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T23:41:43.373+08:00",
+      "fetchedAt": "2026-12-01T23:51:57.756+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T23:41:43.383+08:00",
+      "fetchedAt": "2026-12-01T23:51:57.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T23:41:43.383+08:00",
+      "fetchedAt": "2026-12-01T23:51:57.764+08:00",
       "error": "未启用",
       "disabled": true
     }
