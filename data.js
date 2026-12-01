@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T20:07:09.735+08:00",
+  "updatedAt": "2026-12-01T20:17:23.076+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.5,
-    "feelsLikeC": 16,
-    "humidity": 71,
-    "windKph": 5.8,
+    "tempC": 16.1,
+    "feelsLikeC": 15.6,
+    "humidity": 73,
+    "windKph": 5.7,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T20:07:09.735+08:00",
+    "observedAt": "2026-12-01T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T20:17:23.077+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "印尼10月贸易顺差降至16.5亿美元 油气进口增逾八成",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740842.shtml",
-        "publishedAt": "2026-12-01T20:00:59.000+08:00"
+        "title": "辽宁唯一国家级重大应用场景落地沈阳 校地企对症攻关破解产业技术难题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740862.shtml",
+        "publishedAt": "2026-12-01T20:10:53.000+08:00"
       },
       {
-        "title": "初冬时节 湖北襄阳古城引游人",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740851.shtml",
-        "publishedAt": "2026-12-01T19:59:04.000+08:00"
+        "title": "第四届广东林业博览会开幕 签约金额超193亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740861.shtml",
+        "publishedAt": "2026-12-01T20:08:55.000+08:00"
       },
       {
-        "title": "暨南大学澳门高等研究院揭牌 深化粤澳教育科技人才合作",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740845.shtml",
-        "publishedAt": "2026-12-01T19:57:42.000+08:00"
+        "title": "港澳研学从业者看好河南研学市场 期待加强合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740860.shtml",
+        "publishedAt": "2026-12-01T20:08:49.000+08:00"
       },
       {
-        "title": "经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740857.shtml",
-        "publishedAt": "2026-12-01T19:56:58.000+08:00"
+        "title": "探访湖北襄阳“银发族”课堂：其乐融融 有学有为",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740859.shtml",
+        "publishedAt": "2026-12-01T20:07:57.000+08:00"
       },
       {
-        "title": "规模扩张退潮 房企竞争转向“拼产品、拼运营”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740844.shtml",
-        "publishedAt": "2026-12-01T19:56:38.000+08:00"
+        "title": "科技创新加力 河南民营企业向“新”突围",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740858.shtml",
+        "publishedAt": "2026-12-01T20:07:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T20:07:07.055+08:00",
+    "fetchedAt": "2026-12-01T20:17:19.778+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T20:07:07.631+08:00",
+      "fetchedAt": "2026-12-01T20:17:20.464+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T20:07:07.633+08:00",
+      "fetchedAt": "2026-12-01T20:17:20.467+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T20:07:07.638+08:00",
+      "fetchedAt": "2026-12-01T20:17:20.477+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T20:07:07.638+08:00",
+      "fetchedAt": "2026-12-01T20:17:20.477+08:00",
       "error": "未启用",
       "disabled": true
     }
