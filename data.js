@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T01:13:50.963+08:00",
+  "updatedAt": "2026-12-02T01:24:07.833+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 8.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T01:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T01:13:50.963+08:00",
+    "observedAt": "2026-12-02T01:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T01:24:07.833+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "如何一眼看清买的是不是“贴牌”食品？新规明确",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741046.shtml",
+        "publishedAt": "2026-12-02T01:15:22.000+08:00"
+      },
+      {
+        "title": "“中餐”申遗成功！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741045.shtml",
+        "publishedAt": "2026-12-02T01:13:16.000+08:00"
+      },
+      {
+        "title": "一纸混动配额，治不好欧洲车企的“转型焦虑”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741044.shtml",
+        "publishedAt": "2026-12-02T01:11:30.000+08:00"
+      },
+      {
+        "title": "中餐申遗成功！一餐通山海 看美食如何搭起文明交流之桥",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741043.shtml",
+        "publishedAt": "2026-12-02T01:09:40.000+08:00"
+      },
+      {
         "title": "中国—东盟自贸区3.0版进入规则标准融合新阶段",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741042.shtml",
         "publishedAt": "2026-12-02T01:06:12.000+08:00"
-      },
-      {
-        "title": "“以武拒统”救不了“台独”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741041.shtml",
-        "publishedAt": "2026-12-02T01:04:10.000+08:00"
-      },
-      {
-        "title": "消息人士：日本政府考虑删除武器出口文件中核相关表述",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741040.shtml",
-        "publishedAt": "2026-12-02T01:01:59.000+08:00"
-      },
-      {
-        "title": "“国际稳定部队”获准进入加沙 各方就其功能分歧难解",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741039.shtml",
-        "publishedAt": "2026-12-02T01:00:21.000+08:00"
-      },
-      {
-        "title": "定轴高光美瞳，是拍照神器还是伤眼隐患？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741038.shtml",
-        "publishedAt": "2026-12-02T00:57:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T01:13:46.990+08:00",
+    "fetchedAt": "2026-12-02T01:24:03.457+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T01:13:47.732+08:00",
+      "fetchedAt": "2026-12-02T01:24:04.218+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T01:13:47.735+08:00",
+      "fetchedAt": "2026-12-02T01:24:04.221+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T01:13:47.744+08:00",
+      "fetchedAt": "2026-12-02T01:24:04.231+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T01:13:47.744+08:00",
+      "fetchedAt": "2026-12-02T01:24:04.231+08:00",
       "error": "未启用",
       "disabled": true
     }
