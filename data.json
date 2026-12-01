@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:00:47.173+08:00",
+  "updatedAt": "2026-12-01T15:10:59.099+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-01T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T15:00:47.173+08:00",
+    "fetchedAt": "2026-12-01T15:10:59.099+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "云岭动态第五十二期",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740584.shtml",
+        "publishedAt": "2026-12-01T15:01:54.000+08:00"
+      },
+      {
+        "title": "逾千名粤港澳职工齐聚韶关徒步共赏“丹霞”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740582.shtml",
+        "publishedAt": "2026-12-01T15:01:24.000+08:00"
+      },
+      {
+        "title": "广西争饮中国—东盟自贸区3.0版生效实施“头啖汤”",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740570.shtml",
+        "publishedAt": "2026-12-01T14:59:50.000+08:00"
+      },
+      {
+        "title": "德国两处圣诞市场因安全原因临时关闭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740605.shtml",
+        "publishedAt": "2026-12-01T14:59:04.000+08:00"
+      },
+      {
         "title": "初冬时节 重庆中央公园银杏尽染金黄引游客",
         "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740596.shtml",
         "publishedAt": "2026-12-01T14:57:14.000+08:00"
-      },
-      {
-        "title": "从严惩处！团伙用“空气币”诈骗老年人等2000多万获刑",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740574.shtml",
-        "publishedAt": "2026-12-01T14:55:48.000+08:00"
-      },
-      {
-        "title": "多地立法明确艾滋病“双轨告知”制度",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740604.shtml",
-        "publishedAt": "2026-12-01T14:53:38.000+08:00"
-      },
-      {
-        "title": "独生女担忧97岁老人独居安全强送养老院，法院出具人身安全保护令",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740573.shtml",
-        "publishedAt": "2026-12-01T14:49:48.000+08:00"
-      },
-      {
-        "title": "轰-6K可洲际打击、直-20F反潜能力强，这两款参展军机值得关注",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740571.shtml",
-        "publishedAt": "2026-12-01T14:47:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T15:00:44.088+08:00",
+    "fetchedAt": "2026-12-01T15:10:56.519+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T15:00:44.843+08:00",
+      "fetchedAt": "2026-12-01T15:10:57.195+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-01T20:00:47.000+08:00"
+          "resetAt": "2026-12-01T20:10:58.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-06T08:02:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:00:44.846+08:00",
+      "fetchedAt": "2026-12-01T15:10:57.198+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:00:44.856+08:00",
+      "fetchedAt": "2026-12-01T15:10:57.203+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T15:00:44.857+08:00",
+      "fetchedAt": "2026-12-01T15:10:57.203+08:00",
       "error": "未启用",
       "disabled": true
     }
