@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T21:28:50.738+08:00",
+  "updatedAt": "2026-12-01T21:39:03.162+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.9,
-    "feelsLikeC": 14.5,
-    "humidity": 79,
-    "windKph": 5.5,
+    "tempC": 14.6,
+    "feelsLikeC": 14.2,
+    "humidity": 81,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-01T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T21:28:50.738+08:00",
+    "observedAt": "2026-12-01T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T21:39:03.162+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "重庆发布“渝法护商”体系 法治护航经营主体",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740899.shtml",
-        "publishedAt": "2026-12-01T21:16:49.000+08:00"
+        "title": "广西深化与东盟矿业合作 构建多元海外矿产供应基地",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740911.shtml",
+        "publishedAt": "2026-12-01T21:33:10.000+08:00"
       },
       {
-        "title": "巴西东北部枪击案致8死2伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740934.shtml",
-        "publishedAt": "2026-12-01T21:16:21.000+08:00"
+        "title": "报告预计2027年中国海洋石油产量将突破7000万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740908.shtml",
+        "publishedAt": "2026-12-01T21:32:24.000+08:00"
       },
       {
-        "title": "甲醇双燃料动力滚装船“连荣”轮完成保税绿色甲醇加注作业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740896.shtml",
-        "publishedAt": "2026-12-01T21:16:17.000+08:00"
+        "title": "6家机构入驻广西南宁企业一站式出海服务平台",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740907.shtml",
+        "publishedAt": "2026-12-01T21:32:00.000+08:00"
       },
       {
-        "title": "十届“读懂中国”：从认知读懂走向世界共处",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740917.shtml",
-        "publishedAt": "2026-12-01T21:15:39.000+08:00"
+        "title": "杭州二手房成交量连续三个月增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740906.shtml",
+        "publishedAt": "2026-12-01T21:31:22.000+08:00"
       },
       {
-        "title": "粤桂产销对接 “桂品”加速“入湾”“出海”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740895.shtml",
-        "publishedAt": "2026-12-01T21:14:57.000+08:00"
+        "title": "沙县小吃制作技艺跻身人类非遗 民间味道香飘海外",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740905.shtml",
+        "publishedAt": "2026-12-01T21:31:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T21:28:48.447+08:00",
+    "fetchedAt": "2026-12-01T21:39:00.278+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-01T21:28:48.943+08:00",
+      "fetchedAt": "2026-12-01T21:39:00.986+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 97,
-          "resetAt": "2026-12-01T22:43:43.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-02T02:34:27.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 24,
-          "resetAt": "2026-12-06T08:02:38.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T21:28:48.946+08:00",
+      "fetchedAt": "2026-12-01T21:39:00.990+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T21:28:48.952+08:00",
+      "fetchedAt": "2026-12-01T21:39:01.000+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T21:28:48.952+08:00",
+      "fetchedAt": "2026-12-01T21:39:01.000+08:00",
       "error": "未启用",
       "disabled": true
     }
