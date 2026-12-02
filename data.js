@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T02:34:51.974+08:00",
+  "updatedAt": "2026-12-03T02:45:05.710+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 15.6,
-    "feelsLikeC": 16.5,
+    "feelsLikeC": 16.6,
     "humidity": 97,
-    "windKph": 5.5,
+    "windKph": 5,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T02:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T02:34:51.974+08:00",
+    "observedAt": "2026-12-03T02:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T02:45:05.711+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-02T23:21:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T02:34:49.347+08:00",
+    "fetchedAt": "2026-12-03T02:45:01.631+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T02:34:50.088+08:00",
+      "fetchedAt": "2026-12-03T02:45:02.312+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T07:34:51.000+08:00"
+          "resetAt": "2026-12-03T07:45:05.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T02:34:50.092+08:00",
+      "fetchedAt": "2026-12-03T02:45:02.315+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T02:34:50.101+08:00",
+      "fetchedAt": "2026-12-03T02:45:02.326+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T02:34:50.101+08:00",
+      "fetchedAt": "2026-12-03T02:45:02.326+08:00",
       "error": "未启用",
       "disabled": true
     }
