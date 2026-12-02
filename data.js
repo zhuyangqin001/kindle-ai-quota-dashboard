@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T22:40:00.151+08:00",
+  "updatedAt": "2026-12-02T22:50:13.899+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 15.3,
-    "feelsLikeC": 16.3,
-    "humidity": 97,
-    "windKph": 4,
+    "feelsLikeC": 16.2,
+    "humidity": 98,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T22:40:00.151+08:00",
+    "observedAt": "2026-12-02T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T22:50:13.899+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（乡村行·看振兴）广西瑶乡三角豆腐果“炸”出指尖增收新路子",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741725.shtml",
+        "publishedAt": "2026-12-02T22:41:16.000+08:00"
+      },
+      {
+        "title": "宁夏推出105项冬季文旅活动 邀游客冬游塞上享暖阳",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741719.shtml",
+        "publishedAt": "2026-12-02T22:39:38.000+08:00"
+      },
       {
         "title": "山西三大高能级创新平台串起有机旱作技术链",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741717.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "香港演艺界研讨AI赋能影视行业发展",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741714.shtml",
         "publishedAt": "2026-12-02T22:35:27.000+08:00"
-      },
-      {
-        "title": "南非警方调查殡葬行业欺诈案 涉及120余具遗体",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741713.shtml",
-        "publishedAt": "2026-12-02T22:34:13.000+08:00"
-      },
-      {
-        "title": "广西柳城县多家制糖企业“甜蜜”开榨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741711.shtml",
-        "publishedAt": "2026-12-02T22:33:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T22:39:56.869+08:00",
+    "fetchedAt": "2026-12-02T22:50:11.000+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T22:39:57.604+08:00",
+      "fetchedAt": "2026-12-02T22:50:11.747+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T22:39:57.608+08:00",
+      "fetchedAt": "2026-12-02T22:50:11.750+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T22:39:57.618+08:00",
+      "fetchedAt": "2026-12-02T22:50:11.760+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T22:39:57.618+08:00",
+      "fetchedAt": "2026-12-02T22:50:11.760+08:00",
       "error": "未启用",
       "disabled": true
     }
