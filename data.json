@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T19:56:36.693+08:00",
+  "updatedAt": "2026-12-02T20:06:49.318+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.8,
-    "feelsLikeC": 18.1,
+    "tempC": 16.7,
+    "feelsLikeC": 18,
     "humidity": 96,
-    "windKph": 5.2,
+    "windKph": 5.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T19:56:36.693+08:00",
+    "observedAt": "2026-12-02T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T20:06:49.319+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "造机器人、跑无人小巴 金漪湖畔跑出浙中智造新动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741591.shtml",
-        "publishedAt": "2026-12-02T19:49:13.000+08:00"
+        "title": "新疆克拉玛依“十四五”时期GDP破千亿 算力规模居西北前列",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741601.shtml",
+        "publishedAt": "2026-12-02T19:56:39.000+08:00"
       },
       {
-        "title": "东西问丨朱刚：“中餐”申遗，从日用之道到美美与共",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-02/10741582.shtml",
-        "publishedAt": "2026-12-02T19:48:49.000+08:00"
+        "title": "“2026中日观光交流会”在东京举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741580.shtml",
+        "publishedAt": "2026-12-02T19:56:01.000+08:00"
       },
       {
-        "title": "中国团队领衔研究揭示：植物生长节律与自身功能性状密切相关",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741589.shtml",
-        "publishedAt": "2026-12-02T19:46:36.000+08:00"
+        "title": "报告：安徽A股上市公司“含科量”近八成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741598.shtml",
+        "publishedAt": "2026-12-02T19:54:25.000+08:00"
       },
       {
-        "title": "欧盟企业走进江西 觅合作机遇",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741586.shtml",
-        "publishedAt": "2026-12-02T19:45:40.000+08:00"
+        "title": "中国工程院院士杜官本当选云南省欧美同学会会长",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741595.shtml",
+        "publishedAt": "2026-12-02T19:53:37.000+08:00"
       },
       {
-        "title": "从“比彩礼”到“比日子” 宁夏乡村推行婚俗新风",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741584.shtml",
-        "publishedAt": "2026-12-02T19:44:52.000+08:00"
+        "title": "中国记协第十一届理事会会议闭幕 选举产生新一届中国记协领导机构",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741576.shtml",
+        "publishedAt": "2026-12-02T19:53:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T19:56:33.981+08:00",
+    "fetchedAt": "2026-12-02T20:06:46.803+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T19:56:34.726+08:00",
+      "fetchedAt": "2026-12-02T20:06:47.473+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
+          "usedPct": 3,
           "resetAt": "2026-12-03T00:54:00.000+08:00"
         },
         {
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T19:56:34.729+08:00",
+      "fetchedAt": "2026-12-02T20:06:47.476+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T19:56:34.739+08:00",
+      "fetchedAt": "2026-12-02T20:06:47.485+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T19:56:34.739+08:00",
+      "fetchedAt": "2026-12-02T20:06:47.485+08:00",
       "error": "未启用",
       "disabled": true
     }
