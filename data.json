@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T08:43:01.296+08:00",
+  "updatedAt": "2026-12-02T08:53:14.091+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.4,
-    "feelsLikeC": 15.7,
-    "humidity": 69,
-    "windKph": 5.8,
-    "windDir": "东风",
+    "tempC": 17,
+    "feelsLikeC": 16.6,
+    "humidity": 67,
+    "windKph": 4.1,
+    "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T08:43:01.296+08:00",
+    "observedAt": "2026-12-02T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T08:53:14.091+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "酒后骑电动车、驾驶证代办消分均属违法！这些交管规则要弄清",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741078.shtml",
+        "publishedAt": "2026-12-02T08:38:58.000+08:00"
+      },
       {
         "title": "美国知名投资人沃伦·巴菲特去世 终年96岁",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212282.shtml",
@@ -38,14 +43,9 @@
         "title": "北京短池游泳世锦赛：李冰洁摘女子400米自由泳铜牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212279.shtml",
         "publishedAt": "2026-12-02T08:03:29.000+08:00"
-      },
-      {
-        "title": "北京短池游泳世锦赛：余依婷摘女子200米混合泳银牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212276.shtml",
-        "publishedAt": "2026-12-02T07:57:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T08:42:58.618+08:00",
+    "fetchedAt": "2026-12-02T08:53:11.197+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T08:42:59.308+08:00",
+      "fetchedAt": "2026-12-02T08:53:11.958+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T08:42:59.310+08:00",
+      "fetchedAt": "2026-12-02T08:53:11.961+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T08:42:59.316+08:00",
+      "fetchedAt": "2026-12-02T08:53:11.971+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T08:42:59.316+08:00",
+      "fetchedAt": "2026-12-02T08:53:11.971+08:00",
       "error": "未启用",
       "disabled": true
     }
