@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:36:24.846+08:00",
+  "updatedAt": "2026-12-02T11:46:37.183+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.5,
-    "feelsLikeC": 22.4,
+    "tempC": 22.9,
+    "feelsLikeC": 23.1,
     "humidity": 51,
-    "windKph": 4.7,
+    "windKph": 3.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:36:24.846+08:00",
+    "observedAt": "2026-12-02T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T11:46:37.183+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "国家广播电视总局推进微短剧专项治理",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741237.shtml",
+        "publishedAt": "2026-12-02T11:38:58.000+08:00"
+      },
+      {
+        "title": "招商银行连续三年居“中国年度最佳雇主”榜首",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741223.shtml",
+        "publishedAt": "2026-12-02T11:36:58.000+08:00"
+      },
+      {
+        "title": "单月搭载量近12万辆，前9个月出货量达63万辆，Momenta领跑行业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741222.shtml",
+        "publishedAt": "2026-12-02T11:35:42.000+08:00"
+      },
+      {
+        "title": "安来高速湖北段168公里全面建成",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741221.shtml",
+        "publishedAt": "2026-12-02T11:35:04.000+08:00"
+      },
+      {
         "title": "让百姓出行更畅通、更有序、更安全",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741220.shtml",
         "publishedAt": "2026-12-02T11:28:03.000+08:00"
-      },
-      {
-        "title": "跑赢“金九银十”！上海11月二手房网签成交超2.6万套，同比涨15%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741219.shtml",
-        "publishedAt": "2026-12-02T11:26:57.000+08:00"
-      },
-      {
-        "title": "焦点访谈丨天宫寄回“奋斗、幸福、友谊”礼包 航天合作结出新成果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741218.shtml",
-        "publishedAt": "2026-12-02T11:25:29.000+08:00"
-      },
-      {
-        "title": "巴西延长中国公民赴巴短期免签政策至2028年底",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741193.shtml",
-        "publishedAt": "2026-12-02T11:24:51.000+08:00"
-      },
-      {
-        "title": "海外华文媒体沉浸式感受“七彩云南” 乐意为“云品出海”搭桥",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741212.shtml",
-        "publishedAt": "2026-12-02T11:24:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:36:22.138+08:00",
+    "fetchedAt": "2026-12-02T11:46:34.447+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T11:36:22.882+08:00",
+      "fetchedAt": "2026-12-02T11:46:35.179+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:36:22.886+08:00",
+      "fetchedAt": "2026-12-02T11:46:35.182+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:36:22.895+08:00",
+      "fetchedAt": "2026-12-02T11:46:35.192+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:36:22.896+08:00",
+      "fetchedAt": "2026-12-02T11:46:35.192+08:00",
       "error": "未启用",
       "disabled": true
     }
