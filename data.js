@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T18:24:45.995+08:00",
+  "updatedAt": "2026-12-02T18:34:57.973+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.3,
-    "feelsLikeC": 18.6,
-    "humidity": 94,
-    "windKph": 6.1,
+    "tempC": 17.2,
+    "feelsLikeC": 18.5,
+    "humidity": 95,
+    "windKph": 5.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T18:24:45.996+08:00",
+    "observedAt": "2026-12-02T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T18:34:57.974+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "学界从白族汉语诗文中探寻多民族文学交融脉络",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741510.shtml",
-        "publishedAt": "2026-12-02T18:16:48.000+08:00"
+        "title": "赶一场“文明大集” 宁夏灵武移风易俗宣传月启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741517.shtml",
+        "publishedAt": "2026-12-02T18:29:14.000+08:00"
       },
       {
-        "title": "倪妮窦骁新剧《瓦猫》开机 诠释跨越半世纪的烽火爱情",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741506.shtml",
-        "publishedAt": "2026-12-02T18:15:15.000+08:00"
+        "title": "从一张躺椅到一间驿站 西安站温情服务旅客出行路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741515.shtml",
+        "publishedAt": "2026-12-02T18:28:14.000+08:00"
       },
       {
-        "title": "中办、国办：加大完全中学、十二年一贯制学校建设力度",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741513.shtml",
-        "publishedAt": "2026-12-02T18:09:47.000+08:00"
+        "title": "银川出台安全生产举报奖励新规 最高可奖30万元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741514.shtml",
+        "publishedAt": "2026-12-02T18:27:24.000+08:00"
       },
       {
-        "title": "【图片故事】央宗的冬季牧场转场之路",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-02/10741486.shtml",
-        "publishedAt": "2026-12-02T18:08:05.000+08:00"
+        "title": "马斯克回应外星人是否存在",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741530.shtml",
+        "publishedAt": "2026-12-02T18:25:12.000+08:00"
       },
       {
-        "title": "中办、国办：严禁地方党委和政府对教育行政部门和学校下达升学指标",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741511.shtml",
-        "publishedAt": "2026-12-02T18:07:47.000+08:00"
+        "title": "2026年亚洲发展论坛在浙江举行 探寻人工智能时代新机遇",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741512.shtml",
+        "publishedAt": "2026-12-02T18:20:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T18:24:43.144+08:00",
+    "fetchedAt": "2026-12-02T18:34:55.373+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T18:24:43.887+08:00",
+      "fetchedAt": "2026-12-02T18:34:56.110+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T23:24:45.000+08:00"
+          "resetAt": "2026-12-02T23:34:57.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-09T18:24:45.000+08:00"
+          "resetAt": "2026-12-09T18:34:57.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T18:24:43.891+08:00",
+      "fetchedAt": "2026-12-02T18:34:56.113+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T18:24:43.901+08:00",
+      "fetchedAt": "2026-12-02T18:34:56.123+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T18:24:43.901+08:00",
+      "fetchedAt": "2026-12-02T18:34:56.123+08:00",
       "error": "未启用",
       "disabled": true
     }
