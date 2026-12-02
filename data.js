@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T19:15:47.716+08:00",
+  "updatedAt": "2026-12-02T19:25:59.918+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T19:15:47.717+08:00",
+    "fetchedAt": "2026-12-02T19:25:59.918+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "宁夏将实施退役军人就业创业提升行动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741557.shtml",
-        "publishedAt": "2026-12-02T19:13:21.000+08:00"
+        "title": "宁夏将加快医保数智化建设",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741560.shtml",
+        "publishedAt": "2026-12-02T19:19:25.000+08:00"
       },
       {
-        "title": "雪假叠加冬游热 中国多地迎出行热潮",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741559.shtml",
-        "publishedAt": "2026-12-02T19:12:53.000+08:00"
+        "title": "“香港—武汉”全货机航线开通",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741556.shtml",
+        "publishedAt": "2026-12-02T19:18:01.000+08:00"
       },
       {
-        "title": "广西未来五年着力营造面向东盟的开放型城市空间",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741548.shtml",
-        "publishedAt": "2026-12-02T19:12:49.000+08:00"
+        "title": "【好评中国】从“一季雪”到“四季热”，冰雪经济激荡高质量发展浪潮",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741565.shtml",
+        "publishedAt": "2026-12-02T19:17:49.000+08:00"
       },
       {
-        "title": "（粤港澳大湾区）“读懂中国”海内外嘉宾热议湾区涉外法治实践",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741547.shtml",
-        "publishedAt": "2026-12-02T19:11:59.000+08:00"
+        "title": "广东未来5年计划加码医疗创新：发力脑机接口与AI医疗",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741562.shtml",
+        "publishedAt": "2026-12-02T19:17:19.000+08:00"
       },
       {
-        "title": "AI赋能义乌外贸再爆单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741546.shtml",
-        "publishedAt": "2026-12-02T19:11:33.000+08:00"
+        "title": "宁夏将为1.26万户特殊困难老年人安装“一键通”应急呼救设备",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741553.shtml",
+        "publishedAt": "2026-12-02T19:16:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T19:15:45.076+08:00",
+    "fetchedAt": "2026-12-02T19:25:57.243+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T19:15:45.787+08:00",
+      "fetchedAt": "2026-12-02T19:25:57.960+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T00:15:47.000+08:00"
+          "resetAt": "2026-12-03T00:25:59.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-09T19:15:47.000+08:00"
+          "resetAt": "2026-12-09T19:25:59.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T19:15:45.790+08:00",
+      "fetchedAt": "2026-12-02T19:25:57.963+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T19:15:45.800+08:00",
+      "fetchedAt": "2026-12-02T19:25:57.973+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T19:15:45.800+08:00",
+      "fetchedAt": "2026-12-02T19:25:57.973+08:00",
       "error": "未启用",
       "disabled": true
     }
