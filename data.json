@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:00:10.659+08:00",
+  "updatedAt": "2026-12-03T07:10:22.898+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T07:00:10.659+08:00",
+    "fetchedAt": "2026-12-03T07:10:22.898+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美参议院通过法案 旨在要求公开更多爱泼斯坦相关档案",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741742.shtml",
+        "publishedAt": "2026-12-03T06:58:27.000+08:00"
+      },
+      {
+        "title": "12月3日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-03/10741741.shtml",
+        "publishedAt": "2026-12-03T06:56:43.000+08:00"
+      },
       {
         "title": "美国新泽西州发生枪击致多人死亡 枪手已被击毙",
         "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741740.shtml",
@@ -33,19 +43,9 @@
         "title": "俄召见阿利两国大使就俄方船只遭袭提出抗议",
         "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741738.shtml",
         "publishedAt": "2026-12-03T06:20:03.000+08:00"
-      },
-      {
-        "title": "欧盟称2027年将向也门提供9300万欧元人道主义援助",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741737.shtml",
-        "publishedAt": "2026-12-03T06:18:57.000+08:00"
-      },
-      {
-        "title": "柬埔寨“高棉传统婚礼”申遗成功",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
-        "publishedAt": "2026-12-02T23:57:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T07:00:08.030+08:00",
+    "fetchedAt": "2026-12-03T07:10:20.143+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T07:00:08.786+08:00",
+      "fetchedAt": "2026-12-03T07:10:20.900+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T12:00:10.000+08:00"
+          "resetAt": "2026-12-03T12:10:22.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T07:00:08.788+08:00",
+      "fetchedAt": "2026-12-03T07:10:20.903+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T07:00:08.795+08:00",
+      "fetchedAt": "2026-12-03T07:10:20.912+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T07:00:08.795+08:00",
+      "fetchedAt": "2026-12-03T07:10:20.913+08:00",
       "error": "未启用",
       "disabled": true
     }
