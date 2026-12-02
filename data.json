@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T20:57:52.184+08:00",
+  "updatedAt": "2026-12-02T21:08:04.558+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15.4,
+    "tempC": 15.5,
     "feelsLikeC": 16.4,
     "humidity": 96,
-    "windKph": 4,
+    "windKph": 4.5,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T20:57:52.184+08:00",
+    "observedAt": "2026-12-02T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T21:08:04.558+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（粤港澳大湾区）广东将持续优化港澳服务提供者到粤办医行医手续",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741641.shtml",
-        "publishedAt": "2026-12-02T20:52:58.000+08:00"
+        "title": "北京力争到2030年绿色低碳产业总规模达到万亿级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741651.shtml",
+        "publishedAt": "2026-12-02T21:04:57.000+08:00"
       },
       {
-        "title": "多国外交官点赞西藏发展：变革非同凡响 经验值得借鉴",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741639.shtml",
-        "publishedAt": "2026-12-02T20:50:46.000+08:00"
+        "title": "12月2日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-02/10741650.shtml",
+        "publishedAt": "2026-12-02T21:03:31.000+08:00"
       },
       {
-        "title": "郑州—卢森堡“空中丝绸之路”国际货运量突破11万吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741640.shtml",
-        "publishedAt": "2026-12-02T20:47:16.000+08:00"
+        "title": "“至诚山东 品质生活”2026儒商合作对接会在济南举办 现场签约20个项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741648.shtml",
+        "publishedAt": "2026-12-02T21:01:42.000+08:00"
       },
       {
-        "title": "专家：中国非遗保护正从单向展示转向整体叙事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741635.shtml",
-        "publishedAt": "2026-12-02T20:45:28.000+08:00"
+        "title": "甘肃规范涉企行政执法 减免罚金超4亿",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741649.shtml",
+        "publishedAt": "2026-12-02T21:01:38.000+08:00"
       },
       {
-        "title": "十四届全国人大社会建设委员会副主任委员沈晓明被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741636.shtml",
-        "publishedAt": "2026-12-02T20:45:22.000+08:00"
+        "title": "五轨交汇 北京丽泽城市航站楼面向全球发布创新场景合作机会清单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741647.shtml",
+        "publishedAt": "2026-12-02T21:00:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T20:57:49.413+08:00",
+    "fetchedAt": "2026-12-02T21:08:01.921+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T20:57:50.168+08:00",
+      "fetchedAt": "2026-12-02T21:08:02.663+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T20:57:50.171+08:00",
+      "fetchedAt": "2026-12-02T21:08:02.666+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T20:57:50.181+08:00",
+      "fetchedAt": "2026-12-02T21:08:02.675+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T20:57:50.181+08:00",
+      "fetchedAt": "2026-12-02T21:08:02.675+08:00",
       "error": "未启用",
       "disabled": true
     }
