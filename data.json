@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:31:06.675+08:00",
+  "updatedAt": "2026-12-02T23:41:19.517+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T23:31:06.675+08:00",
+    "fetchedAt": "2026-12-02T23:41:19.517+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冲破“无碱之痛”困局 读懂民族工业自强密码",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741733.shtml",
+        "publishedAt": "2026-12-02T23:36:05.000+08:00"
+      },
       {
         "title": "北京短池世锦赛：中国队获一银一铜 唐钱婷破世界纪录",
         "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741732.shtml",
@@ -38,14 +43,9 @@
         "title": "浙江龙港舥艚“晒冬”忙 鱼港飘香致富路",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741729.shtml",
         "publishedAt": "2026-12-02T23:00:27.000+08:00"
-      },
-      {
-        "title": "山西“九五”普法聚焦青少年 法治教育融入学校教育教学全过程",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741726.shtml",
-        "publishedAt": "2026-12-02T22:58:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T23:31:04.033+08:00",
+    "fetchedAt": "2026-12-02T23:41:16.840+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T23:31:04.796+08:00",
+      "fetchedAt": "2026-12-02T23:41:17.589+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T23:31:04.800+08:00",
+      "fetchedAt": "2026-12-02T23:41:17.592+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T23:31:04.809+08:00",
+      "fetchedAt": "2026-12-02T23:41:17.602+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T23:31:04.809+08:00",
+      "fetchedAt": "2026-12-02T23:41:17.602+08:00",
       "error": "未启用",
       "disabled": true
     }
