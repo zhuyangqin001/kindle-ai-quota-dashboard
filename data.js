@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T20:47:39.724+08:00",
+  "updatedAt": "2026-12-02T20:57:52.184+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T20:47:39.724+08:00",
+    "fetchedAt": "2026-12-02T20:57:52.184+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙江：“十五五”新增引调水能力超10亿立方米/年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741627.shtml",
-        "publishedAt": "2026-12-02T20:40:13.000+08:00"
+        "title": "（粤港澳大湾区）广东将持续优化港澳服务提供者到粤办医行医手续",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741641.shtml",
+        "publishedAt": "2026-12-02T20:52:58.000+08:00"
       },
       {
-        "title": "香港第60届工展会“双十二”开锣 打造跨年全城盛事",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741626.shtml",
-        "publishedAt": "2026-12-02T20:40:09.000+08:00"
+        "title": "多国外交官点赞西藏发展：变革非同凡响 经验值得借鉴",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741639.shtml",
+        "publishedAt": "2026-12-02T20:50:46.000+08:00"
       },
       {
-        "title": "“金沙江畔有人偷拆成昆铁路”不实（2026·12·02）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741632.shtml",
-        "publishedAt": "2026-12-02T20:36:21.000+08:00"
+        "title": "郑州—卢森堡“空中丝绸之路”国际货运量突破11万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741640.shtml",
+        "publishedAt": "2026-12-02T20:47:16.000+08:00"
       },
       {
-        "title": "中国成功发射迪迩六号、迪迩十一号空间试验器组合体",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741629.shtml",
-        "publishedAt": "2026-12-02T20:31:41.000+08:00"
+        "title": "专家：中国非遗保护正从单向展示转向整体叙事",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741635.shtml",
+        "publishedAt": "2026-12-02T20:45:28.000+08:00"
       },
       {
-        "title": "山西：以青春视角解码非遗 以镜头直播传承文脉",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741625.shtml",
-        "publishedAt": "2026-12-02T20:29:13.000+08:00"
+        "title": "十四届全国人大社会建设委员会副主任委员沈晓明被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741636.shtml",
+        "publishedAt": "2026-12-02T20:45:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T20:47:37.182+08:00",
+    "fetchedAt": "2026-12-02T20:57:49.413+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T20:47:37.935+08:00",
+      "fetchedAt": "2026-12-02T20:57:50.168+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T20:47:37.938+08:00",
+      "fetchedAt": "2026-12-02T20:57:50.171+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T20:47:37.947+08:00",
+      "fetchedAt": "2026-12-02T20:57:50.181+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T20:47:37.947+08:00",
+      "fetchedAt": "2026-12-02T20:57:50.181+08:00",
       "error": "未启用",
       "disabled": true
     }
