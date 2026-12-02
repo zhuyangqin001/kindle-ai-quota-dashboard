@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:46:37.183+08:00",
+  "updatedAt": "2026-12-02T11:56:48.945+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:46:37.183+08:00",
+    "fetchedAt": "2026-12-02T11:56:48.945+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家广播电视总局推进微短剧专项治理",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741237.shtml",
-        "publishedAt": "2026-12-02T11:38:58.000+08:00"
+        "title": "施耐德电气全球最大母线生产基地落子广州增城",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741226.shtml",
+        "publishedAt": "2026-12-02T11:53:19.000+08:00"
       },
       {
-        "title": "招商银行连续三年居“中国年度最佳雇主”榜首",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741223.shtml",
-        "publishedAt": "2026-12-02T11:36:58.000+08:00"
+        "title": "个人放弃休年休假 可以要求单位补偿吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741244.shtml",
+        "publishedAt": "2026-12-02T11:51:15.000+08:00"
       },
       {
-        "title": "单月搭载量近12万辆，前9个月出货量达63万辆，Momenta领跑行业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741222.shtml",
-        "publishedAt": "2026-12-02T11:35:42.000+08:00"
+        "title": "高危后72小时是阻断“倒计时”，3个月才是完全排除期！这些知识请所有人记牢",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741243.shtml",
+        "publishedAt": "2026-12-02T11:46:02.000+08:00"
       },
       {
-        "title": "安来高速湖北段168公里全面建成",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741221.shtml",
-        "publishedAt": "2026-12-02T11:35:04.000+08:00"
+        "title": "A股午评：超3400只个股上涨，三大指数集体收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741242.shtml",
+        "publishedAt": "2026-12-02T11:43:14.000+08:00"
       },
       {
-        "title": "让百姓出行更畅通、更有序、更安全",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741220.shtml",
-        "publishedAt": "2026-12-02T11:28:03.000+08:00"
+        "title": "中老铁路“站前第一村”：站台咫尺 烟火从容",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741236.shtml",
+        "publishedAt": "2026-12-02T11:43:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:46:34.447+08:00",
+    "fetchedAt": "2026-12-02T11:56:46.432+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T11:46:35.179+08:00",
+      "fetchedAt": "2026-12-02T11:56:47.166+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:46:35.182+08:00",
+      "fetchedAt": "2026-12-02T11:56:47.169+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:46:35.192+08:00",
+      "fetchedAt": "2026-12-02T11:56:47.178+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:46:35.192+08:00",
+      "fetchedAt": "2026-12-02T11:56:47.179+08:00",
       "error": "未启用",
       "disabled": true
     }
