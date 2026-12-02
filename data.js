@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T14:09:29.953+08:00",
+  "updatedAt": "2026-12-02T14:19:41.884+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 22.1,
-    "feelsLikeC": 23,
-    "humidity": 71,
-    "windKph": 9.5,
+    "tempC": 21.8,
+    "feelsLikeC": 22.9,
+    "humidity": 74,
+    "windKph": 9.7,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T14:09:29.953+08:00",
+    "observedAt": "2026-12-02T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T14:19:41.884+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "超重、肥胖的儿童青少年，能不能吃零食？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741270.shtml",
-        "publishedAt": "2026-12-02T14:00:32.000+08:00"
+        "title": "楼盘烂尾千余户业主无房可收，府院协调实现保交楼",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741307.shtml",
+        "publishedAt": "2026-12-02T14:16:05.000+08:00"
       },
       {
-        "title": "近六百年过去，人们为何仍在给于谦写信？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741292.shtml",
-        "publishedAt": "2026-12-02T13:57:50.000+08:00"
+        "title": "三千多人办卡充值的珠宝店破产，卡里的钱怎么办？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741306.shtml",
+        "publishedAt": "2026-12-02T14:15:35.000+08:00"
       },
       {
-        "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741288.shtml",
-        "publishedAt": "2026-12-02T13:55:41.000+08:00"
+        "title": "浙江公布2026年缩小“三大差距”标志性成果",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741302.shtml",
+        "publishedAt": "2026-12-02T14:15:29.000+08:00"
       },
       {
-        "title": "第十三届中国－中亚合作论坛在南京开幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741282.shtml",
-        "publishedAt": "2026-12-02T13:55:15.000+08:00"
+        "title": "揭底“稀释债权型”虚假诉讼案：即将进账两千万，冒出一堆“债权人”",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml",
+        "publishedAt": "2026-12-02T14:14:30.000+08:00"
       },
       {
-        "title": "习近平和彭丽媛同金正恩夫妇茶叙",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741291.shtml",
-        "publishedAt": "2026-12-02T13:51:33.000+08:00"
+        "title": "国台办以四个“不会改变”回应“九合一”选举结果",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741298.shtml",
+        "publishedAt": "2026-12-02T14:14:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T14:09:27.460+08:00",
+    "fetchedAt": "2026-12-02T14:19:39.165+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T14:09:28.152+08:00",
+      "fetchedAt": "2026-12-02T14:19:39.903+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T19:09:29.000+08:00"
+          "resetAt": "2026-12-02T19:19:41.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-09T14:09:29.000+08:00"
+          "resetAt": "2026-12-09T14:19:41.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T14:09:28.154+08:00",
+      "fetchedAt": "2026-12-02T14:19:39.906+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T14:09:28.159+08:00",
+      "fetchedAt": "2026-12-02T14:19:39.915+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T14:09:28.160+08:00",
+      "fetchedAt": "2026-12-02T14:19:39.915+08:00",
       "error": "未启用",
       "disabled": true
     }
