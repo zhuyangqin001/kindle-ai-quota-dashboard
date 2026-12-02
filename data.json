@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:19:41.884+08:00",
+  "updatedAt": "2026-12-02T14:29:55.373+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T14:19:41.884+08:00",
+    "fetchedAt": "2026-12-02T14:29:55.373+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "贵州印发“一规则”“一清单” 推进慈善组织综合监管",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741310.shtml",
+        "publishedAt": "2026-12-02T14:20:01.000+08:00"
+      },
+      {
+        "title": "全国20支足球队齐聚深圳“以球会友”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741313.shtml",
+        "publishedAt": "2026-12-02T14:19:15.000+08:00"
+      },
+      {
+        "title": "榆林海关高效保障进口设备通关 赋能陕西煤化工项目建设",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741304.shtml",
+        "publishedAt": "2026-12-02T14:16:45.000+08:00"
+      },
       {
         "title": "楼盘烂尾千余户业主无房可收，府院协调实现保交楼",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741307.shtml",
@@ -28,24 +43,9 @@
         "title": "三千多人办卡充值的珠宝店破产，卡里的钱怎么办？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741306.shtml",
         "publishedAt": "2026-12-02T14:15:35.000+08:00"
-      },
-      {
-        "title": "浙江公布2026年缩小“三大差距”标志性成果",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741302.shtml",
-        "publishedAt": "2026-12-02T14:15:29.000+08:00"
-      },
-      {
-        "title": "揭底“稀释债权型”虚假诉讼案：即将进账两千万，冒出一堆“债权人”",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml",
-        "publishedAt": "2026-12-02T14:14:30.000+08:00"
-      },
-      {
-        "title": "国台办以四个“不会改变”回应“九合一”选举结果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741298.shtml",
-        "publishedAt": "2026-12-02T14:14:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T14:19:39.165+08:00",
+    "fetchedAt": "2026-12-02T14:29:52.699+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T14:19:39.903+08:00",
+      "fetchedAt": "2026-12-02T14:29:53.442+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T19:19:41.000+08:00"
+          "resetAt": "2026-12-02T19:29:55.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-09T14:19:41.000+08:00"
+          "resetAt": "2026-12-09T14:29:55.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T14:19:39.906+08:00",
+      "fetchedAt": "2026-12-02T14:29:53.445+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T14:19:39.915+08:00",
+      "fetchedAt": "2026-12-02T14:29:53.455+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T14:19:39.915+08:00",
+      "fetchedAt": "2026-12-02T14:29:53.455+08:00",
       "error": "未启用",
       "disabled": true
     }
