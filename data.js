@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T08:53:14.091+08:00",
+  "updatedAt": "2026-12-02T09:03:26.131+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17,
-    "feelsLikeC": 16.6,
-    "humidity": 67,
-    "windKph": 4.1,
+    "tempC": 17.5,
+    "feelsLikeC": 17.4,
+    "humidity": 65,
+    "windKph": 2.7,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T08:53:14.091+08:00",
+    "observedAt": "2026-12-02T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T09:03:26.131+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "北京短池世锦赛：张雨霏晋级女子50米蝶泳决赛",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212288.shtml",
+        "publishedAt": "2026-12-02T08:59:20.000+08:00"
+      },
+      {
+        "title": "煮熟冷冻的土豆升糖更慢？先别急着替代主食",
+        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741084.shtml",
+        "publishedAt": "2026-12-02T08:58:37.000+08:00"
+      },
+      {
+        "title": "第四次全国农业普查将于明年1月1日启动入户登记",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741082.shtml",
+        "publishedAt": "2026-12-02T08:57:59.000+08:00"
+      },
+      {
+        "title": "北京短池游泳世锦赛：法国选手莱昂·马尔尚摘男子200米混合泳金牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212285.shtml",
+        "publishedAt": "2026-12-02T08:45:19.000+08:00"
+      },
+      {
         "title": "酒后骑电动车、驾驶证代办消分均属违法！这些交管规则要弄清",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741078.shtml",
         "publishedAt": "2026-12-02T08:38:58.000+08:00"
-      },
-      {
-        "title": "美国知名投资人沃伦·巴菲特去世 终年96岁",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212282.shtml",
-        "publishedAt": "2026-12-02T08:32:30.000+08:00"
-      },
-      {
-        "title": "苹果这样煮水喝帮你补气养血、改善睡眠",
-        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741074.shtml",
-        "publishedAt": "2026-12-02T08:29:32.000+08:00"
-      },
-      {
-        "title": "科技适老，如何更好满足老人所想所需",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741073.shtml",
-        "publishedAt": "2026-12-02T08:13:57.000+08:00"
-      },
-      {
-        "title": "北京短池游泳世锦赛：李冰洁摘女子400米自由泳铜牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212279.shtml",
-        "publishedAt": "2026-12-02T08:03:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T08:53:11.197+08:00",
+    "fetchedAt": "2026-12-02T09:03:23.509+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T08:53:11.958+08:00",
+      "fetchedAt": "2026-12-02T09:03:24.252+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T08:53:11.961+08:00",
+      "fetchedAt": "2026-12-02T09:03:24.255+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T08:53:11.971+08:00",
+      "fetchedAt": "2026-12-02T09:03:24.264+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T08:53:11.971+08:00",
+      "fetchedAt": "2026-12-02T09:03:24.265+08:00",
       "error": "未启用",
       "disabled": true
     }
