@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:16:00.671+08:00",
+  "updatedAt": "2026-12-02T11:26:12.759+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:16:00.672+08:00",
+    "fetchedAt": "2026-12-02T11:26:12.759+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "五万英魂铺就的渡口丨“史诗长征”·广西篇",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741162.shtml",
-        "publishedAt": "2026-12-02T11:12:55.000+08:00"
+        "title": "出口大涨65% 中国汽车要“换个活法”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741215.shtml",
+        "publishedAt": "2026-12-02T11:23:57.000+08:00"
       },
       {
-        "title": "轮胎企业集中调价 部分产品涨幅达10%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741194.shtml",
-        "publishedAt": "2026-12-02T11:11:43.000+08:00"
+        "title": "广州港预计2026-2027产季约有近20万吨智利车厘子抵穗",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741197.shtml",
+        "publishedAt": "2026-12-02T11:22:37.000+08:00"
       },
       {
-        "title": "广西区运会暨残特奥会在北海开幕 展滨海丝路古港风情",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741176.shtml",
-        "publishedAt": "2026-12-02T11:09:34.000+08:00"
+        "title": "滑雪大跳台世界杯（北京站）将举行 135名顶尖选手参赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741196.shtml",
+        "publishedAt": "2026-12-02T11:22:29.000+08:00"
       },
       {
-        "title": "国台办批民进党修“恶法”偷渡“两国论”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741185.shtml",
-        "publishedAt": "2026-12-02T11:07:14.000+08:00"
+        "title": "（乡村行·看振兴）山乡仰星河：吉林乡村做热“星空经济”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741203.shtml",
+        "publishedAt": "2026-12-02T11:21:55.000+08:00"
       },
       {
-        "title": "民进党对大陆芯片出口管制被批",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741184.shtml",
-        "publishedAt": "2026-12-02T11:05:52.000+08:00"
+        "title": "免签红利集中释放 民航业迎来“双向回暖”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741208.shtml",
+        "publishedAt": "2026-12-02T11:20:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:15:56.965+08:00",
+    "fetchedAt": "2026-12-02T11:26:10.162+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T11:15:57.716+08:00",
+      "fetchedAt": "2026-12-02T11:26:10.872+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:15:57.719+08:00",
+      "fetchedAt": "2026-12-02T11:26:10.875+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:15:57.728+08:00",
+      "fetchedAt": "2026-12-02T11:26:10.884+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:15:57.729+08:00",
+      "fetchedAt": "2026-12-02T11:26:10.885+08:00",
       "error": "未启用",
       "disabled": true
     }
