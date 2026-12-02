@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T23:00:27.112+08:00",
+  "updatedAt": "2026-12-02T23:10:39.673+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T23:00:27.112+08:00",
+    "fetchedAt": "2026-12-02T23:10:39.673+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "浙江龙港舥艚“晒冬”忙 鱼港飘香致富路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741729.shtml",
+        "publishedAt": "2026-12-02T23:00:27.000+08:00"
+      },
+      {
+        "title": "山西“九五”普法聚焦青少年 法治教育融入学校教育教学全过程",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741726.shtml",
+        "publishedAt": "2026-12-02T22:58:51.000+08:00"
+      },
       {
         "title": "四川先进材料，在供需对接中寻找产业“咬合点”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741722.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "银发经济风口之下 AI如何为康养产业破局",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741727.shtml",
         "publishedAt": "2026-12-02T22:47:56.000+08:00"
-      },
-      {
-        "title": "广西首座500千伏装配式变电站投产 500千伏变电站达30座",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741720.shtml",
-        "publishedAt": "2026-12-02T22:46:50.000+08:00"
-      },
-      {
-        "title": "巴菲特走了，留下6.1万倍的答案",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741724.shtml",
-        "publishedAt": "2026-12-02T22:44:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T23:00:23.521+08:00",
+    "fetchedAt": "2026-12-02T23:10:36.984+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T23:00:24.277+08:00",
+      "fetchedAt": "2026-12-02T23:10:37.729+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 3,
-          "resetAt": "2026-12-03T00:54:01.000+08:00"
+          "resetAt": "2026-12-03T00:54:00.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-09T19:54:01.000+08:00"
+          "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T23:00:24.280+08:00",
+      "fetchedAt": "2026-12-02T23:10:37.732+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T23:00:24.290+08:00",
+      "fetchedAt": "2026-12-02T23:10:37.741+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T23:00:24.290+08:00",
+      "fetchedAt": "2026-12-02T23:10:37.742+08:00",
       "error": "未启用",
       "disabled": true
     }
