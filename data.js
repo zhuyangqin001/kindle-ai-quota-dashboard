@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T08:32:49.800+08:00",
+  "updatedAt": "2026-12-02T08:43:01.296+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.8,
-    "feelsLikeC": 15.5,
-    "humidity": 65,
-    "windKph": 9.4,
+    "tempC": 16.4,
+    "feelsLikeC": 15.7,
+    "humidity": 69,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T08:32:49.800+08:00",
+    "fetchedAt": "2026-12-02T08:43:01.296+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国知名投资人沃伦·巴菲特去世 终年96岁",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212282.shtml",
+        "publishedAt": "2026-12-02T08:32:30.000+08:00"
+      },
+      {
+        "title": "苹果这样煮水喝帮你补气养血、改善睡眠",
+        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741074.shtml",
+        "publishedAt": "2026-12-02T08:29:32.000+08:00"
+      },
       {
         "title": "科技适老，如何更好满足老人所想所需",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741073.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "北京短池游泳世锦赛：余依婷摘女子200米混合泳银牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212276.shtml",
         "publishedAt": "2026-12-02T07:57:40.000+08:00"
-      },
-      {
-        "title": "网络勾连窃密陷阱大起底之“间谍想要什么”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741070.shtml",
-        "publishedAt": "2026-12-02T07:48:10.000+08:00"
-      },
-      {
-        "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212268.shtml",
-        "publishedAt": "2026-12-02T07:40:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T08:32:47.125+08:00",
+    "fetchedAt": "2026-12-02T08:42:58.618+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T08:32:47.846+08:00",
+      "fetchedAt": "2026-12-02T08:42:59.308+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T08:32:47.849+08:00",
+      "fetchedAt": "2026-12-02T08:42:59.310+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T08:32:47.859+08:00",
+      "fetchedAt": "2026-12-02T08:42:59.316+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T08:32:47.859+08:00",
+      "fetchedAt": "2026-12-02T08:42:59.316+08:00",
       "error": "未启用",
       "disabled": true
     }
