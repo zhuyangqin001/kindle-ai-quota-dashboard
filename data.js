@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T22:09:19.276+08:00",
+  "updatedAt": "2026-12-02T22:19:32.560+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 15.4,
+    "tempC": 15.3,
     "feelsLikeC": 16.5,
     "humidity": 97,
-    "windKph": 3.1,
+    "windKph": 3.3,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T22:09:19.276+08:00",
+    "observedAt": "2026-12-02T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T22:19:32.560+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一箸起，五洲香：世界共品烟火中国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741703.shtml",
+        "publishedAt": "2026-12-02T22:09:12.000+08:00"
+      },
       {
         "title": "全球媒体聚焦丨中餐申遗成功 中国饮食智慧被世界看见",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741700.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "从电机制造到康养器械 福建福安探索产业链式升级新路径",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741697.shtml",
         "publishedAt": "2026-12-02T21:58:25.000+08:00"
-      },
-      {
-        "title": "“中餐”申遗成功！中国人的一日三餐，何以成为人类非遗代表作？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741698.shtml",
-        "publishedAt": "2026-12-02T21:58:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T22:09:16.524+08:00",
+    "fetchedAt": "2026-12-02T22:19:29.332+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T22:09:17.286+08:00",
+      "fetchedAt": "2026-12-02T22:19:30.093+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T22:09:17.290+08:00",
+      "fetchedAt": "2026-12-02T22:19:30.096+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T22:09:17.299+08:00",
+      "fetchedAt": "2026-12-02T22:19:30.106+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T22:09:17.299+08:00",
+      "fetchedAt": "2026-12-02T22:19:30.106+08:00",
       "error": "未启用",
       "disabled": true
     }
