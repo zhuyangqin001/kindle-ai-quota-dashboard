@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T12:27:24.732+08:00",
+  "updatedAt": "2026-12-02T12:37:37.269+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 23.5,
-    "feelsLikeC": 24,
-    "humidity": 51,
-    "windKph": 2.9,
-    "windDir": "西北风",
+    "tempC": 23.8,
+    "feelsLikeC": 24.3,
+    "humidity": 52,
+    "windKph": 3.8,
+    "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T12:27:24.732+08:00",
+    "observedAt": "2026-12-02T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T12:37:37.270+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "495万个智能体“上岗” AI开始自己干活了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml",
+        "publishedAt": "2026-12-02T12:32:29.000+08:00"
+      },
+      {
+        "title": "联合国教科文组织前总干事：中餐魅力在于文化多元",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741247.shtml",
+        "publishedAt": "2026-12-02T12:21:50.000+08:00"
+      },
+      {
+        "title": "今年前三季度中国法院审结破产案件1.8万余件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741246.shtml",
+        "publishedAt": "2026-12-02T12:20:20.000+08:00"
+      },
       {
         "title": "陈玉珍当选金门县长后赴京 国台办回应",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741254.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "国台办回应民进党拟改组所谓“内阁”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741253.shtml",
         "publishedAt": "2026-12-02T12:17:40.000+08:00"
-      },
-      {
-        "title": "东西问丨张占江：一株药草，何以融通东西方传统医药？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-02/10741249.shtml",
-        "publishedAt": "2026-12-02T12:15:08.000+08:00"
-      },
-      {
-        "title": "5美元到万亿商业帝国：“股神”的传奇一生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741251.shtml",
-        "publishedAt": "2026-12-02T12:10:26.000+08:00"
-      },
-      {
-        "title": "天府数字经济大会：共探私域词元运营新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741238.shtml",
-        "publishedAt": "2026-12-02T12:08:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T12:27:22.061+08:00",
+    "fetchedAt": "2026-12-02T12:37:34.358+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T12:27:22.743+08:00",
+      "fetchedAt": "2026-12-02T12:37:35.116+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T12:27:22.746+08:00",
+      "fetchedAt": "2026-12-02T12:37:35.119+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T12:27:22.756+08:00",
+      "fetchedAt": "2026-12-02T12:37:35.128+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T12:27:22.756+08:00",
+      "fetchedAt": "2026-12-02T12:37:35.129+08:00",
       "error": "未启用",
       "disabled": true
     }
