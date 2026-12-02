@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T13:59:18.183+08:00",
+  "updatedAt": "2026-12-02T14:09:29.953+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 22.6,
-    "feelsLikeC": 23.4,
-    "humidity": 67,
-    "windKph": 9,
+    "tempC": 22.1,
+    "feelsLikeC": 23,
+    "humidity": 71,
+    "windKph": 9.5,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T13:59:18.183+08:00",
+    "observedAt": "2026-12-02T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T14:09:29.953+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一斤20块的蟑螂粉是蛋白粉平替？我劝你先别急着下手",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741290.shtml",
-        "publishedAt": "2026-12-02T13:49:59.000+08:00"
+        "title": "超重、肥胖的儿童青少年，能不能吃零食？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741270.shtml",
+        "publishedAt": "2026-12-02T14:00:32.000+08:00"
       },
       {
-        "title": "印尼盾对美元汇率触及18400关口 创历史新低",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741283.shtml",
-        "publishedAt": "2026-12-02T13:43:53.000+08:00"
+        "title": "近六百年过去，人们为何仍在给于谦写信？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741292.shtml",
+        "publishedAt": "2026-12-02T13:57:50.000+08:00"
       },
       {
-        "title": "全球最大非伴生天然气田3万吨级海洋平台在山东青岛开建",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741285.shtml",
-        "publishedAt": "2026-12-02T13:43:45.000+08:00"
+        "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741288.shtml",
+        "publishedAt": "2026-12-02T13:55:41.000+08:00"
       },
       {
-        "title": "美国政商界人士缅怀“股神”巴菲特",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741279.shtml",
-        "publishedAt": "2026-12-02T13:43:11.000+08:00"
+        "title": "第十三届中国－中亚合作论坛在南京开幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741282.shtml",
+        "publishedAt": "2026-12-02T13:55:15.000+08:00"
       },
       {
-        "title": "中老铁路开通运营五周年 累计发送旅客超8200万人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741284.shtml",
-        "publishedAt": "2026-12-02T13:42:45.000+08:00"
+        "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741291.shtml",
+        "publishedAt": "2026-12-02T13:51:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T13:59:15.422+08:00",
+    "fetchedAt": "2026-12-02T14:09:27.460+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T13:59:16.124+08:00",
+      "fetchedAt": "2026-12-02T14:09:28.152+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T18:59:18.000+08:00"
+          "resetAt": "2026-12-02T19:09:29.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-09T13:59:18.000+08:00"
+          "resetAt": "2026-12-09T14:09:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T13:59:16.127+08:00",
+      "fetchedAt": "2026-12-02T14:09:28.154+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T13:59:16.136+08:00",
+      "fetchedAt": "2026-12-02T14:09:28.159+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T13:59:16.137+08:00",
+      "fetchedAt": "2026-12-02T14:09:28.160+08:00",
       "error": "未启用",
       "disabled": true
     }
