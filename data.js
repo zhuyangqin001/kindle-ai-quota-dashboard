@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T22:19:32.560+08:00",
+  "updatedAt": "2026-12-02T22:29:46.921+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T22:19:32.560+08:00",
+    "fetchedAt": "2026-12-02T22:29:46.921+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一箸起，五洲香：世界共品烟火中国",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741703.shtml",
-        "publishedAt": "2026-12-02T22:09:12.000+08:00"
+        "title": "“于谦墓前的止咳药”，年轻人的“赛博关怀”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741718.shtml",
+        "publishedAt": "2026-12-02T22:24:39.000+08:00"
       },
       {
-        "title": "全球媒体聚焦丨中餐申遗成功 中国饮食智慧被世界看见",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741700.shtml",
-        "publishedAt": "2026-12-02T22:05:24.000+08:00"
+        "title": "3D科普动画电影《原始人出没》全国启幕礼在北京举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-02/10741708.shtml",
+        "publishedAt": "2026-12-02T22:19:05.000+08:00"
       },
       {
-        "title": "广西高水平打造平陆运河经济带 ——从“临江望海”迈向“通江达海”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741699.shtml",
-        "publishedAt": "2026-12-02T22:02:02.000+08:00"
+        "title": "全国重点实验室大湾区技术转移转化中心（南沙产业孵化基地）揭牌",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741707.shtml",
+        "publishedAt": "2026-12-02T22:18:37.000+08:00"
       },
       {
-        "title": "马来西亚交通部长人事风波落幕 陆兆福继续担任部长",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741695.shtml",
-        "publishedAt": "2026-12-02T21:58:36.000+08:00"
+        "title": "中国团队自主研发系列成果助力刚果（金）铜钴矿床深部找矿突破",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741705.shtml",
+        "publishedAt": "2026-12-02T22:18:09.000+08:00"
       },
       {
-        "title": "从电机制造到康养器械 福建福安探索产业链式升级新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741697.shtml",
-        "publishedAt": "2026-12-02T21:58:25.000+08:00"
+        "title": "成都混团世界杯：国乒力克法国队取六连胜 勒布伦兄弟赞对手表现",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741701.shtml",
+        "publishedAt": "2026-12-02T22:16:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T22:19:29.332+08:00",
+    "fetchedAt": "2026-12-02T22:29:44.193+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T22:19:30.093+08:00",
+      "fetchedAt": "2026-12-02T22:29:44.936+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T22:19:30.096+08:00",
+      "fetchedAt": "2026-12-02T22:29:44.940+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T22:19:30.106+08:00",
+      "fetchedAt": "2026-12-02T22:29:44.949+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T22:19:30.106+08:00",
+      "fetchedAt": "2026-12-02T22:29:44.949+08:00",
       "error": "未启用",
       "disabled": true
     }
