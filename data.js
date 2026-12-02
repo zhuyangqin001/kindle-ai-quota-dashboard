@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:56:48.945+08:00",
+  "updatedAt": "2026-12-02T12:07:00.950+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.9,
-    "feelsLikeC": 23.1,
+    "tempC": 23.2,
+    "feelsLikeC": 23.6,
     "humidity": 51,
-    "windKph": 3.5,
-    "windDir": "北风",
+    "windKph": 2.7,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:56:48.945+08:00",
+    "observedAt": "2026-12-02T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T12:07:00.950+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "施耐德电气全球最大母线生产基地落子广州增城",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741226.shtml",
-        "publishedAt": "2026-12-02T11:53:19.000+08:00"
+        "title": "大庆钻探1205钻井队再创古龙页岩油新纪录",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741233.shtml",
+        "publishedAt": "2026-12-02T12:04:01.000+08:00"
       },
       {
-        "title": "个人放弃休年休假 可以要求单位补偿吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741244.shtml",
-        "publishedAt": "2026-12-02T11:51:15.000+08:00"
+        "title": "第四次全国农业普查宣传月在北京启动 现场登记2027年1月1日全面开启",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741232.shtml",
+        "publishedAt": "2026-12-02T12:03:11.000+08:00"
       },
       {
-        "title": "高危后72小时是阻断“倒计时”，3个月才是完全排除期！这些知识请所有人记牢",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741243.shtml",
-        "publishedAt": "2026-12-02T11:46:02.000+08:00"
+        "title": "巴菲特最后一封致股东信：活出配得上讣告的人生",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741248.shtml",
+        "publishedAt": "2026-12-02T12:03:09.000+08:00"
       },
       {
-        "title": "A股午评：超3400只个股上涨，三大指数集体收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741242.shtml",
-        "publishedAt": "2026-12-02T11:43:14.000+08:00"
+        "title": "意大利艺术家用艺术解码福建泰宁乡土记忆",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741231.shtml",
+        "publishedAt": "2026-12-02T12:01:49.000+08:00"
       },
       {
-        "title": "中老铁路“站前第一村”：站台咫尺 烟火从容",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741236.shtml",
-        "publishedAt": "2026-12-02T11:43:06.000+08:00"
+        "title": "北京三中院：涉隐私权及个人信息保护纠纷案件呈阶梯式增长",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741230.shtml",
+        "publishedAt": "2026-12-02T12:00:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:56:46.432+08:00",
+    "fetchedAt": "2026-12-02T12:06:57.729+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T11:56:47.166+08:00",
+      "fetchedAt": "2026-12-02T12:06:58.436+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:56:47.169+08:00",
+      "fetchedAt": "2026-12-02T12:06:58.440+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:56:47.178+08:00",
+      "fetchedAt": "2026-12-02T12:06:58.449+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T11:56:47.179+08:00",
+      "fetchedAt": "2026-12-02T12:06:58.449+08:00",
       "error": "未启用",
       "disabled": true
     }
