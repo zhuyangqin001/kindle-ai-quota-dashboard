@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:34:00.601+08:00",
+  "updatedAt": "2026-12-02T09:44:13.115+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-02T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T09:34:00.601+08:00",
+    "fetchedAt": "2026-12-02T09:44:13.115+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "《食品委托生产监督管理办法》施行 坚决杜绝食品“贴牌代工”出事就“甩锅”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741098.shtml",
-        "publishedAt": "2026-12-02T09:24:07.000+08:00"
+        "title": "中国—东盟自贸区3.0版升级议定书生效 带来哪些新机遇？",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741113.shtml",
+        "publishedAt": "2026-12-02T09:39:00.000+08:00"
       },
       {
-        "title": "奥巴马发布合照哀悼巴菲特：财富之外，其品格更受敬重",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741097.shtml",
-        "publishedAt": "2026-12-02T09:23:31.000+08:00"
+        "title": "超强厄尔尼诺影响正加强，多部门积极应对",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741110.shtml",
+        "publishedAt": "2026-12-02T09:38:34.000+08:00"
       },
       {
-        "title": "东兴海关关于开展2026年12月份“关领导接待日”的公告",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741096.shtml",
-        "publishedAt": "2026-12-02T09:21:21.000+08:00"
+        "title": "【这个城市有点潮】内蒙古额济纳：航天员的出发厅，也是到达厅",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212302.shtml",
+        "publishedAt": "2026-12-02T09:38:12.000+08:00"
       },
       {
-        "title": "南方多地气温破12月纪录 新疆北部及东北有明显降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741081.shtml",
-        "publishedAt": "2026-12-02T09:20:22.000+08:00"
+        "title": "“走出去”，从规模增长到高质量出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741107.shtml",
+        "publishedAt": "2026-12-02T09:36:01.000+08:00"
       },
       {
-        "title": "遇到气温“过山车” 今冬如何田管？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741095.shtml",
-        "publishedAt": "2026-12-02T09:18:42.000+08:00"
+        "title": "A股开盘：超2900只个股飘红，三大指数集体高开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741108.shtml",
+        "publishedAt": "2026-12-02T09:35:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T09:33:57.762+08:00",
+    "fetchedAt": "2026-12-02T09:44:09.898+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T09:33:58.307+08:00",
+      "fetchedAt": "2026-12-02T09:44:10.654+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T09:33:58.308+08:00",
+      "fetchedAt": "2026-12-02T09:44:10.658+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T09:33:58.352+08:00",
+      "fetchedAt": "2026-12-02T09:44:10.667+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T09:33:58.353+08:00",
+      "fetchedAt": "2026-12-02T09:44:10.668+08:00",
       "error": "未启用",
       "disabled": true
     }
