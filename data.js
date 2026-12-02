@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T09:44:13.115+08:00",
+  "updatedAt": "2026-12-02T09:54:25.094+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.6,
-    "feelsLikeC": 18.7,
-    "humidity": 62,
-    "windKph": 1.7,
-    "windDir": "东北风",
+    "tempC": 19.1,
+    "feelsLikeC": 19,
+    "humidity": 60,
+    "windKph": 2.9,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T09:44:13.115+08:00",
+    "observedAt": "2026-12-02T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T09:54:25.094+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国—东盟自贸区3.0版升级议定书生效 带来哪些新机遇？",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741113.shtml",
-        "publishedAt": "2026-12-02T09:39:00.000+08:00"
+        "title": "千亿级产业如何再跃升？嘉定新城向全市新阶层人士“借智”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741105.shtml",
+        "publishedAt": "2026-12-02T09:50:24.000+08:00"
       },
       {
-        "title": "超强厄尔尼诺影响正加强，多部门积极应对",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741110.shtml",
-        "publishedAt": "2026-12-02T09:38:34.000+08:00"
+        "title": "深学细悟全会精神 凝聚新阶力量 勇担时代使命——榆树市新阶联专题学习活动圆满举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741101.shtml",
+        "publishedAt": "2026-12-02T09:48:36.000+08:00"
+      },
+      {
+        "title": "【光明论坛】用红色文化凝心铸魂",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741114.shtml",
+        "publishedAt": "2026-12-02T09:48:26.000+08:00"
+      },
+      {
+        "title": "一次泡脚，竟致一根脚趾被截......医生提醒→",
+        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741118.shtml",
+        "publishedAt": "2026-12-02T09:48:02.000+08:00"
       },
       {
         "title": "【这个城市有点潮】内蒙古额济纳：航天员的出发厅，也是到达厅",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212302.shtml",
-        "publishedAt": "2026-12-02T09:38:12.000+08:00"
-      },
-      {
-        "title": "“走出去”，从规模增长到高质量出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741107.shtml",
-        "publishedAt": "2026-12-02T09:36:01.000+08:00"
-      },
-      {
-        "title": "A股开盘：超2900只个股飘红，三大指数集体高开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741108.shtml",
-        "publishedAt": "2026-12-02T09:35:43.000+08:00"
+        "publishedAt": "2026-12-02T09:48:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T09:44:09.898+08:00",
+    "fetchedAt": "2026-12-02T09:54:22.579+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T09:44:10.654+08:00",
+      "fetchedAt": "2026-12-02T09:54:23.321+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T09:44:10.658+08:00",
+      "fetchedAt": "2026-12-02T09:54:23.325+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T09:44:10.667+08:00",
+      "fetchedAt": "2026-12-02T09:54:23.334+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T09:44:10.668+08:00",
+      "fetchedAt": "2026-12-02T09:54:23.334+08:00",
       "error": "未启用",
       "disabled": true
     }
