@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T06:19:22.023+08:00",
+  "updatedAt": "2026-12-03T06:29:34.314+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T06:19:22.023+08:00",
+    "fetchedAt": "2026-12-03T06:29:34.314+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "俄召见阿利两国大使就俄方船只遭袭提出抗议",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741738.shtml",
+        "publishedAt": "2026-12-03T06:20:03.000+08:00"
+      },
+      {
+        "title": "欧盟称2027年将向也门提供9300万欧元人道主义援助",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741737.shtml",
+        "publishedAt": "2026-12-03T06:18:57.000+08:00"
+      },
       {
         "title": "柬埔寨“高棉传统婚礼”申遗成功",
         "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "我国拟制定标准规范人形机器人伦理设计要求",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
         "publishedAt": "2026-12-02T23:38:23.000+08:00"
-      },
-      {
-        "title": "冲破“无碱之痛”困局 读懂民族工业自强密码",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741733.shtml",
-        "publishedAt": "2026-12-02T23:36:05.000+08:00"
-      },
-      {
-        "title": "北京短池世锦赛：中国队获一银一铜 唐钱婷破世界纪录",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741732.shtml",
-        "publishedAt": "2026-12-02T23:21:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T06:19:19.107+08:00",
+    "fetchedAt": "2026-12-03T06:29:31.750+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T06:19:19.850+08:00",
+      "fetchedAt": "2026-12-03T06:29:32.506+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T11:19:21.000+08:00"
+          "resetAt": "2026-12-03T11:29:34.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T06:19:19.853+08:00",
+      "fetchedAt": "2026-12-03T06:29:32.509+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T06:19:19.862+08:00",
+      "fetchedAt": "2026-12-03T06:29:32.519+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T06:19:19.863+08:00",
+      "fetchedAt": "2026-12-03T06:29:32.520+08:00",
       "error": "未启用",
       "disabled": true
     }
