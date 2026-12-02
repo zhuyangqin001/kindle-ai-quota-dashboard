@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T07:52:00.198+08:00",
+  "updatedAt": "2026-12-02T08:02:12.409+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15,
-    "feelsLikeC": 13.2,
-    "humidity": 69,
-    "windKph": 11.4,
+    "tempC": 15.6,
+    "feelsLikeC": 13.8,
+    "humidity": 68,
+    "windKph": 11.2,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-02T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T07:52:00.198+08:00",
+    "observedAt": "2026-12-02T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T08:02:12.410+08:00",
     "error": null
   },
   "news": {
@@ -20,7 +20,12 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "网络勾连窃密陷阱大起底之“间谍想要什么",
+        "title": "北京短池游泳世锦赛：余依婷摘女子200米混合泳银牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212276.shtml",
+        "publishedAt": "2026-12-02T07:57:40.000+08:00"
+      },
+      {
+        "title": "网络勾连窃密陷阱大起底之“间谍想要什么”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741070.shtml",
         "publishedAt": "2026-12-02T07:48:10.000+08:00"
       },
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "算力超市，让用户省钱又省心",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741066.shtml",
         "publishedAt": "2026-12-02T07:25:48.000+08:00"
-      },
-      {
-        "title": "美媒：“股神”巴菲特去世 享年96岁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741065.shtml",
-        "publishedAt": "2026-12-02T07:23:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T07:51:57.632+08:00",
+    "fetchedAt": "2026-12-02T08:02:09.859+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-02T07:51:58.379+08:00",
+      "fetchedAt": "2026-12-02T08:02:10.615+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T12:52:00.000+08:00"
+          "resetAt": "2026-12-02T13:02:12.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-08T21:34:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T07:51:58.382+08:00",
+      "fetchedAt": "2026-12-02T08:02:10.618+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T07:51:58.392+08:00",
+      "fetchedAt": "2026-12-02T08:02:10.627+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-02T07:51:58.392+08:00",
+      "fetchedAt": "2026-12-02T08:02:10.628+08:00",
       "error": "未启用",
       "disabled": true
     }
