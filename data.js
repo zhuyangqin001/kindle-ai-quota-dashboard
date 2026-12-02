@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T06:39:46.111+08:00",
+  "updatedAt": "2026-12-03T06:49:58.470+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 15.6,
     "feelsLikeC": 16.4,
     "humidity": 99,
-    "windKph": 7.1,
+    "windKph": 7.2,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T06:39:46.111+08:00",
+    "observedAt": "2026-12-03T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T06:49:58.471+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国新泽西州发生枪击致多人死亡 枪手已被击毙",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741740.shtml",
+        "publishedAt": "2026-12-03T06:41:24.000+08:00"
+      },
       {
         "title": "太空电站，是科幻还是“刚需”？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741739.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "柬埔寨“高棉传统婚礼”申遗成功",
         "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
         "publishedAt": "2026-12-02T23:57:16.000+08:00"
-      },
-      {
-        "title": "巴西第三季度经济环比下降0.4%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml",
-        "publishedAt": "2026-12-02T23:45:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T06:39:43.650+08:00",
+    "fetchedAt": "2026-12-03T06:49:55.744+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T06:39:44.265+08:00",
+      "fetchedAt": "2026-12-03T06:49:56.494+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T11:39:45.000+08:00"
+          "resetAt": "2026-12-03T11:49:58.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T06:39:44.267+08:00",
+      "fetchedAt": "2026-12-03T06:49:56.497+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T06:39:44.274+08:00",
+      "fetchedAt": "2026-12-03T06:49:56.507+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T06:39:44.274+08:00",
+      "fetchedAt": "2026-12-03T06:49:56.507+08:00",
       "error": "未启用",
       "disabled": true
     }
