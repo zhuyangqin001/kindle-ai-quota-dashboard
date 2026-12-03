@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T14:49:29.900+08:00",
+  "updatedAt": "2026-12-03T14:59:43.419+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T14:49:29.901+08:00",
+    "fetchedAt": "2026-12-03T14:59:43.419+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "漳州古城：古韵留存 文脉不息",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10741960.shtml",
-        "publishedAt": "2026-12-03T14:40:08.000+08:00"
+        "title": "守土护绿找矿储能 黑龙江绘就自然资源高质量发展答卷",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741966.shtml",
+        "publishedAt": "2026-12-03T14:48:41.000+08:00"
       },
       {
-        "title": "打通卡点堵点 加速健全“长钱长投”政策环境",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741915.shtml",
-        "publishedAt": "2026-12-03T14:38:52.000+08:00"
+        "title": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741971.shtml",
+        "publishedAt": "2026-12-03T14:47:07.000+08:00"
       },
       {
-        "title": "老年教育这张网，织进浙江老年人的日常",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741964.shtml",
-        "publishedAt": "2026-12-03T14:37:46.000+08:00"
+        "title": "沙特与胡塞武装为何难以停火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741926.shtml",
+        "publishedAt": "2026-12-03T14:44:14.000+08:00"
       },
       {
-        "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741949.shtml",
-        "publishedAt": "2026-12-03T14:36:58.000+08:00"
+        "title": "海外华媒走进福安：0.012毫米的手撕钢与一座城的产业厚度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741969.shtml",
+        "publishedAt": "2026-12-03T14:43:34.000+08:00"
       },
       {
-        "title": "沈跃跃出席第四届中国—哈萨克斯坦地方合作论坛",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741943.shtml",
-        "publishedAt": "2026-12-03T14:36:46.000+08:00"
+        "title": "中老铁路五周年成绩亮眼 期待更远“下一站”",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10741968.shtml",
+        "publishedAt": "2026-12-03T14:42:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T14:49:27.242+08:00",
+    "fetchedAt": "2026-12-03T14:59:40.623+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T14:49:27.973+08:00",
+      "fetchedAt": "2026-12-03T14:59:41.365+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T19:49:29.000+08:00"
+          "resetAt": "2026-12-03T19:59:43.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T14:49:27.976+08:00",
+      "fetchedAt": "2026-12-03T14:59:41.369+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:49:27.985+08:00",
+      "fetchedAt": "2026-12-03T14:59:41.378+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:49:27.985+08:00",
+      "fetchedAt": "2026-12-03T14:59:41.378+08:00",
       "error": "未启用",
       "disabled": true
     }
