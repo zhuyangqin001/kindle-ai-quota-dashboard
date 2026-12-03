@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T11:25:23.522+08:00",
+  "updatedAt": "2026-12-03T11:35:35.662+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.2,
-    "feelsLikeC": 23.8,
-    "humidity": 73,
-    "windKph": 5.6,
+    "tempC": 22.7,
+    "feelsLikeC": 24.3,
+    "humidity": 71,
+    "windKph": 6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T11:25:23.522+08:00",
+    "observedAt": "2026-12-03T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T11:35:35.662+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南省6家食品企业获得新加坡进口“通行证”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741870.shtml",
-        "publishedAt": "2026-12-03T11:22:13.000+08:00"
+        "title": "（经济观察）重庆探矿：保障“33618”现代制造业集群体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741880.shtml",
+        "publishedAt": "2026-12-03T11:31:54.000+08:00"
       },
       {
-        "title": "国家税务总局：税收数据显示1-10月长江中游城市群发展持续向好",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741869.shtml",
-        "publishedAt": "2026-12-03T11:20:57.000+08:00"
+        "title": "场景即生产力 成都锦江以实景赋能AI未来产业落地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741879.shtml",
+        "publishedAt": "2026-12-03T11:29:58.000+08:00"
       },
       {
-        "title": "开通运营五周年 中老铁路为老挝发展注入新动力",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10741882.shtml",
-        "publishedAt": "2026-12-03T11:19:51.000+08:00"
+        "title": "南京大屠杀幸存者阮定东去世 登记在册的在世幸存者还剩19位",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741885.shtml",
+        "publishedAt": "2026-12-03T11:29:16.000+08:00"
       },
       {
-        "title": "生态环境部：黄岩岛海域环境质量持续为优",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741859.shtml",
-        "publishedAt": "2026-12-03T11:19:25.000+08:00"
+        "title": "江苏油田真6井跻身国家工业遗产 半世纪见证找油报国路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741881.shtml",
+        "publishedAt": "2026-12-03T11:28:42.000+08:00"
       },
       {
-        "title": "高血压长期吃降压药，会伤肾？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741876.shtml",
-        "publishedAt": "2026-12-03T11:18:29.000+08:00"
+        "title": "全国象棋民间棋王争霸赛陕西赛区收官 以棋为媒弘扬传统体育文化",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10741875.shtml",
+        "publishedAt": "2026-12-03T11:28:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T11:25:20.717+08:00",
+    "fetchedAt": "2026-12-03T11:35:32.838+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T11:25:21.453+08:00",
+      "fetchedAt": "2026-12-03T11:35:33.572+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T11:25:21.456+08:00",
+      "fetchedAt": "2026-12-03T11:35:33.575+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T11:25:21.466+08:00",
+      "fetchedAt": "2026-12-03T11:35:33.584+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T11:25:21.466+08:00",
+      "fetchedAt": "2026-12-03T11:35:33.585+08:00",
       "error": "未启用",
       "disabled": true
     }
