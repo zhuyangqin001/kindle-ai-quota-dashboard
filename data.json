@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T19:55:29.850+08:00",
+  "updatedAt": "2026-12-03T20:05:42.458+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.4,
-    "feelsLikeC": 21,
-    "humidity": 87,
-    "windKph": 6.4,
+    "tempC": 19.2,
+    "feelsLikeC": 20.8,
+    "humidity": 88,
+    "windKph": 6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T19:55:29.850+08:00",
+    "observedAt": "2026-12-03T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T20:05:42.458+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中新健康｜老人沉迷短剧背后，到底是什么套住他们？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10742214.shtml",
-        "publishedAt": "2026-12-03T19:48:25.000+08:00"
+        "title": "【好评中国】中安时评 | 消费“热力图”花样翻新，市井烟火长出经济新生态、生活新质感",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10742229.shtml",
+        "publishedAt": "2026-12-03T20:00:07.000+08:00"
       },
       {
-        "title": "【理响中国】从三个“何”理解对党忠诚教育",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10742215.shtml",
-        "publishedAt": "2026-12-03T19:47:13.000+08:00"
+        "title": "云南以支持腾冲科学家论坛成果落地为导向，推动科技强省",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742210.shtml",
+        "publishedAt": "2026-12-03T19:58:47.000+08:00"
       },
       {
-        "title": "奶茶大战，又要来了？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742212.shtml",
-        "publishedAt": "2026-12-03T19:45:27.000+08:00"
+        "title": "今年以来山西警方破获电诈案件5639起 返还被骗资金1.9亿元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742213.shtml",
+        "publishedAt": "2026-12-03T19:57:49.000+08:00"
       },
       {
-        "title": "降雪后沈阳浑河美如水墨画",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742192.shtml",
-        "publishedAt": "2026-12-03T19:43:35.000+08:00"
+        "title": "成都都市圈四市将建立联合招商机制 推进产业错位发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742217.shtml",
+        "publishedAt": "2026-12-03T19:57:21.000+08:00"
       },
       {
-        "title": "新央企成立，将实控的两家公司涨停",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742211.shtml",
-        "publishedAt": "2026-12-03T19:43:23.000+08:00"
+        "title": "地铁主题全龄友好公益体验馆亮相京港地铁",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742224.shtml",
+        "publishedAt": "2026-12-03T19:56:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T19:55:27.075+08:00",
+    "fetchedAt": "2026-12-03T20:05:39.828+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T19:55:27.835+08:00",
+      "fetchedAt": "2026-12-03T20:05:40.565+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-04T00:47:22.000+08:00"
+          "usedPct": 7,
+          "resetAt": "2026-12-04T00:47:21.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T19:55:27.838+08:00",
+      "fetchedAt": "2026-12-03T20:05:40.568+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T19:55:27.848+08:00",
+      "fetchedAt": "2026-12-03T20:05:40.578+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T19:55:27.848+08:00",
+      "fetchedAt": "2026-12-03T20:05:40.578+08:00",
       "error": "未启用",
       "disabled": true
     }
