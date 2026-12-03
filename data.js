@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T14:39:17.760+08:00",
+  "updatedAt": "2026-12-03T14:49:29.900+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 24.9,
     "feelsLikeC": 26.6,
     "humidity": 62,
-    "windKph": 5.1,
+    "windKph": 5.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T14:39:17.760+08:00",
+    "observedAt": "2026-12-03T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T14:49:29.901+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "纪念粤剧表演艺术家陈小汉逝世十周年专场晚会举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741962.shtml",
-        "publishedAt": "2026-12-03T14:29:14.000+08:00"
+        "title": "漳州古城：古韵留存 文脉不息",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10741960.shtml",
+        "publishedAt": "2026-12-03T14:40:08.000+08:00"
       },
       {
-        "title": "陕西榆林天泽女篮迎来WCBA新征程 老中青搭配重塑阵容",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10741953.shtml",
-        "publishedAt": "2026-12-03T14:28:26.000+08:00"
+        "title": "打通卡点堵点 加速健全“长钱长投”政策环境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741915.shtml",
+        "publishedAt": "2026-12-03T14:38:52.000+08:00"
       },
       {
-        "title": "梨园戏《董生与李氏》亮相联合国教科文组织第21届非遗大会",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741958.shtml",
-        "publishedAt": "2026-12-03T14:27:13.000+08:00"
+        "title": "老年教育这张网，织进浙江老年人的日常",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741964.shtml",
+        "publishedAt": "2026-12-03T14:37:46.000+08:00"
       },
       {
-        "title": "故宫家庭音乐剧《甪端》将首次亮相北京城市副中心",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741952.shtml",
-        "publishedAt": "2026-12-03T14:26:03.000+08:00"
+        "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741949.shtml",
+        "publishedAt": "2026-12-03T14:36:58.000+08:00"
       },
       {
-        "title": "央行：将进一步完善人工智能企业融资支持体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741959.shtml",
-        "publishedAt": "2026-12-03T14:25:09.000+08:00"
+        "title": "沈跃跃出席第四届中国—哈萨克斯坦地方合作论坛",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741943.shtml",
+        "publishedAt": "2026-12-03T14:36:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T14:39:15.066+08:00",
+    "fetchedAt": "2026-12-03T14:49:27.242+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T14:39:15.802+08:00",
+      "fetchedAt": "2026-12-03T14:49:27.973+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T19:39:17.000+08:00"
+          "resetAt": "2026-12-03T19:49:29.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T14:39:15.805+08:00",
+      "fetchedAt": "2026-12-03T14:49:27.976+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:39:15.814+08:00",
+      "fetchedAt": "2026-12-03T14:49:27.985+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:39:15.815+08:00",
+      "fetchedAt": "2026-12-03T14:49:27.985+08:00",
       "error": "未启用",
       "disabled": true
     }
