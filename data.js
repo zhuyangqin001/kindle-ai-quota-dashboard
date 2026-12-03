@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T22:08:14.983+08:00",
+  "updatedAt": "2026-12-03T22:18:28.265+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.9,
-    "feelsLikeC": 18.5,
-    "humidity": 95,
+    "tempC": 16.8,
+    "feelsLikeC": 18.3,
+    "humidity": 96,
     "windKph": 3.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T22:08:14.983+08:00",
+    "observedAt": "2026-12-03T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T22:18:28.265+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中餐申遗成功，欧洲记者用“胃”写菜：这是对美食背后知识、创造力和人与人情感联系的颂扬",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742340.shtml",
-        "publishedAt": "2026-12-03T22:05:10.000+08:00"
+        "title": "专访丨中国-东盟自贸区3.0版生效标志双方经贸关系质的提升——访印尼学者林优娜",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742350.shtml",
+        "publishedAt": "2026-12-03T22:11:17.000+08:00"
       },
       {
-        "title": "唐钱婷：苦尽甘来，“潜艇”游向更远处",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742336.shtml",
-        "publishedAt": "2026-12-03T22:04:34.000+08:00"
+        "title": "中国经济看“新”｜各显“神通”，中国游戏和动画电影走红海外市场",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742346.shtml",
+        "publishedAt": "2026-12-03T22:09:00.000+08:00"
       },
       {
-        "title": "侨界新生代走进浙江安吉 “解码”美丽乡村生态故事",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10742333.shtml",
-        "publishedAt": "2026-12-03T22:03:32.000+08:00"
+        "title": "周一鸣：国际刑警组织全体大会圆满落幕 香港将与多方协作打击跨境犯罪",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742339.shtml",
+        "publishedAt": "2026-12-03T22:08:56.000+08:00"
       },
       {
-        "title": "来青博士服务团 “科普进高校” 活动启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742331.shtml",
-        "publishedAt": "2026-12-03T22:02:40.000+08:00"
+        "title": "滑雪大跳台世界杯北京站：中国队刘梦婷等3人晋级决赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742337.shtml",
+        "publishedAt": "2026-12-03T22:07:50.000+08:00"
       },
       {
-        "title": "青年有岗，消费有底，经济有后劲",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742334.shtml",
-        "publishedAt": "2026-12-03T22:02:00.000+08:00"
+        "title": "9部门联合部署“人工智能+城市治理”行动 “城市治理智能体”要来了",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
+        "publishedAt": "2026-12-03T22:06:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T22:08:12.197+08:00",
+    "fetchedAt": "2026-12-03T22:18:24.684+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T22:08:12.968+08:00",
+      "fetchedAt": "2026-12-03T22:18:25.282+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T22:08:12.971+08:00",
+      "fetchedAt": "2026-12-03T22:18:25.284+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T22:08:12.981+08:00",
+      "fetchedAt": "2026-12-03T22:18:25.290+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T22:08:12.981+08:00",
+      "fetchedAt": "2026-12-03T22:18:25.290+08:00",
       "error": "未启用",
       "disabled": true
     }
