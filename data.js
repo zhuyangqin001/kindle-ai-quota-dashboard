@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T07:29:47.659+08:00",
+  "updatedAt": "2026-12-04T07:40:01.335+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": 15.9,
-    "feelsLikeC": 16.8,
-    "humidity": 97,
-    "windKph": 6.1,
+    "tempC": 16,
+    "feelsLikeC": 16.9,
+    "humidity": 96,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T07:29:47.659+08:00",
+    "observedAt": "2026-12-04T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T07:40:01.335+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“向海”之约 携手共赴",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742426.shtml",
+        "publishedAt": "2026-12-04T07:36:24.000+08:00"
+      },
+      {
+        "title": "中国排球超级联赛：北京越野男排0比3不敌保定沃隶男排",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212554.shtml",
+        "publishedAt": "2026-12-04T07:35:45.000+08:00"
+      },
+      {
+        "title": "给孩子成长适当留白",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-04/10742424.shtml",
+        "publishedAt": "2026-12-04T07:27:03.000+08:00"
+      },
       {
         "title": "当骗局“混进”大学生活，高校师生如何应对",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742423.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "高校给师生发“Token”，会改变什么",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
         "publishedAt": "2026-12-04T07:17:07.000+08:00"
-      },
-      {
-        "title": "3.0版生效 中国东盟按下合作“加速键”",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742421.shtml",
-        "publishedAt": "2026-12-04T07:14:25.000+08:00"
-      },
-      {
-        "title": "长期戴美鼻夹会损伤鼻腔 未成年人风险更高",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742420.shtml",
-        "publishedAt": "2026-12-04T07:11:29.000+08:00"
-      },
-      {
-        "title": "英国将禁止公共部门支付勒索软件赎金",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
-        "publishedAt": "2026-12-04T07:09:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T07:29:45.049+08:00",
+    "fetchedAt": "2026-12-04T07:39:57.118+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T07:29:45.788+08:00",
+      "fetchedAt": "2026-12-04T07:39:57.862+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T12:29:47.000+08:00"
+          "resetAt": "2026-12-04T12:40:01.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T07:29:45.791+08:00",
+      "fetchedAt": "2026-12-04T07:39:57.865+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T07:29:45.801+08:00",
+      "fetchedAt": "2026-12-04T07:39:57.874+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T07:29:45.801+08:00",
+      "fetchedAt": "2026-12-04T07:39:57.875+08:00",
       "error": "未启用",
       "disabled": true
     }
