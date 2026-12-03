@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T14:08:41.164+08:00",
+  "updatedAt": "2026-12-03T14:18:53.410+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 5.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T14:08:41.165+08:00",
+    "observedAt": "2026-12-03T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T14:18:53.410+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "博湖县：一片湖 一条鱼 一家人",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741918.shtml",
-        "publishedAt": "2026-12-03T13:53:10.000+08:00"
+        "title": "新疆兵团城镇登记失业率持续保持在4%以内",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741927.shtml",
+        "publishedAt": "2026-12-03T14:14:37.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）1.5元早餐里，藏着盐都水乡养老密码",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741909.shtml",
-        "publishedAt": "2026-12-03T13:38:09.000+08:00"
+        "title": "这个小习惯，可能正让你变成“易胖体质”！",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741945.shtml",
+        "publishedAt": "2026-12-03T14:14:29.000+08:00"
       },
       {
-        "title": "南方多地气温大回暖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741912.shtml",
-        "publishedAt": "2026-12-03T13:35:57.000+08:00"
+        "title": "新疆油田稠油低效水平井治理首试告捷",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741928.shtml",
+        "publishedAt": "2026-12-03T14:13:45.000+08:00"
       },
       {
-        "title": "中国气象局：今年前冬冷后冬暖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741911.shtml",
-        "publishedAt": "2026-12-03T13:35:41.000+08:00"
+        "title": "“熊猫侠”书写生命答卷：以热血守护万家灯火",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741929.shtml",
+        "publishedAt": "2026-12-03T14:12:55.000+08:00"
       },
       {
-        "title": "中国物流与采购联合会：2026年医药产业发展整体平稳",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741910.shtml",
-        "publishedAt": "2026-12-03T13:34:53.000+08:00"
+        "title": "日本物价上涨未止 防卫预算却连年走高 民众：大错特错",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741944.shtml",
+        "publishedAt": "2026-12-03T14:12:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T14:08:38.276+08:00",
+    "fetchedAt": "2026-12-03T14:18:50.711+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T14:08:39.031+08:00",
+      "fetchedAt": "2026-12-03T14:18:51.456+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T19:08:40.000+08:00"
+          "resetAt": "2026-12-03T19:18:53.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T14:08:39.034+08:00",
+      "fetchedAt": "2026-12-03T14:18:51.460+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:08:39.043+08:00",
+      "fetchedAt": "2026-12-03T14:18:51.469+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:08:39.044+08:00",
+      "fetchedAt": "2026-12-03T14:18:51.469+08:00",
       "error": "未启用",
       "disabled": true
     }
