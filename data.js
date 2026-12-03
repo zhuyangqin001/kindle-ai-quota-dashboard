@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T09:53:39.438+08:00",
+  "updatedAt": "2026-12-03T10:03:51.883+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.4,
-    "feelsLikeC": 21.3,
-    "humidity": 87,
-    "windKph": 4,
+    "tempC": 19.9,
+    "feelsLikeC": 21.8,
+    "humidity": 84,
+    "windKph": 4.3,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T09:53:39.438+08:00",
+    "observedAt": "2026-12-03T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T10:03:51.883+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "50+影片集结贺岁档！“预约放映”解锁个性观影新体验",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741802.shtml",
+        "publishedAt": "2026-12-03T09:54:19.000+08:00"
+      },
+      {
+        "title": "第四次全国农业普查清查摸底工作完成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741796.shtml",
+        "publishedAt": "2026-12-03T09:53:09.000+08:00"
+      },
+      {
+        "title": "物流园区建设成效显著 新模式蓬勃发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741795.shtml",
+        "publishedAt": "2026-12-03T09:51:11.000+08:00"
+      },
       {
         "title": "中东部大范围雨雪来袭 南方多地暖热将破纪录",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741798.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中德胰腺外科合作交流活动在波鸿举办",
         "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741790.shtml",
         "publishedAt": "2026-12-03T09:45:18.000+08:00"
-      },
-      {
-        "title": "新疆兵团重点推进家庭医生签约服务和慢性病三色分级管理",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741788.shtml",
-        "publishedAt": "2026-12-03T09:44:32.000+08:00"
-      },
-      {
-        "title": "“杂粮王国”山西挖掘种质宝藏 助特色农产品出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741787.shtml",
-        "publishedAt": "2026-12-03T09:44:04.000+08:00"
-      },
-      {
-        "title": "《在泰中资企业社会责任报告（2026版）》正式发布",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741786.shtml",
-        "publishedAt": "2026-12-03T09:43:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T09:53:36.290+08:00",
+    "fetchedAt": "2026-12-03T10:03:49.073+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T09:53:37.037+08:00",
+      "fetchedAt": "2026-12-03T10:03:49.778+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T09:53:37.040+08:00",
+      "fetchedAt": "2026-12-03T10:03:49.781+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T09:53:37.050+08:00",
+      "fetchedAt": "2026-12-03T10:03:49.791+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T09:53:37.051+08:00",
+      "fetchedAt": "2026-12-03T10:03:49.791+08:00",
       "error": "未启用",
       "disabled": true
     }
