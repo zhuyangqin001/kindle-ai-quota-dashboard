@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T13:58:28.861+08:00",
+  "updatedAt": "2026-12-03T14:08:41.164+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 24.7,
-    "feelsLikeC": 26.3,
+    "tempC": 24.8,
+    "feelsLikeC": 26.4,
     "humidity": 61,
-    "windKph": 5.2,
+    "windKph": 5.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T13:58:28.862+08:00",
+    "observedAt": "2026-12-03T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T14:08:41.165+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "博湖县：一片湖 一条鱼 一家人",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741918.shtml",
+        "publishedAt": "2026-12-03T13:53:10.000+08:00"
+      },
       {
         "title": "（乡村行·看振兴）1.5元早餐里，藏着盐都水乡养老密码",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741909.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中国物流与采购联合会：2026年医药产业发展整体平稳",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741910.shtml",
         "publishedAt": "2026-12-03T13:34:53.000+08:00"
-      },
-      {
-        "title": "更好满足人民群众多样化健康需求",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10741907.shtml",
-        "publishedAt": "2026-12-03T13:34:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T13:58:26.287+08:00",
+    "fetchedAt": "2026-12-03T14:08:38.276+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T13:58:27.011+08:00",
+      "fetchedAt": "2026-12-03T14:08:39.031+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T18:58:28.000+08:00"
+          "resetAt": "2026-12-03T19:08:40.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T13:58:27.014+08:00",
+      "fetchedAt": "2026-12-03T14:08:39.034+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T13:58:27.024+08:00",
+      "fetchedAt": "2026-12-03T14:08:39.043+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T13:58:27.025+08:00",
+      "fetchedAt": "2026-12-03T14:08:39.044+08:00",
       "error": "未启用",
       "disabled": true
     }
