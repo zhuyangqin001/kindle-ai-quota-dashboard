@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:50:27.201+08:00",
+  "updatedAt": "2026-12-04T00:00:39.625+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 16.3,
-    "feelsLikeC": 17.6,
+    "feelsLikeC": 17.5,
     "humidity": 96,
-    "windKph": 4.6,
+    "windKph": 5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:50:27.201+08:00",
+    "observedAt": "2026-12-04T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T00:00:39.626+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "英国提前迎来季节性流感潮 住院患者升至近年同期高位",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml",
+        "publishedAt": "2026-12-03T23:55:50.000+08:00"
+      },
+      {
+        "title": "成都混团世界杯：中国队拿下八连胜 王楚钦称尚未到真正硬仗",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742394.shtml",
+        "publishedAt": "2026-12-03T23:55:28.000+08:00"
+      },
+      {
+        "title": "国际刑警组织第94届全体大会在香港闭幕 通过多项重要决议",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742393.shtml",
+        "publishedAt": "2026-12-03T23:54:46.000+08:00"
+      },
+      {
+        "title": "李方慧：伤病不是阻碍，是磨炼心态的过程",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742397.shtml",
+        "publishedAt": "2026-12-03T23:52:54.000+08:00"
+      },
+      {
         "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
         "url": "https://www.chinanews.com.cn/jk/2026/12-03/10742396.shtml",
         "publishedAt": "2026-12-03T23:48:14.000+08:00"
-      },
-      {
-        "title": "21岁，坐着轮椅的他，想蹦极，想给爸妈买个大房子……",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742392.shtml",
-        "publishedAt": "2026-12-03T23:29:01.000+08:00"
-      },
-      {
-        "title": "温建飞任浙江义乌市委书记 张锡锋任义乌市代市长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml",
-        "publishedAt": "2026-12-03T23:24:19.000+08:00"
-      },
-      {
-        "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
-        "publishedAt": "2026-12-03T23:23:43.000+08:00"
-      },
-      {
-        "title": "清唱剧《我家就在岸上住》唱响冰城",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
-        "publishedAt": "2026-12-03T23:08:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:50:24.230+08:00",
+    "fetchedAt": "2026-12-04T00:00:36.856+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T23:50:24.972+08:00",
+      "fetchedAt": "2026-12-04T00:00:37.619+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 19,
-          "resetAt": "2026-12-04T00:47:22.000+08:00"
+          "resetAt": "2026-12-04T00:47:21.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 3,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:50:24.975+08:00",
+      "fetchedAt": "2026-12-04T00:00:37.623+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T23:50:24.985+08:00",
+      "fetchedAt": "2026-12-04T00:00:37.632+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T23:50:24.985+08:00",
+      "fetchedAt": "2026-12-04T00:00:37.632+08:00",
       "error": "未启用",
       "disabled": true
     }
