@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:40:14.396+08:00",
+  "updatedAt": "2026-12-03T23:50:27.201+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 16.3,
     "feelsLikeC": 17.6,
-    "humidity": 97,
-    "windKph": 4.4,
+    "humidity": 96,
+    "windKph": 4.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:40:14.396+08:00",
+    "observedAt": "2026-12-03T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T23:50:27.201+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10742396.shtml",
+        "publishedAt": "2026-12-03T23:48:14.000+08:00"
+      },
       {
         "title": "21岁，坐着轮椅的他，想蹦极，想给爸妈买个大房子……",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742392.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "清唱剧《我家就在岸上住》唱响冰城",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
         "publishedAt": "2026-12-03T23:08:44.000+08:00"
-      },
-      {
-        "title": "黎紫书再谈《流俗地》：我接近百分之百地完成了它",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742388.shtml",
-        "publishedAt": "2026-12-03T23:08:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:40:11.628+08:00",
+    "fetchedAt": "2026-12-03T23:50:24.230+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T23:40:12.395+08:00",
+      "fetchedAt": "2026-12-03T23:50:24.972+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:40:12.398+08:00",
+      "fetchedAt": "2026-12-03T23:50:24.975+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T23:40:12.407+08:00",
+      "fetchedAt": "2026-12-03T23:50:24.985+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T23:40:12.407+08:00",
+      "fetchedAt": "2026-12-03T23:50:24.985+08:00",
       "error": "未启用",
       "disabled": true
     }
