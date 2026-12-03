@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T22:18:28.265+08:00",
+  "updatedAt": "2026-12-03T22:28:40.950+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T22:18:28.265+08:00",
+    "fetchedAt": "2026-12-03T22:28:40.950+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "专访丨中国-东盟自贸区3.0版生效标志双方经贸关系质的提升——访印尼学者林优娜",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742350.shtml",
-        "publishedAt": "2026-12-03T22:11:17.000+08:00"
+        "title": "汕头海滨小镇焕新颜：连片土地改造激活区域经济",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742363.shtml",
+        "publishedAt": "2026-12-03T22:21:19.000+08:00"
       },
       {
-        "title": "中国经济看“新”｜各显“神通”，中国游戏和动画电影走红海外市场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742346.shtml",
-        "publishedAt": "2026-12-03T22:09:00.000+08:00"
+        "title": "300余名专家学者在云南昆明探讨南亚热点议题",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742360.shtml",
+        "publishedAt": "2026-12-03T22:20:41.000+08:00"
       },
       {
-        "title": "周一鸣：国际刑警组织全体大会圆满落幕 香港将与多方协作打击跨境犯罪",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742339.shtml",
-        "publishedAt": "2026-12-03T22:08:56.000+08:00"
+        "title": "学者谈西藏阿里考古：拓宽中华文明探源研究视野",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742347.shtml",
+        "publishedAt": "2026-12-03T22:19:47.000+08:00"
       },
       {
-        "title": "滑雪大跳台世界杯北京站：中国队刘梦婷等3人晋级决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742337.shtml",
-        "publishedAt": "2026-12-03T22:07:50.000+08:00"
+        "title": "广西桂林打造面向东盟的光模块出口基地",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742344.shtml",
+        "publishedAt": "2026-12-03T22:18:55.000+08:00"
       },
       {
-        "title": "9部门联合部署“人工智能+城市治理”行动 “城市治理智能体”要来了",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
-        "publishedAt": "2026-12-03T22:06:56.000+08:00"
+        "title": "日本民众集会反对政府“再军事化”动向",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742359.shtml",
+        "publishedAt": "2026-12-03T22:16:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T22:18:24.684+08:00",
+    "fetchedAt": "2026-12-03T22:28:37.522+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T22:18:25.282+08:00",
+      "fetchedAt": "2026-12-03T22:28:38.296+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 19,
-          "resetAt": "2026-12-04T00:47:22.000+08:00"
+          "resetAt": "2026-12-04T00:47:21.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 3,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T22:18:25.284+08:00",
+      "fetchedAt": "2026-12-03T22:28:38.299+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T22:18:25.290+08:00",
+      "fetchedAt": "2026-12-03T22:28:38.309+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T22:18:25.290+08:00",
+      "fetchedAt": "2026-12-03T22:28:38.310+08:00",
       "error": "未启用",
       "disabled": true
     }
