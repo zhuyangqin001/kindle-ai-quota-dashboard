@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T13:17:36.973+08:00",
+  "updatedAt": "2026-12-03T13:27:50.397+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T13:17:36.973+08:00",
+    "fetchedAt": "2026-12-03T13:27:50.398+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-03T13:00:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T13:17:34.253+08:00",
+    "fetchedAt": "2026-12-03T13:27:47.858+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T13:17:35.007+08:00",
+      "fetchedAt": "2026-12-03T13:27:48.560+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T18:17:36.000+08:00"
+          "resetAt": "2026-12-03T18:27:50.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T13:17:35.010+08:00",
+      "fetchedAt": "2026-12-03T13:27:48.563+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T13:17:35.019+08:00",
+      "fetchedAt": "2026-12-03T13:27:48.573+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T13:17:35.019+08:00",
+      "fetchedAt": "2026-12-03T13:27:48.573+08:00",
       "error": "未启用",
       "disabled": true
     }
