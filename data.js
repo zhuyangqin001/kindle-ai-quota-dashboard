@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T19:35:05.403+08:00",
+  "updatedAt": "2026-12-03T19:45:17.408+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.6,
-    "feelsLikeC": 21.2,
+    "tempC": 19.4,
+    "feelsLikeC": 21,
     "humidity": 87,
-    "windKph": 7,
+    "windKph": 6.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T19:35:05.403+08:00",
+    "observedAt": "2026-12-03T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T19:45:17.409+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "内蒙古 “撑伞人” 王燕：一个人找出路，一群人有奔头",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742195.shtml",
-        "publishedAt": "2026-12-03T19:27:34.000+08:00"
+        "title": "光影滩涂上的共富答卷 海外华文媒体“解码”福建霞浦向海而兴",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742205.shtml",
+        "publishedAt": "2026-12-03T19:36:28.000+08:00"
       },
       {
-        "title": "2026年中国新能源汽车行业用户满意度指数同比持平",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742194.shtml",
-        "publishedAt": "2026-12-03T19:21:09.000+08:00"
+        "title": "外资金融机构看好亚洲市场的投资机会",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742197.shtml",
+        "publishedAt": "2026-12-03T19:35:52.000+08:00"
       },
       {
-        "title": "重庆发布2026重庆民营企业100强榜单 入围门槛增幅创近五年新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742193.shtml",
-        "publishedAt": "2026-12-03T19:20:55.000+08:00"
+        "title": "普拉达集团宣布更名为1913集团",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742204.shtml",
+        "publishedAt": "2026-12-03T19:35:24.000+08:00"
       },
       {
-        "title": "重庆西部陆海新通道中老班列累计运输货值超50亿元",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742188.shtml",
-        "publishedAt": "2026-12-03T19:18:51.000+08:00"
+        "title": "从国际都市回到高原牧区 两名藏族大学生返乡记",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742203.shtml",
+        "publishedAt": "2026-12-03T19:34:22.000+08:00"
       },
       {
-        "title": "数字场景“扎根”街巷 山东夯实基层善治底座",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742181.shtml",
-        "publishedAt": "2026-12-03T19:13:21.000+08:00"
+        "title": "粤港澳大湾区五大机场签备忘录 促加强入境旅游合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742200.shtml",
+        "publishedAt": "2026-12-03T19:33:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T19:35:02.788+08:00",
+    "fetchedAt": "2026-12-03T19:45:14.692+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T19:35:03.529+08:00",
+      "fetchedAt": "2026-12-03T19:45:15.408+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T00:35:04.000+08:00"
+          "resetAt": "2026-12-04T00:45:17.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-10T19:35:04.000+08:00"
+          "resetAt": "2026-12-10T19:45:17.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T19:35:03.532+08:00",
+      "fetchedAt": "2026-12-03T19:45:15.411+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T19:35:03.542+08:00",
+      "fetchedAt": "2026-12-03T19:45:15.421+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T19:35:03.542+08:00",
+      "fetchedAt": "2026-12-03T19:45:15.421+08:00",
       "error": "未启用",
       "disabled": true
     }
