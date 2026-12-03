@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T10:44:34.407+08:00",
+  "updatedAt": "2026-12-03T10:54:46.343+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.8,
-    "feelsLikeC": 22.6,
-    "humidity": 80,
-    "windKph": 4.8,
+    "tempC": 21.2,
+    "feelsLikeC": 23,
+    "humidity": 77,
+    "windKph": 5.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T10:44:34.407+08:00",
+    "observedAt": "2026-12-03T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T10:54:46.343+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "两项集装箱运输电子数据交换相关国家标准发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741846.shtml",
-        "publishedAt": "2026-12-03T10:40:51.000+08:00"
+        "title": "中餐申遗传佳音 味入英伦寄共情",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741832.shtml",
+        "publishedAt": "2026-12-03T10:51:32.000+08:00"
       },
       {
-        "title": "壹视界·知行记丨红树林赴约，深圳为何给候鸟留白？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741805.shtml",
-        "publishedAt": "2026-12-03T10:40:17.000+08:00"
+        "title": "“石语”青田石雕艺术展在巴黎中国文化中心举办",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741833.shtml",
+        "publishedAt": "2026-12-03T10:50:46.000+08:00"
       },
       {
-        "title": "和羹之美，在于合异——“中餐”申遗成功的文明注脚",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741794.shtml",
-        "publishedAt": "2026-12-03T10:40:09.000+08:00"
+        "title": "民政部：进一步做好岁末年初困难群众兜底保障工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741837.shtml",
+        "publishedAt": "2026-12-03T10:49:42.000+08:00"
       },
       {
-        "title": "广东公布21项教科人一体化实践场景建设试点名单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741839.shtml",
-        "publishedAt": "2026-12-03T10:39:57.000+08:00"
+        "title": "探访成都太升法庭：以穿透式审判助推金融市场有序发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741836.shtml",
+        "publishedAt": "2026-12-03T10:49:14.000+08:00"
       },
       {
-        "title": "天天学习丨外交舞台上的“中国味道”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741801.shtml",
-        "publishedAt": "2026-12-03T10:39:51.000+08:00"
+        "title": "猛升温后又狠降温 为何近期会出现“大回暖”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741851.shtml",
+        "publishedAt": "2026-12-03T10:48:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T10:44:30.852+08:00",
+    "fetchedAt": "2026-12-03T10:54:43.537+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T10:44:31.579+08:00",
+      "fetchedAt": "2026-12-03T10:54:44.279+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T10:44:31.580+08:00",
+      "fetchedAt": "2026-12-03T10:54:44.282+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T10:44:31.589+08:00",
+      "fetchedAt": "2026-12-03T10:54:44.291+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T10:44:31.589+08:00",
+      "fetchedAt": "2026-12-03T10:54:44.291+08:00",
       "error": "未启用",
       "disabled": true
     }
