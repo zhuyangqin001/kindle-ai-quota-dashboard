@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T08:42:10.589+08:00",
+  "updatedAt": "2026-12-03T08:52:22.832+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "雨",
+    "iconKey": "rain",
     "tempC": 17.3,
-    "feelsLikeC": 18.6,
-    "humidity": 94,
-    "windKph": 5.3,
+    "feelsLikeC": 18.9,
+    "humidity": 95,
+    "windKph": 4.3,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T08:42:10.589+08:00",
+    "observedAt": "2026-12-03T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T08:52:22.833+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "入境游暴涨，老外漂洋过海来横店演戏",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741768.shtml",
+        "publishedAt": "2026-12-03T08:47:07.000+08:00"
+      },
       {
         "title": "第十届巴黎中国戏曲节拉开帷幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741764.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "短池游泳世锦赛：澳大利亚选手帕利斯特摘女子800米自由泳金牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212476.shtml",
         "publishedAt": "2026-12-03T08:31:01.000+08:00"
-      },
-      {
-        "title": "多一点独立思考，少一点AI依赖",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10741765.shtml",
-        "publishedAt": "2026-12-03T08:28:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T08:42:07.910+08:00",
+    "fetchedAt": "2026-12-03T08:52:20.211+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T08:42:08.655+08:00",
+      "fetchedAt": "2026-12-03T08:52:20.948+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T08:42:08.659+08:00",
+      "fetchedAt": "2026-12-03T08:52:20.951+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T08:42:08.668+08:00",
+      "fetchedAt": "2026-12-03T08:52:20.961+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T08:42:08.668+08:00",
+      "fetchedAt": "2026-12-03T08:52:20.962+08:00",
       "error": "未启用",
       "disabled": true
     }
