@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T14:18:53.410+08:00",
+  "updatedAt": "2026-12-03T14:29:05.582+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T14:18:53.410+08:00",
+    "fetchedAt": "2026-12-03T14:29:05.582+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆兵团城镇登记失业率持续保持在4%以内",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741927.shtml",
-        "publishedAt": "2026-12-03T14:14:37.000+08:00"
+        "title": "央行：将进一步完善人工智能企业融资支持体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741959.shtml",
+        "publishedAt": "2026-12-03T14:25:09.000+08:00"
       },
       {
-        "title": "这个小习惯，可能正让你变成“易胖体质”！",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741945.shtml",
-        "publishedAt": "2026-12-03T14:14:29.000+08:00"
+        "title": "台北市影音公会理事长：交流应是双向的",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741940.shtml",
+        "publishedAt": "2026-12-03T14:24:53.000+08:00"
       },
       {
-        "title": "新疆油田稠油低效水平井治理首试告捷",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741928.shtml",
-        "publishedAt": "2026-12-03T14:13:45.000+08:00"
+        "title": "中国“两高”等发布案例 从严惩处安全生产犯罪",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741939.shtml",
+        "publishedAt": "2026-12-03T14:23:43.000+08:00"
       },
       {
-        "title": "“熊猫侠”书写生命答卷：以热血守护万家灯火",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741929.shtml",
-        "publishedAt": "2026-12-03T14:12:55.000+08:00"
+        "title": "30万珍稀候鸟南下广东过冬，藏着何种生态密码？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741948.shtml",
+        "publishedAt": "2026-12-03T14:23:07.000+08:00"
       },
       {
-        "title": "日本物价上涨未止 防卫预算却连年走高 民众：大错特错",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741944.shtml",
-        "publishedAt": "2026-12-03T14:12:11.000+08:00"
+        "title": "未获授权却精准催缴 起底停车缴费“中间商”生意经",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741957.shtml",
+        "publishedAt": "2026-12-03T14:23:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T14:18:50.711+08:00",
+    "fetchedAt": "2026-12-03T14:29:02.725+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T14:18:51.456+08:00",
+      "fetchedAt": "2026-12-03T14:29:03.454+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T19:18:53.000+08:00"
+          "resetAt": "2026-12-03T19:29:05.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T14:18:51.460+08:00",
+      "fetchedAt": "2026-12-03T14:29:03.457+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:18:51.469+08:00",
+      "fetchedAt": "2026-12-03T14:29:03.466+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T14:18:51.469+08:00",
+      "fetchedAt": "2026-12-03T14:29:03.466+08:00",
       "error": "未启用",
       "disabled": true
     }
