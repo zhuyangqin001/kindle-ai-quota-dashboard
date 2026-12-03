@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T08:01:22.475+08:00",
+  "updatedAt": "2026-12-03T08:11:34.945+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T08:01:22.475+08:00",
+    "fetchedAt": "2026-12-03T08:11:34.945+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "年轻人发朋友圈晒快乐为何多了一层顾虑",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741759.shtml",
+        "publishedAt": "2026-12-03T08:02:21.000+08:00"
+      },
+      {
+        "title": "4日起中东部将有大范围雨雪天气 苏皖川渝等地有大雾",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741755.shtml",
+        "publishedAt": "2026-12-03T08:01:35.000+08:00"
+      },
+      {
+        "title": "短池游泳世锦赛：美国选手柯赞摘女子100米仰泳金牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212465.shtml",
+        "publishedAt": "2026-12-03T07:56:34.000+08:00"
+      },
       {
         "title": "短池游泳世锦赛：徐嘉余打破男子100米仰泳亚洲纪录获得铜牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212462.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "月起薪达1.8万元！这类人才急缺",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741753.shtml",
         "publishedAt": "2026-12-03T07:44:18.000+08:00"
-      },
-      {
-        "title": "静电有可能诱发心血管疾病？冬天到底哪些因素会给心脏带来负担",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741752.shtml",
-        "publishedAt": "2026-12-03T07:41:18.000+08:00"
-      },
-      {
-        "title": "短池游泳世锦赛：李冰洁摘女子800米自由泳银牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212457.shtml",
-        "publishedAt": "2026-12-03T07:40:10.000+08:00"
-      },
-      {
-        "title": "数字人民币薪资发放场景持续扩容——从“尝鲜”走向“常用”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741750.shtml",
-        "publishedAt": "2026-12-03T07:34:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T08:01:19.875+08:00",
+    "fetchedAt": "2026-12-03T08:11:32.300+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T08:01:20.628+08:00",
+      "fetchedAt": "2026-12-03T08:11:33.059+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 1,
+          "usedPct": 4,
           "resetAt": "2026-12-03T13:00:23.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T08:01:20.632+08:00",
+      "fetchedAt": "2026-12-03T08:11:33.062+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T08:01:20.641+08:00",
+      "fetchedAt": "2026-12-03T08:11:33.072+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T08:01:20.641+08:00",
+      "fetchedAt": "2026-12-03T08:11:33.072+08:00",
       "error": "未启用",
       "disabled": true
     }
