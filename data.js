@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T21:47:48.127+08:00",
+  "updatedAt": "2026-12-03T21:58:01.825+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T21:47:48.127+08:00",
+    "fetchedAt": "2026-12-03T21:58:01.825+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "哈尔滨音乐长廊网红大雪人预计12月15日正式亮相",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742313.shtml",
-        "publishedAt": "2026-12-03T21:40:49.000+08:00"
+        "title": "第十一届世界潮商大会在柬埔寨举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742309.shtml",
+        "publishedAt": "2026-12-03T21:49:09.000+08:00"
       },
       {
-        "title": "2026粤港澳院士峰会·全国重点实验室技术成果大湾区对接大会在穗举行",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742312.shtml",
-        "publishedAt": "2026-12-03T21:40:21.000+08:00"
+        "title": "泰国启动“100泰铢游泰国”项目提振旅游市场",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742295.shtml",
+        "publishedAt": "2026-12-03T21:48:41.000+08:00"
       },
       {
-        "title": "第三届“我把家乡唱给你听·海峡情”颁奖典礼在福州举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742299.shtml",
-        "publishedAt": "2026-12-03T21:39:23.000+08:00"
+        "title": "俄军空袭乌克兰首都基辅致5死29伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742274.shtml",
+        "publishedAt": "2026-12-03T21:48:11.000+08:00"
       },
       {
-        "title": "中越边境广西浦寨新增出入境受理点 便利跨境商贸旅游",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742298.shtml",
-        "publishedAt": "2026-12-03T21:38:41.000+08:00"
+        "title": "在人民大会堂，共上一堂“宪法课”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742322.shtml",
+        "publishedAt": "2026-12-03T21:47:47.000+08:00"
       },
       {
-        "title": "郑永年：以“南海I号”为样本 构建中国全球化叙事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742297.shtml",
-        "publishedAt": "2026-12-03T21:38:35.000+08:00"
+        "title": "一见·“不朽之作”，总书记这样评价一篇新闻通讯",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742261.shtml",
+        "publishedAt": "2026-12-03T21:47:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T21:47:45.760+08:00",
+    "fetchedAt": "2026-12-03T21:57:59.129+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T21:47:46.323+08:00",
+      "fetchedAt": "2026-12-03T21:57:59.689+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T21:47:46.326+08:00",
+      "fetchedAt": "2026-12-03T21:57:59.692+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T21:47:46.334+08:00",
+      "fetchedAt": "2026-12-03T21:57:59.698+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T21:47:46.334+08:00",
+      "fetchedAt": "2026-12-03T21:57:59.698+08:00",
       "error": "未启用",
       "disabled": true
     }
