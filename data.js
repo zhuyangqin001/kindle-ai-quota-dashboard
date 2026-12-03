@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T22:28:40.950+08:00",
+  "updatedAt": "2026-12-03T22:38:54.871+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.8,
-    "feelsLikeC": 18.3,
+    "tempC": 16.6,
+    "feelsLikeC": 18.1,
     "humidity": 96,
-    "windKph": 3.6,
+    "windKph": 3.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T22:28:40.950+08:00",
+    "observedAt": "2026-12-03T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T22:38:54.871+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "汕头海滨小镇焕新颜：连片土地改造激活区域经济",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742363.shtml",
-        "publishedAt": "2026-12-03T22:21:19.000+08:00"
+        "title": "逾1800人参与大湾区超高层建筑火灾扑救演习",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742371.shtml",
+        "publishedAt": "2026-12-03T22:30:40.000+08:00"
       },
       {
-        "title": "300余名专家学者在云南昆明探讨南亚热点议题",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742360.shtml",
-        "publishedAt": "2026-12-03T22:20:41.000+08:00"
+        "title": "雨林深处这些“隐藏高手”藏不住了",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742370.shtml",
+        "publishedAt": "2026-12-03T22:29:36.000+08:00"
       },
       {
-        "title": "学者谈西藏阿里考古：拓宽中华文明探源研究视野",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742347.shtml",
-        "publishedAt": "2026-12-03T22:19:47.000+08:00"
+        "title": "中老铁路开通五周年：大通道架起两国经贸民心大桥",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742357.shtml",
+        "publishedAt": "2026-12-03T22:25:25.000+08:00"
       },
       {
-        "title": "广西桂林打造面向东盟的光模块出口基地",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742344.shtml",
-        "publishedAt": "2026-12-03T22:18:55.000+08:00"
+        "title": "中哈粮食交易示范推进会在新疆举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742367.shtml",
+        "publishedAt": "2026-12-03T22:24:15.000+08:00"
       },
       {
-        "title": "日本民众集会反对政府“再军事化”动向",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742359.shtml",
-        "publishedAt": "2026-12-03T22:16:57.000+08:00"
+        "title": "货值超千万元 成都“温江造”智能食品装备启程发往尼泊尔",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742356.shtml",
+        "publishedAt": "2026-12-03T22:23:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T22:28:37.522+08:00",
+    "fetchedAt": "2026-12-03T22:38:52.144+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T22:28:38.296+08:00",
+      "fetchedAt": "2026-12-03T22:38:52.917+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T22:28:38.299+08:00",
+      "fetchedAt": "2026-12-03T22:38:52.920+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T22:28:38.309+08:00",
+      "fetchedAt": "2026-12-03T22:38:52.930+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T22:28:38.310+08:00",
+      "fetchedAt": "2026-12-03T22:38:52.930+08:00",
       "error": "未启用",
       "disabled": true
     }
