@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T09:02:34.969+08:00",
+  "updatedAt": "2026-12-03T09:12:48.876+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T09:02:34.970+08:00",
+    "fetchedAt": "2026-12-03T09:12:48.876+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "文化“新三样”持续走红 国潮出海正青春",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741771.shtml",
+        "publishedAt": "2026-12-03T09:03:54.000+08:00"
+      },
+      {
+        "title": "第十届巴黎中国戏曲节揭幕",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212479.shtml",
+        "publishedAt": "2026-12-03T09:00:12.000+08:00"
+      },
       {
         "title": "谈崩了！阿联酋宣布“退群”，苏丹停火希望渺茫",
         "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741769.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "第十届巴黎中国戏曲节拉开帷幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741764.shtml",
         "publishedAt": "2026-12-03T08:33:20.000+08:00"
-      },
-      {
-        "title": "绳子崩断秒变“伤人利器” 千万别这样拖车",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741767.shtml",
-        "publishedAt": "2026-12-03T08:32:06.000+08:00"
-      },
-      {
-        "title": "甘肃张掖甘州区通报风电项目影响兔狲调查结果",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741761.shtml",
-        "publishedAt": "2026-12-03T08:31:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T09:02:32.344+08:00",
+    "fetchedAt": "2026-12-03T09:12:46.250+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T09:02:33.074+08:00",
+      "fetchedAt": "2026-12-03T09:12:46.989+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T09:02:33.077+08:00",
+      "fetchedAt": "2026-12-03T09:12:46.992+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T09:02:33.087+08:00",
+      "fetchedAt": "2026-12-03T09:12:47.001+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T09:02:33.087+08:00",
+      "fetchedAt": "2026-12-03T09:12:47.001+08:00",
       "error": "未启用",
       "disabled": true
     }
