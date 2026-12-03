@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T12:26:35.833+08:00",
+  "updatedAt": "2026-12-03T12:36:48.501+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 23.8,
-    "feelsLikeC": 25.3,
-    "humidity": 66,
-    "windKph": 6.6,
+    "tempC": 24,
+    "feelsLikeC": 25.5,
+    "humidity": 65,
+    "windKph": 6.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T12:26:35.833+08:00",
+    "observedAt": "2026-12-03T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T12:36:48.502+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "世界银行下调菲律宾2026年经济增长预期至2.5%",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741877.shtml",
+        "publishedAt": "2026-12-03T12:22:17.000+08:00"
+      },
+      {
+        "title": "鲁迅长孙寄语澳门青年:可以锋利，也可以温润，但一定要真实",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10741896.shtml",
+        "publishedAt": "2026-12-03T12:21:57.000+08:00"
+      },
+      {
+        "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741897.shtml",
+        "publishedAt": "2026-12-03T12:20:27.000+08:00"
+      },
+      {
+        "title": "中央军委印发《关于加强和改进选人用人工作的若干措施》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741895.shtml",
+        "publishedAt": "2026-12-03T12:19:59.000+08:00"
+      },
+      {
         "title": "鸟蛋“破壳而出”有何秘密？研究揭示具外壳坚硬与内膜弹性双重特性",
         "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741834.shtml",
         "publishedAt": "2026-12-03T12:06:54.000+08:00"
-      },
-      {
-        "title": "智利车厘子上岸了！开柜两小时卖八成 全国采购商涌入“抢鲜”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741893.shtml",
-        "publishedAt": "2026-12-03T11:57:51.000+08:00"
-      },
-      {
-        "title": "财政部有关负责人就“1+10”对话会答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741890.shtml",
-        "publishedAt": "2026-12-03T11:45:09.000+08:00"
-      },
-      {
-        "title": "一枚银针的“三重刻度”——文山郑保骨伤科医院守护边疆健康与民族团结的实践",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741887.shtml",
-        "publishedAt": "2026-12-03T11:38:50.000+08:00"
-      },
-      {
-        "title": "从南极冰穹到高原星河",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741886.shtml",
-        "publishedAt": "2026-12-03T11:38:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T12:26:33.168+08:00",
+    "fetchedAt": "2026-12-03T12:36:45.678+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T12:26:33.900+08:00",
+      "fetchedAt": "2026-12-03T12:36:46.416+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T19:54:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T12:26:33.903+08:00",
+      "fetchedAt": "2026-12-03T12:36:46.419+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T12:26:33.913+08:00",
+      "fetchedAt": "2026-12-03T12:36:46.428+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T12:26:33.913+08:00",
+      "fetchedAt": "2026-12-03T12:36:46.428+08:00",
       "error": "未启用",
       "disabled": true
     }
