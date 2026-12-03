@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T07:19:35.464+08:00",
+  "updatedAt": "2026-12-04T07:29:47.659+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T07:19:35.464+08:00",
+    "fetchedAt": "2026-12-04T07:29:47.659+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "当骗局“混进”大学生活，高校师生如何应对",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742423.shtml",
+        "publishedAt": "2026-12-04T07:21:27.000+08:00"
+      },
       {
         "title": "高校给师生发“Token”，会改变什么",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "英国将禁止公共部门支付勒索软件赎金",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
         "publishedAt": "2026-12-04T07:09:04.000+08:00"
-      },
-      {
-        "title": "北京短池世锦赛：中国选手唐钱婷、张展硕摘金",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742417.shtml",
-        "publishedAt": "2026-12-04T07:09:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T07:19:32.863+08:00",
+    "fetchedAt": "2026-12-04T07:29:45.049+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T07:19:33.577+08:00",
+      "fetchedAt": "2026-12-04T07:29:45.788+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T12:19:35.000+08:00"
+          "resetAt": "2026-12-04T12:29:47.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T07:19:33.580+08:00",
+      "fetchedAt": "2026-12-04T07:29:45.791+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T07:19:33.589+08:00",
+      "fetchedAt": "2026-12-04T07:29:45.801+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T07:19:33.589+08:00",
+      "fetchedAt": "2026-12-04T07:29:45.801+08:00",
       "error": "未启用",
       "disabled": true
     }
