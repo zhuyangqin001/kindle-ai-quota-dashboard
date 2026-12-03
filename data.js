@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T00:41:29.559+08:00",
+  "updatedAt": "2026-12-04T00:51:42.002+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.5,
+    "tempC": 16.6,
     "feelsLikeC": 17.5,
-    "humidity": 96,
-    "windKph": 6.1,
+    "humidity": 95,
+    "windKph": 7.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T00:41:29.559+08:00",
+    "observedAt": "2026-12-04T00:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T00:51:42.002+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
+        "publishedAt": "2026-12-04T00:49:02.000+08:00"
+      },
+      {
+        "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
+        "publishedAt": "2026-12-04T00:47:46.000+08:00"
+      },
+      {
+        "title": "外交部：日方应立即停止一切侵权挑衅举动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+        "publishedAt": "2026-12-04T00:47:36.000+08:00"
+      },
       {
         "title": "特朗普否认考虑撤换美防长赫格塞思",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
         "publishedAt": "2026-12-04T00:32:19.000+08:00"
-      },
-      {
-        "title": "英国提前迎来季节性流感潮 住院患者升至近年同期高位",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml",
-        "publishedAt": "2026-12-03T23:55:50.000+08:00"
-      },
-      {
-        "title": "成都混团世界杯：中国队拿下八连胜 王楚钦称尚未到真正硬仗",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742394.shtml",
-        "publishedAt": "2026-12-03T23:55:28.000+08:00"
-      },
-      {
-        "title": "国际刑警组织第94届全体大会在香港闭幕 通过多项重要决议",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742393.shtml",
-        "publishedAt": "2026-12-03T23:54:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T00:41:26.877+08:00",
+    "fetchedAt": "2026-12-04T00:51:39.354+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T00:41:27.620+08:00",
+      "fetchedAt": "2026-12-04T00:51:40.087+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 19,
-          "resetAt": "2026-12-04T00:47:21.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-04T05:51:41.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T00:41:27.623+08:00",
+      "fetchedAt": "2026-12-04T00:51:40.090+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T00:41:27.632+08:00",
+      "fetchedAt": "2026-12-04T00:51:40.100+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T00:41:27.633+08:00",
+      "fetchedAt": "2026-12-04T00:51:40.100+08:00",
       "error": "未启用",
       "disabled": true
     }
