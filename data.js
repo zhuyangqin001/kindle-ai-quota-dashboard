@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T18:54:23.426+08:00",
+  "updatedAt": "2026-12-03T19:04:35.819+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 20.2,
-    "feelsLikeC": 21.7,
-    "humidity": 84,
-    "windKph": 8.3,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 20,
+    "feelsLikeC": 21.5,
+    "humidity": 85,
+    "windKph": 8.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T18:54:23.426+08:00",
+    "observedAt": "2026-12-03T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T19:04:35.819+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "东西问丨邢颖：一张中国餐桌，何以映照半部世界交流史？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-03/10742165.shtml",
-        "publishedAt": "2026-12-03T18:40:07.000+08:00"
+        "title": "国家发改委围绕基础设施等领域向民企推介46个投资项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742173.shtml",
+        "publishedAt": "2026-12-03T18:53:52.000+08:00"
       },
       {
-        "title": "福建清流携手中央音乐学院共建王连三艺术传承与创新实践基地",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742166.shtml",
-        "publishedAt": "2026-12-03T18:38:19.000+08:00"
+        "title": "2026中国—东盟智库论坛在南宁举行 共商数智创新发展",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742174.shtml",
+        "publishedAt": "2026-12-03T18:52:24.000+08:00"
       },
       {
-        "title": "用镜头给认知投毒，洗不白罪恶历史｜新漫评",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742162.shtml",
-        "publishedAt": "2026-12-03T18:31:57.000+08:00"
+        "title": "22年助学20余万元 长沙退休大学教师把助学“藏”进日常",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742171.shtml",
+        "publishedAt": "2026-12-03T18:51:56.000+08:00"
       },
       {
-        "title": "聚焦在探索中突破 “新时代诗歌研讨会”举办",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742163.shtml",
-        "publishedAt": "2026-12-03T18:31:53.000+08:00"
+        "title": "（乡村行·看振兴）江西万安：统战搭台 荒山种药铺就林下生金路",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10742178.shtml",
+        "publishedAt": "2026-12-03T18:51:28.000+08:00"
       },
       {
-        "title": "市场监管总局通报2026年第三季度全国食品安全监督抽检情况",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742156.shtml",
-        "publishedAt": "2026-12-03T18:31:27.000+08:00"
+        "title": "“哈尔滨冰雪大世界”号高铁开行 打造“移动冰雪名片”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742175.shtml",
+        "publishedAt": "2026-12-03T18:50:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T18:54:20.860+08:00",
+    "fetchedAt": "2026-12-03T19:04:33.497+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T18:54:21.528+08:00",
+      "fetchedAt": "2026-12-03T19:04:34.021+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T23:54:23.000+08:00"
+          "resetAt": "2026-12-04T00:04:35.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-10T18:54:23.000+08:00"
+          "resetAt": "2026-12-10T19:04:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T18:54:21.529+08:00",
+      "fetchedAt": "2026-12-03T19:04:34.023+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T18:54:21.536+08:00",
+      "fetchedAt": "2026-12-03T19:04:34.029+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T18:54:21.536+08:00",
+      "fetchedAt": "2026-12-03T19:04:34.029+08:00",
       "error": "未启用",
       "disabled": true
     }
