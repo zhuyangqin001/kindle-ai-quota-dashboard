@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T16:21:20.318+08:00",
+  "updatedAt": "2026-12-03T16:31:31.962+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 23.9,
-    "feelsLikeC": 25.1,
-    "humidity": 66,
-    "windKph": 8.4,
+    "tempC": 23.5,
+    "feelsLikeC": 24.7,
+    "humidity": 68,
+    "windKph": 8.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T16:21:20.318+08:00",
+    "observedAt": "2026-12-03T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T16:31:31.962+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月6日前中国南方大部气温料较常年同期偏高6℃或以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742034.shtml",
-        "publishedAt": "2026-12-03T16:16:59.000+08:00"
+        "title": "一口芝麻糖吃得“满地找牙” 牙冠脱落记住这三步",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10742055.shtml",
+        "publishedAt": "2026-12-03T16:26:32.000+08:00"
       },
       {
-        "title": "“暖”出圈！又一国产“神器”海外爆单",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742047.shtml",
-        "publishedAt": "2026-12-03T16:16:55.000+08:00"
+        "title": "一座城何以成为“人生主场”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10742052.shtml",
+        "publishedAt": "2026-12-03T16:25:58.000+08:00"
       },
       {
-        "title": "成都至奥克兰往返直飞航线复航 系中国中西部唯一直飞新西兰客运航线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742031.shtml",
-        "publishedAt": "2026-12-03T16:15:47.000+08:00"
+        "title": "潮水间，长出全国最大的连片“海上森林”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742058.shtml",
+        "publishedAt": "2026-12-03T16:25:14.000+08:00"
       },
       {
-        "title": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742033.shtml",
-        "publishedAt": "2026-12-03T16:12:17.000+08:00"
+        "title": "广州崛起平台型新国企集群 3年育成12家平台型新国企",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742048.shtml",
+        "publishedAt": "2026-12-03T16:24:28.000+08:00"
       },
       {
-        "title": "从车间田间到最高立法机关 群众意见搭上“直通车”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742045.shtml",
-        "publishedAt": "2026-12-03T16:11:55.000+08:00"
+        "title": "从实验室到生产线 湖北促进科创成果落地生金",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742054.shtml",
+        "publishedAt": "2026-12-03T16:24:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T16:21:17.749+08:00",
+    "fetchedAt": "2026-12-03T16:31:29.205+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T16:21:18.134+08:00",
+      "fetchedAt": "2026-12-03T16:31:29.952+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T21:21:19.000+08:00"
+          "resetAt": "2026-12-03T21:31:31.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-10T16:21:19.000+08:00"
+          "resetAt": "2026-12-10T16:31:31.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T16:21:18.137+08:00",
+      "fetchedAt": "2026-12-03T16:31:29.955+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T16:21:18.142+08:00",
+      "fetchedAt": "2026-12-03T16:31:29.964+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T16:21:18.142+08:00",
+      "fetchedAt": "2026-12-03T16:31:29.965+08:00",
       "error": "未启用",
       "disabled": true
     }
