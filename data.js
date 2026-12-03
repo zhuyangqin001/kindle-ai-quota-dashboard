@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T20:46:32.645+08:00",
+  "updatedAt": "2026-12-03T20:56:44.888+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-03T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T20:46:32.645+08:00",
+    "fetchedAt": "2026-12-03T20:56:44.888+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "山西公布高堆遗址发掘成果 揭示晋南史前文化交流线索",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742230.shtml",
+        "publishedAt": "2026-12-03T20:49:18.000+08:00"
+      },
+      {
+        "title": "中缅边境云南打洛口岸今年出入境旅客破200万人次",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742228.shtml",
+        "publishedAt": "2026-12-03T20:48:22.000+08:00"
+      },
+      {
+        "title": "山西多措强化电诈“资金链”治理 守牢民众“钱袋子”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742236.shtml",
+        "publishedAt": "2026-12-03T20:48:06.000+08:00"
+      },
+      {
+        "title": "合肥至香港再添直飞航线 每周航班量增至8班",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742227.shtml",
+        "publishedAt": "2026-12-03T20:47:56.000+08:00"
+      },
+      {
         "title": "联合国冰冻圈科学行动十年会议在北京举行 协调实施共同愿景",
         "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742260.shtml",
         "publishedAt": "2026-12-03T20:43:04.000+08:00"
-      },
-      {
-        "title": "杭州最年轻行政区“押注”年轻人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742259.shtml",
-        "publishedAt": "2026-12-03T20:41:22.000+08:00"
-      },
-      {
-        "title": "十五日闯关尘埃落定 《两京十五日》收官",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742248.shtml",
-        "publishedAt": "2026-12-03T20:40:34.000+08:00"
-      },
-      {
-        "title": "香港民航处与马来西亚、阿曼签署低空经济合作文件",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742249.shtml",
-        "publishedAt": "2026-12-03T20:39:54.000+08:00"
-      },
-      {
-        "title": "湖南启动“人工智能进万家”活动 以旧换新拓展智能消费空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742258.shtml",
-        "publishedAt": "2026-12-03T20:39:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T20:46:29.650+08:00",
+    "fetchedAt": "2026-12-03T20:56:42.328+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T20:46:30.406+08:00",
+      "fetchedAt": "2026-12-03T20:56:42.992+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 7,
-          "resetAt": "2026-12-04T00:47:22.000+08:00"
+          "resetAt": "2026-12-04T00:47:21.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T20:46:30.410+08:00",
+      "fetchedAt": "2026-12-03T20:56:42.996+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T20:46:30.419+08:00",
+      "fetchedAt": "2026-12-03T20:56:43.004+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T20:46:30.420+08:00",
+      "fetchedAt": "2026-12-03T20:56:43.004+08:00",
       "error": "未启用",
       "disabled": true
     }
