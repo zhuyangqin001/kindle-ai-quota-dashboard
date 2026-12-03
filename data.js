@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:30:01.161+08:00",
+  "updatedAt": "2026-12-03T23:40:14.396+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.4,
-    "feelsLikeC": 17.7,
+    "tempC": 16.3,
+    "feelsLikeC": 17.6,
     "humidity": 97,
-    "windKph": 4.1,
+    "windKph": 4.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-03T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:30:01.161+08:00",
+    "observedAt": "2026-12-03T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T23:40:14.396+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "21岁，坐着轮椅的他，想蹦极，想给爸妈买个大房子……",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742392.shtml",
+        "publishedAt": "2026-12-03T23:29:01.000+08:00"
+      },
+      {
+        "title": "温建飞任浙江义乌市委书记 张锡锋任义乌市代市长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml",
+        "publishedAt": "2026-12-03T23:24:19.000+08:00"
+      },
+      {
+        "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
+        "publishedAt": "2026-12-03T23:23:43.000+08:00"
+      },
       {
         "title": "清唱剧《我家就在岸上住》唱响冰城",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "黎紫书再谈《流俗地》：我接近百分之百地完成了它",
         "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742388.shtml",
         "publishedAt": "2026-12-03T23:08:02.000+08:00"
-      },
-      {
-        "title": "河北唐山多点搭建平台助残障人士就业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742382.shtml",
-        "publishedAt": "2026-12-03T23:06:04.000+08:00"
-      },
-      {
-        "title": "侨商侨校双向赋能广州国际商业港建设",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10742381.shtml",
-        "publishedAt": "2026-12-03T23:05:18.000+08:00"
-      },
-      {
-        "title": "如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml",
-        "publishedAt": "2026-12-03T23:04:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:29:58.272+08:00",
+    "fetchedAt": "2026-12-03T23:40:11.628+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-03T23:29:59.017+08:00",
+      "fetchedAt": "2026-12-03T23:40:12.395+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:29:59.021+08:00",
+      "fetchedAt": "2026-12-03T23:40:12.398+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T23:29:59.030+08:00",
+      "fetchedAt": "2026-12-03T23:40:12.407+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T23:29:59.031+08:00",
+      "fetchedAt": "2026-12-03T23:40:12.407+08:00",
       "error": "未启用",
       "disabled": true
     }
