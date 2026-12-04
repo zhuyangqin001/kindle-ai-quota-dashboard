@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T19:33:52.572+08:00",
+  "updatedAt": "2026-12-04T19:44:07.907+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T19:33:52.572+08:00",
+    "fetchedAt": "2026-12-04T19:44:07.907+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "锡林郭勒冬景：雾凇映远山，驼铃响雪原",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742941.shtml",
-        "publishedAt": "2026-12-04T19:24:20.000+08:00"
+        "title": "河北石家庄多元演艺形态带火冬日夜经济",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742951.shtml",
+        "publishedAt": "2026-12-04T19:35:35.000+08:00"
       },
       {
-        "title": "内蒙古复胜村：盐碱地里开出“小红花”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742949.shtml",
-        "publishedAt": "2026-12-04T19:24:10.000+08:00"
+        "title": "农业农村部和中国气象局联合发布农牧业雪灾风险预警",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742896.shtml",
+        "publishedAt": "2026-12-04T19:31:59.000+08:00"
       },
       {
-        "title": "助力企业“回血再生” 今年前11个月河南修复信用3.98万家次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742948.shtml",
-        "publishedAt": "2026-12-04T19:23:06.000+08:00"
+        "title": "内蒙古草原小城锡林浩特：雾凇映清辉 景致美如画",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742945.shtml",
+        "publishedAt": "2026-12-04T19:30:07.000+08:00"
       },
       {
-        "title": "菲律宾副总统莎拉·杜特尔特首次出席弹劾审判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742947.shtml",
-        "publishedAt": "2026-12-04T19:21:44.000+08:00"
+        "title": "侨智聚力破卡点 福州市集中签约10个科技“揭榜挂帅”项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742950.shtml",
+        "publishedAt": "2026-12-04T19:27:42.000+08:00"
       },
       {
-        "title": "探访内蒙古乌兰察布黄旗海自然保护区",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742939.shtml",
-        "publishedAt": "2026-12-04T19:19:38.000+08:00"
+        "title": "探访乌兰察布（京蒙）人才科创园",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742943.shtml",
+        "publishedAt": "2026-12-04T19:26:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T19:33:49.783+08:00",
+    "fetchedAt": "2026-12-04T19:44:05.124+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T19:33:50.546+08:00",
+      "fetchedAt": "2026-12-04T19:44:05.869+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T19:33:50.549+08:00",
+      "fetchedAt": "2026-12-04T19:44:05.873+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T19:33:50.558+08:00",
+      "fetchedAt": "2026-12-04T19:44:05.882+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T19:33:50.559+08:00",
+      "fetchedAt": "2026-12-04T19:44:05.883+08:00",
       "error": "未启用",
       "disabled": true
     }
