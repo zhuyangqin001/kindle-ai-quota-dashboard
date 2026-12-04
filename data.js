@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T19:03:16.540+08:00",
+  "updatedAt": "2026-12-04T19:13:27.861+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T19:03:16.540+08:00",
+    "fetchedAt": "2026-12-04T19:13:27.861+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-04T18:42:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T19:03:14.077+08:00",
+    "fetchedAt": "2026-12-04T19:13:25.201+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T19:03:14.726+08:00",
+      "fetchedAt": "2026-12-04T19:13:25.689+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
+          "usedPct": 5,
           "resetAt": "2026-12-04T23:57:06.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 4,
+          "usedPct": 5,
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T19:03:14.729+08:00",
+      "fetchedAt": "2026-12-04T19:13:25.691+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T19:03:14.739+08:00",
+      "fetchedAt": "2026-12-04T19:13:25.697+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T19:03:14.739+08:00",
+      "fetchedAt": "2026-12-04T19:13:25.697+08:00",
       "error": "未启用",
       "disabled": true
     }
