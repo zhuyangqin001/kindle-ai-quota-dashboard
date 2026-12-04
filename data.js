@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T10:53:53.298+08:00",
+  "updatedAt": "2026-12-04T11:04:04.772+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20.6,
-    "feelsLikeC": 22.7,
-    "humidity": 80,
-    "windKph": 2.5,
+    "tempC": 21.2,
+    "feelsLikeC": 23.3,
+    "humidity": 78,
+    "windKph": 2.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T10:53:53.298+08:00",
+    "observedAt": "2026-12-04T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T11:04:04.772+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742528.shtml",
-        "publishedAt": "2026-12-04T10:44:14.000+08:00"
+        "title": "教育部：推动均衡发展向学前和高中延伸",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742576.shtml",
+        "publishedAt": "2026-12-04T10:54:01.000+08:00"
       },
       {
-        "title": "“光”破局，“链”兴城 长春加速建设中国光电城",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742550.shtml",
-        "publishedAt": "2026-12-04T10:41:02.000+08:00"
+        "title": "海内外15名选手晋级第三届世界闽南语青年歌手大赛总决赛",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742558.shtml",
+        "publishedAt": "2026-12-04T10:53:09.000+08:00"
       },
       {
-        "title": "教育部：义务教育免试就近入学全面落地",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742548.shtml",
-        "publishedAt": "2026-12-04T10:40:36.000+08:00"
+        "title": "稳中有进，新动能更强劲",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742534.shtml",
+        "publishedAt": "2026-12-04T10:52:33.000+08:00"
       },
       {
-        "title": "教育部：义务教育教师近九成本科以上学历",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742547.shtml",
-        "publishedAt": "2026-12-04T10:38:38.000+08:00"
+        "title": "探营2026年广州国际灯光节",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742561.shtml",
+        "publishedAt": "2026-12-04T10:52:27.000+08:00"
       },
       {
-        "title": "携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742504.shtml",
-        "publishedAt": "2026-12-04T10:37:50.000+08:00"
+        "title": "法治护航促发展 普法课堂进商会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742573.shtml",
+        "publishedAt": "2026-12-04T10:52:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T10:53:50.520+08:00",
+    "fetchedAt": "2026-12-04T11:04:02.226+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T10:53:51.264+08:00",
+      "fetchedAt": "2026-12-04T11:04:02.971+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T10:53:51.267+08:00",
+      "fetchedAt": "2026-12-04T11:04:02.974+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:53:51.277+08:00",
+      "fetchedAt": "2026-12-04T11:04:02.983+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:53:51.277+08:00",
+      "fetchedAt": "2026-12-04T11:04:02.984+08:00",
       "error": "未启用",
       "disabled": true
     }
