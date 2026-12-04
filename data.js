@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T14:48:17.713+08:00",
+  "updatedAt": "2026-12-04T14:58:29.541+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T14:48:17.713+08:00",
+    "fetchedAt": "2026-12-04T14:58:29.542+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "烟台民建基层组织积极学习党的二十届五中全会精神",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742691.shtml",
+        "publishedAt": "2026-12-04T14:50:57.000+08:00"
+      },
+      {
+        "title": "上海马拉松迎30周年 赛事终点首次调整",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742689.shtml",
+        "publishedAt": "2026-12-04T14:50:19.000+08:00"
+      },
+      {
+        "title": "抚州民盟走进西邓村，把冬日暖意送到老人身边",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742688.shtml",
+        "publishedAt": "2026-12-04T14:46:51.000+08:00"
+      },
+      {
+        "title": "第四届广东林业博览会现场签约金额超193亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742687.shtml",
+        "publishedAt": "2026-12-04T14:44:13.000+08:00"
+      },
+      {
         "title": "近百只东方白鹳飞抵江西九江八里湖水域",
         "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742627.shtml",
         "publishedAt": "2026-12-04T14:42:09.000+08:00"
-      },
-      {
-        "title": "河南将有持续雨雪大风降温天气 局部暴雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742684.shtml",
-        "publishedAt": "2026-12-04T14:41:41.000+08:00"
-      },
-      {
-        "title": "官方称中国基础教育总体达到世界高收入国家平均水平",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742683.shtml",
-        "publishedAt": "2026-12-04T14:40:23.000+08:00"
-      },
-      {
-        "title": "我国牵头制定！核电安全仪控领域又一国际标准正式发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742685.shtml",
-        "publishedAt": "2026-12-04T14:40:13.000+08:00"
-      },
-      {
-        "title": "广西下达中央成品油价格调整对渔业补助资金8.54亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742682.shtml",
-        "publishedAt": "2026-12-04T14:39:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T14:48:14.725+08:00",
+    "fetchedAt": "2026-12-04T14:58:26.714+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T14:48:15.464+08:00",
+      "fetchedAt": "2026-12-04T14:58:27.476+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T19:48:17.000+08:00"
+          "resetAt": "2026-12-04T19:58:29.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T14:48:15.466+08:00",
+      "fetchedAt": "2026-12-04T14:58:27.480+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T14:48:15.471+08:00",
+      "fetchedAt": "2026-12-04T14:58:27.489+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T14:48:15.471+08:00",
+      "fetchedAt": "2026-12-04T14:58:27.489+08:00",
       "error": "未启用",
       "disabled": true
     }
