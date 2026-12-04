@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T07:36:00.963+08:00",
+  "updatedAt": "2026-12-05T07:46:11.129+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.8,
-    "feelsLikeC": 19.8,
-    "humidity": 83,
-    "windKph": 7.2,
+    "tempC": 19.2,
+    "feelsLikeC": 20.2,
+    "humidity": 82,
+    "windKph": 7.7,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T07:36:00.963+08:00",
+    "observedAt": "2026-12-05T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T07:46:11.129+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "直播外链：三十而砺 逐梦蓝天 —— 到！到！到！军舰来了！",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743144.shtml",
+        "publishedAt": "2026-12-05T07:38:56.000+08:00"
+      },
       {
         "title": "血压防线前移，别忽视这张“黄牌”警示",
         "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743143.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "12月5日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743140.shtml",
         "publishedAt": "2026-12-05T07:07:31.000+08:00"
-      },
-      {
-        "title": "中国队三战全胜夺永川国际女足锦标赛冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743134.shtml",
-        "publishedAt": "2026-12-05T07:00:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T07:35:58.780+08:00",
+    "fetchedAt": "2026-12-05T07:46:09.011+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T07:35:59.537+08:00",
+      "fetchedAt": "2026-12-05T07:46:09.752+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T12:36:00.000+08:00"
+          "resetAt": "2026-12-05T12:46:10.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T07:35:59.541+08:00",
+      "fetchedAt": "2026-12-05T07:46:09.755+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T07:35:59.550+08:00",
+      "fetchedAt": "2026-12-05T07:46:09.764+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T07:35:59.550+08:00",
+      "fetchedAt": "2026-12-05T07:46:09.765+08:00",
       "error": "未启用",
       "disabled": true
     }
