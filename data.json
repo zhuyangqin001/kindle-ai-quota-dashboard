@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T16:40:34.686+08:00",
+  "updatedAt": "2026-12-04T16:50:46.623+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 25.9,
-    "feelsLikeC": 28.4,
-    "humidity": 67,
-    "windKph": 6.9,
+    "tempC": 25.3,
+    "feelsLikeC": 27.7,
+    "humidity": 70,
+    "windKph": 7.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T16:40:34.686+08:00",
+    "observedAt": "2026-12-04T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T16:50:46.623+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "AI服务器还在涨价 头部厂商手握数千亿元订单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742842.shtml",
+        "publishedAt": "2026-12-04T16:43:19.000+08:00"
+      },
+      {
+        "title": "2026美国选举另一面：比特朗普心情更沉重的，是选民的账单",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742841.shtml",
+        "publishedAt": "2026-12-04T16:43:07.000+08:00"
+      },
+      {
+        "title": "“补镁降皮质醇瘦肚子”，靠谱吗？专家解读",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742816.shtml",
+        "publishedAt": "2026-12-04T16:40:37.000+08:00"
+      },
+      {
+        "title": "加力发挥“国家队”稳市作用",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742838.shtml",
+        "publishedAt": "2026-12-04T16:40:19.000+08:00"
+      },
+      {
         "title": "工信部：规范互联网数据中心业务计费管理工作",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742833.shtml",
         "publishedAt": "2026-12-04T16:39:15.000+08:00"
-      },
-      {
-        "title": "贵州家庭医生“敲门”送健康 失能老人居家有“医”靠",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742832.shtml",
-        "publishedAt": "2026-12-04T16:37:15.000+08:00"
-      },
-      {
-        "title": "三组数据折射粤港澳大湾区文化艺术节之变",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742811.shtml",
-        "publishedAt": "2026-12-04T16:37:09.000+08:00"
-      },
-      {
-        "title": "日本大阪府突发火灾 人员伤亡情况不明",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742834.shtml",
-        "publishedAt": "2026-12-04T16:36:19.000+08:00"
-      },
-      {
-        "title": "2026闽宁低空经济产业对接大会在宁夏举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742829.shtml",
-        "publishedAt": "2026-12-04T16:36:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T16:40:32.172+08:00",
+    "fetchedAt": "2026-12-04T16:50:43.832+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T16:40:32.904+08:00",
+      "fetchedAt": "2026-12-04T16:50:44.575+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T21:40:34.000+08:00"
+          "resetAt": "2026-12-04T21:50:46.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T16:40:32.907+08:00",
+      "fetchedAt": "2026-12-04T16:50:44.578+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T16:40:32.917+08:00",
+      "fetchedAt": "2026-12-04T16:50:44.588+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T16:40:32.917+08:00",
+      "fetchedAt": "2026-12-04T16:50:44.588+08:00",
       "error": "未启用",
       "disabled": true
     }
