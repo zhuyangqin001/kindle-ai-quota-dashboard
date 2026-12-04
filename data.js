@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T21:15:51.078+08:00",
+  "updatedAt": "2026-12-04T21:26:03.266+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T21:15:51.078+08:00",
+    "fetchedAt": "2026-12-04T21:26:03.266+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "听千年古乐、赏石上“绣花” 外宾沉浸式体验闽南特色非遗",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743045.shtml",
+        "publishedAt": "2026-12-04T21:15:44.000+08:00"
+      },
+      {
+        "title": "最高检帮扶云南石漠山区西畴县30余载 用真情见实效",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743042.shtml",
+        "publishedAt": "2026-12-04T21:14:30.000+08:00"
+      },
+      {
+        "title": "一边喊疼，一边装失忆：长崎改掉的不只是几个字",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743044.shtml",
+        "publishedAt": "2026-12-04T21:13:54.000+08:00"
+      },
       {
         "title": "陕西跨区划检察深化检护民生 多维履职保障群众切身利益",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743040.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "没有捷径但有路径 百余名专家为云南高原湖泊保护治理“问诊开方”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743036.shtml",
         "publishedAt": "2026-12-04T21:11:58.000+08:00"
-      },
-      {
-        "title": "海上突发险情 上海通信中心架起远程医疗通讯桥梁",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743034.shtml",
-        "publishedAt": "2026-12-04T21:10:42.000+08:00"
-      },
-      {
-        "title": "每天一节体育课 浙江为儿童身心健康划硬指标",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743033.shtml",
-        "publishedAt": "2026-12-04T21:10:38.000+08:00"
-      },
-      {
-        "title": "寒潮雨雪来袭 湖北发布人体健康气象风险预警",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743032.shtml",
-        "publishedAt": "2026-12-04T21:09:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T21:15:48.437+08:00",
+    "fetchedAt": "2026-12-04T21:26:00.543+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T21:15:49.058+08:00",
+      "fetchedAt": "2026-12-04T21:26:01.294+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 6,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T21:15:49.060+08:00",
+      "fetchedAt": "2026-12-04T21:26:01.298+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T21:15:49.069+08:00",
+      "fetchedAt": "2026-12-04T21:26:01.307+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T21:15:49.070+08:00",
+      "fetchedAt": "2026-12-04T21:26:01.307+08:00",
       "error": "未启用",
       "disabled": true
     }
