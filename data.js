@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T13:26:44.183+08:00",
+  "updatedAt": "2026-12-04T13:36:55.512+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 25.4,
-    "feelsLikeC": 27.7,
-    "humidity": 63,
-    "windKph": 3.5,
+    "tempC": 25.6,
+    "feelsLikeC": 27.9,
+    "humidity": 62,
+    "windKph": 4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T13:26:44.183+08:00",
+    "observedAt": "2026-12-04T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T13:36:55.513+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "护航冰雪旅游季 伊春消防开展滑雪救援专项训练",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742642.shtml",
+        "publishedAt": "2026-12-04T13:22:45.000+08:00"
+      },
+      {
+        "title": "古都大同出入境旅客连续两年超5万人次 内陆枢纽能级跃升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742637.shtml",
+        "publishedAt": "2026-12-04T13:22:45.000+08:00"
+      },
+      {
+        "title": "东航筹划2027年开通上海至奥克兰至圣地亚哥航线 构建亚太与南美空中新通道",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742636.shtml",
+        "publishedAt": "2026-12-04T13:21:21.000+08:00"
+      },
+      {
+        "title": "（乡村行·看振兴）福建尤溪：油茶果挂满枝头 产业融合铺就增收路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742632.shtml",
+        "publishedAt": "2026-12-04T13:21:17.000+08:00"
+      },
+      {
         "title": "第六届粤港澳大湾区文化艺术节在广州收官",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742634.shtml",
         "publishedAt": "2026-12-04T13:20:29.000+08:00"
-      },
-      {
-        "title": "江苏高邮整治网络餐饮：夜巡补空档 AI盯后厨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742639.shtml",
-        "publishedAt": "2026-12-04T13:19:22.000+08:00"
-      },
-      {
-        "title": "银川兴庆黄河滩涂珍稀鸟类频现 多种珍禽齐聚河岸",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742640.shtml",
-        "publishedAt": "2026-12-04T13:18:58.000+08:00"
-      },
-      {
-        "title": "今年前11个月检察机关办理生态环境检察公益诉讼案件3.9万件",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742635.shtml",
-        "publishedAt": "2026-12-04T13:18:18.000+08:00"
-      },
-      {
-        "title": "国际航标组织理事会第五次会议在广州召开",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742631.shtml",
-        "publishedAt": "2026-12-04T13:17:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T13:26:41.571+08:00",
+    "fetchedAt": "2026-12-04T13:36:52.755+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T13:26:42.315+08:00",
+      "fetchedAt": "2026-12-04T13:36:53.466+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T18:26:43.000+08:00"
+          "resetAt": "2026-12-04T18:36:55.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T13:26:42.318+08:00",
+      "fetchedAt": "2026-12-04T13:36:53.469+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T13:26:42.328+08:00",
+      "fetchedAt": "2026-12-04T13:36:53.478+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T13:26:42.329+08:00",
+      "fetchedAt": "2026-12-04T13:36:53.479+08:00",
       "error": "未启用",
       "disabled": true
     }
