@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T18:42:53.252+08:00",
+  "updatedAt": "2026-12-04T18:53:05.009+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.1,
-    "feelsLikeC": 23.7,
+    "tempC": 23,
+    "feelsLikeC": 23.5,
     "humidity": 68,
-    "windKph": 12.4,
+    "windKph": 12.1,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:42:53.252+08:00",
+    "observedAt": "2026-12-04T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T18:53:05.010+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "兰州新区综保区TIR卡班首发：系甘肃单次最大规模跨境公路卡班",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742868.shtml",
-        "publishedAt": "2026-12-04T18:35:40.000+08:00"
+        "title": "浙江舟山海域一渔船沉没致5人失联",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742938.shtml",
+        "publishedAt": "2026-12-04T18:50:22.000+08:00"
       },
       {
-        "title": "拱北海关原一级巡视员彭伟鹏被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742903.shtml",
-        "publishedAt": "2026-12-04T18:35:28.000+08:00"
+        "title": "西藏边坝县赴福建多地开展“闽藏同心·文脉相连”文化交流活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742936.shtml",
+        "publishedAt": "2026-12-04T18:50:18.000+08:00"
       },
       {
-        "title": "中国空天信息产业加速迈向规模化应用 中外嘉宾论道产业发展新方向",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742927.shtml",
-        "publishedAt": "2026-12-04T18:34:14.000+08:00"
+        "title": "城市更新让古城襄阳留住文化 记住乡愁",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742933.shtml",
+        "publishedAt": "2026-12-04T18:42:26.000+08:00"
       },
       {
-        "title": "中国邮政内蒙古自治区分公司原副总经理兰利厚被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742901.shtml",
-        "publishedAt": "2026-12-04T18:33:58.000+08:00"
+        "title": "船头开庭码头解纷 山东济宁以法治护航港航经济",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742930.shtml",
+        "publishedAt": "2026-12-04T18:41:44.000+08:00"
       },
       {
-        "title": "河北布局“一地三区”：建设新型城镇化与城乡统筹示范区缘何重要？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742924.shtml",
-        "publishedAt": "2026-12-04T18:33:40.000+08:00"
+        "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
+        "publishedAt": "2026-12-04T18:41:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:42:50.681+08:00",
+    "fetchedAt": "2026-12-04T18:53:02.485+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T18:42:51.340+08:00",
+      "fetchedAt": "2026-12-04T18:53:03.174+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T23:42:53.000+08:00"
+          "resetAt": "2026-12-04T23:53:04.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:42:51.343+08:00",
+      "fetchedAt": "2026-12-04T18:53:03.177+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:42:51.353+08:00",
+      "fetchedAt": "2026-12-04T18:53:03.187+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:42:51.353+08:00",
+      "fetchedAt": "2026-12-04T18:53:03.187+08:00",
       "error": "未启用",
       "disabled": true
     }
