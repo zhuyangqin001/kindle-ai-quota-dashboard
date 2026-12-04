@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T17:41:42.401+08:00",
+  "updatedAt": "2026-12-04T17:51:54.966+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24,
-    "feelsLikeC": 25.6,
-    "humidity": 72,
-    "windKph": 10.7,
+    "tempC": 23.7,
+    "feelsLikeC": 24.8,
+    "humidity": 70,
+    "windKph": 11.6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T17:41:42.401+08:00",
+    "observedAt": "2026-12-04T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T17:51:54.966+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "复旦大学等探索构建从实验室到全球市场资本矩阵",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742882.shtml",
+        "publishedAt": "2026-12-04T17:43:07.000+08:00"
+      },
+      {
+        "title": "中国同江口岸至俄罗斯下列宁斯阔耶港浮箱固冰通道正式开通运行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742874.shtml",
+        "publishedAt": "2026-12-04T17:42:35.000+08:00"
+      },
+      {
+        "title": "强制性国家标准《城镇燃气经营安全重大隐患判定准则》发布实施",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742876.shtml",
+        "publishedAt": "2026-12-04T17:41:15.000+08:00"
+      },
       {
         "title": "广东省江门市人大常委会副主任凌传茂接受审查调查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742862.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "孙颖莎：半决赛全力以赴",
         "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742883.shtml",
         "publishedAt": "2026-12-04T17:39:45.000+08:00"
-      },
-      {
-        "title": "俄罗斯一核研究中心突发火灾 已致5人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742881.shtml",
-        "publishedAt": "2026-12-04T17:38:31.000+08:00"
-      },
-      {
-        "title": "国家宪法日，从北山街84号看中国的宪法实践",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742647.shtml",
-        "publishedAt": "2026-12-04T17:37:22.000+08:00"
-      },
-      {
-        "title": "直播海报：中国航展首设海上展区 记者带你提前探访",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742880.shtml",
-        "publishedAt": "2026-12-04T17:36:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T17:41:39.875+08:00",
+    "fetchedAt": "2026-12-04T17:51:51.663+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T17:41:40.577+08:00",
+      "fetchedAt": "2026-12-04T17:51:52.418+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T22:41:42.000+08:00"
+          "resetAt": "2026-12-04T22:51:54.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T17:41:40.580+08:00",
+      "fetchedAt": "2026-12-04T17:51:52.421+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T17:41:40.590+08:00",
+      "fetchedAt": "2026-12-04T17:51:52.431+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T17:41:40.591+08:00",
+      "fetchedAt": "2026-12-04T17:51:52.431+08:00",
       "error": "未启用",
       "disabled": true
     }
