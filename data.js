@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T09:11:53.965+08:00",
+  "updatedAt": "2026-12-04T09:22:06.017+08:00",
   "weather": {
     "ok": true,
-    "description": "雾",
-    "iconKey": "fog",
-    "tempC": 16.3,
-    "feelsLikeC": 18,
-    "humidity": 97,
-    "windKph": 2,
-    "windDir": "东南风",
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 16.8,
+    "feelsLikeC": 18.6,
+    "humidity": 95,
+    "windKph": 1.5,
+    "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T09:11:53.965+08:00",
+    "observedAt": "2026-12-04T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T09:22:06.017+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "11月中国物流业景气指数为50.9% 连续7个月保持扩张",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742443.shtml",
+        "publishedAt": "2026-12-04T09:11:31.000+08:00"
+      },
+      {
+        "title": "二〇二六年度十大营养热词揭晓",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742442.shtml",
+        "publishedAt": "2026-12-04T09:08:37.000+08:00"
+      },
+      {
+        "title": "“2026人工智能合作与治理国际论坛”在香港举行",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742440.shtml",
+        "publishedAt": "2026-12-04T09:04:59.000+08:00"
+      },
       {
         "title": "2026“一带一路”国际商协会大会在京举行",
         "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742439.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中方呼吁加大对武装冲突中海员保护问题的关注",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742416.shtml",
         "publishedAt": "2026-12-04T08:59:36.000+08:00"
-      },
-      {
-        "title": "2026全球智能制造与电子产品博览会澳门珠海同步开幕",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742438.shtml",
-        "publishedAt": "2026-12-04T08:59:00.000+08:00"
-      },
-      {
-        "title": "马来西亚东海岸铁路商业运营进入倒计时",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212585.shtml",
-        "publishedAt": "2026-12-04T08:36:11.000+08:00"
-      },
-      {
-        "title": "北京短池游泳世锦赛：法国选手莱昂·马尔尚摘男子200米蝶泳金牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212580.shtml",
-        "publishedAt": "2026-12-04T08:29:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T09:11:51.297+08:00",
+    "fetchedAt": "2026-12-04T09:22:03.234+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T09:11:52.044+08:00",
+      "fetchedAt": "2026-12-04T09:22:03.985+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T09:11:52.047+08:00",
+      "fetchedAt": "2026-12-04T09:22:03.988+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T09:11:52.057+08:00",
+      "fetchedAt": "2026-12-04T09:22:03.997+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T09:11:52.057+08:00",
+      "fetchedAt": "2026-12-04T09:22:03.997+08:00",
       "error": "未启用",
       "disabled": true
     }
