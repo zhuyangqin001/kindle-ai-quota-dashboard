@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T18:02:06.663+08:00",
+  "updatedAt": "2026-12-04T18:12:18.644+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:02:06.663+08:00",
+    "fetchedAt": "2026-12-04T18:12:18.644+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "波兰总理图斯克将访华 中方介绍此访有关安排和期待",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742888.shtml",
-        "publishedAt": "2026-12-04T17:43:25.000+08:00"
+        "title": "500余家产业链主体山西太原共探中药供应链协同发展新路径",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742894.shtml",
+        "publishedAt": "2026-12-04T18:10:26.000+08:00"
       },
       {
-        "title": "复旦大学等探索构建从实验室到全球市场资本矩阵",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742882.shtml",
-        "publishedAt": "2026-12-04T17:43:07.000+08:00"
+        "title": "2026年全国帆船锦标赛（OP级）深圳开锣",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742895.shtml",
+        "publishedAt": "2026-12-04T18:09:48.000+08:00"
       },
       {
-        "title": "中国同江口岸至俄罗斯下列宁斯阔耶港浮箱固冰通道正式开通运行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742874.shtml",
-        "publishedAt": "2026-12-04T17:42:35.000+08:00"
+        "title": "旧报纸孕育“新”艺术 浙江路桥校园美育邂逅环保理念",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742908.shtml",
+        "publishedAt": "2026-12-04T18:09:12.000+08:00"
       },
       {
-        "title": "强制性国家标准《城镇燃气经营安全重大隐患判定准则》发布实施",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742876.shtml",
-        "publishedAt": "2026-12-04T17:41:15.000+08:00"
+        "title": "广东两部门联合发布保障促进文化和旅游高质量发展典型案例",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742906.shtml",
+        "publishedAt": "2026-12-04T18:08:44.000+08:00"
       },
       {
-        "title": "广东省江门市人大常委会副主任凌传茂接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742862.shtml",
-        "publishedAt": "2026-12-04T17:40:07.000+08:00"
+        "title": "联合申遗数量激增 非遗保护国际合作体认多元价值",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742891.shtml",
+        "publishedAt": "2026-12-04T18:05:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:02:04.131+08:00",
+    "fetchedAt": "2026-12-04T18:12:15.936+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T18:02:04.895+08:00",
+      "fetchedAt": "2026-12-04T18:12:16.683+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T23:02:06.000+08:00"
+          "resetAt": "2026-12-04T23:12:18.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:02:04.899+08:00",
+      "fetchedAt": "2026-12-04T18:12:16.687+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:02:04.908+08:00",
+      "fetchedAt": "2026-12-04T18:12:16.696+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:02:04.909+08:00",
+      "fetchedAt": "2026-12-04T18:12:16.696+08:00",
       "error": "未启用",
       "disabled": true
     }
