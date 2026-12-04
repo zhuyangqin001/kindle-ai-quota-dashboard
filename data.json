@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T18:53:05.009+08:00",
+  "updatedAt": "2026-12-04T19:03:16.540+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23,
-    "feelsLikeC": 23.5,
+    "tempC": 22.8,
+    "feelsLikeC": 23.3,
     "humidity": 68,
-    "windKph": 12.1,
+    "windKph": 11.9,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:53:05.010+08:00",
+    "observedAt": "2026-12-04T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T19:03:16.540+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普对比中美基建速度：中国在过去4年里建成了11座核电站，而美国在过去40年里才建成了一座",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742942.shtml",
+        "publishedAt": "2026-12-04T18:54:53.000+08:00"
+      },
+      {
+        "title": "青海发布知识产权保护和运用“十五五”规划",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742937.shtml",
+        "publishedAt": "2026-12-04T18:53:29.000+08:00"
+      },
       {
         "title": "浙江舟山海域一渔船沉没致5人失联",
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742938.shtml",
@@ -33,19 +43,9 @@
         "title": "城市更新让古城襄阳留住文化 记住乡愁",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742933.shtml",
         "publishedAt": "2026-12-04T18:42:26.000+08:00"
-      },
-      {
-        "title": "船头开庭码头解纷 山东济宁以法治护航港航经济",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742930.shtml",
-        "publishedAt": "2026-12-04T18:41:44.000+08:00"
-      },
-      {
-        "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
-        "publishedAt": "2026-12-04T18:41:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:53:02.485+08:00",
+    "fetchedAt": "2026-12-04T19:03:14.077+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T18:53:03.174+08:00",
+      "fetchedAt": "2026-12-04T19:03:14.726+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-04T23:53:04.000+08:00"
+          "usedPct": 3,
+          "resetAt": "2026-12-04T23:57:06.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:53:03.177+08:00",
+      "fetchedAt": "2026-12-04T19:03:14.729+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:53:03.187+08:00",
+      "fetchedAt": "2026-12-04T19:03:14.739+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:53:03.187+08:00",
+      "fetchedAt": "2026-12-04T19:03:14.739+08:00",
       "error": "未启用",
       "disabled": true
     }
