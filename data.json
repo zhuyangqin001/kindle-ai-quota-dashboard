@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T15:39:16.431+08:00",
+  "updatedAt": "2026-12-04T15:49:28.751+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 27.1,
-    "feelsLikeC": 29.5,
-    "humidity": 60,
+    "feelsLikeC": 29.6,
+    "humidity": 61,
     "windKph": 5.2,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T15:39:16.431+08:00",
+    "observedAt": "2026-12-04T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T15:49:28.751+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "铸造三星堆青铜器的原料从何而来？学者揭早期中国的“金属之路”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742686.shtml",
-        "publishedAt": "2026-12-04T15:32:32.000+08:00"
+        "title": "“一带一路”英才计划助力中老铁路城市跨境教育合作",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742750.shtml",
+        "publishedAt": "2026-12-04T15:40:50.000+08:00"
       },
       {
-        "title": "外交部谈对联合国秘书长选举的期待",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742741.shtml",
-        "publishedAt": "2026-12-04T15:32:28.000+08:00"
+        "title": "亚太自贸区建设需寻找新突破口，专家建言",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742690.shtml",
+        "publishedAt": "2026-12-04T15:40:12.000+08:00"
       },
       {
-        "title": "一条大河丨百川：人民福祉与文化共生",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742646.shtml",
-        "publishedAt": "2026-12-04T15:29:17.000+08:00"
+        "title": "安徽打造科漂服务体系 面向全球招引科创人才",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742747.shtml",
+        "publishedAt": "2026-12-04T15:39:18.000+08:00"
       },
       {
-        "title": "第八届“第三只眼看中国”国际短视频大赛收官",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742738.shtml",
-        "publishedAt": "2026-12-04T15:29:15.000+08:00"
+        "title": "外交部：中方一贯尊重联合国秘书长选举地区轮任原则",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742746.shtml",
+        "publishedAt": "2026-12-04T15:36:16.000+08:00"
       },
       {
-        "title": "从中华优秀传统廉政文化中汲取思想智慧",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742655.shtml",
-        "publishedAt": "2026-12-04T15:28:27.000+08:00"
+        "title": "从远古粟谷到太行烟火 看河北武安如何激活文旅“双密码”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742742.shtml",
+        "publishedAt": "2026-12-04T15:35:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T15:39:13.762+08:00",
+    "fetchedAt": "2026-12-04T15:49:25.937+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T15:39:14.503+08:00",
+      "fetchedAt": "2026-12-04T15:49:26.672+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T20:39:16.000+08:00"
+          "resetAt": "2026-12-04T20:49:28.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T15:39:14.506+08:00",
+      "fetchedAt": "2026-12-04T15:49:26.675+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T15:39:14.516+08:00",
+      "fetchedAt": "2026-12-04T15:49:26.684+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T15:39:14.516+08:00",
+      "fetchedAt": "2026-12-04T15:49:26.684+08:00",
       "error": "未启用",
       "disabled": true
     }
