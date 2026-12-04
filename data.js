@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T18:22:30.410+08:00",
+  "updatedAt": "2026-12-04T18:32:41.996+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.2,
-    "feelsLikeC": 23.9,
-    "humidity": 69,
-    "windKph": 12.6,
+    "tempC": 23.1,
+    "feelsLikeC": 23.7,
+    "humidity": 68,
+    "windKph": 12.4,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:22:30.410+08:00",
+    "observedAt": "2026-12-04T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T18:32:41.997+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“先鉴定后发货”规范珠宝玉石线上消费，抖音电商质检中心服务升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742919.shtml",
+        "publishedAt": "2026-12-04T18:24:41.000+08:00"
+      },
+      {
+        "title": "纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742923.shtml",
+        "publishedAt": "2026-12-04T18:21:35.000+08:00"
+      },
+      {
+        "title": "金锣火腿肠被指食用时发现已发霉，监管部门介入调查",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742918.shtml",
+        "publishedAt": "2026-12-04T18:19:47.000+08:00"
+      },
       {
         "title": "保险业探索“人机协同”服务模式",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742916.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "湖北加快完善现代化综合交通运输体系",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742915.shtml",
         "publishedAt": "2026-12-04T18:14:22.000+08:00"
-      },
-      {
-        "title": "“中原铁道·大河之南号”旅游列车开启古都“打卡”新体验",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742914.shtml",
-        "publishedAt": "2026-12-04T18:12:54.000+08:00"
-      },
-      {
-        "title": "全国重点实验室大湾区技术转移转化中心揭牌",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742912.shtml",
-        "publishedAt": "2026-12-04T18:12:04.000+08:00"
-      },
-      {
-        "title": "2026深圳全球招商大会洽谈金额超7000亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742892.shtml",
-        "publishedAt": "2026-12-04T18:10:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:22:27.825+08:00",
+    "fetchedAt": "2026-12-04T18:32:39.564+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T18:22:28.569+08:00",
+      "fetchedAt": "2026-12-04T18:32:40.227+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T23:22:30.000+08:00"
+          "resetAt": "2026-12-04T23:32:41.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:22:28.572+08:00",
+      "fetchedAt": "2026-12-04T18:32:40.230+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:22:28.582+08:00",
+      "fetchedAt": "2026-12-04T18:32:40.236+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T18:22:28.582+08:00",
+      "fetchedAt": "2026-12-04T18:32:40.237+08:00",
       "error": "未启用",
       "disabled": true
     }
