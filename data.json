@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:34:34.278+08:00",
+  "updatedAt": "2026-12-04T11:44:46.882+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T11:34:34.278+08:00",
+    "fetchedAt": "2026-12-04T11:44:46.882+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中餐里的“陕西味儿”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742607.shtml",
-        "publishedAt": "2026-12-04T11:28:19.000+08:00"
+        "title": "A股午评：近4900只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742609.shtml",
+        "publishedAt": "2026-12-04T11:36:55.000+08:00"
       },
       {
-        "title": "10万元起买 大额存单门槛减半 多家银行四季度集中上新",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742606.shtml",
-        "publishedAt": "2026-12-04T11:27:59.000+08:00"
+        "title": "最高检发布生物多样性保护检察公益诉讼典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742564.shtml",
+        "publishedAt": "2026-12-04T11:34:41.000+08:00"
       },
       {
-        "title": "“冰雪热”带火嘉祥手套",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742588.shtml",
-        "publishedAt": "2026-12-04T11:27:22.000+08:00"
+        "title": "勇毅前行开新局——2026年中国经济回望丨加快建设先进制造业集群 拓展中国制造新优势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742527.shtml",
+        "publishedAt": "2026-12-04T11:31:59.000+08:00"
       },
       {
-        "title": "科技保险撑起创新风险防护伞",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742582.shtml",
-        "publishedAt": "2026-12-04T11:25:00.000+08:00"
+        "title": "统战聚力、科创赋能 临沂市罗庄区打造“沂科新创”实践创新基地",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742608.shtml",
+        "publishedAt": "2026-12-04T11:31:25.000+08:00"
       },
       {
-        "title": "冬游有新意 文旅添活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742605.shtml",
-        "publishedAt": "2026-12-04T11:23:26.000+08:00"
+        "title": "重塑全党 改变中国——中央八项规定出台十四年",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742580.shtml",
+        "publishedAt": "2026-12-04T11:30:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T11:34:31.728+08:00",
+    "fetchedAt": "2026-12-04T11:44:44.139+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T11:34:32.493+08:00",
+      "fetchedAt": "2026-12-04T11:44:44.896+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T11:34:32.496+08:00",
+      "fetchedAt": "2026-12-04T11:44:44.900+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T11:34:32.506+08:00",
+      "fetchedAt": "2026-12-04T11:44:44.909+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T11:34:32.506+08:00",
+      "fetchedAt": "2026-12-04T11:44:44.909+08:00",
       "error": "未启用",
       "disabled": true
     }
