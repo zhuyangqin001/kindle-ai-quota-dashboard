@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T10:23:17.964+08:00",
+  "updatedAt": "2026-12-04T10:33:29.473+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.4,
-    "feelsLikeC": 21.4,
-    "humidity": 84,
-    "windKph": 1.3,
+    "tempC": 20,
+    "feelsLikeC": 22.1,
+    "humidity": 82,
+    "windKph": 1.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T10:23:17.964+08:00",
+    "observedAt": "2026-12-04T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T10:33:29.473+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "港交所将讨论增设早间及晚间交易时段",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742526.shtml",
-        "publishedAt": "2026-12-04T10:19:35.000+08:00"
+        "title": "英格兰西南部摆脱严重干旱",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742476.shtml",
+        "publishedAt": "2026-12-04T10:29:11.000+08:00"
       },
       {
-        "title": "中国广电携网络视听平台上线“重温经典·强国向未来”公益展播专区",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742525.shtml",
-        "publishedAt": "2026-12-04T10:13:50.000+08:00"
+        "title": "加拿大总理承认该国无法实现2030年减排目标",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742458.shtml",
+        "publishedAt": "2026-12-04T10:27:51.000+08:00"
       },
       {
-        "title": "从“管钱”到“管效能”“管风险” 交通银行“蕴通司库”助企提升治理效能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742519.shtml",
-        "publishedAt": "2026-12-04T10:10:22.000+08:00"
+        "title": "2027年保险业展望：负债保持稳健 资产波动仍存",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742537.shtml",
+        "publishedAt": "2026-12-04T10:27:15.000+08:00"
       },
       {
-        "title": "亚冠二级联赛小组赛：中国香港杰志队战胜马来西亚古晋市队",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742469.shtml",
-        "publishedAt": "2026-12-04T10:09:32.000+08:00"
+        "title": "2026德国中国商会年度论坛在柏林举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742444.shtml",
+        "publishedAt": "2026-12-04T10:26:53.000+08:00"
       },
       {
-        "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742524.shtml",
-        "publishedAt": "2026-12-04T10:08:48.000+08:00"
+        "title": "“快速除牌”机制显效 年内38家港股公司被强制除牌",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742533.shtml",
+        "publishedAt": "2026-12-04T10:24:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T10:23:15.479+08:00",
+    "fetchedAt": "2026-12-04T10:33:26.875+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T10:23:16.212+08:00",
+      "fetchedAt": "2026-12-04T10:33:27.640+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T10:23:16.215+08:00",
+      "fetchedAt": "2026-12-04T10:33:27.643+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:23:16.224+08:00",
+      "fetchedAt": "2026-12-04T10:33:27.652+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:23:16.225+08:00",
+      "fetchedAt": "2026-12-04T10:33:27.653+08:00",
       "error": "未启用",
       "disabled": true
     }
