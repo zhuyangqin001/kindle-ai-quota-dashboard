@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T15:29:04.591+08:00",
+  "updatedAt": "2026-12-04T15:39:16.431+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 27,
-    "feelsLikeC": 29.4,
+    "tempC": 27.1,
+    "feelsLikeC": 29.5,
     "humidity": 60,
-    "windKph": 5.3,
+    "windKph": 5.2,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T15:29:04.591+08:00",
+    "observedAt": "2026-12-04T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T15:39:16.431+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "聚焦古都和京味文化 中轴线主题情景微短剧《前门照相馆》上线",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742736.shtml",
-        "publishedAt": "2026-12-04T15:27:51.000+08:00"
+        "title": "铸造三星堆青铜器的原料从何而来？学者揭早期中国的“金属之路”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742686.shtml",
+        "publishedAt": "2026-12-04T15:32:32.000+08:00"
       },
       {
-        "title": "内容同质化、消费热情退潮 密室逃脱为何不“香”了",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742680.shtml",
-        "publishedAt": "2026-12-04T15:27:37.000+08:00"
+        "title": "外交部谈对联合国秘书长选举的期待",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742741.shtml",
+        "publishedAt": "2026-12-04T15:32:28.000+08:00"
       },
       {
-        "title": "【理响中国】弘扬社会主义法治精神",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742638.shtml",
-        "publishedAt": "2026-12-04T15:27:21.000+08:00"
+        "title": "一条大河丨百川：人民福祉与文化共生",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742646.shtml",
+        "publishedAt": "2026-12-04T15:29:17.000+08:00"
       },
       {
-        "title": "“吹蜡烛”换成“发布键” 这届年轻人的“自生贺”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742739.shtml",
-        "publishedAt": "2026-12-04T15:27:11.000+08:00"
+        "title": "第八届“第三只眼看中国”国际短视频大赛收官",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742738.shtml",
+        "publishedAt": "2026-12-04T15:29:15.000+08:00"
       },
       {
-        "title": "AI当起“研究员” 浙江台州医药产业踏上“智造”突围路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742734.shtml",
-        "publishedAt": "2026-12-04T15:25:55.000+08:00"
+        "title": "从中华优秀传统廉政文化中汲取思想智慧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742655.shtml",
+        "publishedAt": "2026-12-04T15:28:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T15:29:02.040+08:00",
+    "fetchedAt": "2026-12-04T15:39:13.762+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T15:29:02.792+08:00",
+      "fetchedAt": "2026-12-04T15:39:14.503+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T20:29:04.000+08:00"
+          "resetAt": "2026-12-04T20:39:16.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T15:29:02.795+08:00",
+      "fetchedAt": "2026-12-04T15:39:14.506+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T15:29:02.804+08:00",
+      "fetchedAt": "2026-12-04T15:39:14.516+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T15:29:02.805+08:00",
+      "fetchedAt": "2026-12-04T15:39:14.516+08:00",
       "error": "未启用",
       "disabled": true
     }
