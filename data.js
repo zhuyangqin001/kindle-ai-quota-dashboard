@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T19:54:19.926+08:00",
+  "updatedAt": "2026-12-04T20:04:31.874+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.8,
-    "feelsLikeC": 22.6,
-    "humidity": 72,
-    "windKph": 10.3,
+    "tempC": 21.5,
+    "feelsLikeC": 22.3,
+    "humidity": 74,
+    "windKph": 10,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T19:54:19.926+08:00",
+    "observedAt": "2026-12-04T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T20:04:31.874+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第二届中国（拉萨）—尼泊尔经贸推介会在加德满都举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742959.shtml",
-        "publishedAt": "2026-12-04T19:41:23.000+08:00"
+        "title": "昆明诚邀四海侨界英才共谱合作新篇",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742974.shtml",
+        "publishedAt": "2026-12-04T19:57:30.000+08:00"
       },
       {
-        "title": "证监会就证券市场内幕交易案行政处罚实施规则公开征求意见",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742957.shtml",
-        "publishedAt": "2026-12-04T19:39:55.000+08:00"
+        "title": "2026 CVCA年会暨PE/VC高峰论坛在北京举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742972.shtml",
+        "publishedAt": "2026-12-04T19:56:58.000+08:00"
       },
       {
-        "title": "证监会就利用未公开信息交易案行政处罚实施规则公开征求意见",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742956.shtml",
-        "publishedAt": "2026-12-04T19:38:05.000+08:00"
+        "title": "（乡村行·看振兴）统战助振兴 江西吉州区小鸡蛋“孵”出乡村振兴大产业",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742968.shtml",
+        "publishedAt": "2026-12-04T19:54:36.000+08:00"
       },
       {
-        "title": "河北石家庄多元演艺形态带火冬日夜经济",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742951.shtml",
-        "publishedAt": "2026-12-04T19:35:35.000+08:00"
+        "title": "2026年四川省“年度法治人物”揭晓",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742966.shtml",
+        "publishedAt": "2026-12-04T19:53:50.000+08:00"
       },
       {
-        "title": "农业农村部和中国气象局联合发布农牧业雪灾风险预警",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742896.shtml",
-        "publishedAt": "2026-12-04T19:31:59.000+08:00"
+        "title": "吉林发力“人工智能+” 2030年产业规模欲达千亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742965.shtml",
+        "publishedAt": "2026-12-04T19:53:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T19:54:17.308+08:00",
+    "fetchedAt": "2026-12-04T20:04:29.114+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T19:54:18.061+08:00",
+      "fetchedAt": "2026-12-04T20:04:29.863+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 7,
+          "usedPct": 12,
           "resetAt": "2026-12-04T23:57:06.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 5,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "usedPct": 6,
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T19:54:18.064+08:00",
+      "fetchedAt": "2026-12-04T20:04:29.866+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T19:54:18.074+08:00",
+      "fetchedAt": "2026-12-04T20:04:29.875+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T19:54:18.074+08:00",
+      "fetchedAt": "2026-12-04T20:04:29.875+08:00",
       "error": "未启用",
       "disabled": true
     }
