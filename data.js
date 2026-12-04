@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T21:05:38.309+08:00",
+  "updatedAt": "2026-12-04T21:15:51.078+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21,
-    "feelsLikeC": 21.5,
+    "tempC": 20.8,
+    "feelsLikeC": 21.3,
     "humidity": 76,
     "windKph": 11.8,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T21:05:38.310+08:00",
+    "observedAt": "2026-12-04T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T21:15:51.078+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国际随笔丨世界为何需要“读懂中国”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743031.shtml",
-        "publishedAt": "2026-12-04T21:02:44.000+08:00"
+        "title": "陕西跨区划检察深化检护民生 多维履职保障群众切身利益",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743040.shtml",
+        "publishedAt": "2026-12-04T21:12:04.000+08:00"
       },
       {
-        "title": "从冰雪到暖阳 四川冬季旅游吸引境外旅行商",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743026.shtml",
-        "publishedAt": "2026-12-04T21:02:34.000+08:00"
+        "title": "没有捷径但有路径 百余名专家为云南高原湖泊保护治理“问诊开方”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743036.shtml",
+        "publishedAt": "2026-12-04T21:11:58.000+08:00"
       },
       {
-        "title": "纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212693.shtml",
-        "publishedAt": "2026-12-04T21:01:49.000+08:00"
+        "title": "海上突发险情 上海通信中心架起远程医疗通讯桥梁",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743034.shtml",
+        "publishedAt": "2026-12-04T21:10:42.000+08:00"
       },
       {
-        "title": "海南自贸港打通“新三样”货物海运通道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743025.shtml",
-        "publishedAt": "2026-12-04T21:01:25.000+08:00"
+        "title": "每天一节体育课 浙江为儿童身心健康划硬指标",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743033.shtml",
+        "publishedAt": "2026-12-04T21:10:38.000+08:00"
       },
       {
-        "title": "北京中关村2025年营业收入突破10万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743022.shtml",
-        "publishedAt": "2026-12-04T21:00:21.000+08:00"
+        "title": "寒潮雨雪来袭 湖北发布人体健康气象风险预警",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743032.shtml",
+        "publishedAt": "2026-12-04T21:09:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T21:05:35.716+08:00",
+    "fetchedAt": "2026-12-04T21:15:48.437+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T21:05:36.459+08:00",
+      "fetchedAt": "2026-12-04T21:15:49.058+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T21:05:36.462+08:00",
+      "fetchedAt": "2026-12-04T21:15:49.060+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T21:05:36.472+08:00",
+      "fetchedAt": "2026-12-04T21:15:49.069+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T21:05:36.472+08:00",
+      "fetchedAt": "2026-12-04T21:15:49.070+08:00",
       "error": "未启用",
       "disabled": true
     }
