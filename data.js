@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T10:02:54.954+08:00",
+  "updatedAt": "2026-12-04T10:13:06.528+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-04T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T10:02:54.954+08:00",
+    "fetchedAt": "2026-12-04T10:13:06.528+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "黑土地气候悄然“转身” 东北正在变暖变湿，如何影响你我生活？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742510.shtml",
-        "publishedAt": "2026-12-04T09:51:45.000+08:00"
+        "title": "亚冠二级联赛小组赛：中国香港杰志队战胜马来西亚古晋市队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742469.shtml",
+        "publishedAt": "2026-12-04T10:09:32.000+08:00"
       },
       {
-        "title": "脑机接口的“从零到一”走到哪儿了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742500.shtml",
-        "publishedAt": "2026-12-04T09:48:19.000+08:00"
+        "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742524.shtml",
+        "publishedAt": "2026-12-04T10:08:48.000+08:00"
       },
       {
-        "title": "“紫色梦想·印象宁夏”宁夏葡萄酒文旅推介活动在柏林举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742490.shtml",
-        "publishedAt": "2026-12-04T09:47:35.000+08:00"
+        "title": "国家统计局：11月下旬流通领域重要生产资料7种产品价格上涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742513.shtml",
+        "publishedAt": "2026-12-04T10:08:28.000+08:00"
       },
       {
-        "title": "取暖器别乱买 这份安全选购提示请收好",
-        "url": "https://www.chinanews.com.cn/life/2026/12-04/10742496.shtml",
-        "publishedAt": "2026-12-04T09:46:57.000+08:00"
+        "title": "“短途乘商务座蹭饭将成历史”，12306回应",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742523.shtml",
+        "publishedAt": "2026-12-04T10:06:06.000+08:00"
       },
       {
-        "title": "建设银行在智利举办人民币业务推介活动 深化人民币国际应用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742483.shtml",
-        "publishedAt": "2026-12-04T09:45:13.000+08:00"
+        "title": "MiniMax发布3T级开源旗舰 M4，推动国产模型智能前沿",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742522.shtml",
+        "publishedAt": "2026-12-04T10:05:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T10:02:52.339+08:00",
+    "fetchedAt": "2026-12-04T10:13:03.954+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T10:02:53.070+08:00",
+      "fetchedAt": "2026-12-04T10:13:04.707+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T10:02:53.073+08:00",
+      "fetchedAt": "2026-12-04T10:13:04.711+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:02:53.082+08:00",
+      "fetchedAt": "2026-12-04T10:13:04.721+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:02:53.082+08:00",
+      "fetchedAt": "2026-12-04T10:13:04.721+08:00",
       "error": "未启用",
       "disabled": true
     }
