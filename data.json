@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T20:55:26.017+08:00",
+  "updatedAt": "2026-12-04T21:05:38.309+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.7,
+    "tempC": 21,
     "feelsLikeC": 21.5,
-    "humidity": 77,
-    "windKph": 10.2,
+    "humidity": 76,
+    "windKph": 11.8,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T20:55:26.017+08:00",
+    "observedAt": "2026-12-04T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T21:05:38.310+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "童话故事《宝岛寻踪》将面世：一套关于台湾历史的图书",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10743002.shtml",
-        "publishedAt": "2026-12-04T20:48:07.000+08:00"
+        "title": "国际随笔丨世界为何需要“读懂中国”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743031.shtml",
+        "publishedAt": "2026-12-04T21:02:44.000+08:00"
       },
       {
-        "title": "“四海同心—阳江侨批展”在广东省水下文化遗产保护中心开幕",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-04/10743000.shtml",
-        "publishedAt": "2026-12-04T20:47:47.000+08:00"
+        "title": "从冰雪到暖阳 四川冬季旅游吸引境外旅行商",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743026.shtml",
+        "publishedAt": "2026-12-04T21:02:34.000+08:00"
       },
       {
-        "title": "海外华文媒体探访“闽东药城”福建柘荣：从一味药材到一条产业链",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742997.shtml",
-        "publishedAt": "2026-12-04T20:47:17.000+08:00"
+        "title": "纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212693.shtml",
+        "publishedAt": "2026-12-04T21:01:49.000+08:00"
       },
       {
-        "title": "重庆何以初步构建起空天信息全产业链条？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742996.shtml",
-        "publishedAt": "2026-12-04T20:46:33.000+08:00"
+        "title": "海南自贸港打通“新三样”货物海运通道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743025.shtml",
+        "publishedAt": "2026-12-04T21:01:25.000+08:00"
       },
       {
-        "title": "滑雪大跳台世界杯北京站：苏翊鸣领衔四名中国选手晋级决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10743010.shtml",
-        "publishedAt": "2026-12-04T20:45:21.000+08:00"
+        "title": "北京中关村2025年营业收入突破10万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743022.shtml",
+        "publishedAt": "2026-12-04T21:00:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T20:55:23.150+08:00",
+    "fetchedAt": "2026-12-04T21:05:35.716+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T20:55:23.908+08:00",
+      "fetchedAt": "2026-12-04T21:05:36.459+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@
         {
           "name": "周",
           "usedPct": 6,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T20:55:23.911+08:00",
+      "fetchedAt": "2026-12-04T21:05:36.462+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T20:55:23.921+08:00",
+      "fetchedAt": "2026-12-04T21:05:36.472+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T20:55:23.921+08:00",
+      "fetchedAt": "2026-12-04T21:05:36.472+08:00",
       "error": "未启用",
       "disabled": true
     }
