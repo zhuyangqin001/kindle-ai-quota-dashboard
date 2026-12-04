@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T10:43:41.385+08:00",
+  "updatedAt": "2026-12-04T10:53:53.298+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 20,
-    "feelsLikeC": 22.1,
-    "humidity": 82,
-    "windKph": 1.8,
-    "windDir": "西北风",
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 20.6,
+    "feelsLikeC": 22.7,
+    "humidity": 80,
+    "windKph": 2.5,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T10:43:41.385+08:00",
+    "observedAt": "2026-12-04T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T10:53:53.298+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "入境游升温 文旅企业抢抓消费增量",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742544.shtml",
-        "publishedAt": "2026-12-04T10:34:54.000+08:00"
+        "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742528.shtml",
+        "publishedAt": "2026-12-04T10:44:14.000+08:00"
       },
       {
-        "title": "英国前王子安德鲁被剥夺伦敦金融城荣誉市民称号",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742478.shtml",
-        "publishedAt": "2026-12-04T10:31:33.000+08:00"
+        "title": "“光”破局，“链”兴城 长春加速建设中国光电城",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742550.shtml",
+        "publishedAt": "2026-12-04T10:41:02.000+08:00"
       },
       {
-        "title": "英国投入资金安置街头露宿者",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742477.shtml",
-        "publishedAt": "2026-12-04T10:30:07.000+08:00"
+        "title": "教育部：义务教育免试就近入学全面落地",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742548.shtml",
+        "publishedAt": "2026-12-04T10:40:36.000+08:00"
       },
       {
-        "title": "英格兰西南部摆脱严重干旱",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742476.shtml",
-        "publishedAt": "2026-12-04T10:29:11.000+08:00"
+        "title": "教育部：义务教育教师近九成本科以上学历",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742547.shtml",
+        "publishedAt": "2026-12-04T10:38:38.000+08:00"
       },
       {
-        "title": "加拿大总理承认该国无法实现2030年减排目标",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742458.shtml",
-        "publishedAt": "2026-12-04T10:27:51.000+08:00"
+        "title": "携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742504.shtml",
+        "publishedAt": "2026-12-04T10:37:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T10:43:38.535+08:00",
+    "fetchedAt": "2026-12-04T10:53:50.520+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T10:43:39.301+08:00",
+      "fetchedAt": "2026-12-04T10:53:51.264+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T10:43:39.304+08:00",
+      "fetchedAt": "2026-12-04T10:53:51.267+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:43:39.313+08:00",
+      "fetchedAt": "2026-12-04T10:53:51.277+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T10:43:39.313+08:00",
+      "fetchedAt": "2026-12-04T10:53:51.277+08:00",
       "error": "未启用",
       "disabled": true
     }
