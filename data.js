@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T17:51:54.966+08:00",
+  "updatedAt": "2026-12-04T18:02:06.663+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.7,
-    "feelsLikeC": 24.8,
-    "humidity": 70,
-    "windKph": 11.6,
-    "windDir": "东风",
+    "tempC": 23.4,
+    "feelsLikeC": 24.3,
+    "humidity": 69,
+    "windKph": 12.4,
+    "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-04T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T17:51:54.966+08:00",
+    "observedAt": "2026-12-04T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T18:02:06.663+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "波兰总理图斯克将访华 中方介绍此访有关安排和期待",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742888.shtml",
+        "publishedAt": "2026-12-04T17:43:25.000+08:00"
+      },
       {
         "title": "复旦大学等探索构建从实验室到全球市场资本矩阵",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742882.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广东省江门市人大常委会副主任凌传茂接受审查调查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742862.shtml",
         "publishedAt": "2026-12-04T17:40:07.000+08:00"
-      },
-      {
-        "title": "孙颖莎：半决赛全力以赴",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742883.shtml",
-        "publishedAt": "2026-12-04T17:39:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T17:51:51.663+08:00",
+    "fetchedAt": "2026-12-04T18:02:04.131+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-04T17:51:52.418+08:00",
+      "fetchedAt": "2026-12-04T18:02:04.895+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T22:51:54.000+08:00"
+          "resetAt": "2026-12-04T23:02:06.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T17:51:52.421+08:00",
+      "fetchedAt": "2026-12-04T18:02:04.899+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T17:51:52.431+08:00",
+      "fetchedAt": "2026-12-04T18:02:04.908+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T17:51:52.431+08:00",
+      "fetchedAt": "2026-12-04T18:02:04.909+08:00",
       "error": "未启用",
       "disabled": true
     }
