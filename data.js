@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T14:24:23.119+08:00",
+  "updatedAt": "2026-12-05T14:34:38.231+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 28.8,
-    "feelsLikeC": 27.9,
+    "tempC": 28.7,
+    "feelsLikeC": 28.3,
     "humidity": 55,
-    "windKph": 28.5,
+    "windKph": 25.3,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T14:24:23.119+08:00",
+    "observedAt": "2026-12-05T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T14:34:38.231+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "平台预警：异常！同一盒药，被卖了两次",
+        "url": "https://www.chinanews.com.cn/life/2026/12-05/10743281.shtml",
+        "publishedAt": "2026-12-05T14:28:32.000+08:00"
+      },
       {
         "title": "国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743280.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "短池世锦赛 张展硕男子800米自由泳冲金 女子400米混三人会师决赛",
         "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743277.shtml",
         "publishedAt": "2026-12-05T13:54:32.000+08:00"
-      },
-      {
-        "title": "四川峨眉山：首届无人机竞演大会启幕 上万民众观演",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743269.shtml",
-        "publishedAt": "2026-12-05T13:52:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T14:24:19.693+08:00",
+    "fetchedAt": "2026-12-05T14:34:32.128+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T14:24:20.456+08:00",
+      "fetchedAt": "2026-12-05T14:34:32.886+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T14:24:20.459+08:00",
+      "fetchedAt": "2026-12-05T14:34:32.889+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T14:24:20.469+08:00",
+      "fetchedAt": "2026-12-05T14:34:32.899+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T14:24:20.469+08:00",
+      "fetchedAt": "2026-12-05T14:34:32.899+08:00",
       "error": "未启用",
       "disabled": true
     }
