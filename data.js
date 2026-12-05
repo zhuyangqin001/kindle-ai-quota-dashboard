@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T16:47:09.881+08:00",
+  "updatedAt": "2026-12-05T16:57:20.948+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-05T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T16:47:09.881+08:00",
+    "fetchedAt": "2026-12-05T16:57:20.949+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "天问二号探测器首次成功开展小行星采样",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743343.shtml",
-        "publishedAt": "2026-12-05T16:32:27.000+08:00"
+        "title": "沈海高速吉坑隧道口滞留车辆已疏散完毕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743356.shtml",
+        "publishedAt": "2026-12-05T16:53:44.000+08:00"
       },
       {
-        "title": "物业费涨价 业主该不该交？最高人民法院给出指引",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743342.shtml",
-        "publishedAt": "2026-12-05T16:27:33.000+08:00"
+        "title": "四川遂宁加快电子信息产业建圈强链 拓展区域合作空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743354.shtml",
+        "publishedAt": "2026-12-05T16:49:10.000+08:00"
       },
       {
-        "title": "直播间用“下单贴片”营造爆单假象 是“烘托氛围”还是虚假宣传？",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743340.shtml",
-        "publishedAt": "2026-12-05T16:18:48.000+08:00"
+        "title": "搭职工体育交流桥梁 中国职工匹克球系列赛商洛站开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743352.shtml",
+        "publishedAt": "2026-12-05T16:47:54.000+08:00"
       },
       {
-        "title": "安徽绩溪：两岸各界纪念刘铭传诞辰190周年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743315.shtml",
-        "publishedAt": "2026-12-05T16:16:38.000+08:00"
+        "title": "把痛点变支点 浙江玉环传统制造以“智改”谋“新路”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743350.shtml",
+        "publishedAt": "2026-12-05T16:47:02.000+08:00"
       },
       {
-        "title": "爱心员工的“热血约定”：以“一臂之力”暖一城",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml",
-        "publishedAt": "2026-12-05T16:16:24.000+08:00"
+        "title": "三大中医药基地在海南定安揭牌 借力自贸港打造传承康养新平台",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743349.shtml",
+        "publishedAt": "2026-12-05T16:45:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T16:47:07.091+08:00",
+    "fetchedAt": "2026-12-05T16:57:18.388+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T16:47:07.850+08:00",
+      "fetchedAt": "2026-12-05T16:57:19.132+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T16:47:07.853+08:00",
+      "fetchedAt": "2026-12-05T16:57:19.135+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T16:47:07.862+08:00",
+      "fetchedAt": "2026-12-05T16:57:19.144+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T16:47:07.863+08:00",
+      "fetchedAt": "2026-12-05T16:57:19.145+08:00",
       "error": "未启用",
       "disabled": true
     }
