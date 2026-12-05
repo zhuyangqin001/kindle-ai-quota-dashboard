@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T09:07:36.684+08:00",
+  "updatedAt": "2026-12-05T09:17:50.016+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 23.5,
-    "feelsLikeC": 24.2,
-    "humidity": 66,
-    "windKph": 10.8,
+    "tempC": 24.1,
+    "feelsLikeC": 24.9,
+    "humidity": 64,
+    "windKph": 10.5,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T09:07:36.684+08:00",
+    "observedAt": "2026-12-05T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T09:17:50.016+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "前三季度科技活动获保险保障金额同比增63.9%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
+        "publishedAt": "2026-12-05T09:03:09.000+08:00"
+      },
       {
         "title": "中方敦促少数西方国家彻底取消单边强制措施",
         "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743151.shtml",
@@ -38,14 +43,9 @@
         "title": "花开早了 会对果树生长有影响吗？专家解读→",
         "url": "https://www.chinanews.com.cn/life/2026/12-05/10743156.shtml",
         "publishedAt": "2026-12-05T08:50:52.000+08:00"
-      },
-      {
-        "title": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743147.shtml",
-        "publishedAt": "2026-12-05T08:45:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T09:07:33.409+08:00",
+    "fetchedAt": "2026-12-05T09:17:46.743+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T09:07:34.172+08:00",
+      "fetchedAt": "2026-12-05T09:17:47.471+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T09:07:34.175+08:00",
+      "fetchedAt": "2026-12-05T09:17:47.475+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T09:07:34.184+08:00",
+      "fetchedAt": "2026-12-05T09:17:47.484+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T09:07:34.184+08:00",
+      "fetchedAt": "2026-12-05T09:17:47.485+08:00",
       "error": "未启用",
       "disabled": true
     }
