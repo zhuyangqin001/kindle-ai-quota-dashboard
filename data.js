@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T22:45:58.819+08:00",
+  "updatedAt": "2026-12-05T22:56:25.760+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-05T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T22:45:58.819+08:00",
+    "fetchedAt": "2026-12-05T22:56:25.760+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "巩俐首演电视剧是“下凡”“降身价”？影视“鄙视链”早该翻篇了",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743542.shtml",
+        "publishedAt": "2026-12-05T22:36:37.000+08:00"
+      },
       {
         "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "滑雪大跳台世界杯北京站：中国选手刘梦婷摘银 苏翊鸣无缘奖牌",
         "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743525.shtml",
         "publishedAt": "2026-12-05T22:20:14.000+08:00"
-      },
-      {
-        "title": "沈海高速福鼎段吉坑隧道事故致26死10伤 5人被公安机关控制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743530.shtml",
-        "publishedAt": "2026-12-05T22:11:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T22:45:52.732+08:00",
+    "fetchedAt": "2026-12-05T22:56:20.670+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T22:45:53.470+08:00",
+      "fetchedAt": "2026-12-05T22:56:21.072+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 14,
-          "resetAt": "2026-12-06T00:29:36.000+08:00"
+          "resetAt": "2026-12-06T00:29:37.000+08:00"
         },
         {
           "name": "周",
@@ -72,10 +72,8 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T22:25:14.399+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-05T22:45:53.474+08:00"
+      "fetchedAt": "2026-12-05T22:56:21.075+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T22:45:53.483+08:00",
+      "fetchedAt": "2026-12-05T22:56:21.085+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T22:45:53.483+08:00",
+      "fetchedAt": "2026-12-05T22:56:21.085+08:00",
       "error": "未启用",
       "disabled": true
     }
