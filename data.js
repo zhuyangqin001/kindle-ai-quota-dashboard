@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T17:27:57.229+08:00",
+  "updatedAt": "2026-12-05T17:38:09.858+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 26.8,
-    "feelsLikeC": 28.6,
-    "humidity": 67,
-    "windKph": 14.6,
+    "tempC": 26.3,
+    "feelsLikeC": 28.3,
+    "humidity": 69,
+    "windKph": 12.8,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T17:27:57.229+08:00",
+    "observedAt": "2026-12-05T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T17:38:09.858+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年郑州—卢森堡“空中丝绸之路” 国际合作论坛在郑州举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743355.shtml",
-        "publishedAt": "2026-12-05T17:14:37.000+08:00"
+        "title": "长三角多地创下12月最高气温纪录",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743371.shtml",
+        "publishedAt": "2026-12-05T17:34:43.000+08:00"
       },
       {
-        "title": "“土货”变“金货”，“832平台”精准帮扶解民忧",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743362.shtml",
-        "publishedAt": "2026-12-05T17:14:17.000+08:00"
+        "title": "第十四届全球视频媒体论坛开幕 全球媒体“湘”约长沙",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743370.shtml",
+        "publishedAt": "2026-12-05T17:30:12.000+08:00"
       },
       {
-        "title": "菲律宾10月制造业产出增长加快 同比增长10.3%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743353.shtml",
-        "publishedAt": "2026-12-05T17:13:33.000+08:00"
+        "title": "张雪机车生产研发基地在重庆开工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743368.shtml",
+        "publishedAt": "2026-12-05T17:29:04.000+08:00"
       },
       {
-        "title": "中国国务院安委会挂牌督办宁德福鼎段吉坑隧道车辆着火事故查处",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743344.shtml",
-        "publishedAt": "2026-12-05T17:13:19.000+08:00"
+        "title": "富春山水滋养两岸青年文创佳作迭出",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743367.shtml",
+        "publishedAt": "2026-12-05T17:27:44.000+08:00"
       },
       {
-        "title": "菲律宾11月通胀率回落至7.4% 燃油及食品价格涨幅放缓",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743348.shtml",
-        "publishedAt": "2026-12-05T17:12:11.000+08:00"
+        "title": "2026年北师大版书法教材实验区交流研讨会在京举行",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743366.shtml",
+        "publishedAt": "2026-12-05T17:26:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T17:27:53.377+08:00",
+    "fetchedAt": "2026-12-05T17:38:06.289+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T17:27:54.113+08:00",
+      "fetchedAt": "2026-12-05T17:38:07.043+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 10,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T17:27:54.116+08:00",
+      "fetchedAt": "2026-12-05T17:38:07.046+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T17:27:54.124+08:00",
+      "fetchedAt": "2026-12-05T17:38:07.055+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T17:27:54.125+08:00",
+      "fetchedAt": "2026-12-05T17:38:07.055+08:00",
       "error": "未启用",
       "disabled": true
     }
