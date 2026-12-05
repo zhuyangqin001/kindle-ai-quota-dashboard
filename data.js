@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T11:31:12.260+08:00",
+  "updatedAt": "2026-12-05T11:41:22.408+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-05T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T11:31:12.260+08:00",
+    "fetchedAt": "2026-12-05T11:41:22.408+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "机构调查：英国建筑业指数回落 住宅建造大幅走弱",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743177.shtml",
-        "publishedAt": "2026-12-05T11:14:42.000+08:00"
+        "title": "寒潮蓝色预警：江汉江淮江南等地部分地区降温可达14℃至18℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
+        "publishedAt": "2026-12-05T11:37:45.000+08:00"
       },
       {
-        "title": "百年骑楼作卷 海口艺术周让城市成开放式剧场",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743185.shtml",
-        "publishedAt": "2026-12-05T11:13:14.000+08:00"
+        "title": "中国新型CR450动车组完成设计定型",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
+        "publishedAt": "2026-12-05T11:36:31.000+08:00"
       },
       {
-        "title": "北京短池游泳世锦赛：李冰洁摘女子1500米自由泳铜牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212712.shtml",
-        "publishedAt": "2026-12-05T11:12:51.000+08:00"
+        "title": "AI漫剧出圈 中国年轻人跨界新赛道“造梦”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743211.shtml",
+        "publishedAt": "2026-12-05T11:34:25.000+08:00"
       },
       {
-        "title": "外国驻港领团探访皇岗口岸 感受大湾区联通活力",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743184.shtml",
-        "publishedAt": "2026-12-05T11:12:22.000+08:00"
+        "title": "甘肃亮出风光家底 明确延链强链",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743188.shtml",
+        "publishedAt": "2026-12-05T11:34:23.000+08:00"
       },
       {
-        "title": "铸牢中华民族共同体意识湖南文物古籍图片展示活动首展开展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743183.shtml",
-        "publishedAt": "2026-12-05T11:09:10.000+08:00"
+        "title": "数智赋能产教融合，启牛学堂携手河北金融学院共育金融人才",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml",
+        "publishedAt": "2026-12-05T11:33:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T11:31:10.071+08:00",
+    "fetchedAt": "2026-12-05T11:41:20.224+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T11:31:10.835+08:00",
+      "fetchedAt": "2026-12-05T11:41:20.909+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T11:31:10.838+08:00",
+      "fetchedAt": "2026-12-05T11:41:20.912+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T11:31:10.847+08:00",
+      "fetchedAt": "2026-12-05T11:41:20.922+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T11:31:10.848+08:00",
+      "fetchedAt": "2026-12-05T11:41:20.922+08:00",
       "error": "未启用",
       "disabled": true
     }
