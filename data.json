@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T08:26:51.239+08:00",
+  "updatedAt": "2026-12-05T08:36:59.810+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.1,
-    "feelsLikeC": 22.4,
-    "humidity": 77,
-    "windKph": 7.3,
+    "tempC": 21.9,
+    "feelsLikeC": 23.1,
+    "humidity": 73,
+    "windKph": 8.5,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T08:26:51.239+08:00",
+    "observedAt": "2026-12-05T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T08:36:59.810+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "人这一辈子，一定要去一趟“中国最年轻的土地”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743150.shtml",
+        "publishedAt": "2026-12-05T08:29:27.000+08:00"
+      },
+      {
+        "title": "冷空气来袭！本周末北京雨雪过程上线 气温下降需保暖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743149.shtml",
+        "publishedAt": "2026-12-05T08:25:43.000+08:00"
+      },
       {
         "title": "大风降温双重突袭 科学防寒杜绝反向伤身",
         "url": "https://www.chinanews.com.cn/life/2026/12-05/10743146.shtml",
@@ -33,19 +43,9 @@
         "title": "直播外链：三十而砺 逐梦蓝天 —— 到！到！到！军舰来了！",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743144.shtml",
         "publishedAt": "2026-12-05T07:38:56.000+08:00"
-      },
-      {
-        "title": "血压防线前移，别忽视这张“黄牌”警示",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743143.shtml",
-        "publishedAt": "2026-12-05T07:30:48.000+08:00"
-      },
-      {
-        "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743142.shtml",
-        "publishedAt": "2026-12-05T07:28:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T08:26:49.310+08:00",
+    "fetchedAt": "2026-12-05T08:36:57.988+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T08:26:49.979+08:00",
+      "fetchedAt": "2026-12-05T08:36:58.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 4,
-          "resetAt": "2026-12-05T13:00:26.000+08:00"
+          "resetAt": "2026-12-05T13:00:27.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T08:26:49.982+08:00",
+      "fetchedAt": "2026-12-05T08:36:58.331+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T08:26:49.991+08:00",
+      "fetchedAt": "2026-12-05T08:36:58.335+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T08:26:49.991+08:00",
+      "fetchedAt": "2026-12-05T08:36:58.336+08:00",
       "error": "未启用",
       "disabled": true
     }
