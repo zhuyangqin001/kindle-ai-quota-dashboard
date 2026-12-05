@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T20:52:45.890+08:00",
+  "updatedAt": "2026-12-05T21:03:02.959+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 24.5,
     "feelsLikeC": 26.2,
     "humidity": 73,
-    "windKph": 11.9,
+    "windKph": 11.8,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T20:52:45.890+08:00",
+    "observedAt": "2026-12-05T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T21:03:02.959+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "第八届海南岛国际电影节将展映108部中外影片",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743500.shtml",
+        "publishedAt": "2026-12-05T20:51:53.000+08:00"
+      },
+      {
+        "title": "打造高教“超级入口” 教学智能体应用广场数字人在沪亮相",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
+        "publishedAt": "2026-12-05T20:51:31.000+08:00"
+      },
+      {
+        "title": "福州启动2026书香文化月 水系文化融入全民阅读",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743499.shtml",
+        "publishedAt": "2026-12-05T20:51:27.000+08:00"
+      },
+      {
+        "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743502.shtml",
+        "publishedAt": "2026-12-05T20:50:45.000+08:00"
+      },
+      {
         "title": "钟南山：医疗AI 要回到临床，还要经得住多重考验",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743497.shtml",
         "publishedAt": "2026-12-05T20:50:05.000+08:00"
-      },
-      {
-        "title": "上海动员部署2027年港澳台侨青年学生实习计划",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743498.shtml",
-        "publishedAt": "2026-12-05T20:49:27.000+08:00"
-      },
-      {
-        "title": "“雨林歌王”居然五点多就睡？跟着监测人员，走进海南长臂猿的一天",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743496.shtml",
-        "publishedAt": "2026-12-05T20:49:13.000+08:00"
-      },
-      {
-        "title": "2026四会亚洲柔道公开赛收官 中国队获6金",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743501.shtml",
-        "publishedAt": "2026-12-05T20:48:09.000+08:00"
-      },
-      {
-        "title": "海外高端侨智人才聚首武汉 对接产业共谋合作",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743492.shtml",
-        "publishedAt": "2026-12-05T20:37:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T20:52:43.195+08:00",
+    "fetchedAt": "2026-12-05T21:02:58.305+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T20:52:43.930+08:00",
+      "fetchedAt": "2026-12-05T21:02:59.032+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T20:52:43.933+08:00",
+      "fetchedAt": "2026-12-05T21:02:59.034+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T20:52:43.942+08:00",
+      "fetchedAt": "2026-12-05T21:02:59.042+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T20:52:43.943+08:00",
+      "fetchedAt": "2026-12-05T21:02:59.042+08:00",
       "error": "未启用",
       "disabled": true
     }
