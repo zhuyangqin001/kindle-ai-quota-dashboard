@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T09:38:21.553+08:00",
+  "updatedAt": "2026-12-05T09:48:36.293+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 24.6,
-    "feelsLikeC": 25.6,
-    "humidity": 62,
-    "windKph": 9.5,
+    "tempC": 25.1,
+    "feelsLikeC": 26.3,
+    "humidity": 61,
+    "windKph": 8.5,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T09:38:21.554+08:00",
+    "observedAt": "2026-12-05T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T09:48:36.293+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国际领先！CR450动车组完成设计定型",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+        "publishedAt": "2026-12-05T09:34:11.000+08:00"
+      },
       {
         "title": "沈海高速一隧道内发生交通事故 22人死亡",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743163.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "前三季度科技活动获保险保障金额同比增63.9%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
         "publishedAt": "2026-12-05T09:03:09.000+08:00"
-      },
-      {
-        "title": "中方敦促少数西方国家彻底取消单边强制措施",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743151.shtml",
-        "publishedAt": "2026-12-05T09:02:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T09:38:18.662+08:00",
+    "fetchedAt": "2026-12-05T09:48:32.932+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T09:38:19.416+08:00",
+      "fetchedAt": "2026-12-05T09:48:33.674+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T09:38:19.419+08:00",
+      "fetchedAt": "2026-12-05T09:48:33.677+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T09:38:19.428+08:00",
+      "fetchedAt": "2026-12-05T09:48:33.687+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T09:38:19.429+08:00",
+      "fetchedAt": "2026-12-05T09:48:33.687+08:00",
       "error": "未启用",
       "disabled": true
     }
