@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T20:42:32.462+08:00",
+  "updatedAt": "2026-12-05T20:52:45.890+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24.4,
+    "tempC": 24.5,
     "feelsLikeC": 26.2,
-    "humidity": 74,
+    "humidity": 73,
     "windKph": 11.9,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T20:42:32.462+08:00",
+    "observedAt": "2026-12-05T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T20:52:45.890+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "在浙江义乌“侨”见西班牙：老朋友、新故事不期而遇",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-05/10743491.shtml",
-        "publishedAt": "2026-12-05T20:33:46.000+08:00"
+        "title": "钟南山：医疗AI 要回到临床，还要经得住多重考验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743497.shtml",
+        "publishedAt": "2026-12-05T20:50:05.000+08:00"
       },
       {
-        "title": "共享充电宝将可在粤港澳三地通借通还",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743480.shtml",
-        "publishedAt": "2026-12-05T20:31:58.000+08:00"
+        "title": "上海动员部署2027年港澳台侨青年学生实习计划",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743498.shtml",
+        "publishedAt": "2026-12-05T20:49:27.000+08:00"
       },
       {
-        "title": "国际赛事扎堆举办，“双奥之城”上演“冰雪与水之歌”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743479.shtml",
-        "publishedAt": "2026-12-05T20:31:30.000+08:00"
+        "title": "“雨林歌王”居然五点多就睡？跟着监测人员，走进海南长臂猿的一天",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743496.shtml",
+        "publishedAt": "2026-12-05T20:49:13.000+08:00"
       },
       {
-        "title": "黑龙江海林：东北虎雪地撒欢享冬日乐趣",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743463.shtml",
-        "publishedAt": "2026-12-05T20:31:22.000+08:00"
+        "title": "2026四会亚洲柔道公开赛收官 中国队获6金",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743501.shtml",
+        "publishedAt": "2026-12-05T20:48:09.000+08:00"
       },
       {
-        "title": "从道地药材到全球市场：中医药供应链国际合作大会聚焦跨境协同",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml",
-        "publishedAt": "2026-12-05T20:30:50.000+08:00"
+        "title": "海外高端侨智人才聚首武汉 对接产业共谋合作",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743492.shtml",
+        "publishedAt": "2026-12-05T20:37:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T20:42:28.190+08:00",
+    "fetchedAt": "2026-12-05T20:52:43.195+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T20:42:28.931+08:00",
+      "fetchedAt": "2026-12-05T20:52:43.930+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@
         {
           "name": "周",
           "usedPct": 12,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T20:42:28.934+08:00",
+      "fetchedAt": "2026-12-05T20:52:43.933+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T20:42:28.943+08:00",
+      "fetchedAt": "2026-12-05T20:52:43.942+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T20:42:28.943+08:00",
+      "fetchedAt": "2026-12-05T20:52:43.943+08:00",
       "error": "未启用",
       "disabled": true
     }
