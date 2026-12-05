@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T11:00:39.173+08:00",
+  "updatedAt": "2026-12-05T11:10:50.367+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-05T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T11:00:39.173+08:00",
+    "fetchedAt": "2026-12-05T11:10:50.367+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "强对流天气蓝色预警：河南安徽江苏湖北等局地有雷暴大风或冰雹",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743204.shtml",
-        "publishedAt": "2026-12-05T10:51:27.000+08:00"
+        "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
+        "publishedAt": "2026-12-05T11:03:17.000+08:00"
       },
       {
-        "title": "探厂鉴真章 透明铸品质——张涵予探厂直播解码“红星粮爽”的品质底气",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743193.shtml",
-        "publishedAt": "2026-12-05T10:42:28.000+08:00"
+        "title": "皇城根下赶一场养生局 隆福寺街区开中医药文旅融合市集",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743176.shtml",
+        "publishedAt": "2026-12-05T11:02:53.000+08:00"
       },
       {
-        "title": "11月份中国大宗商品价格指数同比上涨15.5%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743200.shtml",
-        "publishedAt": "2026-12-05T10:41:40.000+08:00"
+        "title": "美军一架F-16战机在霍尔木兹海峡附近坠毁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743201.shtml",
+        "publishedAt": "2026-12-05T11:02:23.000+08:00"
       },
       {
-        "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743199.shtml",
-        "publishedAt": "2026-12-05T10:38:28.000+08:00"
+        "title": "逾百名粤港澳大湾区沙滩足球运动员阳江竞技",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743171.shtml",
+        "publishedAt": "2026-12-05T11:02:07.000+08:00"
       },
       {
-        "title": "大跳台世界杯北京站：三名中国选手晋级单板滑雪大跳台男子组决赛",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212704.shtml",
-        "publishedAt": "2026-12-05T10:33:48.000+08:00"
+        "title": "秦腔剧目《昭君行》亮相第十届巴黎中国戏曲节",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743189.shtml",
+        "publishedAt": "2026-12-05T11:01:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T11:00:36.173+08:00",
+    "fetchedAt": "2026-12-05T11:10:47.666+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T11:00:36.931+08:00",
+      "fetchedAt": "2026-12-05T11:10:48.415+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T11:00:36.934+08:00",
+      "fetchedAt": "2026-12-05T11:10:48.419+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T11:00:36.943+08:00",
+      "fetchedAt": "2026-12-05T11:10:48.428+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T11:00:36.943+08:00",
+      "fetchedAt": "2026-12-05T11:10:48.428+08:00",
       "error": "未启用",
       "disabled": true
     }
