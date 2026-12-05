@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T14:34:38.231+08:00",
+  "updatedAt": "2026-12-05T14:44:50.967+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 28.7,
-    "feelsLikeC": 28.3,
-    "humidity": 55,
-    "windKph": 25.3,
+    "tempC": 29.3,
+    "feelsLikeC": 29.4,
+    "humidity": 54,
+    "windKph": 21.3,
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-05T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T14:34:38.231+08:00",
+    "fetchedAt": "2026-12-05T14:44:50.967+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗称击落美军F-16战机",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743282.shtml",
+        "publishedAt": "2026-12-05T14:32:01.000+08:00"
+      },
       {
         "title": "平台预警：异常！同一盒药，被卖了两次",
         "url": "https://www.chinanews.com.cn/life/2026/12-05/10743281.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "沈海高速大量车辆滞留隧道内 事故路段仍封闭",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743278.shtml",
         "publishedAt": "2026-12-05T14:01:05.000+08:00"
-      },
-      {
-        "title": "短池世锦赛 张展硕男子800米自由泳冲金 女子400米混三人会师决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743277.shtml",
-        "publishedAt": "2026-12-05T13:54:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T14:34:32.128+08:00",
+    "fetchedAt": "2026-12-05T14:44:47.333+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T14:34:32.886+08:00",
+      "fetchedAt": "2026-12-05T14:44:48.071+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 10,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T14:34:32.889+08:00",
+      "fetchedAt": "2026-12-05T14:44:48.075+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T14:34:32.899+08:00",
+      "fetchedAt": "2026-12-05T14:44:48.084+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T14:34:32.899+08:00",
+      "fetchedAt": "2026-12-05T14:44:48.084+08:00",
       "error": "未启用",
       "disabled": true
     }
