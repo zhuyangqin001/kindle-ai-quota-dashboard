@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T13:23:14.954+08:00",
+  "updatedAt": "2026-12-05T13:33:26.187+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 28.7,
-    "feelsLikeC": 27.3,
+    "feelsLikeC": 27.5,
     "humidity": 54,
-    "windKph": 30.4,
+    "windKph": 30.2,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T13:23:14.954+08:00",
+    "observedAt": "2026-12-05T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T13:33:26.187+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "近70部影片定档 2026年电影贺岁档票房已超3亿元",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743272.shtml",
+        "publishedAt": "2026-12-05T13:27:35.000+08:00"
+      },
+      {
+        "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
+        "publishedAt": "2026-12-05T13:25:49.000+08:00"
+      },
       {
         "title": "沈海高速福鼎隧道事故目前有10人正在救治",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743270.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国消费科技市场多品类实现增长 AI、机器人亮眼",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743242.shtml",
         "publishedAt": "2026-12-05T13:10:20.000+08:00"
-      },
-      {
-        "title": "海口⇌马来西亚新山航线加密至每周四班",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743240.shtml",
-        "publishedAt": "2026-12-05T13:01:42.000+08:00"
-      },
-      {
-        "title": "澳门推两计划吸引国际会展项目落户",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743241.shtml",
-        "publishedAt": "2026-12-05T12:59:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T13:23:12.544+08:00",
+    "fetchedAt": "2026-12-05T13:33:23.904+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T13:23:13.288+08:00",
+      "fetchedAt": "2026-12-05T13:33:24.648+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T18:23:14.000+08:00"
+          "resetAt": "2026-12-05T18:33:26.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T13:23:13.291+08:00",
+      "fetchedAt": "2026-12-05T13:33:24.651+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T13:23:13.301+08:00",
+      "fetchedAt": "2026-12-05T13:33:24.660+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T13:23:13.302+08:00",
+      "fetchedAt": "2026-12-05T13:33:24.661+08:00",
       "error": "未启用",
       "disabled": true
     }
