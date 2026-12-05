@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T21:13:19.797+08:00",
+  "updatedAt": "2026-12-05T21:23:33.621+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24.5,
-    "feelsLikeC": 26.2,
+    "tempC": 24.4,
+    "feelsLikeC": 26.1,
     "humidity": 73,
-    "windKph": 11.8,
+    "windKph": 11.4,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T21:13:19.797+08:00",
+    "observedAt": "2026-12-05T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T21:23:33.621+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
-        "publishedAt": "2026-12-05T21:04:22.000+08:00"
+        "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743490.shtml",
+        "publishedAt": "2026-12-05T21:12:18.000+08:00"
       },
       {
-        "title": "古都西安上演“无界”剧场 艺术融入市井日常",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743507.shtml",
-        "publishedAt": "2026-12-05T21:02:34.000+08:00"
+        "title": "学习新语｜坚定维护宪法权威和尊严",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743489.shtml",
+        "publishedAt": "2026-12-05T21:11:06.000+08:00"
       },
       {
-        "title": "2026年“中华美食·西藏味道”美食大赛总决赛在拉萨开赛",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
-        "publishedAt": "2026-12-05T21:01:04.000+08:00"
+        "title": "短道速滑世巡赛北京站：中国小将决赛再现“兔子战术”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743513.shtml",
+        "publishedAt": "2026-12-05T21:10:50.000+08:00"
       },
       {
-        "title": "中外专家学者在上海共论新科技革命时代的大学人才培养",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743508.shtml",
-        "publishedAt": "2026-12-05T21:00:12.000+08:00"
+        "title": "沈海高速福鼎段事故隧道已恢复单道通行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743511.shtml",
+        "publishedAt": "2026-12-05T21:07:34.000+08:00"
       },
       {
-        "title": "11月中国仓储指数重回扩张区间 行业运行企稳向好",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
-        "publishedAt": "2026-12-05T20:58:36.000+08:00"
+        "title": "河北锚定“一地三区”，京津冀生态环境支撑区建设为何要系统性重塑？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743510.shtml",
+        "publishedAt": "2026-12-05T21:06:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T21:13:16.794+08:00",
+    "fetchedAt": "2026-12-05T21:23:31.257+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T21:13:17.514+08:00",
+      "fetchedAt": "2026-12-05T21:23:31.921+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T21:13:17.516+08:00",
+      "fetchedAt": "2026-12-05T21:23:31.924+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T21:13:17.524+08:00",
+      "fetchedAt": "2026-12-05T21:23:31.933+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T21:13:17.525+08:00",
+      "fetchedAt": "2026-12-05T21:23:31.934+08:00",
       "error": "未启用",
       "disabled": true
     }
