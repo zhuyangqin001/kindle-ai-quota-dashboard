@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T19:51:11.847+08:00",
+  "updatedAt": "2026-12-05T20:01:28.078+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 25.6,
-    "feelsLikeC": 27,
+    "tempC": 25.5,
+    "feelsLikeC": 26.9,
     "humidity": 69,
-    "windKph": 14.3,
+    "windKph": 14,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T19:51:11.847+08:00",
+    "observedAt": "2026-12-05T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T20:01:28.078+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "畅通供需对接强化AI赋能 陕西渭南专用设备制造向新而行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743417.shtml",
-        "publishedAt": "2026-12-05T19:42:57.000+08:00"
+        "title": "台湾教师扎根渭水之滨 以文教搭建两岸连心桥",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743426.shtml",
+        "publishedAt": "2026-12-05T19:54:04.000+08:00"
       },
       {
-        "title": "白眉企鹅在横琴长隆实现“五代同堂”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743416.shtml",
-        "publishedAt": "2026-12-05T19:42:13.000+08:00"
+        "title": "中国航空工业集团将携370余项航空装备及技术产品亮相中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743425.shtml",
+        "publishedAt": "2026-12-05T19:51:46.000+08:00"
       },
       {
-        "title": "长沙发布“长沙智造 全球链接”出海成果",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743411.shtml",
-        "publishedAt": "2026-12-05T19:40:51.000+08:00"
+        "title": "国乒战胜德国队强势晋级混团世界杯决赛 明日与日本争冠",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743449.shtml",
+        "publishedAt": "2026-12-05T19:51:40.000+08:00"
       },
       {
-        "title": "广西区运会蹼泳比赛收官 尽显广西人才厚度",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743413.shtml",
-        "publishedAt": "2026-12-05T19:39:33.000+08:00"
+        "title": "中国中东部将现大范围雨雪过程 前期温暖天气迎转折",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743424.shtml",
+        "publishedAt": "2026-12-05T19:51:22.000+08:00"
       },
       {
-        "title": "近500名海内外客商齐聚安徽阜阳洽谈合作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743410.shtml",
-        "publishedAt": "2026-12-05T19:38:09.000+08:00"
+        "title": "专家学者福建泉州共话中国美食文化传播",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743422.shtml",
+        "publishedAt": "2026-12-05T19:48:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T19:51:06.874+08:00",
+    "fetchedAt": "2026-12-05T20:01:24.898+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T19:51:07.608+08:00",
+      "fetchedAt": "2026-12-05T20:01:25.642+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T19:51:07.611+08:00",
+      "fetchedAt": "2026-12-05T20:01:25.645+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T19:51:07.621+08:00",
+      "fetchedAt": "2026-12-05T20:01:25.655+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T19:51:07.621+08:00",
+      "fetchedAt": "2026-12-05T20:01:25.655+08:00",
       "error": "未启用",
       "disabled": true
     }
