@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T12:42:29.629+08:00",
+  "updatedAt": "2026-12-05T12:52:41.523+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 28.3,
-    "feelsLikeC": 27.8,
-    "humidity": 55,
-    "windKph": 23.8,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 28.4,
+    "feelsLikeC": 27.5,
+    "humidity": 54,
+    "windKph": 27.3,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T12:42:29.629+08:00",
+    "observedAt": "2026-12-05T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T12:52:41.523+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743257.shtml",
-        "publishedAt": "2026-12-05T12:33:02.000+08:00"
+        "title": "沈海高速福鼎隧道事故：初步调查死亡人员主要为起火车辆后的大巴车上人员",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743261.shtml",
+        "publishedAt": "2026-12-05T12:47:59.000+08:00"
       },
       {
-        "title": "工业和信息化部发布汽车创新技术准入管理办法",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743256.shtml",
-        "publishedAt": "2026-12-05T12:30:54.000+08:00"
+        "title": "跨越两千多年 听孔子讲人生这堂课",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743260.shtml",
+        "publishedAt": "2026-12-05T12:43:05.000+08:00"
       },
       {
-        "title": "海军三型主战舰将面向公众开放 为什么是这三型？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743255.shtml",
-        "publishedAt": "2026-12-05T12:30:38.000+08:00"
+        "title": "新疆出现“鹅毛大雪” 究竟是怎样形成的？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-05/10743259.shtml",
+        "publishedAt": "2026-12-05T12:39:06.000+08:00"
       },
       {
-        "title": "宁德福鼎隧道车辆着火事故已致26人死亡 隧道起火该如何逃生？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743254.shtml",
-        "publishedAt": "2026-12-05T12:28:08.000+08:00"
+        "title": "巴黎市长格雷瓜尔与旅法侨界代表交流座谈",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743237.shtml",
+        "publishedAt": "2026-12-05T12:37:40.000+08:00"
       },
       {
-        "title": "沈海高速起火货车司机已被控制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743253.shtml",
-        "publishedAt": "2026-12-05T12:26:08.000+08:00"
+        "title": "2026年EP电力展：电力装备折射我国能源转型新成就",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743236.shtml",
+        "publishedAt": "2026-12-05T12:37:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T12:42:27.297+08:00",
+    "fetchedAt": "2026-12-05T12:52:38.597+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T12:42:28.042+08:00",
+      "fetchedAt": "2026-12-05T12:52:39.326+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T12:42:28.045+08:00",
+      "fetchedAt": "2026-12-05T12:52:39.329+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T12:42:28.055+08:00",
+      "fetchedAt": "2026-12-05T12:52:39.338+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T12:42:28.055+08:00",
+      "fetchedAt": "2026-12-05T12:52:39.339+08:00",
       "error": "未启用",
       "disabled": true
     }
