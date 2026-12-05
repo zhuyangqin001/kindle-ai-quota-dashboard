@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T18:08:51.214+08:00",
+  "updatedAt": "2026-12-05T18:19:04.684+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 25.6,
-    "feelsLikeC": 28,
+    "tempC": 25.4,
+    "feelsLikeC": 27.8,
     "humidity": 72,
-    "windKph": 10.3,
+    "windKph": 10.5,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T18:08:51.214+08:00",
+    "observedAt": "2026-12-05T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T18:19:04.684+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "长三角多地创下12月最高气温纪录",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743371.shtml",
-        "publishedAt": "2026-12-05T17:34:43.000+08:00"
+        "title": "高市576.7万日元形象费，加剧日本政治信任危机",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743384.shtml",
+        "publishedAt": "2026-12-05T18:12:33.000+08:00"
       },
       {
-        "title": "第十四届全球视频媒体论坛开幕 全球媒体“湘”约长沙",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743370.shtml",
-        "publishedAt": "2026-12-05T17:30:12.000+08:00"
+        "title": "首个信息通信行业反诈自律公约发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743386.shtml",
+        "publishedAt": "2026-12-05T18:11:00.000+08:00"
       },
       {
-        "title": "张雪机车生产研发基地在重庆开工",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743368.shtml",
-        "publishedAt": "2026-12-05T17:29:04.000+08:00"
+        "title": "东西问丨乌鲁木齐夜生活，让南非记者发现新疆密码",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-05/10743379.shtml",
+        "publishedAt": "2026-12-05T18:09:42.000+08:00"
       },
       {
-        "title": "富春山水滋养两岸青年文创佳作迭出",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743367.shtml",
-        "publishedAt": "2026-12-05T17:27:44.000+08:00"
+        "title": "马瑞泽凭《向北》获年度推荐微短剧男演员：真人演员胜在“活人感”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743376.shtml",
+        "publishedAt": "2026-12-05T18:03:22.000+08:00"
       },
       {
-        "title": "2026年北师大版书法教材实验区交流研讨会在京举行",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743366.shtml",
-        "publishedAt": "2026-12-05T17:26:34.000+08:00"
+        "title": "2026西安国际创业大赛举办 搭建创业者与城市共生舞台",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743375.shtml",
+        "publishedAt": "2026-12-05T18:02:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T18:08:47.072+08:00",
+    "fetchedAt": "2026-12-05T18:19:00.898+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T18:08:47.823+08:00",
+      "fetchedAt": "2026-12-05T18:19:01.655+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@
         {
           "name": "周",
           "usedPct": 10,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T18:08:47.826+08:00",
+      "fetchedAt": "2026-12-05T18:19:01.659+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T18:08:47.835+08:00",
+      "fetchedAt": "2026-12-05T18:19:01.669+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T18:08:47.835+08:00",
+      "fetchedAt": "2026-12-05T18:19:01.669+08:00",
       "error": "未启用",
       "disabled": true
     }
