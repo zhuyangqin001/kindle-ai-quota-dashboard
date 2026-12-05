@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T23:17:04.903+08:00",
+  "updatedAt": "2026-12-06T01:58:48.320+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.3,
-    "feelsLikeC": 25.5,
-    "humidity": 77,
-    "windKph": 7.7,
+    "tempC": 22.5,
+    "feelsLikeC": 24.8,
+    "humidity": 81,
+    "windKph": 7.2,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T23:17:04.903+08:00",
+    "observedAt": "2026-12-06T01:45:00.000+08:00",
+    "fetchedAt": "2026-12-06T01:58:48.320+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml",
+        "publishedAt": "2026-12-05T23:41:46.000+08:00"
+      },
+      {
+        "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml",
+        "publishedAt": "2026-12-05T23:17:55.000+08:00"
+      },
       {
         "title": "沈海高速福鼎隧道着火事故最新消息汇总（现场视频+图片）",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743543.shtml",
@@ -33,19 +43,9 @@
         "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
         "publishedAt": "2026-12-05T22:24:28.000+08:00"
-      },
-      {
-        "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743528.shtml",
-        "publishedAt": "2026-12-05T22:23:22.000+08:00"
-      },
-      {
-        "title": "中外科学家云南腾冲论道通用人工智能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
-        "publishedAt": "2026-12-05T22:21:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T23:16:59.525+08:00",
+    "fetchedAt": "2026-12-06T01:58:45.820+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T23:17:00.256+08:00",
+      "fetchedAt": "2026-12-06T01:58:46.489+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 14,
-          "resetAt": "2026-12-06T00:29:36.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-06T06:58:47.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T23:17:00.259+08:00",
+      "fetchedAt": "2026-12-06T01:58:46.493+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T23:17:00.266+08:00",
+      "fetchedAt": "2026-12-06T01:58:46.502+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T23:17:00.267+08:00",
+      "fetchedAt": "2026-12-06T01:58:46.502+08:00",
       "error": "未启用",
       "disabled": true
     }
