@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T10:29:30.040+08:00",
+  "updatedAt": "2026-12-05T10:39:46.994+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 25.8,
-    "feelsLikeC": 27.2,
+    "tempC": 26.1,
+    "feelsLikeC": 27.3,
     "humidity": 60,
-    "windKph": 8.8,
+    "windKph": 10,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T10:29:30.041+08:00",
+    "observedAt": "2026-12-05T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T10:39:46.994+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大跳台世界杯北京站：三名中国选手晋级单板滑雪大跳台男子组决赛",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212704.shtml",
+        "publishedAt": "2026-12-05T10:33:48.000+08:00"
+      },
+      {
+        "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743194.shtml",
+        "publishedAt": "2026-12-05T10:31:32.000+08:00"
+      },
       {
         "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743191.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“雄奇长城看河北”主题影像展在布鲁塞尔开展",
         "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743179.shtml",
         "publishedAt": "2026-12-05T10:09:30.000+08:00"
-      },
-      {
-        "title": "2026年成英国有记录以来气候异常年份",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743169.shtml",
-        "publishedAt": "2026-12-05T10:09:02.000+08:00"
-      },
-      {
-        "title": "俄外交部：美国太空霸权图谋藏不住了",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743178.shtml",
-        "publishedAt": "2026-12-05T10:01:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T10:29:27.230+08:00",
+    "fetchedAt": "2026-12-05T10:39:40.900+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T10:29:27.965+08:00",
+      "fetchedAt": "2026-12-05T10:39:41.638+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-05T10:29:27.968+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-05T10:39:41.641+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T10:29:27.977+08:00",
+      "fetchedAt": "2026-12-05T10:39:41.651+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T10:29:27.978+08:00",
+      "fetchedAt": "2026-12-05T10:39:41.651+08:00",
       "error": "未启用",
       "disabled": true
     }
