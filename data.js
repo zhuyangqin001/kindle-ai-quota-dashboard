@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T16:16:33.269+08:00",
+  "updatedAt": "2026-12-05T16:26:46.993+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-05T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T16:16:33.269+08:00",
+    "fetchedAt": "2026-12-05T16:26:46.993+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "云南冬季野生菌罕见“返场” 暖冬延长山珍馈赠",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743319.shtml",
-        "publishedAt": "2026-12-05T16:08:30.000+08:00"
+        "title": "直播间用“下单贴片”营造爆单假象 是“烘托氛围”还是虚假宣传？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743340.shtml",
+        "publishedAt": "2026-12-05T16:18:48.000+08:00"
       },
       {
-        "title": "大藤峡工程启动枯水期首次压咸补淡应急水量调度 保粤港澳大湾区供水安全",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743333.shtml",
-        "publishedAt": "2026-12-05T16:07:54.000+08:00"
+        "title": "安徽绩溪：两岸各界纪念刘铭传诞辰190周年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743315.shtml",
+        "publishedAt": "2026-12-05T16:16:38.000+08:00"
       },
       {
-        "title": "湖南一座老工业城市的转型探索：“以钢带钛”让老树发新枝",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743318.shtml",
-        "publishedAt": "2026-12-05T16:07:54.000+08:00"
+        "title": "爱心员工的“热血约定”：以“一臂之力”暖一城",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml",
+        "publishedAt": "2026-12-05T16:16:24.000+08:00"
       },
       {
-        "title": "外媒：伊朗击落一架美军F-16战机",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743312.shtml",
-        "publishedAt": "2026-12-05T16:07:36.000+08:00"
+        "title": "安徽怀远回应“智力障碍女子居住桥洞”：已将其妥善安置",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743327.shtml",
+        "publishedAt": "2026-12-05T16:15:14.000+08:00"
       },
       {
-        "title": "触动英伦味蕾的中餐叙事",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743334.shtml",
-        "publishedAt": "2026-12-05T16:07:10.000+08:00"
+        "title": "第二届深圳市口述史成果展示 全国32组作品留声时代",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743325.shtml",
+        "publishedAt": "2026-12-05T16:15:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T16:16:29.850+08:00",
+    "fetchedAt": "2026-12-05T16:26:41.208+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T16:16:30.425+08:00",
+      "fetchedAt": "2026-12-05T16:26:41.964+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T16:16:30.427+08:00",
+      "fetchedAt": "2026-12-05T16:26:41.967+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T16:16:30.435+08:00",
+      "fetchedAt": "2026-12-05T16:26:41.976+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T16:16:30.435+08:00",
+      "fetchedAt": "2026-12-05T16:26:41.977+08:00",
       "error": "未启用",
       "disabled": true
     }
