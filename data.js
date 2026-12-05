@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T11:41:22.408+08:00",
+  "updatedAt": "2026-12-05T11:51:33.014+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 27.2,
-    "feelsLikeC": 28,
-    "humidity": 58,
-    "windKph": 14.9,
+    "tempC": 27.5,
+    "feelsLikeC": 28.1,
+    "humidity": 57,
+    "windKph": 16.1,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T11:41:22.408+08:00",
+    "observedAt": "2026-12-05T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T11:51:33.014+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "11月中国大宗商品价格指数同比上涨15.5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743212.shtml",
+        "publishedAt": "2026-12-05T11:43:19.000+08:00"
+      },
+      {
+        "title": "云南县乡两级人大换届选举集中启动 3700余万选民参与",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743197.shtml",
+        "publishedAt": "2026-12-05T11:42:43.000+08:00"
+      },
+      {
+        "title": "大批“无人尖兵”即将登场！除了人形机器兵，本届航展无人装备看点拉满",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743224.shtml",
+        "publishedAt": "2026-12-05T11:40:47.000+08:00"
+      },
       {
         "title": "寒潮蓝色预警：江汉江淮江南等地部分地区降温可达14℃至18℃",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国新型CR450动车组完成设计定型",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
         "publishedAt": "2026-12-05T11:36:31.000+08:00"
-      },
-      {
-        "title": "AI漫剧出圈 中国年轻人跨界新赛道“造梦”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743211.shtml",
-        "publishedAt": "2026-12-05T11:34:25.000+08:00"
-      },
-      {
-        "title": "甘肃亮出风光家底 明确延链强链",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743188.shtml",
-        "publishedAt": "2026-12-05T11:34:23.000+08:00"
-      },
-      {
-        "title": "数智赋能产教融合，启牛学堂携手河北金融学院共育金融人才",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml",
-        "publishedAt": "2026-12-05T11:33:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T11:41:20.224+08:00",
+    "fetchedAt": "2026-12-05T11:51:30.739+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T11:41:20.909+08:00",
+      "fetchedAt": "2026-12-05T11:51:31.468+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T11:41:20.912+08:00",
+      "fetchedAt": "2026-12-05T11:51:31.471+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T11:41:20.922+08:00",
+      "fetchedAt": "2026-12-05T11:51:31.481+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T11:41:20.922+08:00",
+      "fetchedAt": "2026-12-05T11:51:31.482+08:00",
       "error": "未启用",
       "disabled": true
     }
