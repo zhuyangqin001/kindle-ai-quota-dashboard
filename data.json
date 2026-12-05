@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T15:25:35.800+08:00",
+  "updatedAt": "2026-12-05T15:35:47.230+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 29.2,
-    "feelsLikeC": 30,
+    "feelsLikeC": 30.1,
     "humidity": 56,
-    "windKph": 18.4,
+    "windKph": 18.3,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-05T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T15:25:35.800+08:00",
+    "observedAt": "2026-12-05T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T15:35:47.230+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本九州地区确认本季首起禽流感疫情",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743305.shtml",
+        "publishedAt": "2026-12-05T15:27:00.000+08:00"
+      },
       {
         "title": "中东部大范围雨雪来袭 收好这份暴雨暴雪强对流防御指南",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743307.shtml",
@@ -38,14 +43,9 @@
         "title": "福建省政府已成立沈海高速福鼎隧道着火事故调查组",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743293.shtml",
         "publishedAt": "2026-12-05T15:12:25.000+08:00"
-      },
-      {
-        "title": "沈海高速福鼎隧道着火事故滞留车辆正在有序驶离",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743292.shtml",
-        "publishedAt": "2026-12-05T15:09:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T15:25:33.548+08:00",
+    "fetchedAt": "2026-12-05T15:35:44.223+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-05T15:25:34.250+08:00",
+      "fetchedAt": "2026-12-05T15:35:44.972+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T15:25:34.253+08:00",
+      "fetchedAt": "2026-12-05T15:35:44.975+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T15:25:34.262+08:00",
+      "fetchedAt": "2026-12-05T15:35:44.984+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-05T15:25:34.263+08:00",
+      "fetchedAt": "2026-12-05T15:35:44.985+08:00",
       "error": "未启用",
       "disabled": true
     }
