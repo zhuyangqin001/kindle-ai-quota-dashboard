@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T17:36:05.695+08:00",
+  "updatedAt": "2026-12-06T17:46:21.957+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 26.8,
-    "feelsLikeC": 28.7,
-    "humidity": 68,
-    "windKph": 13.8,
+    "tempC": 26.4,
+    "feelsLikeC": 28.4,
+    "humidity": 70,
+    "windKph": 13.3,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T17:36:05.695+08:00",
+    "observedAt": "2026-12-06T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-06T17:46:21.957+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京降雪 民众天坛公园赏雪景",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212863.shtml",
+        "publishedAt": "2026-12-06T17:37:10.000+08:00"
+      },
+      {
+        "title": "本轮雨雪为何范围广 持续时间长？三方面因素叠加",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743768.shtml",
+        "publishedAt": "2026-12-06T17:35:07.000+08:00"
+      },
       {
         "title": "内生安全技术迈向产业应用 智能网联量产汽车在南京发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743757.shtml",
@@ -33,19 +43,9 @@
         "title": "华人厨师纽约地铁遇袭身亡：公众集会要求正义 马斯克、纽约市长发声",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743763.shtml",
         "publishedAt": "2026-12-06T17:31:34.000+08:00"
-      },
-      {
-        "title": "从田埂到直播间 河北唐山巾帼力量搭起“乡土销售桥”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743760.shtml",
-        "publishedAt": "2026-12-06T17:31:30.000+08:00"
-      },
-      {
-        "title": "李亚鹏等7位获奖者在港获颁“2026爱心奖”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743753.shtml",
-        "publishedAt": "2026-12-06T17:26:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T17:36:02.337+08:00",
+    "fetchedAt": "2026-12-06T17:46:17.788+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T17:36:03.103+08:00",
+      "fetchedAt": "2026-12-06T17:46:18.534+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T17:36:03.106+08:00",
+      "fetchedAt": "2026-12-06T17:46:18.537+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T17:36:03.115+08:00",
+      "fetchedAt": "2026-12-06T17:46:18.546+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T17:36:03.115+08:00",
+      "fetchedAt": "2026-12-06T17:46:18.547+08:00",
       "error": "未启用",
       "disabled": true
     }
