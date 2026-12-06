@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T20:09:21.683+08:00",
+  "updatedAt": "2026-12-06T20:19:36.989+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.4,
-    "feelsLikeC": 26.9,
-    "humidity": 79,
-    "windKph": 0.9,
+    "tempC": 23.1,
+    "feelsLikeC": 26.1,
+    "humidity": 80,
+    "windKph": 4,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T20:09:21.683+08:00",
+    "observedAt": "2026-12-06T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T20:19:36.989+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "怒江峡谷再起高桥：瑞孟高速公路怒江特大桥双塔封顶",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743859.shtml",
-        "publishedAt": "2026-12-06T20:01:05.000+08:00"
+        "title": "从家藏到馆藏：诗人罗铁鹰手稿入藏大理大学供学术研究",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743861.shtml",
+        "publishedAt": "2026-12-06T20:13:21.000+08:00"
       },
       {
-        "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
-        "publishedAt": "2026-12-06T19:58:20.000+08:00"
+        "title": "珠海舰官宣、四川舰即将入列……这场发布会好消息太多了！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743860.shtml",
+        "publishedAt": "2026-12-06T20:09:07.000+08:00"
       },
       {
-        "title": "北京铁警全力应对风雪天气保障旅客出行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743855.shtml",
-        "publishedAt": "2026-12-06T19:58:16.000+08:00"
+        "title": "粤港澳三地师生在穗“造”机器人“守护地球”",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743858.shtml",
+        "publishedAt": "2026-12-06T20:05:55.000+08:00"
       },
       {
-        "title": "青年聚力护生态 2026“清洁美丽中国行”宣传活动在哈尔滨收官",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743854.shtml",
-        "publishedAt": "2026-12-06T19:58:14.000+08:00"
+        "title": "短道速滑世巡赛北京站：女子500米荷兰名将桑德拉·贝尔塞伯摘金",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212911.shtml",
+        "publishedAt": "2026-12-06T20:05:54.000+08:00"
       },
       {
-        "title": "专家学者在沪聚焦世界经济发展的新趋势与中国经济面临的新课题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743852.shtml",
-        "publishedAt": "2026-12-06T19:57:04.000+08:00"
+        "title": "第六届“海聚英才”全球创新创业大会在沪开幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743853.shtml",
+        "publishedAt": "2026-12-06T20:05:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T20:09:19.050+08:00",
+    "fetchedAt": "2026-12-06T20:19:34.455+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T20:09:19.796+08:00",
+      "fetchedAt": "2026-12-06T20:19:35.250+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T20:09:19.799+08:00",
+      "fetchedAt": "2026-12-06T20:19:35.253+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T20:09:19.809+08:00",
+      "fetchedAt": "2026-12-06T20:19:35.262+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T20:09:19.809+08:00",
+      "fetchedAt": "2026-12-06T20:19:35.262+08:00",
       "error": "未启用",
       "disabled": true
     }
