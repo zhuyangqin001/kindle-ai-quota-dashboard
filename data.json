@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T07:23:17.244+08:00",
+  "updatedAt": "2026-12-07T07:33:33.643+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24.6,
-    "feelsLikeC": 24.7,
+    "tempC": 24.8,
+    "feelsLikeC": 24.9,
     "humidity": 69,
-    "windKph": 20.6,
+    "windKph": 20.8,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T07:23:17.244+08:00",
+    "observedAt": "2026-12-07T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T07:33:33.643+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-07T06:29:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T07:23:14.740+08:00",
+    "fetchedAt": "2026-12-07T07:33:26.375+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T07:23:15.489+08:00",
+      "fetchedAt": "2026-12-07T07:33:27.120+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T12:23:17.000+08:00"
+          "resetAt": "2026-12-07T12:33:33.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T07:23:15.492+08:00",
+      "fetchedAt": "2026-12-07T07:33:27.124+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T07:23:15.502+08:00",
+      "fetchedAt": "2026-12-07T07:33:27.134+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T07:23:15.502+08:00",
+      "fetchedAt": "2026-12-07T07:33:27.134+08:00",
       "error": "未启用",
       "disabled": true
     }
