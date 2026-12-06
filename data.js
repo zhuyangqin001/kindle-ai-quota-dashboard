@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T19:48:58.961+08:00",
+  "updatedAt": "2026-12-06T19:59:09.926+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-06T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T19:48:58.961+08:00",
+    "fetchedAt": "2026-12-06T19:59:09.927+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743848.shtml",
+        "publishedAt": "2026-12-06T19:48:16.000+08:00"
+      },
       {
         "title": "金观平：强化市场驱动 落实全面节约",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743847.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "驻冲绳美军士兵涉嫌酒驾被捕",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743825.shtml",
         "publishedAt": "2026-12-06T19:36:53.000+08:00"
-      },
-      {
-        "title": "中餐求新不离根",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743841.shtml",
-        "publishedAt": "2026-12-06T19:36:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T19:48:56.364+08:00",
+    "fetchedAt": "2026-12-06T19:59:07.839+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T19:48:57.103+08:00",
+      "fetchedAt": "2026-12-06T19:59:08.395+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-07T00:48:58.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-12-07T00:58:48.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T19:48:57.106+08:00",
+      "fetchedAt": "2026-12-06T19:59:08.398+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T19:48:57.115+08:00",
+      "fetchedAt": "2026-12-06T19:59:08.405+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T19:48:57.116+08:00",
+      "fetchedAt": "2026-12-06T19:59:08.406+08:00",
       "error": "未启用",
       "disabled": true
     }
