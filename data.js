@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T14:33:22.202+08:00",
+  "updatedAt": "2026-12-06T15:34:06.353+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 29.7,
-    "feelsLikeC": 30.6,
-    "humidity": 55,
-    "windKph": 18.8,
+    "feelsLikeC": 31.2,
+    "humidity": 57,
+    "windKph": 16,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T14:33:22.202+08:00",
+    "observedAt": "2026-12-06T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T15:34:06.353+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本民间团体举办演讲会 揭露日军二战罪行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743678.shtml",
-        "publishedAt": "2026-12-06T14:30:01.000+08:00"
+        "title": "低空经济敕勒川思客会开幕 共探内蒙古低空经济发展路径",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743700.shtml",
+        "publishedAt": "2026-12-06T15:28:54.000+08:00"
       },
       {
-        "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
-        "publishedAt": "2026-12-06T14:23:46.000+08:00"
+        "title": "峨眉山与琅勃拉邦世界遗产地深化合作 聚焦活态遗产保护等领域",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-06/10743685.shtml",
+        "publishedAt": "2026-12-06T15:27:50.000+08:00"
       },
       {
-        "title": "一口气吃好几个，胃里竟长出“石头”！这种食物别贪多",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743677.shtml",
-        "publishedAt": "2026-12-06T14:23:44.000+08:00"
+        "title": "第九届潮创大会在汕头启幕 全球潮汕人侨资聚力AI",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743657.shtml",
+        "publishedAt": "2026-12-06T15:26:30.000+08:00"
       },
       {
-        "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743674.shtml",
-        "publishedAt": "2026-12-06T14:18:24.000+08:00"
+        "title": "平陆运河经济带建设“十五五”实施方案出炉",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743684.shtml",
+        "publishedAt": "2026-12-06T15:25:38.000+08:00"
       },
       {
-        "title": "冬日限定浪漫！雪落天坛意境超绝",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212831.shtml",
-        "publishedAt": "2026-12-06T14:17:36.000+08:00"
+        "title": "福建宁德：深查彻改风险隐患 切实维护人民群众生命财产安全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743698.shtml",
+        "publishedAt": "2026-12-06T15:24:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T14:33:16.494+08:00",
+    "fetchedAt": "2026-12-06T15:34:02.358+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T14:33:17.138+08:00",
+      "fetchedAt": "2026-12-06T15:34:03.130+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T19:07:32.000+08:00"
+          "resetAt": "2026-12-06T19:07:31.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T14:33:17.141+08:00",
+      "fetchedAt": "2026-12-06T15:34:03.134+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T14:33:17.150+08:00",
+      "fetchedAt": "2026-12-06T15:34:03.143+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T14:33:17.151+08:00",
+      "fetchedAt": "2026-12-06T15:34:03.143+08:00",
       "error": "未启用",
       "disabled": true
     }
