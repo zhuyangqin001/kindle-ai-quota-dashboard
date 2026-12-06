@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T16:55:10.020+08:00",
+  "updatedAt": "2026-12-06T17:05:23.114+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 28,
-    "feelsLikeC": 29.8,
-    "humidity": 62,
-    "windKph": 14.3,
+    "tempC": 27.6,
+    "feelsLikeC": 29.4,
+    "humidity": 64,
+    "windKph": 14.1,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T16:55:10.020+08:00",
+    "observedAt": "2026-12-06T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T17:05:23.114+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广西三江：欢乐过侗年 劲炫民族风",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743721.shtml",
+        "publishedAt": "2026-12-06T16:59:47.000+08:00"
+      },
       {
         "title": "侨胞“寻宝”浙江义乌乡村：保留“泥土味”亦有“新潮感”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743735.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "内蒙古“伊德喜”冬储肉大集吸引数万游客打卡",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743729.shtml",
         "publishedAt": "2026-12-06T16:33:21.000+08:00"
-      },
-      {
-        "title": "陈茂波：香港甲级写字楼空置率连续六个月下降 营商环境改善",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743730.shtml",
-        "publishedAt": "2026-12-06T16:33:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T16:55:07.848+08:00",
+    "fetchedAt": "2026-12-06T17:05:20.200+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T16:55:08.566+08:00",
+      "fetchedAt": "2026-12-06T17:05:20.946+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T16:55:08.570+08:00",
+      "fetchedAt": "2026-12-06T17:05:20.949+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T16:55:08.579+08:00",
+      "fetchedAt": "2026-12-06T17:05:20.958+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T16:55:08.579+08:00",
+      "fetchedAt": "2026-12-06T17:05:20.959+08:00",
       "error": "未启用",
       "disabled": true
     }
