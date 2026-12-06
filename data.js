@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T18:57:50.506+08:00",
+  "updatedAt": "2026-12-06T19:08:03.832+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 24.7,
-    "feelsLikeC": 28.2,
-    "humidity": 80,
-    "windKph": 6.3,
+    "tempC": 24.4,
+    "feelsLikeC": 28.3,
+    "humidity": 83,
+    "windKph": 4.4,
     "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T18:57:50.506+08:00",
+    "observedAt": "2026-12-06T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T19:08:03.832+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京残荷覆雪 东方美学照进现实",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212891.shtml",
-        "publishedAt": "2026-12-06T18:52:19.000+08:00"
+        "title": "乌萨·萨梅坎姆海口行：老爸茶里尝到 “谢南枝” 的乡愁",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743776.shtml",
+        "publishedAt": "2026-12-06T19:02:21.000+08:00"
       },
       {
-        "title": "美丽中国行丨“雨林美食家”海南长臂猿 原来也“挑食”？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743810.shtml",
-        "publishedAt": "2026-12-06T18:41:42.000+08:00"
+        "title": "2026中韩跆拳道文化交流活动在重庆举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743800.shtml",
+        "publishedAt": "2026-12-06T19:01:23.000+08:00"
       },
       {
-        "title": "米其林榜单里的“台山味道”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743764.shtml",
-        "publishedAt": "2026-12-06T18:41:12.000+08:00"
+        "title": "2026年全国钓鱼公开赛举办 200余名垂钓高手竞技较量",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743802.shtml",
+        "publishedAt": "2026-12-06T19:00:43.000+08:00"
       },
       {
-        "title": "国际乒联混团世界杯：韩国队战胜德国队获铜牌",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743803.shtml",
-        "publishedAt": "2026-12-06T18:40:48.000+08:00"
+        "title": "申遗成功30年 峨眉山—乐山大佛世界遗产保护国际研讨会在川开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743813.shtml",
+        "publishedAt": "2026-12-06T18:59:57.000+08:00"
       },
       {
-        "title": "藏在深圳国际交流中心背后的“中国回答”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743762.shtml",
-        "publishedAt": "2026-12-06T18:40:24.000+08:00"
+        "title": "江苏探索肿瘤“防治康管”全链条新路径 发布多项远程诊疗专家共识",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743812.shtml",
+        "publishedAt": "2026-12-06T18:58:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T18:57:47.960+08:00",
+    "fetchedAt": "2026-12-06T19:08:01.346+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T18:57:48.699+08:00",
+      "fetchedAt": "2026-12-06T19:08:02.071+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T19:07:31.000+08:00"
+          "resetAt": "2026-12-07T00:08:03.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T18:57:48.702+08:00",
+      "fetchedAt": "2026-12-06T19:08:02.075+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T18:57:48.712+08:00",
+      "fetchedAt": "2026-12-06T19:08:02.084+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T18:57:48.712+08:00",
+      "fetchedAt": "2026-12-06T19:08:02.084+08:00",
       "error": "未启用",
       "disabled": true
     }
