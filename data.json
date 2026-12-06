@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:00:33.960+08:00",
+  "updatedAt": "2026-12-06T21:10:47.684+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-06T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T21:00:33.961+08:00",
+    "fetchedAt": "2026-12-06T21:10:47.684+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南旅游向“新”而行：国际朋友圈更广，消费留量更足",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743885.shtml",
-        "publishedAt": "2026-12-06T20:57:16.000+08:00"
+        "title": "中国新一代大推力军用涡扇发动机“天山”将在中国航展首次亮相",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743904.shtml",
+        "publishedAt": "2026-12-06T21:05:30.000+08:00"
       },
       {
-        "title": "中国为重复使用火箭设立标准体系",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743880.shtml",
-        "publishedAt": "2026-12-06T20:55:50.000+08:00"
+        "title": "北京地铁22号线开通冲刺 河北燕郊至北京城市副中心约11分钟",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743897.shtml",
+        "publishedAt": "2026-12-06T21:03:04.000+08:00"
       },
       {
-        "title": "低成本试错、全链条托举：浦东OPC生态赋能青年科创",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743878.shtml",
-        "publishedAt": "2026-12-06T20:55:46.000+08:00"
+        "title": "证监会督促造假公司重核高管绩效薪酬，追回超额发放部分",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743896.shtml",
+        "publishedAt": "2026-12-06T21:02:46.000+08:00"
       },
       {
-        "title": "中国科研团队揭示二叠纪末大灭绝后微生物岩形成机制",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743877.shtml",
-        "publishedAt": "2026-12-06T20:55:44.000+08:00"
+        "title": "百味归于和 读懂中餐里的分寸哲思",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743899.shtml",
+        "publishedAt": "2026-12-06T21:02:30.000+08:00"
       },
       {
-        "title": "盲从“大结果”，不如干出“好结果”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743890.shtml",
-        "publishedAt": "2026-12-06T20:54:22.000+08:00"
+        "title": "2026年度“中华助学奖学金”发放仪式在沪举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743895.shtml",
+        "publishedAt": "2026-12-06T21:01:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T21:00:30.687+08:00",
+    "fetchedAt": "2026-12-06T21:10:45.028+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T21:00:31.435+08:00",
+      "fetchedAt": "2026-12-06T21:10:45.759+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T21:00:31.437+08:00",
+      "fetchedAt": "2026-12-06T21:10:45.763+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T21:00:31.443+08:00",
+      "fetchedAt": "2026-12-06T21:10:45.772+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T21:00:31.443+08:00",
+      "fetchedAt": "2026-12-06T21:10:45.772+08:00",
       "error": "未启用",
       "disabled": true
     }
