@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T09:46:21.235+08:00",
+  "updatedAt": "2026-12-06T09:56:32.679+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-06T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T09:46:21.235+08:00",
+    "fetchedAt": "2026-12-06T09:56:32.679+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京发布暴雪蓝色预警：大部将有降雪 平原地区积雪深度3厘米左右",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743596.shtml",
-        "publishedAt": "2026-12-06T09:38:09.000+08:00"
+        "title": "吴宜泽晋级斯诺克英锦赛决赛 成首位00后世界第一",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743600.shtml",
+        "publishedAt": "2026-12-06T09:47:52.000+08:00"
       },
       {
-        "title": "北京短池游泳世锦赛：张雨霏获女子100米蝶泳铜牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212792.shtml",
-        "publishedAt": "2026-12-06T09:33:12.000+08:00"
+        "title": "北京短池游泳世锦赛：于子迪获女子400米混合泳银牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212796.shtml",
+        "publishedAt": "2026-12-06T09:46:41.000+08:00"
       },
       {
-        "title": "中国首台自研4500米级深海遥控潜水器“海马”号完成1000潜次作业任务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743585.shtml",
-        "publishedAt": "2026-12-06T09:27:13.000+08:00"
+        "title": "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743599.shtml",
+        "publishedAt": "2026-12-06T09:46:40.000+08:00"
       },
       {
-        "title": "从技术突破到场景落地：AIE电子展见证中国智造“加速跑”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743581.shtml",
-        "publishedAt": "2026-12-06T09:26:34.000+08:00"
+        "title": "第十一届三亚文博会开幕 助力海南迈向“文化新高地”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743592.shtml",
+        "publishedAt": "2026-12-06T09:42:53.000+08:00"
       },
       {
-        "title": "广西智慧农业（数字乡村）创新大赛收官 赛事成果集中签约",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743573.shtml",
-        "publishedAt": "2026-12-06T09:26:18.000+08:00"
+        "title": "《镜海文心：程祥徽序跋讲话编存》在澳门发布 多角度折射澳门社会变迁",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743597.shtml",
+        "publishedAt": "2026-12-06T09:42:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T09:46:18.955+08:00",
+    "fetchedAt": "2026-12-06T09:56:29.192+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T09:46:19.713+08:00",
+      "fetchedAt": "2026-12-06T09:56:29.941+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 4,
-          "resetAt": "2026-12-06T13:04:57.000+08:00"
+          "resetAt": "2026-12-06T13:04:58.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T09:46:19.716+08:00",
+      "fetchedAt": "2026-12-06T09:56:29.944+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T09:46:19.726+08:00",
+      "fetchedAt": "2026-12-06T09:56:29.953+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T09:46:19.726+08:00",
+      "fetchedAt": "2026-12-06T09:56:29.953+08:00",
       "error": "未启用",
       "disabled": true
     }
