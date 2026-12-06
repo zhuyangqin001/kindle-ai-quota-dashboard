@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T21:10:47.684+08:00",
+  "updatedAt": "2026-12-06T21:20:59.897+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22.4,
-    "feelsLikeC": 25.5,
+    "tempC": 22.2,
+    "feelsLikeC": 25.2,
     "humidity": 84,
-    "windKph": 3.3,
+    "windKph": 3.8,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T21:10:47.684+08:00",
+    "observedAt": "2026-12-06T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T21:20:59.897+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国新一代大推力军用涡扇发动机“天山”将在中国航展首次亮相",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743904.shtml",
-        "publishedAt": "2026-12-06T21:05:30.000+08:00"
+        "title": "【好评中国】河声丨440万法律明白人，扎根乡土御“风雨”",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-06/10743817.shtml",
+        "publishedAt": "2026-12-06T21:17:05.000+08:00"
       },
       {
-        "title": "北京地铁22号线开通冲刺 河北燕郊至北京城市副中心约11分钟",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743897.shtml",
-        "publishedAt": "2026-12-06T21:03:04.000+08:00"
+        "title": "稳中求进实现经济持续向新向优向好",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743824.shtml",
+        "publishedAt": "2026-12-06T21:16:45.000+08:00"
       },
       {
-        "title": "证监会督促造假公司重核高管绩效薪酬，追回超额发放部分",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743896.shtml",
-        "publishedAt": "2026-12-06T21:02:46.000+08:00"
+        "title": "冰雪运动热度持续攀升上演“速度与激情” 新玩法、新服务解锁冬游新场景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743910.shtml",
+        "publishedAt": "2026-12-06T21:14:35.000+08:00"
       },
       {
-        "title": "百味归于和 读懂中餐里的分寸哲思",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743899.shtml",
-        "publishedAt": "2026-12-06T21:02:30.000+08:00"
+        "title": "云南书画家赴台交流参访 共叙同源文脉",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743901.shtml",
+        "publishedAt": "2026-12-06T21:08:54.000+08:00"
       },
       {
-        "title": "2026年度“中华助学奖学金”发放仪式在沪举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743895.shtml",
-        "publishedAt": "2026-12-06T21:01:46.000+08:00"
+        "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743907.shtml",
+        "publishedAt": "2026-12-06T21:08:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T21:10:45.028+08:00",
+    "fetchedAt": "2026-12-06T21:20:57.366+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T21:10:45.759+08:00",
+      "fetchedAt": "2026-12-06T21:20:58.097+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T21:10:45.763+08:00",
+      "fetchedAt": "2026-12-06T21:20:58.100+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T21:10:45.772+08:00",
+      "fetchedAt": "2026-12-06T21:20:58.110+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T21:10:45.772+08:00",
+      "fetchedAt": "2026-12-06T21:20:58.110+08:00",
       "error": "未启用",
       "disabled": true
     }
