@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T19:18:16.913+08:00",
+  "updatedAt": "2026-12-06T19:28:29.139+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-06T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T19:18:16.913+08:00",
+    "fetchedAt": "2026-12-06T19:28:29.139+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "短道速滑世巡赛北京站：2000米混合团体接力中国队获得B组决赛第一",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212898.shtml",
-        "publishedAt": "2026-12-06T19:08:24.000+08:00"
+        "title": "（经济观察）中国中小银行自营理财渐次谢幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743823.shtml",
+        "publishedAt": "2026-12-06T19:22:15.000+08:00"
       },
       {
-        "title": "【好评中国】从“各有所长”到“聚而成强”，世界级产业集群厚植制造强国根基",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-06/10743819.shtml",
-        "publishedAt": "2026-12-06T19:06:38.000+08:00"
+        "title": "中国海军：新055型驱逐舰命名为珠海舰 四川舰即将入列",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743829.shtml",
+        "publishedAt": "2026-12-06T19:18:26.000+08:00"
       },
       {
-        "title": "以文艺新形态讲谍战故事 真人互动影游探索新融合表达",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743775.shtml",
-        "publishedAt": "2026-12-06T19:04:28.000+08:00"
+        "title": "短保现制零食走俏 中国“新鲜经济”升温",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743820.shtml",
+        "publishedAt": "2026-12-06T19:17:34.000+08:00"
       },
       {
-        "title": "2026年广东“百县千镇万村”篮球赛总决赛中山开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743765.shtml",
-        "publishedAt": "2026-12-06T19:03:46.000+08:00"
+        "title": "宁波开通至首尔正班航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743827.shtml",
+        "publishedAt": "2026-12-06T19:16:56.000+08:00"
       },
       {
-        "title": "乌萨·萨梅坎姆海口行：老爸茶里尝到 “谢南枝” 的乡愁",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743776.shtml",
-        "publishedAt": "2026-12-06T19:02:21.000+08:00"
+        "title": "路上快、订单多、田间新！多角度感知中国活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743830.shtml",
+        "publishedAt": "2026-12-06T19:16:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T19:18:14.445+08:00",
+    "fetchedAt": "2026-12-06T19:28:26.722+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T19:18:15.174+08:00",
+      "fetchedAt": "2026-12-06T19:28:27.308+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T00:18:16.000+08:00"
+          "resetAt": "2026-12-07T00:28:28.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T19:18:15.177+08:00",
+      "fetchedAt": "2026-12-06T19:28:27.310+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T19:18:15.186+08:00",
+      "fetchedAt": "2026-12-06T19:28:27.316+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T19:18:15.186+08:00",
+      "fetchedAt": "2026-12-06T19:28:27.317+08:00",
       "error": "未启用",
       "disabled": true
     }
