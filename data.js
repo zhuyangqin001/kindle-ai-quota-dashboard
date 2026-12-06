@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T22:32:46.846+08:00",
+  "updatedAt": "2026-12-06T22:43:00.306+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-06T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T22:32:46.846+08:00",
+    "fetchedAt": "2026-12-06T22:43:00.306+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "尼泊尔移交首批经DNA确认身份的泥石流遇难者遗体",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743917.shtml",
+        "publishedAt": "2026-12-06T22:35:05.000+08:00"
+      },
+      {
+        "title": "当中国式直播带货走进巴西",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743915.shtml",
+        "publishedAt": "2026-12-06T22:34:27.000+08:00"
+      },
+      {
+        "title": "四千跑者穿越漓江 阳朔100越野赛收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743914.shtml",
+        "publishedAt": "2026-12-06T22:33:55.000+08:00"
+      },
+      {
+        "title": "国铁北京局全力应对京津冀雨雪天气 管内线路运行总体平稳",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743913.shtml",
+        "publishedAt": "2026-12-06T22:33:31.000+08:00"
+      },
+      {
         "title": "北京遇降雪天气 游客故宫乐享雪景",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212931.shtml",
         "publishedAt": "2026-12-06T21:57:24.000+08:00"
-      },
-      {
-        "title": "国乒力克日本队，实现混团世界杯四连冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743918.shtml",
-        "publishedAt": "2026-12-06T21:45:38.000+08:00"
-      },
-      {
-        "title": "探访乌审旗博物馆",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743893.shtml",
-        "publishedAt": "2026-12-06T21:31:48.000+08:00"
-      },
-      {
-        "title": "银杏金黄装点杭州街巷 游人如织邂逅浪漫",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743844.shtml",
-        "publishedAt": "2026-12-06T21:30:23.000+08:00"
-      },
-      {
-        "title": "贵州威宁：冬日党参采收忙",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743887.shtml",
-        "publishedAt": "2026-12-06T21:28:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T22:32:44.174+08:00",
+    "fetchedAt": "2026-12-06T22:42:57.952+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T22:32:44.907+08:00",
+      "fetchedAt": "2026-12-06T22:42:58.694+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T22:32:44.910+08:00",
+      "fetchedAt": "2026-12-06T22:42:58.697+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T22:32:44.920+08:00",
+      "fetchedAt": "2026-12-06T22:42:58.706+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T22:32:44.920+08:00",
+      "fetchedAt": "2026-12-06T22:42:58.707+08:00",
       "error": "未启用",
       "disabled": true
     }
