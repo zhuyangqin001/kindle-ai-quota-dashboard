@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T07:02:54.304+08:00",
+  "updatedAt": "2026-12-07T07:13:05.821+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T07:02:54.304+08:00",
+    "fetchedAt": "2026-12-07T07:13:05.822+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“我做到了” 艾森科特宣布成功组建以色列政府",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743961.shtml",
+        "publishedAt": "2026-12-07T07:00:25.000+08:00"
+      },
       {
         "title": "12月7日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-07/10743960.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743957.shtml",
         "publishedAt": "2026-12-07T06:05:24.000+08:00"
-      },
-      {
-        "title": "普京：统俄党应坚持务实发展道路",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743956.shtml",
-        "publishedAt": "2026-12-07T06:03:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T07:02:51.836+08:00",
+    "fetchedAt": "2026-12-07T07:13:03.255+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T07:02:52.595+08:00",
+      "fetchedAt": "2026-12-07T07:13:03.990+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T12:02:54.000+08:00"
+          "resetAt": "2026-12-07T12:13:05.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T07:02:52.598+08:00",
+      "fetchedAt": "2026-12-07T07:13:03.993+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T07:02:52.607+08:00",
+      "fetchedAt": "2026-12-07T07:13:04.002+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T07:02:52.608+08:00",
+      "fetchedAt": "2026-12-07T07:13:04.002+08:00",
       "error": "未启用",
       "disabled": true
     }
