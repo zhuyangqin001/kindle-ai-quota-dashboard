@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T19:59:09.926+08:00",
+  "updatedAt": "2026-12-06T20:09:21.683+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24,
-    "feelsLikeC": 28.3,
-    "humidity": 84,
-    "windKph": 1.3,
-    "windDir": "南风",
+    "tempC": 23.4,
+    "feelsLikeC": 26.9,
+    "humidity": 79,
+    "windKph": 0.9,
+    "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T19:59:09.927+08:00",
+    "observedAt": "2026-12-06T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T20:09:21.683+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743848.shtml",
-        "publishedAt": "2026-12-06T19:48:16.000+08:00"
+        "title": "怒江峡谷再起高桥：瑞孟高速公路怒江特大桥双塔封顶",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743859.shtml",
+        "publishedAt": "2026-12-06T20:01:05.000+08:00"
       },
       {
-        "title": "金观平：强化市场驱动 落实全面节约",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743847.shtml",
-        "publishedAt": "2026-12-06T19:45:46.000+08:00"
+        "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
+        "publishedAt": "2026-12-06T19:58:20.000+08:00"
       },
       {
-        "title": "学习贯彻五中全会精神在基层丨回应群众急难愁盼 提升为民服务水平",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743846.shtml",
-        "publishedAt": "2026-12-06T19:43:00.000+08:00"
+        "title": "北京铁警全力应对风雪天气保障旅客出行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743855.shtml",
+        "publishedAt": "2026-12-06T19:58:16.000+08:00"
       },
       {
-        "title": "毛纳村，与雨林共生",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743845.shtml",
-        "publishedAt": "2026-12-06T19:40:03.000+08:00"
+        "title": "青年聚力护生态 2026“清洁美丽中国行”宣传活动在哈尔滨收官",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743854.shtml",
+        "publishedAt": "2026-12-06T19:58:14.000+08:00"
       },
       {
-        "title": "驻冲绳美军士兵涉嫌酒驾被捕",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743825.shtml",
-        "publishedAt": "2026-12-06T19:36:53.000+08:00"
+        "title": "专家学者在沪聚焦世界经济发展的新趋势与中国经济面临的新课题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743852.shtml",
+        "publishedAt": "2026-12-06T19:57:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T19:59:07.839+08:00",
+    "fetchedAt": "2026-12-06T20:09:19.050+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T19:59:08.395+08:00",
+      "fetchedAt": "2026-12-06T20:09:19.796+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 3,
           "resetAt": "2026-12-07T00:58:48.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T19:59:08.398+08:00",
+      "fetchedAt": "2026-12-06T20:09:19.799+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T19:59:08.405+08:00",
+      "fetchedAt": "2026-12-06T20:09:19.809+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T19:59:08.406+08:00",
+      "fetchedAt": "2026-12-06T20:09:19.809+08:00",
       "error": "未启用",
       "disabled": true
     }
