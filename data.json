@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:01:47.001+08:00",
+  "updatedAt": "2026-12-07T06:11:58.214+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T06:01:47.001+08:00",
+    "fetchedAt": "2026-12-07T06:11:58.214+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743957.shtml",
+        "publishedAt": "2026-12-07T06:05:24.000+08:00"
+      },
+      {
+        "title": "普京：统俄党应坚持务实发展道路",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743956.shtml",
+        "publishedAt": "2026-12-07T06:03:16.000+08:00"
+      },
+      {
+        "title": "以色列正直党领导人埃森科特宣布已成功组阁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743955.shtml",
+        "publishedAt": "2026-12-07T06:01:40.000+08:00"
+      },
+      {
+        "title": "美军证实F-16飞行员因遭友机错误瞄准紧急弹射",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743954.shtml",
+        "publishedAt": "2026-12-07T06:00:02.000+08:00"
+      },
+      {
         "title": "国乒11战全胜收获混团世界杯四连冠",
         "url": "https://www.chinanews.com.cn/ty/2026/12-07/10743953.shtml",
         "publishedAt": "2026-12-07T05:56:01.000+08:00"
-      },
-      {
-        "title": "第八届海南岛国际电影节在三亚开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10743952.shtml",
-        "publishedAt": "2026-12-07T05:54:51.000+08:00"
-      },
-      {
-        "title": "法国极右翼领导人勒庞访问意大利 与意总理会面",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743951.shtml",
-        "publishedAt": "2026-12-07T05:54:13.000+08:00"
-      },
-      {
-        "title": "在俄罗斯，“寻味”中国",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743950.shtml",
-        "publishedAt": "2026-12-07T05:53:37.000+08:00"
-      },
-      {
-        "title": "综艺带火鸭舌后，绝味拟2.64亿买下亏损“棒棒鸡”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743949.shtml",
-        "publishedAt": "2026-12-07T05:51:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T06:01:44.643+08:00",
+    "fetchedAt": "2026-12-07T06:11:55.656+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T06:01:45.379+08:00",
+      "fetchedAt": "2026-12-07T06:11:56.417+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T11:01:46.000+08:00"
+          "resetAt": "2026-12-07T11:11:58.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T06:01:45.382+08:00",
+      "fetchedAt": "2026-12-07T06:11:56.420+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T06:01:45.392+08:00",
+      "fetchedAt": "2026-12-07T06:11:56.429+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T06:01:45.392+08:00",
+      "fetchedAt": "2026-12-07T06:11:56.430+08:00",
       "error": "未启用",
       "disabled": true
     }
