@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T17:25:52.572+08:00",
+  "updatedAt": "2026-12-06T17:36:05.695+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 27.2,
-    "feelsLikeC": 29.1,
-    "humidity": 66,
-    "windKph": 13.9,
-    "windDir": "西南风",
+    "tempC": 26.8,
+    "feelsLikeC": 28.7,
+    "humidity": 68,
+    "windKph": 13.8,
+    "windDir": "南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-06T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T17:25:52.572+08:00",
+    "observedAt": "2026-12-06T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T17:36:05.695+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "评论：一张“算不过来的账”，浙江为什么算了？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743740.shtml",
-        "publishedAt": "2026-12-06T17:07:27.000+08:00"
+        "title": "内生安全技术迈向产业应用 智能网联量产汽车在南京发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743757.shtml",
+        "publishedAt": "2026-12-06T17:31:55.000+08:00"
       },
       {
-        "title": "首届CCF上海计算机大会在沪举行 学者：连接即智能",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743745.shtml",
-        "publishedAt": "2026-12-06T17:05:09.000+08:00"
+        "title": "百所高校学子南京竞逐电池创新 青年方案对接产业需求",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743755.shtml",
+        "publishedAt": "2026-12-06T17:31:49.000+08:00"
       },
       {
-        "title": "50名留学生逛沈阳农民画大集 学剪纸扭秧歌体验中国传统文化魅力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743743.shtml",
-        "publishedAt": "2026-12-06T17:04:59.000+08:00"
+        "title": "华人厨师纽约地铁遇袭身亡：公众集会要求正义 马斯克、纽约市长发声",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743763.shtml",
+        "publishedAt": "2026-12-06T17:31:34.000+08:00"
       },
       {
-        "title": "香港六号干线全线开通 织密交通网络",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743741.shtml",
-        "publishedAt": "2026-12-06T17:04:13.000+08:00"
+        "title": "从田埂到直播间 河北唐山巾帼力量搭起“乡土销售桥”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743760.shtml",
+        "publishedAt": "2026-12-06T17:31:30.000+08:00"
       },
       {
-        "title": "我国为重复使用火箭设立标准体系",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743747.shtml",
-        "publishedAt": "2026-12-06T17:02:17.000+08:00"
+        "title": "李亚鹏等7位获奖者在港获颁“2026爱心奖”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743753.shtml",
+        "publishedAt": "2026-12-06T17:26:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T17:25:48.927+08:00",
+    "fetchedAt": "2026-12-06T17:36:02.337+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-06T17:25:49.497+08:00",
+      "fetchedAt": "2026-12-06T17:36:03.103+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T17:25:49.499+08:00",
+      "fetchedAt": "2026-12-06T17:36:03.106+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T17:25:49.503+08:00",
+      "fetchedAt": "2026-12-06T17:36:03.115+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T17:25:49.504+08:00",
+      "fetchedAt": "2026-12-06T17:36:03.115+08:00",
       "error": "未启用",
       "disabled": true
     }
