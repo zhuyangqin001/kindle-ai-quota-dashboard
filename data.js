@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T18:19:40.832+08:00",
+  "updatedAt": "2026-12-07T18:29:57.772+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T18:19:40.833+08:00",
+    "fetchedAt": "2026-12-07T18:29:57.772+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "法国外交部长巴罗将访华",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744398.shtml",
+        "publishedAt": "2026-12-07T18:20:20.000+08:00"
+      },
       {
         "title": "上海市委主要负责同志职务调整",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744394.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "福建将迎强冷空气 “两马”航线8日双向停航",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744389.shtml",
         "publishedAt": "2026-12-07T18:00:33.000+08:00"
-      },
-      {
-        "title": "“冰墩墩”最新生肖款“羊墩墩”在北京发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744388.shtml",
-        "publishedAt": "2026-12-07T17:59:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T18:19:37.889+08:00",
+    "fetchedAt": "2026-12-07T18:29:54.112+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T18:19:38.544+08:00",
+      "fetchedAt": "2026-12-07T18:29:54.845+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T18:19:38.547+08:00",
+      "fetchedAt": "2026-12-07T18:29:54.848+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T18:19:38.551+08:00",
+      "fetchedAt": "2026-12-07T18:29:54.858+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T18:19:38.552+08:00",
+      "fetchedAt": "2026-12-07T18:29:54.859+08:00",
       "error": "未启用",
       "disabled": true
     }
