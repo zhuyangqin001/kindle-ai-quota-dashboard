@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T19:00:46.726+08:00",
+  "updatedAt": "2026-12-07T19:11:02.156+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T19:00:46.727+08:00",
+    "fetchedAt": "2026-12-07T19:11:02.156+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国政治学会2026年学术年会举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744405.shtml",
+        "publishedAt": "2026-12-07T19:07:30.000+08:00"
+      },
+      {
+        "title": "刘海星：中德应共同促进中欧经贸关系稳定、平衡和健康发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744404.shtml",
+        "publishedAt": "2026-12-07T19:07:08.000+08:00"
+      },
+      {
+        "title": "光影为桥 第八届海南岛国际电影节“东盟单元”在三亚揭幕",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744417.shtml",
+        "publishedAt": "2026-12-07T19:02:46.000+08:00"
+      },
       {
         "title": "财政部有关负责人就修订出台《全国社会保障基金境内投资管理办法》答记者问",
         "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744411.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "上海市委主要负责同志职务调整 张国清兼任上海市委书记",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744410.shtml",
         "publishedAt": "2026-12-07T18:49:53.000+08:00"
-      },
-      {
-        "title": "寒潮、暴雪、强对流天气预警齐发",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744408.shtml",
-        "publishedAt": "2026-12-07T18:47:23.000+08:00"
-      },
-      {
-        "title": "江西萍乡芦溪县发生爆燃事故 造成1人重伤1人轻伤",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213113.shtml",
-        "publishedAt": "2026-12-07T18:34:05.000+08:00"
-      },
-      {
-        "title": "辽宁省人民检察院沈阳铁路运输分院原检察长郑辉被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744397.shtml",
-        "publishedAt": "2026-12-07T18:34:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T19:00:42.959+08:00",
+    "fetchedAt": "2026-12-07T19:10:58.710+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T19:00:43.705+08:00",
+      "fetchedAt": "2026-12-07T19:10:59.394+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T19:00:43.708+08:00",
+      "fetchedAt": "2026-12-07T19:10:59.397+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:00:43.717+08:00",
+      "fetchedAt": "2026-12-07T19:10:59.406+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:00:43.718+08:00",
+      "fetchedAt": "2026-12-07T19:10:59.407+08:00",
       "error": "未启用",
       "disabled": true
     }
