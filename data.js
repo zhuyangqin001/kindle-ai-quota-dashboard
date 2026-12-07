@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T10:37:24.951+08:00",
+  "updatedAt": "2026-12-07T10:47:43.425+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 28.3,
-    "feelsLikeC": 28.6,
-    "humidity": 59,
-    "windKph": 22,
+    "tempC": 28.5,
+    "feelsLikeC": 28.7,
+    "humidity": 58,
+    "windKph": 23.1,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T10:37:24.952+08:00",
+    "observedAt": "2026-12-07T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T10:47:43.426+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "以色列正直党领导人宣布成功组建政府并将提交议会批准",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744017.shtml",
-        "publishedAt": "2026-12-07T10:32:02.000+08:00"
+        "title": "第十六届中国航展今日开幕 盘点十大硬核看点",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744060.shtml",
+        "publishedAt": "2026-12-07T10:42:59.000+08:00"
       },
       {
-        "title": "抖音电商“先鉴后发”，质检前移是珠宝玉石线上消费的信任支撑",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744027.shtml",
-        "publishedAt": "2026-12-07T10:31:32.000+08:00"
+        "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744026.shtml",
+        "publishedAt": "2026-12-07T10:39:49.000+08:00"
       },
       {
-        "title": "美军称霍尔木兹海峡坠毁F-16战机系遭误击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml",
-        "publishedAt": "2026-12-07T10:31:30.000+08:00"
+        "title": "五中全会精神在基层丨干部多跑腿 群众少烦心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744049.shtml",
+        "publishedAt": "2026-12-07T10:37:37.000+08:00"
       },
       {
-        "title": "中国国家速降自行车队发布仪式在北京举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744035.shtml",
-        "publishedAt": "2026-12-07T10:30:12.000+08:00"
+        "title": "航运脱碳：一艘“绿”船的远航",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744013.shtml",
+        "publishedAt": "2026-12-07T10:37:11.000+08:00"
       },
       {
-        "title": "可持续航空燃料，如何破局？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744005.shtml",
-        "publishedAt": "2026-12-07T10:26:14.000+08:00"
+        "title": "梅德韦杰夫，再次当选统俄党主席",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744042.shtml",
+        "publishedAt": "2026-12-07T10:36:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T10:37:22.095+08:00",
+    "fetchedAt": "2026-12-07T10:47:35.933+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T10:37:22.837+08:00",
+      "fetchedAt": "2026-12-07T10:47:36.664+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T10:37:22.840+08:00",
+      "fetchedAt": "2026-12-07T10:47:36.668+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T10:37:22.850+08:00",
+      "fetchedAt": "2026-12-07T10:47:36.677+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T10:37:22.850+08:00",
+      "fetchedAt": "2026-12-07T10:47:36.677+08:00",
       "error": "未启用",
       "disabled": true
     }
