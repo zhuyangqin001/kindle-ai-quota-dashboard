@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T22:05:04.205+08:00",
+  "updatedAt": "2026-12-07T22:15:22.143+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.4,
-    "feelsLikeC": 15.4,
-    "humidity": 70,
-    "windKph": 8.3,
+    "tempC": 16.3,
+    "feelsLikeC": 15.3,
+    "humidity": 71,
+    "windKph": 8.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T22:05:04.205+08:00",
+    "observedAt": "2026-12-07T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T22:15:22.143+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "宋涛会见2026两岸企业家峰会年会与会台湾企业家代表",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744538.shtml",
-        "publishedAt": "2026-12-07T21:39:28.000+08:00"
+        "title": "侨界专家齐聚南宁 凝聚侨智助力广西向东盟高水平开放",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744564.shtml",
+        "publishedAt": "2026-12-07T22:10:44.000+08:00"
       },
       {
-        "title": "人民领袖｜特殊的“同桌”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744536.shtml",
-        "publishedAt": "2026-12-07T21:31:56.000+08:00"
+        "title": "浙江12月最高气温纪录连续三天改写",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml",
+        "publishedAt": "2026-12-07T22:07:22.000+08:00"
       },
       {
-        "title": "以文化牵系乡情 浙江青田上演两岸温情相聚",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744531.shtml",
-        "publishedAt": "2026-12-07T21:30:34.000+08:00"
+        "title": "北京文博创意设计大赛年度总决赛举办 科技催生文博产品新形态",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744559.shtml",
+        "publishedAt": "2026-12-07T22:05:56.000+08:00"
       },
       {
-        "title": "安徽省人大常委会原党组成员、秘书长杜延安被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744530.shtml",
-        "publishedAt": "2026-12-07T21:30:30.000+08:00"
+        "title": "第二届女性领导力会议厦门举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744557.shtml",
+        "publishedAt": "2026-12-07T22:05:08.000+08:00"
       },
       {
-        "title": "时政微周刊丨总书记的一周（11月30日—12月6日）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744528.shtml",
-        "publishedAt": "2026-12-07T21:29:46.000+08:00"
+        "title": "山西五寨：雾凇扮靓管涔山 山顶现“树挂”美景",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744542.shtml",
+        "publishedAt": "2026-12-07T22:04:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T22:05:00.789+08:00",
+    "fetchedAt": "2026-12-07T22:15:19.746+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T22:05:01.549+08:00",
+      "fetchedAt": "2026-12-07T22:15:20.503+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T22:05:01.552+08:00",
+      "fetchedAt": "2026-12-07T22:15:20.506+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T22:05:01.562+08:00",
+      "fetchedAt": "2026-12-07T22:15:20.518+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T22:05:01.562+08:00",
+      "fetchedAt": "2026-12-07T22:15:20.519+08:00",
       "error": "未启用",
       "disabled": true
     }
