@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T16:47:42.339+08:00",
+  "updatedAt": "2026-12-07T16:58:00.005+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T16:47:42.339+08:00",
+    "fetchedAt": "2026-12-07T16:58:00.005+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家铁路局发布《铁路建设工程风险管理标准》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744303.shtml",
-        "publishedAt": "2026-12-07T16:40:08.000+08:00"
+        "title": "历史从未走远，年轻人开启更多“触摸”方式",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744304.shtml",
+        "publishedAt": "2026-12-07T16:48:55.000+08:00"
       },
       {
-        "title": "“羊墩墩”，亮相！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744332.shtml",
-        "publishedAt": "2026-12-07T16:38:40.000+08:00"
+        "title": "数智技术赋能 黑龙江、山东等地供暖体系升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744338.shtml",
+        "publishedAt": "2026-12-07T16:46:55.000+08:00"
       },
       {
-        "title": "韩国总统李在明执政以来首次从青瓦台官邸上班",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744295.shtml",
-        "publishedAt": "2026-12-07T16:35:06.000+08:00"
+        "title": "拒学、厌学、失眠？问题往往不在青少年本人",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744296.shtml",
+        "publishedAt": "2026-12-07T16:46:41.000+08:00"
       },
       {
-        "title": "迎战大范围降雪 国铁沈阳局保障铁路运输安全有序",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744322.shtml",
-        "publishedAt": "2026-12-07T16:34:06.000+08:00"
+        "title": "莫忽视“学术假人”背后的学术会议生态",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-07/10744288.shtml",
+        "publishedAt": "2026-12-07T16:44:32.000+08:00"
       },
       {
-        "title": "湖南新田科技织密立体护鸟网 护航候鸟迁徙路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744319.shtml",
-        "publishedAt": "2026-12-07T16:31:14.000+08:00"
+        "title": "波兰总理图斯克抵达北京开始访华",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744335.shtml",
+        "publishedAt": "2026-12-07T16:43:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T16:47:32.521+08:00",
+    "fetchedAt": "2026-12-07T16:57:57.071+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T16:47:32.989+08:00",
+      "fetchedAt": "2026-12-07T16:57:57.647+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T16:47:32.990+08:00",
+      "fetchedAt": "2026-12-07T16:57:57.650+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T16:47:32.998+08:00",
+      "fetchedAt": "2026-12-07T16:57:57.655+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T16:47:32.999+08:00",
+      "fetchedAt": "2026-12-07T16:57:57.656+08:00",
       "error": "未启用",
       "disabled": true
     }
