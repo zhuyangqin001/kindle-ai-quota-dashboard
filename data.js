@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T08:14:19.899+08:00",
+  "updatedAt": "2026-12-07T08:24:31.877+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 25.3,
-    "feelsLikeC": 25.5,
-    "humidity": 67,
-    "windKph": 20.7,
+    "tempC": 25.6,
+    "feelsLikeC": 26.3,
+    "humidity": 68,
+    "windKph": 18.2,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T08:14:19.899+08:00",
+    "observedAt": "2026-12-07T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T08:24:31.877+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,14 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "职业教育如何锚定AI时代新坐标",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10743979.shtml",
+        "publishedAt": "2026-12-07T08:19:49.000+08:00"
+      },
+      {
         "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743977.shtml",
-        "publishedAt": "2026-12-07T08:03:12.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
+        "publishedAt": "2026-12-07T08:12:35.000+08:00"
       },
       {
         "title": "气温起伏，小麦油菜如何安全越冬",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "购物小票会致癌？这些常识你需要了解",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743973.shtml",
         "publishedAt": "2026-12-07T08:00:30.000+08:00"
-      },
-      {
-        "title": "先睹为快！多款直升机装备霸气亮相湖北舰",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212939.shtml",
-        "publishedAt": "2026-12-07T08:00:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T08:14:16.580+08:00",
+    "fetchedAt": "2026-12-07T08:24:29.005+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T08:14:17.329+08:00",
+      "fetchedAt": "2026-12-07T08:24:29.681+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T08:14:17.332+08:00",
+      "fetchedAt": "2026-12-07T08:24:29.685+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T08:14:17.342+08:00",
+      "fetchedAt": "2026-12-07T08:24:29.694+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T08:14:17.342+08:00",
+      "fetchedAt": "2026-12-07T08:24:29.694+08:00",
       "error": "未启用",
       "disabled": true
     }
