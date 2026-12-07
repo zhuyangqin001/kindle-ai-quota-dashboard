@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T11:08:07.113+08:00",
+  "updatedAt": "2026-12-07T11:18:35.224+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 28.6,
-    "feelsLikeC": 28.7,
-    "humidity": 57,
-    "windKph": 23.3,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 28.5,
+    "feelsLikeC": 28.8,
+    "humidity": 58,
+    "windKph": 22.2,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T11:08:07.113+08:00",
+    "observedAt": "2026-12-07T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T11:18:35.224+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "截至今年9月广州职工大学堂已服务职工超280万人次",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744077.shtml",
-        "publishedAt": "2026-12-07T11:03:26.000+08:00"
+        "title": "暖气“循环泵”影响邻居供暖 明令禁止私装的循环泵为何屡禁不止？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744087.shtml",
+        "publishedAt": "2026-12-07T11:12:06.000+08:00"
       },
       {
-        "title": "长三角中欧（亚）班列2026年已发送逾3000列",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744068.shtml",
-        "publishedAt": "2026-12-07T11:03:02.000+08:00"
+        "title": "武汉东西湖打造生态廊道 人鸟共赴“冬日之约”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744080.shtml",
+        "publishedAt": "2026-12-07T11:07:12.000+08:00"
       },
       {
-        "title": "湖南省司法厅原一级巡视员夏飞接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744053.shtml",
-        "publishedAt": "2026-12-07T10:58:50.000+08:00"
+        "title": "河北遇降雪天气",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744046.shtml",
+        "publishedAt": "2026-12-07T11:06:52.000+08:00"
       },
       {
-        "title": "中国农业发展银行四川省分行原副行长向阳被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744036.shtml",
-        "publishedAt": "2026-12-07T10:57:24.000+08:00"
+        "title": "2026上合昆明马拉松鸣枪开跑 两万名跑者共赴春城之约",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744074.shtml",
+        "publishedAt": "2026-12-07T11:04:50.000+08:00"
       },
       {
-        "title": "山东枣庄翼云机场正式通航 首航开通枣庄至深圳航线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744052.shtml",
-        "publishedAt": "2026-12-07T10:54:31.000+08:00"
+        "title": "教育专家学者齐聚桂林 共话基础教育高质量发展",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744078.shtml",
+        "publishedAt": "2026-12-07T11:04:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T11:07:59.988+08:00",
+    "fetchedAt": "2026-12-07T11:18:27.371+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T11:08:00.733+08:00",
+      "fetchedAt": "2026-12-07T11:18:28.114+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T11:08:00.736+08:00",
+      "fetchedAt": "2026-12-07T11:18:28.117+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T11:08:00.745+08:00",
+      "fetchedAt": "2026-12-07T11:18:28.126+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T11:08:00.745+08:00",
+      "fetchedAt": "2026-12-07T11:18:28.127+08:00",
       "error": "未启用",
       "disabled": true
     }
