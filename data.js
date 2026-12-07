@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T19:21:17.957+08:00",
+  "updatedAt": "2026-12-07T19:31:45.089+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.6,
-    "feelsLikeC": 18,
-    "humidity": 72,
-    "windKph": 11.8,
+    "tempC": 18.4,
+    "feelsLikeC": 17.6,
+    "humidity": 71,
+    "windKph": 11.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T19:21:17.957+08:00",
+    "observedAt": "2026-12-07T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T19:31:45.089+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国—南亚东南亚商事法律合作论坛在云南昆明举办",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744407.shtml",
-        "publishedAt": "2026-12-07T19:13:13.000+08:00"
+        "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
+        "publishedAt": "2026-12-07T19:25:17.000+08:00"
       },
       {
-        "title": "从首尔到仁川，遇见中韩关系的过去、现在和未来",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744424.shtml",
-        "publishedAt": "2026-12-07T19:10:48.000+08:00"
+        "title": "巷陌有“医”靠：浙江基层健康网守护“一老一小”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744427.shtml",
+        "publishedAt": "2026-12-07T19:25:09.000+08:00"
       },
       {
-        "title": "全国教育专家羊城共话教育创新",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744419.shtml",
-        "publishedAt": "2026-12-07T19:09:54.000+08:00"
+        "title": "以军称哈马斯三名高级指挥官在空袭中丧生",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744430.shtml",
+        "publishedAt": "2026-12-07T19:19:37.000+08:00"
       },
       {
-        "title": "强冷空气南下 广东气温大幅下降并伴有强对流",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744414.shtml",
-        "publishedAt": "2026-12-07T19:09:50.000+08:00"
+        "title": "民建会员深耕东盟职教合作 以技能为桥促民心相通",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744426.shtml",
+        "publishedAt": "2026-12-07T19:19:33.000+08:00"
       },
       {
-        "title": "“95后”网络作家以川味小说致敬“中餐”申遗成功",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744413.shtml",
-        "publishedAt": "2026-12-07T19:09:48.000+08:00"
+        "title": "定调2027年经济，中央政治局会议释放有力信号",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml",
+        "publishedAt": "2026-12-07T19:14:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T19:21:12.796+08:00",
+    "fetchedAt": "2026-12-07T19:31:40.586+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T19:21:13.570+08:00",
+      "fetchedAt": "2026-12-07T19:31:41.331+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T19:21:13.573+08:00",
+      "fetchedAt": "2026-12-07T19:31:41.334+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:21:13.583+08:00",
+      "fetchedAt": "2026-12-07T19:31:41.344+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:21:13.583+08:00",
+      "fetchedAt": "2026-12-07T19:31:41.344+08:00",
       "error": "未启用",
       "disabled": true
     }
