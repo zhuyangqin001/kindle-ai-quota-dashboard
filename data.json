@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:01:35.773+08:00",
+  "updatedAt": "2026-12-07T13:11:59.117+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T13:01:35.773+08:00",
+    "fetchedAt": "2026-12-07T13:11:59.117+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-07T12:20:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T13:01:29.712+08:00",
+    "fetchedAt": "2026-12-07T13:11:53.050+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T13:01:30.449+08:00",
+      "fetchedAt": "2026-12-07T13:11:53.802+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-07T12:40:44.454+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-07T13:01:30.452+08:00"
+      "lastAttemptAt": "2026-12-07T13:11:53.805+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T13:01:30.462+08:00",
+      "fetchedAt": "2026-12-07T13:11:53.814+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T13:01:30.462+08:00",
+      "fetchedAt": "2026-12-07T13:11:53.815+08:00",
       "error": "未启用",
       "disabled": true
     }
