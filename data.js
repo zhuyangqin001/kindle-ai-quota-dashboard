@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T08:55:06.607+08:00",
+  "updatedAt": "2026-12-07T09:05:18.399+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 26.2,
-    "feelsLikeC": 27.4,
-    "humidity": 66,
-    "windKph": 16.1,
+    "tempC": 26.6,
+    "feelsLikeC": 27.9,
+    "humidity": 65,
+    "windKph": 15.6,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T08:55:06.607+08:00",
+    "observedAt": "2026-12-07T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T09:05:18.399+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京短池游泳世锦赛：张展硕获男子200米自由泳银牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212954.shtml",
+        "publishedAt": "2026-12-07T08:49:41.000+08:00"
+      },
+      {
+        "title": "中央气象台：中东部有大范围雨雪和强降温天气 江南东部等地有大雾天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743989.shtml",
+        "publishedAt": "2026-12-07T08:47:03.000+08:00"
+      },
       {
         "title": "北京短池游泳世锦赛：唐钱婷获女子50米蛙泳金牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212949.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "时习之丨弘扬奉献、友爱、互助、进步的志愿精神",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743964.shtml",
         "publishedAt": "2026-12-07T08:35:14.000+08:00"
-      },
-      {
-        "title": "理政纪丨人民文艺为人民",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743963.shtml",
-        "publishedAt": "2026-12-07T08:35:10.000+08:00"
-      },
-      {
-        "title": "职业教育如何锚定AI时代新坐标",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10743979.shtml",
-        "publishedAt": "2026-12-07T08:19:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T08:55:03.279+08:00",
+    "fetchedAt": "2026-12-07T09:05:15.667+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T08:55:04.009+08:00",
+      "fetchedAt": "2026-12-07T09:05:16.420+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T08:55:04.013+08:00",
+      "fetchedAt": "2026-12-07T09:05:16.423+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T08:55:04.019+08:00",
+      "fetchedAt": "2026-12-07T09:05:16.433+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T08:55:04.020+08:00",
+      "fetchedAt": "2026-12-07T09:05:16.434+08:00",
       "error": "未启用",
       "disabled": true
     }
