@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T08:34:43.200+08:00",
+  "updatedAt": "2026-12-07T08:44:54.511+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T08:34:43.200+08:00",
+    "fetchedAt": "2026-12-07T08:44:54.511+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743965.shtml",
+        "publishedAt": "2026-12-07T08:35:20.000+08:00"
+      },
+      {
+        "title": "时习之丨弘扬奉献、友爱、互助、进步的志愿精神",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743964.shtml",
+        "publishedAt": "2026-12-07T08:35:14.000+08:00"
+      },
+      {
+        "title": "理政纪丨人民文艺为人民",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743963.shtml",
+        "publishedAt": "2026-12-07T08:35:10.000+08:00"
+      },
       {
         "title": "职业教育如何锚定AI时代新坐标",
         "url": "https://www.chinanews.com.cn/edu/2026/12-07/10743979.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
         "publishedAt": "2026-12-07T08:12:35.000+08:00"
-      },
-      {
-        "title": "气温起伏，小麦油菜如何安全越冬",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743975.shtml",
-        "publishedAt": "2026-12-07T08:00:40.000+08:00"
-      },
-      {
-        "title": "李在明夫妇正式入住青瓦台总统官邸 系韩总统时隔1672天重返",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743974.shtml",
-        "publishedAt": "2026-12-07T08:00:30.000+08:00"
-      },
-      {
-        "title": "购物小票会致癌？这些常识你需要了解",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743973.shtml",
-        "publishedAt": "2026-12-07T08:00:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T08:34:40.243+08:00",
+    "fetchedAt": "2026-12-07T08:44:52.131+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T08:34:40.986+08:00",
+      "fetchedAt": "2026-12-07T08:44:52.791+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T08:34:40.989+08:00",
+      "fetchedAt": "2026-12-07T08:44:52.794+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T08:34:40.999+08:00",
+      "fetchedAt": "2026-12-07T08:44:52.803+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T08:34:41.000+08:00",
+      "fetchedAt": "2026-12-07T08:44:52.803+08:00",
       "error": "未启用",
       "disabled": true
     }
