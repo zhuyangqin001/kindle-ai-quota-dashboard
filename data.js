@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T01:40:43.726+08:00",
+  "updatedAt": "2026-12-08T01:51:01.744+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 14,
-    "feelsLikeC": 12.9,
-    "humidity": 91,
-    "windKph": 12.6,
+    "tempC": 13.9,
+    "feelsLikeC": 12.6,
+    "humidity": 90,
+    "windKph": 13.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T01:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T01:40:43.727+08:00",
+    "observedAt": "2026-12-08T01:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T01:51:01.745+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-07T22:58:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T01:40:41.267+08:00",
+    "fetchedAt": "2026-12-08T01:50:55.720+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T01:40:42.029+08:00",
+      "fetchedAt": "2026-12-08T01:50:56.460+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-08T01:40:42.032+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-08T01:50:56.463+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T01:40:42.043+08:00",
+      "fetchedAt": "2026-12-08T01:50:56.472+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T01:40:42.043+08:00",
+      "fetchedAt": "2026-12-08T01:50:56.473+08:00",
       "error": "未启用",
       "disabled": true
     }
