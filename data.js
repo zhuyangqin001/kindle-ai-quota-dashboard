@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T14:13:27.490+08:00",
+  "updatedAt": "2026-12-07T14:23:39.855+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 26.1,
-    "feelsLikeC": 27.9,
+    "tempC": 26,
+    "feelsLikeC": 27.6,
     "humidity": 68,
-    "windKph": 13.6,
+    "windKph": 13.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T14:13:27.490+08:00",
+    "observedAt": "2026-12-07T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T14:23:39.855+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“大雪”节气北京市民悦享大雪",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213037.shtml",
-        "publishedAt": "2026-12-07T14:02:40.000+08:00"
+        "title": "第十二届国际艺术评论奖揭晓 中国艺评人沈雪晴获一等奖",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744186.shtml",
+        "publishedAt": "2026-12-07T14:19:09.000+08:00"
       },
       {
-        "title": "沙特利雅得地标性建筑遭也门胡塞武装无人机袭击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml",
-        "publishedAt": "2026-12-07T14:02:34.000+08:00"
+        "title": "雄安迎来今冬首场降雪",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744185.shtml",
+        "publishedAt": "2026-12-07T14:18:40.000+08:00"
       },
       {
-        "title": "中大型旗舰智混SUV星越L PLUS全球上市，上市限时先享价14.77万元起",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744176.shtml",
-        "publishedAt": "2026-12-07T13:56:53.000+08:00"
+        "title": "非法采矿损毁山体植被，反向镇政府要千万元补偿？法院判了",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744162.shtml",
+        "publishedAt": "2026-12-07T14:15:30.000+08:00"
       },
       {
-        "title": "“瓦力狂欢夜”来袭 “乐见长沙”路边音乐会上演电竞狂欢",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744161.shtml",
-        "publishedAt": "2026-12-07T13:54:01.000+08:00"
+        "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744184.shtml",
+        "publishedAt": "2026-12-07T14:14:48.000+08:00"
       },
       {
-        "title": "山东政协为大运河保护寻策问计 让美好生活应“运”而生",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744168.shtml",
-        "publishedAt": "2026-12-07T13:52:43.000+08:00"
+        "title": "广西阳朔漓江渔火节启幕 文体旅融合促消费",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744159.shtml",
+        "publishedAt": "2026-12-07T14:11:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T14:13:24.074+08:00",
+    "fetchedAt": "2026-12-07T14:23:37.221+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T14:13:24.840+08:00",
+      "fetchedAt": "2026-12-07T14:23:37.807+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T19:13:26.000+08:00"
+          "resetAt": "2026-12-07T19:23:39.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T14:13:24.843+08:00",
+      "fetchedAt": "2026-12-07T14:23:37.810+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T14:13:24.852+08:00",
+      "fetchedAt": "2026-12-07T14:23:37.819+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T14:13:24.853+08:00",
+      "fetchedAt": "2026-12-07T14:23:37.819+08:00",
       "error": "未启用",
       "disabled": true
     }
