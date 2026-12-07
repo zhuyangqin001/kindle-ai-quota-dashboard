@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T15:56:26.135+08:00",
+  "updatedAt": "2026-12-07T16:26:54.058+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.9,
-    "feelsLikeC": 24.7,
-    "humidity": 69,
-    "windKph": 13.3,
+    "tempC": 23.1,
+    "feelsLikeC": 23.8,
+    "humidity": 71,
+    "windKph": 13.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T15:56:26.135+08:00",
+    "observedAt": "2026-12-07T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T16:26:54.058+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "陕西前10月工业投资增长4.6% 投资结构持续优化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744286.shtml",
-        "publishedAt": "2026-12-07T15:50:19.000+08:00"
+        "title": "大连市庄河市开展公益活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744206.shtml",
+        "publishedAt": "2026-12-07T16:18:43.000+08:00"
       },
       {
-        "title": "各地加大关爱探访力度做实做细救助工作 保障困难群众温暖过冬",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744246.shtml",
-        "publishedAt": "2026-12-07T15:49:33.000+08:00"
+        "title": "京城老厂房转型时尚园区 冬日市集“升温”消费体验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744292.shtml",
+        "publishedAt": "2026-12-07T16:15:53.000+08:00"
       },
       {
-        "title": "沈阳开展民族团结进步促进法“五进”普法宣讲",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744273.shtml",
-        "publishedAt": "2026-12-07T15:47:41.000+08:00"
+        "title": "多地探索城市公交新模式 更好满足人们的出行需求",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744313.shtml",
+        "publishedAt": "2026-12-07T16:14:25.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）从“牛脸识别”到全链溯源：大数据助力吉林畜牧业发展",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744279.shtml",
-        "publishedAt": "2026-12-07T15:47:35.000+08:00"
+        "title": "勇毅前行开新局——2026年中国经济回望丨服务业扩能提质 拓展经济增长新空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744280.shtml",
+        "publishedAt": "2026-12-07T16:12:29.000+08:00"
       },
       {
-        "title": "在一块泥土蛋糕里 中国青年学子“遇见”美国专家阳早与寒春",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744278.shtml",
-        "publishedAt": "2026-12-07T15:47:03.000+08:00"
+        "title": "新型小型化SAR卫星亮相第十六届中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744308.shtml",
+        "publishedAt": "2026-12-07T16:12:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T15:56:19.153+08:00",
+    "fetchedAt": "2026-12-07T16:26:49.852+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T15:56:19.837+08:00",
+      "fetchedAt": "2026-12-07T16:26:50.565+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T15:56:19.840+08:00",
+      "fetchedAt": "2026-12-07T16:26:50.568+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T15:56:19.847+08:00",
+      "fetchedAt": "2026-12-07T16:26:50.578+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T15:56:19.847+08:00",
+      "fetchedAt": "2026-12-07T16:26:50.578+08:00",
       "error": "未启用",
       "disabled": true
     }
