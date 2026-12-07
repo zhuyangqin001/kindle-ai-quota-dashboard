@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T09:36:01.313+08:00",
+  "updatedAt": "2026-12-07T09:56:26.267+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.2,
-    "feelsLikeC": 28.4,
-    "humidity": 63,
-    "windKph": 17.1,
+    "tempC": 27.5,
+    "feelsLikeC": 28.5,
+    "humidity": 62,
+    "windKph": 18.4,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T09:36:01.313+08:00",
+    "observedAt": "2026-12-07T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T09:56:26.268+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“幽灵药房”秒开处方药，线上售药乱象惹人忧",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743995.shtml",
-        "publishedAt": "2026-12-07T09:30:13.000+08:00"
+        "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
+        "publishedAt": "2026-12-07T09:50:28.000+08:00"
       },
       {
-        "title": "大雪节气到 饮食起居该如何调整？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743994.shtml",
-        "publishedAt": "2026-12-07T09:17:20.000+08:00"
+        "title": "习言道｜让文艺的百花园永远为人民绽放",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-07/news1076990.shtml",
+        "publishedAt": "2026-12-07T09:49:28.000+08:00"
       },
       {
-        "title": "直播：“蓝天砺翼” 第十六届中国国际航空航天博览会特别融媒直播",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-07/10743993.shtml",
-        "publishedAt": "2026-12-07T09:13:04.000+08:00"
+        "title": "12月7日央行开展3405亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744003.shtml",
+        "publishedAt": "2026-12-07T09:49:12.000+08:00"
       },
       {
-        "title": "北京短池游泳世锦赛：中国队获女子4×100米混合泳接力银牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212957.shtml",
-        "publishedAt": "2026-12-07T08:57:44.000+08:00"
+        "title": "押金显示“退款成功”，为何钱没回自己的账户",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744006.shtml",
+        "publishedAt": "2026-12-07T09:45:56.000+08:00"
       },
       {
-        "title": "北京短池游泳世锦赛：张展硕获男子200米自由泳银牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212954.shtml",
-        "publishedAt": "2026-12-07T08:49:41.000+08:00"
+        "title": "（寻味中华｜节令）蜀地大雪：阿坝冰雪游蓄势待发 攀西暖阳生花",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744001.shtml",
+        "publishedAt": "2026-12-07T09:41:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T09:35:58.636+08:00",
+    "fetchedAt": "2026-12-07T09:56:20.227+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T09:35:59.388+08:00",
+      "fetchedAt": "2026-12-07T09:56:20.983+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-07T09:35:59.391+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-07T09:56:20.987+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T09:35:59.401+08:00",
+      "fetchedAt": "2026-12-07T09:56:20.997+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T09:35:59.401+08:00",
+      "fetchedAt": "2026-12-07T09:56:20.997+08:00",
       "error": "未启用",
       "disabled": true
     }
