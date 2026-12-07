@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T07:07:38.641+08:00",
+  "updatedAt": "2026-12-08T07:17:53.987+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 11.2,
-    "feelsLikeC": 9.8,
+    "feelsLikeC": 9.9,
     "humidity": 91,
-    "windKph": 8.5,
+    "windKph": 8.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T07:07:38.642+08:00",
+    "observedAt": "2026-12-08T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T07:17:53.987+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-08T06:12:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T07:07:32.579+08:00",
+    "fetchedAt": "2026-12-08T07:17:47.881+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T07:07:33.303+08:00",
+      "fetchedAt": "2026-12-08T07:17:48.573+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-08T06:47:07.779+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T07:07:33.306+08:00"
+      "lastAttemptAt": "2026-12-08T07:17:48.576+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T07:07:33.316+08:00",
+      "fetchedAt": "2026-12-08T07:17:48.583+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T07:07:33.316+08:00",
+      "fetchedAt": "2026-12-08T07:17:48.583+08:00",
       "error": "未启用",
       "disabled": true
     }
