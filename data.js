@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T21:34:21.975+08:00",
+  "updatedAt": "2026-12-07T21:44:33.714+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T21:34:21.975+08:00",
+    "fetchedAt": "2026-12-07T21:44:33.715+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "人民领袖｜特殊的“同桌”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744536.shtml",
+        "publishedAt": "2026-12-07T21:31:56.000+08:00"
+      },
+      {
+        "title": "以文化牵系乡情 浙江青田上演两岸温情相聚",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744531.shtml",
+        "publishedAt": "2026-12-07T21:30:34.000+08:00"
+      },
+      {
+        "title": "安徽省人大常委会原党组成员、秘书长杜延安被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744530.shtml",
+        "publishedAt": "2026-12-07T21:30:30.000+08:00"
+      },
+      {
+        "title": "时政微周刊丨总书记的一周（11月30日—12月6日）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744528.shtml",
+        "publishedAt": "2026-12-07T21:29:46.000+08:00"
+      },
+      {
         "title": "2026中国网球巡回赛职业级总决赛在澳门落幕",
         "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744529.shtml",
         "publishedAt": "2026-12-07T21:27:20.000+08:00"
-      },
-      {
-        "title": "“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744527.shtml",
-        "publishedAt": "2026-12-07T21:27:16.000+08:00"
-      },
-      {
-        "title": "抗寒潮、迎降雪、保供暖 黑龙江用电负荷创历史同期新高",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744526.shtml",
-        "publishedAt": "2026-12-07T21:27:14.000+08:00"
-      },
-      {
-        "title": "全国电商质标委年会在杭州召开 加码布局AI电商标准化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744525.shtml",
-        "publishedAt": "2026-12-07T21:27:12.000+08:00"
-      },
-      {
-        "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744515.shtml",
-        "publishedAt": "2026-12-07T21:26:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T21:34:19.480+08:00",
+    "fetchedAt": "2026-12-07T21:44:31.359+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T21:34:20.217+08:00",
+      "fetchedAt": "2026-12-07T21:44:32.120+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 88,
-          "resetAt": "2026-12-08T00:56:25.000+08:00"
+          "resetAt": "2026-12-08T00:56:24.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T21:34:20.220+08:00",
+      "fetchedAt": "2026-12-07T21:44:32.123+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T21:34:20.229+08:00",
+      "fetchedAt": "2026-12-07T21:44:32.132+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T21:34:20.229+08:00",
+      "fetchedAt": "2026-12-07T21:44:32.133+08:00",
       "error": "未启用",
       "disabled": true
     }
