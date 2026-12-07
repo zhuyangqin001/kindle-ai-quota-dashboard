@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T10:06:43.439+08:00",
+  "updatedAt": "2026-12-07T10:17:01.253+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.8,
+    "tempC": 28,
     "feelsLikeC": 28.6,
-    "humidity": 61,
-    "windKph": 19.5,
+    "humidity": 60,
+    "windKph": 20.6,
     "windDir": "西南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T10:06:43.440+08:00",
+    "observedAt": "2026-12-07T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T10:17:01.254+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "同框2026｜这趟旅途“城意”满满 我们一起走过",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212960.shtml",
+        "publishedAt": "2026-12-07T10:12:29.000+08:00"
+      },
+      {
+        "title": "马航370航班客机残骸搜寻重启",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744009.shtml",
+        "publishedAt": "2026-12-07T10:12:17.000+08:00"
+      },
+      {
+        "title": "第十六届中国国际航空航天博览会在广东珠海开幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744020.shtml",
+        "publishedAt": "2026-12-07T10:06:15.000+08:00"
+      },
       {
         "title": "总台曝光后，湖南、山西、河北成立联合调查组",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744019.shtml",
@@ -28,24 +43,9 @@
         "title": "上海检察机关依法对张世平涉嫌受贿、利用影响力受贿案提起公诉",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744018.shtml",
         "publishedAt": "2026-12-07T10:01:39.000+08:00"
-      },
-      {
-        "title": "从“管钱”到“管效能”“管风险” 交通银行“蕴通司库”助企提升治理效能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744015.shtml",
-        "publishedAt": "2026-12-07T10:00:21.000+08:00"
-      },
-      {
-        "title": "香港具身智能产业加速“进化升级”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744014.shtml",
-        "publishedAt": "2026-12-07T09:56:04.000+08:00"
-      },
-      {
-        "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
-        "publishedAt": "2026-12-07T09:50:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T10:06:35.867+08:00",
+    "fetchedAt": "2026-12-07T10:16:55.220+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T10:06:36.607+08:00",
+      "fetchedAt": "2026-12-07T10:16:55.969+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@
         }
       ],
       "fetchedAt": "2026-12-07T10:06:36.610+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-07T10:16:55.972+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T10:06:36.620+08:00",
+      "fetchedAt": "2026-12-07T10:16:55.981+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T10:06:36.620+08:00",
+      "fetchedAt": "2026-12-07T10:16:55.981+08:00",
       "error": "未启用",
       "disabled": true
     }
