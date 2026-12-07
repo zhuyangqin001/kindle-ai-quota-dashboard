@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T10:17:01.253+08:00",
+  "updatedAt": "2026-12-07T10:27:13.492+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T10:17:01.254+08:00",
+    "fetchedAt": "2026-12-07T10:27:13.492+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "唐山针对“小黑渣”问题已成立联合调查组",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744011.shtml",
+        "publishedAt": "2026-12-07T10:17:50.000+08:00"
+      },
       {
         "title": "同框2026｜这趟旅途“城意”满满 我们一起走过",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212960.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "总台曝光后，湖南、山西、河北成立联合调查组",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744019.shtml",
         "publishedAt": "2026-12-07T10:02:21.000+08:00"
-      },
-      {
-        "title": "上海检察机关依法对张世平涉嫌受贿、利用影响力受贿案提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744018.shtml",
-        "publishedAt": "2026-12-07T10:01:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T10:16:55.220+08:00",
+    "fetchedAt": "2026-12-07T10:27:10.572+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T10:16:55.969+08:00",
+      "fetchedAt": "2026-12-07T10:27:11.307+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,10 +72,8 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T10:06:36.610+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-07T10:16:55.972+08:00"
+      "fetchedAt": "2026-12-07T10:27:11.309+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T10:16:55.981+08:00",
+      "fetchedAt": "2026-12-07T10:27:11.319+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T10:16:55.981+08:00",
+      "fetchedAt": "2026-12-07T10:27:11.319+08:00",
       "error": "未启用",
       "disabled": true
     }
