@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T15:04:51.483+08:00",
+  "updatedAt": "2026-12-07T15:15:18.926+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 25.6,
-    "feelsLikeC": 26.7,
+    "tempC": 25.3,
+    "feelsLikeC": 26.3,
     "humidity": 67,
-    "windKph": 14.9,
+    "windKph": 15.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T15:04:51.483+08:00",
+    "observedAt": "2026-12-07T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T15:15:18.926+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "跨界对话赋能活态传承 非遗前沿论坛探讨传承体验新场景培育",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744231.shtml",
+        "publishedAt": "2026-12-07T15:08:33.000+08:00"
+      },
+      {
+        "title": "14万元改装电摩，谁推着少年“玩命”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744175.shtml",
+        "publishedAt": "2026-12-07T15:07:21.000+08:00"
+      },
+      {
         "title": "行凶后潜逃21年 凶器关键证据揭开凶手面纱",
         "url": "https://www.chinanews.com.cn/fz/2026/12-07/10744239.shtml",
         "publishedAt": "2026-12-07T14:59:25.000+08:00"
       },
       {
+        "title": "第十六届中国航展开幕 055型导弹驱逐舰珠海舰首次向公众开放",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213046.shtml",
+        "publishedAt": "2026-12-07T14:55:50.000+08:00"
+      },
+      {
         "title": "袁州区中华职业教育社成立大会暨第一次社员代表大会召开",
         "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744201.shtml",
         "publishedAt": "2026-12-07T14:45:58.000+08:00"
-      },
-      {
-        "title": "吉林省欧美同学会医疗健康委员会代谢性疾病学组成立大会在莲花山院士科研产业园举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744196.shtml",
-        "publishedAt": "2026-12-07T14:45:12.000+08:00"
-      },
-      {
-        "title": "清远“圣诞订单”需求旺 玩具文化用品出口热",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744222.shtml",
-        "publishedAt": "2026-12-07T14:44:28.000+08:00"
-      },
-      {
-        "title": "“大雪”节气迎强降雪 辽宁多地停课、封路、景区闭园",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744219.shtml",
-        "publishedAt": "2026-12-07T14:42:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T15:04:48.084+08:00",
+    "fetchedAt": "2026-12-07T15:15:11.017+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T15:04:48.820+08:00",
+      "fetchedAt": "2026-12-07T15:15:11.687+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T15:04:48.822+08:00",
+      "fetchedAt": "2026-12-07T15:15:11.690+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T15:04:48.832+08:00",
+      "fetchedAt": "2026-12-07T15:15:11.697+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T15:04:48.832+08:00",
+      "fetchedAt": "2026-12-07T15:15:11.698+08:00",
       "error": "未启用",
       "disabled": true
     }
