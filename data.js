@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T17:59:14.866+08:00",
+  "updatedAt": "2026-12-07T18:09:26.941+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.3,
-    "feelsLikeC": 20.2,
+    "tempC": 19.9,
+    "feelsLikeC": 19.8,
     "humidity": 76,
-    "windKph": 14.1,
+    "windKph": 13.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T17:59:14.866+08:00",
+    "observedAt": "2026-12-07T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T18:09:26.941+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "最低气温达-39.7℃！“中国最冷小镇”呼中进入“速冻模式”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744384.shtml",
-        "publishedAt": "2026-12-07T17:56:04.000+08:00"
+        "title": "福建将迎强冷空气 “两马”航线8日双向停航",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744389.shtml",
+        "publishedAt": "2026-12-07T18:00:33.000+08:00"
       },
       {
-        "title": "更好促进期货市场功能发挥 上期所修订锌期货合约及细则",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744383.shtml",
-        "publishedAt": "2026-12-07T17:56:00.000+08:00"
+        "title": "“冰墩墩”最新生肖款“羊墩墩”在北京发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744388.shtml",
+        "publishedAt": "2026-12-07T17:59:27.000+08:00"
       },
       {
-        "title": "中国国产客机C919和C909分别签署210架、40架订单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744382.shtml",
-        "publishedAt": "2026-12-07T17:55:56.000+08:00"
+        "title": "“小产品”对接大市场 湖南县域特色产业融入全球供应链",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744387.shtml",
+        "publishedAt": "2026-12-07T17:59:25.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）浙江交通观察：穿梭畲乡群山 小巴载起山间共富烟火",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744381.shtml",
-        "publishedAt": "2026-12-07T17:55:50.000+08:00"
+        "title": "再讲女性成长故事 《此刻的生活》热播",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744386.shtml",
+        "publishedAt": "2026-12-07T17:59:21.000+08:00"
       },
       {
-        "title": "农业农村部和中国气象局联合发布油菜冻害风险预警",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744363.shtml",
-        "publishedAt": "2026-12-07T17:53:14.000+08:00"
+        "title": "国铁北京局全力以赴除雪保畅通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744385.shtml",
+        "publishedAt": "2026-12-07T17:59:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T17:59:11.429+08:00",
+    "fetchedAt": "2026-12-07T18:09:24.023+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T17:59:12.148+08:00",
+      "fetchedAt": "2026-12-07T18:09:24.738+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T17:59:12.151+08:00",
+      "fetchedAt": "2026-12-07T18:09:24.742+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T17:59:12.161+08:00",
+      "fetchedAt": "2026-12-07T18:09:24.751+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T17:59:12.161+08:00",
+      "fetchedAt": "2026-12-07T18:09:24.751+08:00",
       "error": "未启用",
       "disabled": true
     }
