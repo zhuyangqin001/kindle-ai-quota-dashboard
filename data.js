@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T21:44:33.714+08:00",
+  "updatedAt": "2026-12-07T21:54:45.864+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.6,
-    "feelsLikeC": 15.6,
+    "tempC": 16.5,
+    "feelsLikeC": 15.5,
     "humidity": 70,
-    "windKph": 9,
+    "windKph": 8.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T21:44:33.715+08:00",
+    "observedAt": "2026-12-07T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T21:54:45.864+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "宋涛会见2026两岸企业家峰会年会与会台湾企业家代表",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744538.shtml",
+        "publishedAt": "2026-12-07T21:39:28.000+08:00"
+      },
       {
         "title": "人民领袖｜特殊的“同桌”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744536.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "时政微周刊丨总书记的一周（11月30日—12月6日）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744528.shtml",
         "publishedAt": "2026-12-07T21:29:46.000+08:00"
-      },
-      {
-        "title": "2026中国网球巡回赛职业级总决赛在澳门落幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744529.shtml",
-        "publishedAt": "2026-12-07T21:27:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T21:44:31.359+08:00",
+    "fetchedAt": "2026-12-07T21:54:43.525+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T21:44:32.120+08:00",
+      "fetchedAt": "2026-12-07T21:54:44.266+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T21:44:32.123+08:00",
+      "fetchedAt": "2026-12-07T21:54:44.269+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T21:44:32.132+08:00",
+      "fetchedAt": "2026-12-07T21:54:44.279+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T21:44:32.133+08:00",
+      "fetchedAt": "2026-12-07T21:54:44.279+08:00",
       "error": "未启用",
       "disabled": true
     }
