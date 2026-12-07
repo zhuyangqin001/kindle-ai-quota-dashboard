@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T05:56:19.764+08:00",
+  "updatedAt": "2026-12-08T06:06:29.387+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 11.3,
     "feelsLikeC": 10,
-    "humidity": 93,
-    "windKph": 9.2,
+    "humidity": 92,
+    "windKph": 8.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T05:56:19.764+08:00",
+    "observedAt": "2026-12-08T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-08T06:06:29.387+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "英国将向乌克兰提供新一批“风暴阴影”导弹",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744589.shtml",
-        "publishedAt": "2026-12-08T05:52:04.000+08:00"
+        "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷起火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744596.shtml",
+        "publishedAt": "2026-12-08T05:57:38.000+08:00"
       },
       {
-        "title": "CBA常规赛第10轮：山西破北京“不败金身” 终结对手9连胜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10744588.shtml",
-        "publishedAt": "2026-12-08T05:50:24.000+08:00"
+        "title": "巴黎圣母院六扇现代彩色玻璃花窗正式亮相",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744595.shtml",
+        "publishedAt": "2026-12-08T05:56:20.000+08:00"
       },
       {
-        "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744587.shtml",
-        "publishedAt": "2026-12-08T05:47:13.000+08:00"
+        "title": "中国银行双币种债券在卢森堡证交所挂牌上市",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744594.shtml",
+        "publishedAt": "2026-12-08T05:55:40.000+08:00"
       },
       {
-        "title": "中俄将举行第二十一轮战略安全磋商、执法安全合作机制第十一次会议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744586.shtml",
-        "publishedAt": "2026-12-08T00:20:48.000+08:00"
+        "title": "柬埔寨继续实施开放天空政策支持经济发展",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744593.shtml",
+        "publishedAt": "2026-12-08T05:54:28.000+08:00"
       },
       {
-        "title": "中俄蒙将举行三国安全事务高级代表会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744585.shtml",
-        "publishedAt": "2026-12-08T00:20:20.000+08:00"
+        "title": "柬埔寨大米年出口量首次突破百万吨",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744592.shtml",
+        "publishedAt": "2026-12-08T05:54:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T05:56:17.936+08:00",
+    "fetchedAt": "2026-12-08T06:06:27.345+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T05:56:18.659+08:00",
+      "fetchedAt": "2026-12-08T06:06:28.085+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T10:56:19.000+08:00"
+          "resetAt": "2026-12-08T11:06:29.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T05:56:18.663+08:00",
+      "fetchedAt": "2026-12-08T06:06:28.089+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T05:56:18.672+08:00",
+      "fetchedAt": "2026-12-08T06:06:28.098+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T05:56:18.672+08:00",
+      "fetchedAt": "2026-12-08T06:06:28.098+08:00",
       "error": "未启用",
       "disabled": true
     }
