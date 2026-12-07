@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T19:52:21.801+08:00",
+  "updatedAt": "2026-12-07T20:02:39.244+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.3,
-    "feelsLikeC": 17.3,
-    "humidity": 70,
-    "windKph": 11.9,
+    "tempC": 18.1,
+    "feelsLikeC": 17.2,
+    "humidity": 69,
+    "windKph": 11.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T19:52:21.801+08:00",
+    "observedAt": "2026-12-07T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T20:02:39.244+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "哈萨克斯坦科研团队历时16年育成肉用型马新品系",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744380.shtml",
-        "publishedAt": "2026-12-07T19:40:54.000+08:00"
+        "title": "16所贵州学校与16所马来西亚学校结对共建",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744438.shtml",
+        "publishedAt": "2026-12-07T19:58:13.000+08:00"
       },
       {
-        "title": "第十六届中国航展开幕 歼-16进行飞行展示",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213143.shtml",
-        "publishedAt": "2026-12-07T19:40:08.000+08:00"
+        "title": "《闽台中医史》编纂讨论会举行 两岸专家期待梳理中医药交流脉络",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744437.shtml",
+        "publishedAt": "2026-12-07T19:56:19.000+08:00"
       },
       {
-        "title": "调查显示英国就业市场持续降温",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744436.shtml",
-        "publishedAt": "2026-12-07T19:39:50.000+08:00"
+        "title": "哈尔滨大雪日采头冰：民俗“新旧交替” 体验“冷热交织”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744435.shtml",
+        "publishedAt": "2026-12-07T19:56:17.000+08:00"
       },
       {
-        "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
-        "publishedAt": "2026-12-07T19:25:17.000+08:00"
+        "title": "李家超晤卢森堡副首相 冀加强两地金融合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744434.shtml",
+        "publishedAt": "2026-12-07T19:56:11.000+08:00"
       },
       {
-        "title": "巷陌有“医”靠：浙江基层健康网守护“一老一小”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744427.shtml",
-        "publishedAt": "2026-12-07T19:25:09.000+08:00"
+        "title": "波兰总理图斯克抵达北京开始访华",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213147.shtml",
+        "publishedAt": "2026-12-07T19:55:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T19:52:19.102+08:00",
+    "fetchedAt": "2026-12-07T20:02:36.549+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T19:52:19.868+08:00",
+      "fetchedAt": "2026-12-07T20:02:37.128+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-08T00:52:21.000+08:00"
+          "usedPct": 7,
+          "resetAt": "2026-12-08T00:56:24.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 19,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "usedPct": 20,
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T19:52:19.871+08:00",
+      "fetchedAt": "2026-12-07T20:02:37.134+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:52:19.878+08:00",
+      "fetchedAt": "2026-12-07T20:02:37.140+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:52:19.878+08:00",
+      "fetchedAt": "2026-12-07T20:02:37.140+08:00",
       "error": "未启用",
       "disabled": true
     }
