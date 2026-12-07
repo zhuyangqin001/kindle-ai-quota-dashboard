@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T06:47:09.260+08:00",
+  "updatedAt": "2026-12-08T06:57:23.378+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T06:47:09.261+08:00",
+    "fetchedAt": "2026-12-08T06:57:23.379+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "外媒：伊朗方面称最高领袖穆杰塔巴未授权开展核谈判",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744601.shtml",
+        "publishedAt": "2026-12-08T06:51:55.000+08:00"
+      },
+      {
+        "title": "特斯拉与SpaceX宣布终止合并谈判",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml",
+        "publishedAt": "2026-12-08T06:50:13.000+08:00"
+      },
+      {
+        "title": "12月8日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-08/10744599.shtml",
+        "publishedAt": "2026-12-08T06:46:47.000+08:00"
+      },
+      {
+        "title": "人这一辈子，一定要去永州赴一场与柳宗元的山水相逢！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744598.shtml",
+        "publishedAt": "2026-12-08T06:45:47.000+08:00"
+      },
+      {
         "title": "胡塞武装称沙特空袭也门多地 致6人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744597.shtml",
         "publishedAt": "2026-12-08T06:12:07.000+08:00"
-      },
-      {
-        "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷起火",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744596.shtml",
-        "publishedAt": "2026-12-08T05:57:38.000+08:00"
-      },
-      {
-        "title": "巴黎圣母院六扇现代彩色玻璃花窗正式亮相",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744595.shtml",
-        "publishedAt": "2026-12-08T05:56:20.000+08:00"
-      },
-      {
-        "title": "中国银行双币种债券在卢森堡证交所挂牌上市",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744594.shtml",
-        "publishedAt": "2026-12-08T05:55:40.000+08:00"
-      },
-      {
-        "title": "柬埔寨继续实施开放天空政策支持经济发展",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744593.shtml",
-        "publishedAt": "2026-12-08T05:54:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T06:47:07.038+08:00",
+    "fetchedAt": "2026-12-08T06:57:17.313+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T06:47:07.775+08:00",
+      "fetchedAt": "2026-12-08T06:57:18.038+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-08T06:47:07.779+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-08T06:57:18.041+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T06:47:07.788+08:00",
+      "fetchedAt": "2026-12-08T06:57:18.050+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T06:47:07.788+08:00",
+      "fetchedAt": "2026-12-08T06:57:18.051+08:00",
       "error": "未启用",
       "disabled": true
     }
