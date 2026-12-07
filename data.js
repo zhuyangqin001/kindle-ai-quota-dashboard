@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T17:18:22.249+08:00",
+  "updatedAt": "2026-12-07T17:28:37.508+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-07T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T17:18:22.249+08:00",
+    "fetchedAt": "2026-12-07T17:28:37.508+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "兰州理工大学党委书记赵立香接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744349.shtml",
-        "publishedAt": "2026-12-07T17:11:18.000+08:00"
+        "title": "“高收益”网课盯上老年人，维权谨防二次受骗",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744339.shtml",
+        "publishedAt": "2026-12-07T17:18:00.000+08:00"
       },
       {
-        "title": "理响津门 城暖万家｜老厂房的“新细胞”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744340.shtml",
-        "publishedAt": "2026-12-07T17:09:08.000+08:00"
+        "title": "双休从软性期望变为求职刚需 倒逼企业调整用工规则",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744337.shtml",
+        "publishedAt": "2026-12-07T17:17:12.000+08:00"
       },
       {
-        "title": "东盟加快数字经济一体化建设",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744348.shtml",
-        "publishedAt": "2026-12-07T17:05:32.000+08:00"
+        "title": "C909灭火机首次亮相中国航展 首架机交付工作正式启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744352.shtml",
+        "publishedAt": "2026-12-07T17:16:32.000+08:00"
       },
       {
-        "title": "海内外游客共赴内蒙古冰雪盛会",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744347.shtml",
-        "publishedAt": "2026-12-07T17:02:11.000+08:00"
+        "title": "新能源汽车动力电池拟配“身份证” 形成全链条监管",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744333.shtml",
+        "publishedAt": "2026-12-07T17:16:18.000+08:00"
       },
       {
-        "title": "第五届侯官论坛侯官中医药文化分论坛在福州举行",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-07/10744344.shtml",
-        "publishedAt": "2026-12-07T17:01:11.000+08:00"
+        "title": "多个校园App捆绑学业生活 大学生的手机如何“瘦身”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744350.shtml",
+        "publishedAt": "2026-12-07T17:14:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T17:18:18.812+08:00",
+    "fetchedAt": "2026-12-07T17:28:33.967+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T17:18:19.503+08:00",
+      "fetchedAt": "2026-12-07T17:28:34.606+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 16,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T17:18:19.510+08:00",
+      "fetchedAt": "2026-12-07T17:28:34.609+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T17:18:19.515+08:00",
+      "fetchedAt": "2026-12-07T17:28:34.618+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T17:18:19.515+08:00",
+      "fetchedAt": "2026-12-07T17:28:34.618+08:00",
       "error": "未启用",
       "disabled": true
     }
