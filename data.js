@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T21:14:02.487+08:00",
+  "updatedAt": "2026-12-07T21:24:11.951+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.9,
-    "feelsLikeC": 15.8,
+    "tempC": 16.8,
+    "feelsLikeC": 15.7,
     "humidity": 69,
-    "windKph": 9.9,
+    "windKph": 9.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T21:14:02.487+08:00",
+    "observedAt": "2026-12-07T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T21:24:11.951+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“中华体育精神大讲堂”走进中关村三小 于子迪分享泳者逐梦故事",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744500.shtml",
-        "publishedAt": "2026-12-07T21:03:32.000+08:00"
+        "title": "榕台共烹一席福宴叙两岸同源",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744522.shtml",
+        "publishedAt": "2026-12-07T21:14:21.000+08:00"
       },
       {
-        "title": "预测年报：未来20年中国航空运输市场将接收9891架客货机",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744490.shtml",
-        "publishedAt": "2026-12-07T21:03:32.000+08:00"
+        "title": "河南郑州：大雪节气迎雨雪天气",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744457.shtml",
+        "publishedAt": "2026-12-07T21:14:07.000+08:00"
       },
       {
-        "title": "从赛场到清迈小院 许昕跳出输赢重新理解“好好生活”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744484.shtml",
-        "publishedAt": "2026-12-07T21:03:20.000+08:00"
+        "title": "（经济观察）政治局会议定调 2027年中国楼市政策主线明确",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744523.shtml",
+        "publishedAt": "2026-12-07T21:13:59.000+08:00"
       },
       {
-        "title": "一所地方社院的“高地”之变——重庆社会主义学院建院70周年高质量发展观察",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744480.shtml",
-        "publishedAt": "2026-12-07T21:02:58.000+08:00"
+        "title": "香港金管局推出7天离岸人民币流动资金投标安排",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744511.shtml",
+        "publishedAt": "2026-12-07T21:13:13.000+08:00"
       },
       {
-        "title": "上海为出海企业搭建人才“蓄水池”",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744471.shtml",
-        "publishedAt": "2026-12-07T21:02:20.000+08:00"
+        "title": "大雪节气 福州最高气温突破30℃",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744445.shtml",
+        "publishedAt": "2026-12-07T21:13:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T21:13:56.738+08:00",
+    "fetchedAt": "2026-12-07T21:24:09.934+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T21:13:57.156+08:00",
+      "fetchedAt": "2026-12-07T21:24:10.241+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 33,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T21:13:57.158+08:00",
+      "fetchedAt": "2026-12-07T21:24:10.243+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T21:13:57.164+08:00",
+      "fetchedAt": "2026-12-07T21:24:10.247+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T21:13:57.164+08:00",
+      "fetchedAt": "2026-12-07T21:24:10.247+08:00",
       "error": "未启用",
       "disabled": true
     }
