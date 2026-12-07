@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T19:11:02.156+08:00",
+  "updatedAt": "2026-12-07T19:21:17.957+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.8,
-    "feelsLikeC": 18.3,
-    "humidity": 73,
+    "tempC": 18.6,
+    "feelsLikeC": 18,
+    "humidity": 72,
     "windKph": 11.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T19:11:02.156+08:00",
+    "observedAt": "2026-12-07T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T19:21:17.957+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国政治学会2026年学术年会举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744405.shtml",
-        "publishedAt": "2026-12-07T19:07:30.000+08:00"
+        "title": "中国—南亚东南亚商事法律合作论坛在云南昆明举办",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744407.shtml",
+        "publishedAt": "2026-12-07T19:13:13.000+08:00"
       },
       {
-        "title": "刘海星：中德应共同促进中欧经贸关系稳定、平衡和健康发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744404.shtml",
-        "publishedAt": "2026-12-07T19:07:08.000+08:00"
+        "title": "从首尔到仁川，遇见中韩关系的过去、现在和未来",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744424.shtml",
+        "publishedAt": "2026-12-07T19:10:48.000+08:00"
       },
       {
-        "title": "光影为桥 第八届海南岛国际电影节“东盟单元”在三亚揭幕",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744417.shtml",
-        "publishedAt": "2026-12-07T19:02:46.000+08:00"
+        "title": "全国教育专家羊城共话教育创新",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744419.shtml",
+        "publishedAt": "2026-12-07T19:09:54.000+08:00"
       },
       {
-        "title": "财政部有关负责人就修订出台《全国社会保障基金境内投资管理办法》答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744411.shtml",
-        "publishedAt": "2026-12-07T18:51:35.000+08:00"
+        "title": "强冷空气南下 广东气温大幅下降并伴有强对流",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744414.shtml",
+        "publishedAt": "2026-12-07T19:09:50.000+08:00"
       },
       {
-        "title": "上海市委主要负责同志职务调整 张国清兼任上海市委书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744410.shtml",
-        "publishedAt": "2026-12-07T18:49:53.000+08:00"
+        "title": "“95后”网络作家以川味小说致敬“中餐”申遗成功",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744413.shtml",
+        "publishedAt": "2026-12-07T19:09:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T19:10:58.710+08:00",
+    "fetchedAt": "2026-12-07T19:21:12.796+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T19:10:59.394+08:00",
+      "fetchedAt": "2026-12-07T19:21:13.570+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T19:10:59.397+08:00",
+      "fetchedAt": "2026-12-07T19:21:13.573+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:10:59.406+08:00",
+      "fetchedAt": "2026-12-07T19:21:13.583+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T19:10:59.407+08:00",
+      "fetchedAt": "2026-12-07T19:21:13.583+08:00",
       "error": "未启用",
       "disabled": true
     }
