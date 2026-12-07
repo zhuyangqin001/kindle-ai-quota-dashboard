@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T05:15:35.581+08:00",
+  "updatedAt": "2026-12-08T05:25:45.060+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T05:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T05:15:35.581+08:00",
+    "fetchedAt": "2026-12-08T05:25:45.060+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-07T22:58:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T05:15:33.208+08:00",
+    "fetchedAt": "2026-12-08T05:25:42.925+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T05:15:33.857+08:00",
+      "fetchedAt": "2026-12-08T05:25:43.576+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T10:15:35.000+08:00"
+          "resetAt": "2026-12-08T10:25:44.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T05:15:33.861+08:00",
+      "fetchedAt": "2026-12-08T05:25:43.579+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T05:15:33.868+08:00",
+      "fetchedAt": "2026-12-08T05:25:43.588+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T05:15:33.868+08:00",
+      "fetchedAt": "2026-12-08T05:25:43.588+08:00",
       "error": "未启用",
       "disabled": true
     }
