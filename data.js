@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T12:40:50.291+08:00",
+  "updatedAt": "2026-12-07T12:51:12.940+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 26.9,
-    "feelsLikeC": 28.9,
-    "humidity": 69,
-    "windKph": 15.6,
-    "windDir": "西风",
+    "tempC": 26.6,
+    "feelsLikeC": 28.8,
+    "humidity": 71,
+    "windKph": 15.1,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-07T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T12:40:50.292+08:00",
+    "observedAt": "2026-12-07T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T12:51:12.940+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-07T12:19:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T12:40:43.702+08:00",
+    "fetchedAt": "2026-12-07T12:51:06.889+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-07T12:40:44.451+08:00",
+      "fetchedAt": "2026-12-07T12:51:07.647+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-07T12:40:44.454+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-07T12:51:07.650+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T12:40:44.464+08:00",
+      "fetchedAt": "2026-12-07T12:51:07.659+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T12:40:44.464+08:00",
+      "fetchedAt": "2026-12-07T12:51:07.660+08:00",
       "error": "未启用",
       "disabled": true
     }
