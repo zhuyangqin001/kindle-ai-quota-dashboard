@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T00:18:44.317+08:00",
+  "updatedAt": "2026-12-08T00:29:03.445+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T00:18:44.318+08:00",
+    "fetchedAt": "2026-12-08T00:29:03.445+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,14 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中俄将举行第二十一轮战略安全磋商、执法安全合作机制第十一次会议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744586.shtml",
+        "publishedAt": "2026-12-08T00:20:48.000+08:00"
+      },
+      {
         "title": "中俄蒙将举行三国安全事务高级代表会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744577.shtml",
-        "publishedAt": "2026-12-07T23:02:55.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744585.shtml",
+        "publishedAt": "2026-12-08T00:20:20.000+08:00"
       },
       {
         "title": "中俄将举行执法安全合作机制第十一次会议",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中德举行第九轮外交与安全战略对话",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744574.shtml",
         "publishedAt": "2026-12-07T22:58:03.000+08:00"
-      },
-      {
-        "title": "泰国曼谷及周边7府发布涨潮洪水预警",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744573.shtml",
-        "publishedAt": "2026-12-07T22:56:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T00:18:41.185+08:00",
+    "fetchedAt": "2026-12-08T00:28:57.621+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T00:18:41.943+08:00",
+      "fetchedAt": "2026-12-08T00:28:58.355+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T00:18:41.946+08:00",
+      "fetchedAt": "2026-12-08T00:28:58.358+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T00:18:41.955+08:00",
+      "fetchedAt": "2026-12-08T00:28:58.367+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T00:18:41.955+08:00",
+      "fetchedAt": "2026-12-08T00:28:58.367+08:00",
       "error": "未启用",
       "disabled": true
     }
