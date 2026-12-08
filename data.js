@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T09:00:09.385+08:00",
+  "updatedAt": "2026-12-08T09:10:32.752+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T09:00:09.385+08:00",
+    "fetchedAt": "2026-12-08T09:10:32.753+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新雪季到来，冰雪消费“暖”意渐浓",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744628.shtml",
+        "publishedAt": "2026-12-08T09:02:50.000+08:00"
+      },
+      {
+        "title": "存量时代的城市中，办公室如何“接住”年轻人的梦想？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744627.shtml",
+        "publishedAt": "2026-12-08T08:59:22.000+08:00"
+      },
       {
         "title": "AI代聊、虚假人设：网络交友小心踩雷",
         "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744626.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "高温烫伤、触电……警惕“拼豆”玩具的安全隐患",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744624.shtml",
         "publishedAt": "2026-12-08T08:34:02.000+08:00"
-      },
-      {
-        "title": "中东部仍有大范围雨雪天气 江南南部华南等地有强降温",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744619.shtml",
-        "publishedAt": "2026-12-08T08:32:54.000+08:00"
-      },
-      {
-        "title": "中国代表：医务人员和设施不能成为军事行动的目标",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744618.shtml",
-        "publishedAt": "2026-12-08T08:22:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T09:00:03.501+08:00",
+    "fetchedAt": "2026-12-08T09:10:26.634+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T09:00:04.169+08:00",
+      "fetchedAt": "2026-12-08T09:10:27.374+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T09:00:04.171+08:00"
+      "lastAttemptAt": "2026-12-08T09:10:27.377+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T09:00:04.178+08:00",
+      "fetchedAt": "2026-12-08T09:10:27.383+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T09:00:04.178+08:00",
+      "fetchedAt": "2026-12-08T09:10:27.383+08:00",
       "error": "未启用",
       "disabled": true
     }
