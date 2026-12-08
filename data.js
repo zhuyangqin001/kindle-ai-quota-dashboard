@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T06:02:07.281+08:00",
+  "updatedAt": "2026-12-09T06:12:17.589+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-09T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T06:02:07.281+08:00",
+    "fetchedAt": "2026-12-09T06:12:17.589+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745232.shtml",
+        "publishedAt": "2026-12-09T05:59:18.000+08:00"
+      },
+      {
+        "title": "阿富汗称对巴基斯坦境内目标实施报复性空袭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745231.shtml",
+        "publishedAt": "2026-12-09T05:57:52.000+08:00"
+      },
       {
         "title": "中俄蒙举行安全事务高级代表会晤",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745230.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美国纽约加强地铁安保部署 增派警员和国民警卫队",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745228.shtml",
         "publishedAt": "2026-12-09T05:52:38.000+08:00"
-      },
-      {
-        "title": "美众议员奥卡西奥－科尔特斯宣布2028年将竞选参议员接替舒默",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745227.shtml",
-        "publishedAt": "2026-12-09T05:49:50.000+08:00"
-      },
-      {
-        "title": "中国驻慕尼黑总领事：中国与德国巴伐利亚州各层级各领域交往密切",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745226.shtml",
-        "publishedAt": "2026-12-09T05:49:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T06:02:05.384+08:00",
+    "fetchedAt": "2026-12-09T06:12:14.851+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T06:02:06.137+08:00",
+      "fetchedAt": "2026-12-09T06:12:15.603+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T11:02:07.000+08:00"
+          "resetAt": "2026-12-09T11:12:16.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T06:02:06.141+08:00",
+      "fetchedAt": "2026-12-09T06:12:15.606+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T06:02:06.150+08:00",
+      "fetchedAt": "2026-12-09T06:12:15.616+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T06:02:06.150+08:00",
+      "fetchedAt": "2026-12-09T06:12:15.616+08:00",
       "error": "未启用",
       "disabled": true
     }
