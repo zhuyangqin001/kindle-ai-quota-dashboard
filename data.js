@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T18:06:04.583+08:00",
+  "updatedAt": "2026-12-08T18:16:19.415+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 12.1,
-    "feelsLikeC": 10.3,
-    "humidity": 82,
-    "windKph": 10.9,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 12,
+    "feelsLikeC": 10,
+    "humidity": 81,
+    "windKph": 11.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T18:06:04.583+08:00",
+    "observedAt": "2026-12-08T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T18:16:19.415+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "青海省成品油市场智慧监管平台全面建成投运",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
+        "publishedAt": "2026-12-08T18:05:23.000+08:00"
+      },
+      {
+        "title": "韩政府拟将刑责年龄下调为“不满13周岁”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745009.shtml",
+        "publishedAt": "2026-12-08T18:00:11.000+08:00"
+      },
       {
         "title": "“国粹岐黄 健康沈阳—冬补藏安康”中医药文化市集活动在沈阳举行",
         "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744979.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "南方人最怕的湿冷上线，北方多地寒冷堪比大寒！",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745006.shtml",
         "publishedAt": "2026-12-08T17:48:18.000+08:00"
-      },
-      {
-        "title": "福州乌龙江湿地公园水杉林“变装”迎游人",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744977.shtml",
-        "publishedAt": "2026-12-08T17:46:18.000+08:00"
-      },
-      {
-        "title": "警惕虚假天气信息、事故谣言（2026·12·08）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745004.shtml",
-        "publishedAt": "2026-12-08T17:42:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T18:06:01.257+08:00",
+    "fetchedAt": "2026-12-08T18:16:15.806+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T18:06:02.035+08:00",
+      "fetchedAt": "2026-12-08T18:16:16.545+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 33,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T18:06:02.039+08:00",
+      "fetchedAt": "2026-12-08T18:16:16.548+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T18:06:02.048+08:00",
+      "fetchedAt": "2026-12-08T18:16:16.557+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T18:06:02.048+08:00",
+      "fetchedAt": "2026-12-08T18:16:16.558+08:00",
       "error": "未启用",
       "disabled": true
     }
