@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T15:21:53.904+08:00",
+  "updatedAt": "2026-12-08T15:32:15.726+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 11.8,
-    "feelsLikeC": 9.7,
-    "humidity": 89,
-    "windKph": 14.2,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 11.9,
+    "feelsLikeC": 9.6,
+    "humidity": 84,
+    "windKph": 13.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T15:21:53.904+08:00",
+    "observedAt": "2026-12-08T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T15:32:15.727+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国军队多型装备全域联动亮相中国航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744853.shtml",
-        "publishedAt": "2026-12-08T15:17:12.000+08:00"
+        "title": "中方：核裁军进程不能脱离国际安全现实，须循序渐进加以推进",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744871.shtml",
+        "publishedAt": "2026-12-08T15:26:37.000+08:00"
       },
       {
-        "title": "广西优质食材产销对接活动走进广州 拓展湾区市场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744858.shtml",
-        "publishedAt": "2026-12-08T15:16:12.000+08:00"
+        "title": "工地有“罩”供暖有“智” 西安推进大气污染精细化治理",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744860.shtml",
+        "publishedAt": "2026-12-08T15:25:37.000+08:00"
       },
       {
-        "title": "国防部：美方应慎之又慎处理台湾问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744856.shtml",
-        "publishedAt": "2026-12-08T15:15:58.000+08:00"
+        "title": "深化普惠金融改革工作交流会在广东茂名举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744859.shtml",
+        "publishedAt": "2026-12-08T15:23:04.000+08:00"
       },
       {
-        "title": "合肥民警张伟抓了“派出所所长张伟”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744845.shtml",
-        "publishedAt": "2026-12-08T15:15:12.000+08:00"
+        "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744861.shtml",
+        "publishedAt": "2026-12-08T15:22:04.000+08:00"
       },
       {
-        "title": "奥黛丽·塔图亮相海南岛国际电影节大师班",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744851.shtml",
-        "publishedAt": "2026-12-08T15:13:28.000+08:00"
+        "title": "辽墓里的茶事",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744863.shtml",
+        "publishedAt": "2026-12-08T15:20:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T15:21:47.825+08:00",
+    "fetchedAt": "2026-12-08T15:32:09.646+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T15:21:48.579+08:00",
+      "fetchedAt": "2026-12-08T15:32:10.403+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T15:21:48.582+08:00"
+      "lastAttemptAt": "2026-12-08T15:32:10.406+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T15:21:48.591+08:00",
+      "fetchedAt": "2026-12-08T15:32:10.416+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T15:21:48.592+08:00",
+      "fetchedAt": "2026-12-08T15:32:10.416+08:00",
       "error": "未启用",
       "disabled": true
     }
