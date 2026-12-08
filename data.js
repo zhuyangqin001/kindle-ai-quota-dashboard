@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T08:08:58.324+08:00",
+  "updatedAt": "2026-12-08T08:19:08.514+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 10.9,
-    "feelsLikeC": 9.5,
-    "humidity": 93,
-    "windKph": 9.6,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 11,
+    "feelsLikeC": 9.2,
+    "humidity": 88,
+    "windKph": 10.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T08:08:58.324+08:00",
+    "observedAt": "2026-12-08T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T08:19:08.514+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
+        "publishedAt": "2026-12-08T08:14:41.000+08:00"
+      },
+      {
+        "title": "“虚拟电厂”为何能快速生长？如何保障用电？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744617.shtml",
+        "publishedAt": "2026-12-08T08:10:39.000+08:00"
+      },
+      {
+        "title": "日本2027财年防卫费或突破10万亿日元创新高 民众广泛担忧",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744615.shtml",
+        "publishedAt": "2026-12-08T08:10:13.000+08:00"
+      },
+      {
+        "title": "中国外骨骼机器人加速“走进”康养未来",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744612.shtml",
+        "publishedAt": "2026-12-08T08:06:53.000+08:00"
+      },
+      {
         "title": "中央气象台发布暴雪、寒潮蓝色预警",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744610.shtml",
         "publishedAt": "2026-12-08T08:03:31.000+08:00"
-      },
-      {
-        "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744611.shtml",
-        "publishedAt": "2026-12-08T08:01:39.000+08:00"
-      },
-      {
-        "title": "CBA常规赛：北京控股队战胜四川锦城队",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213184.shtml",
-        "publishedAt": "2026-12-08T07:53:52.000+08:00"
-      },
-      {
-        "title": "警惕涉密信息泄露风险！这些事AI大模型不能做",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744608.shtml",
-        "publishedAt": "2026-12-08T07:48:30.000+08:00"
-      },
-      {
-        "title": "免疫力长期低下增加癌症风险！记住“3做2不做”帮你提升免疫力",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744607.shtml",
-        "publishedAt": "2026-12-08T07:44:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T08:08:55.583+08:00",
+    "fetchedAt": "2026-12-08T08:19:06.337+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T08:08:56.242+08:00",
+      "fetchedAt": "2026-12-08T08:19:06.997+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T08:08:56.245+08:00",
+      "fetchedAt": "2026-12-08T08:19:07.001+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T08:08:56.255+08:00",
+      "fetchedAt": "2026-12-08T08:19:07.010+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T08:08:56.255+08:00",
+      "fetchedAt": "2026-12-08T08:19:07.010+08:00",
       "error": "未启用",
       "disabled": true
     }
