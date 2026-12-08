@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T20:40:04.923+08:00",
+  "updatedAt": "2026-12-08T20:50:21.519+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.3,
-    "feelsLikeC": 6.7,
-    "humidity": 87,
-    "windKph": 13.3,
+    "tempC": 9.1,
+    "feelsLikeC": 6.5,
+    "humidity": 90,
+    "windKph": 13.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T20:40:04.923+08:00",
+    "observedAt": "2026-12-08T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T20:50:21.519+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,19 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“全国美育高级人才研修班”将民族艺术资源转化为优质美育内容",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-08/10745109.shtml",
+        "publishedAt": "2026-12-08T20:37:15.000+08:00"
+      },
+      {
         "title": "纽约地铁悲剧折射美国治安困局",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745108.shtml",
         "publishedAt": "2026-12-08T20:31:57.000+08:00"
+      },
+      {
+        "title": "习近平：把中华美学精神传递出去",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745104.shtml",
+        "publishedAt": "2026-12-08T20:31:49.000+08:00"
       },
       {
         "title": "“镶嵌800颗钻石和蓝宝石”，特朗普又得到新戒指",
@@ -33,19 +43,9 @@
         "title": "习言道｜文艺只有与时代同行、与人民同心，才能充满生机活力",
         "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745092.shtml",
         "publishedAt": "2026-12-08T20:23:35.000+08:00"
-      },
-      {
-        "title": "从铺规模到提效能 宁夏交通迈入“精耕细作”发展周期",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745096.shtml",
-        "publishedAt": "2026-12-08T20:23:05.000+08:00"
-      },
-      {
-        "title": "“十五五”宁夏将新开工改造城镇老旧小区600个",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745097.shtml",
-        "publishedAt": "2026-12-08T20:23:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T20:40:02.024+08:00",
+    "fetchedAt": "2026-12-08T20:50:17.379+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T20:40:02.680+08:00",
+      "fetchedAt": "2026-12-08T20:50:18.119+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T20:40:02.682+08:00",
+      "fetchedAt": "2026-12-08T20:50:18.123+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T20:40:02.691+08:00",
+      "fetchedAt": "2026-12-08T20:50:18.132+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T20:40:02.692+08:00",
+      "fetchedAt": "2026-12-08T20:50:18.133+08:00",
       "error": "未启用",
       "disabled": true
     }
