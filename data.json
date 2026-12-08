@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T09:41:21.521+08:00",
+  "updatedAt": "2026-12-08T09:51:50.473+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.5,
-    "feelsLikeC": 9.8,
-    "humidity": 85,
-    "windKph": 9.8,
+    "tempC": 11.6,
+    "feelsLikeC": 10,
+    "humidity": 84,
+    "windKph": 9.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T09:41:21.521+08:00",
+    "observedAt": "2026-12-08T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T09:51:50.473+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月8日人民币对美元中间价报6.7062 上调11个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744634.shtml",
-        "publishedAt": "2026-12-08T09:32:35.000+08:00"
+        "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744661.shtml",
+        "publishedAt": "2026-12-08T09:44:38.000+08:00"
       },
       {
-        "title": "不烧煤的“虚拟电厂”如何保障用电？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744642.shtml",
-        "publishedAt": "2026-12-08T09:30:59.000+08:00"
+        "title": "假洋牌优思益所属公司成失信被执行人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744660.shtml",
+        "publishedAt": "2026-12-08T09:43:12.000+08:00"
       },
       {
-        "title": "陕西湖北河南等地有强降雪 江南华南等地降温明显",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744631.shtml",
-        "publishedAt": "2026-12-08T09:27:07.000+08:00"
+        "title": "飞行表演中战机拉的彩烟是什么？有没有污染？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744658.shtml",
+        "publishedAt": "2026-12-08T09:41:10.000+08:00"
       },
       {
-        "title": "香港“盛事经济”点燃全城烟火气",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744636.shtml",
-        "publishedAt": "2026-12-08T09:25:35.000+08:00"
+        "title": "2026广州车展落幕 问界全系产品获海内外观众广泛关注",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744655.shtml",
+        "publishedAt": "2026-12-08T09:40:08.000+08:00"
       },
       {
-        "title": "【诗画中国】天冷了，这些诗一读就暖和",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213188.shtml",
-        "publishedAt": "2026-12-08T09:20:57.000+08:00"
+        "title": "12月8日央行开展1855亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744639.shtml",
+        "publishedAt": "2026-12-08T09:39:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T09:41:15.453+08:00",
+    "fetchedAt": "2026-12-08T09:51:44.407+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T09:41:16.082+08:00",
+      "fetchedAt": "2026-12-08T09:51:45.140+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T09:41:16.086+08:00"
+      "lastAttemptAt": "2026-12-08T09:51:45.144+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T09:41:16.096+08:00",
+      "fetchedAt": "2026-12-08T09:51:45.153+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T09:41:16.096+08:00",
+      "fetchedAt": "2026-12-08T09:51:45.154+08:00",
       "error": "未启用",
       "disabled": true
     }
