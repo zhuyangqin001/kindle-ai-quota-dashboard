@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T10:02:12.394+08:00",
+  "updatedAt": "2026-12-08T10:12:36.890+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T10:02:12.394+08:00",
+    "fetchedAt": "2026-12-08T10:12:36.890+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "赛力斯超级增程入选“十佳高价值专利” 解决行业技术痛点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744663.shtml",
-        "publishedAt": "2026-12-08T09:54:09.000+08:00"
+        "title": "滁河发生2026年第2号洪水",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744675.shtml",
+        "publishedAt": "2026-12-08T10:09:41.000+08:00"
       },
       {
-        "title": "【新阶层主题月】金普新区统战部召开“科创大连·OPC 赋能”新阶层创新力量分享会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744657.shtml",
-        "publishedAt": "2026-12-08T09:51:55.000+08:00"
+        "title": "中新网评马拉松选手向志愿者吐水：赛道失德不能一禁了之",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744673.shtml",
+        "publishedAt": "2026-12-08T10:07:37.000+08:00"
       },
       {
-        "title": "一座海归小镇，在广州黄埔加速成长",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744656.shtml",
-        "publishedAt": "2026-12-08T09:51:16.000+08:00"
+        "title": "水利部原党组成员、副部长田学斌被提起公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744672.shtml",
+        "publishedAt": "2026-12-08T10:01:21.000+08:00"
       },
       {
-        "title": "云岭动态第五十七期",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744654.shtml",
-        "publishedAt": "2026-12-08T09:50:00.000+08:00"
+        "title": "黑龙江省工商联亮出民营经济服务成绩单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744667.shtml",
+        "publishedAt": "2026-12-08T09:58:49.000+08:00"
       },
       {
-        "title": "粤台博士服务团在广州成立，已招募超百名台胞博士",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744652.shtml",
-        "publishedAt": "2026-12-08T09:49:44.000+08:00"
+        "title": "大雪节气 广西南宁上演“冬日反差”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744665.shtml",
+        "publishedAt": "2026-12-08T09:58:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T10:02:06.320+08:00",
+    "fetchedAt": "2026-12-08T10:12:30.691+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T10:02:06.953+08:00",
+      "fetchedAt": "2026-12-08T10:12:31.437+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T10:02:06.956+08:00"
+      "lastAttemptAt": "2026-12-08T10:12:31.440+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T10:02:06.964+08:00",
+      "fetchedAt": "2026-12-08T10:12:31.450+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T10:02:06.965+08:00",
+      "fetchedAt": "2026-12-08T10:12:31.450+08:00",
       "error": "未启用",
       "disabled": true
     }
