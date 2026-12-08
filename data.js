@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T20:09:17.860+08:00",
+  "updatedAt": "2026-12-08T20:19:36.141+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.7,
-    "feelsLikeC": 7,
-    "humidity": 82,
-    "windKph": 12.7,
+    "tempC": 9.5,
+    "feelsLikeC": 6.8,
+    "humidity": 84,
+    "windKph": 13.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T20:09:17.860+08:00",
+    "observedAt": "2026-12-08T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T20:19:36.141+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "聚焦“AI+生命健康” 民营经济大讲堂共探产融协同新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745077.shtml",
-        "publishedAt": "2026-12-08T19:53:43.000+08:00"
+        "title": "广西与巴基斯坦建立常态化经贸交流机制",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-08/10745082.shtml",
+        "publishedAt": "2026-12-08T20:09:16.000+08:00"
       },
       {
-        "title": "第二届全国住房城乡建设行业职业技能大赛在青岛开幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745078.shtml",
-        "publishedAt": "2026-12-08T19:48:05.000+08:00"
+        "title": "台湾青年走进珠海中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745081.shtml",
+        "publishedAt": "2026-12-08T20:07:46.000+08:00"
       },
       {
-        "title": "青海推出多项金融便民举措 守护民众金融“钱袋子”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745079.shtml",
-        "publishedAt": "2026-12-08T19:46:39.000+08:00"
+        "title": "“十五五”时期宁夏将争取新增银川至东南亚等航线",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10745076.shtml",
+        "publishedAt": "2026-12-08T20:07:04.000+08:00"
       },
       {
-        "title": "流感病毒活跃中，今冬防护要点→",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10745080.shtml",
-        "publishedAt": "2026-12-08T19:45:33.000+08:00"
+        "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745091.shtml",
+        "publishedAt": "2026-12-08T20:04:26.000+08:00"
       },
       {
-        "title": "兰西城市群建设“十五五”规划出炉：优化发展空间 推动生态共治",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745073.shtml",
-        "publishedAt": "2026-12-08T19:35:56.000+08:00"
+        "title": "网约日租房暗藏监管漏洞 如何守好未成年人住宿“安全门”？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
+        "publishedAt": "2026-12-08T20:01:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T20:09:12.985+08:00",
+    "fetchedAt": "2026-12-08T20:19:30.067+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T20:09:13.715+08:00",
+      "fetchedAt": "2026-12-08T20:19:30.739+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-08T20:09:13.717+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-08T20:19:30.742+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T20:09:13.723+08:00",
+      "fetchedAt": "2026-12-08T20:19:30.752+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T20:09:13.724+08:00",
+      "fetchedAt": "2026-12-08T20:19:30.752+08:00",
       "error": "未启用",
       "disabled": true
     }
