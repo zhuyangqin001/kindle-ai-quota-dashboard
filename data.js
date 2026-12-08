@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T02:17:46.932+08:00",
+  "updatedAt": "2026-12-09T02:28:07.256+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-09T02:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T02:17:46.932+08:00",
+    "fetchedAt": "2026-12-09T02:28:07.256+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-08T23:59:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T02:17:40.857+08:00",
+    "fetchedAt": "2026-12-09T02:28:01.180+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T02:17:41.593+08:00",
+      "fetchedAt": "2026-12-09T02:28:01.929+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-09T02:07:25.554+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-09T02:17:41.597+08:00"
+      "lastAttemptAt": "2026-12-09T02:28:01.932+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T02:17:41.606+08:00",
+      "fetchedAt": "2026-12-09T02:28:01.942+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T02:17:41.606+08:00",
+      "fetchedAt": "2026-12-09T02:28:01.942+08:00",
       "error": "未启用",
       "disabled": true
     }
