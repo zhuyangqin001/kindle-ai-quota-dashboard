@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T15:11:28.133+08:00",
+  "updatedAt": "2026-12-08T15:21:53.904+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.9,
-    "feelsLikeC": 9.8,
+    "tempC": 11.8,
+    "feelsLikeC": 9.7,
     "humidity": 89,
-    "windKph": 14.3,
+    "windKph": 14.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T15:11:28.133+08:00",
+    "observedAt": "2026-12-08T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T15:21:53.904+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国防部：反对任何无端渲染所谓“中国太空威胁”的行为",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744847.shtml",
-        "publishedAt": "2026-12-08T15:08:08.000+08:00"
+        "title": "中国军队多型装备全域联动亮相中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744853.shtml",
+        "publishedAt": "2026-12-08T15:17:12.000+08:00"
       },
       {
-        "title": "全国工商联创新型成长型民营企业赋能对接活动在珠海举行 聚焦低空经济产业链合作",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744834.shtml",
-        "publishedAt": "2026-12-08T15:07:02.000+08:00"
+        "title": "广西优质食材产销对接活动走进广州 拓展湾区市场",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744858.shtml",
+        "publishedAt": "2026-12-08T15:16:12.000+08:00"
       },
       {
-        "title": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744846.shtml",
-        "publishedAt": "2026-12-08T15:06:17.000+08:00"
+        "title": "国防部：美方应慎之又慎处理台湾问题",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744856.shtml",
+        "publishedAt": "2026-12-08T15:15:58.000+08:00"
       },
       {
-        "title": "聚焦人工智能赋能高质量发展 第三届“京沪论坛”在京举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744832.shtml",
-        "publishedAt": "2026-12-08T15:04:15.000+08:00"
+        "title": "合肥民警张伟抓了“派出所所长张伟”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744845.shtml",
+        "publishedAt": "2026-12-08T15:15:12.000+08:00"
       },
       {
-        "title": "山东长岛南北长山旅游景区获评国家5A级旅游景区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744828.shtml",
-        "publishedAt": "2026-12-08T15:02:27.000+08:00"
+        "title": "奥黛丽·塔图亮相海南岛国际电影节大师班",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744851.shtml",
+        "publishedAt": "2026-12-08T15:13:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T15:11:22.072+08:00",
+    "fetchedAt": "2026-12-08T15:21:47.825+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T15:11:22.806+08:00",
+      "fetchedAt": "2026-12-08T15:21:48.579+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T15:11:22.809+08:00"
+      "lastAttemptAt": "2026-12-08T15:21:48.582+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T15:11:22.818+08:00",
+      "fetchedAt": "2026-12-08T15:21:48.591+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T15:11:22.818+08:00",
+      "fetchedAt": "2026-12-08T15:21:48.592+08:00",
       "error": "未启用",
       "disabled": true
     }
