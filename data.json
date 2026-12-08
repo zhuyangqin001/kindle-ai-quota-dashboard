@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T13:07:38.305+08:00",
+  "updatedAt": "2026-12-08T13:28:03.683+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "雨",
+    "iconKey": "rain",
     "tempC": 13.7,
     "feelsLikeC": 11.9,
     "humidity": 77,
     "windKph": 11.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T13:07:38.305+08:00",
+    "observedAt": "2026-12-08T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T13:28:03.683+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "英伟达股东就黄仁勋复职起诉董事会，英伟达市值4天蒸发超4万亿人民币，司法部长重申暂查无犯罪证据",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
-        "publishedAt": "2026-12-08T13:00:23.000+08:00"
+        "title": "吴彦祖就梁杰财遇袭身亡案发声：应该大声表达愤怒，不能再一味低头隐忍",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744761.shtml",
+        "publishedAt": "2026-12-08T13:18:16.000+08:00"
       },
       {
-        "title": "特朗普：永远不会忘记日本偷袭珍珠港",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
-        "publishedAt": "2026-12-08T12:41:02.000+08:00"
+        "title": "（乡村行·看振兴）从活字到“码字” 浙江瑞安乡村何以链接数字文化产业",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744756.shtml",
+        "publishedAt": "2026-12-08T13:16:34.000+08:00"
       },
       {
-        "title": "天天学习｜十年嘱托的深沉回响",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744750.shtml",
-        "publishedAt": "2026-12-08T12:38:14.000+08:00"
+        "title": "近200幅都市水墨精品亮相 深圳市中国画学会会展破题湾区国画创新",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744755.shtml",
+        "publishedAt": "2026-12-08T13:11:55.000+08:00"
       },
       {
-        "title": "习语丨“让中华优秀传统文化成为文艺创新的重要源泉”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744748.shtml",
-        "publishedAt": "2026-12-08T12:38:10.000+08:00"
+        "title": "（乡村行·看振兴）吉林蛟河蓝莓“小果”闯出海外新路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744753.shtml",
+        "publishedAt": "2026-12-08T13:11:15.000+08:00"
       },
       {
-        "title": "时政微观察丨为人民抒怀 为时代放歌",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744744.shtml",
-        "publishedAt": "2026-12-08T12:38:02.000+08:00"
+        "title": "A股午评：超5100只个股飘红，三大指数集体收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744754.shtml",
+        "publishedAt": "2026-12-08T13:09:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T13:07:32.193+08:00",
+    "fetchedAt": "2026-12-08T13:27:57.654+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T13:07:32.942+08:00",
+      "fetchedAt": "2026-12-08T13:27:58.413+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T13:07:32.945+08:00"
+      "lastAttemptAt": "2026-12-08T13:27:58.416+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T13:07:32.955+08:00",
+      "fetchedAt": "2026-12-08T13:27:58.425+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T13:07:32.955+08:00",
+      "fetchedAt": "2026-12-08T13:27:58.426+08:00",
       "error": "未启用",
       "disabled": true
     }
