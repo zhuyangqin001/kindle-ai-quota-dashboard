@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T16:13:17.968+08:00",
+  "updatedAt": "2026-12-08T16:23:31.288+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 12.2,
     "feelsLikeC": 10.2,
     "humidity": 82,
-    "windKph": 11.8,
+    "windKph": 11.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T16:13:17.968+08:00",
+    "observedAt": "2026-12-08T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T16:23:31.288+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（经济观察）加力“四稳”，中国酝酿宏观政策提效",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744897.shtml",
-        "publishedAt": "2026-12-08T16:00:00.000+08:00"
+        "title": "贵州省贵阳市委原常委、政法委原书记彭容江接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744928.shtml",
+        "publishedAt": "2026-12-08T16:15:51.000+08:00"
       },
       {
-        "title": "（经济观察）中国外贸延续强劲增势",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744898.shtml",
-        "publishedAt": "2026-12-08T15:59:46.000+08:00"
+        "title": "中国工艺美术馆展示馆藏景德镇陶瓷",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213281.shtml",
+        "publishedAt": "2026-12-08T16:15:44.000+08:00"
       },
       {
-        "title": "经纬度｜拿“数据造假”唱衰中国经济，是结论先行的臆断",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744905.shtml",
-        "publishedAt": "2026-12-08T15:52:10.000+08:00"
+        "title": "李家超：香港具备成为全球AI发展枢纽的独特优势",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744910.shtml",
+        "publishedAt": "2026-12-08T16:11:59.000+08:00"
       },
       {
-        "title": "吉尔吉斯斯坦紧急情况部发布雪崩预警",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744852.shtml",
-        "publishedAt": "2026-12-08T15:50:58.000+08:00"
+        "title": "英国计划将社交媒体账号使用年龄门槛提高至16岁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744918.shtml",
+        "publishedAt": "2026-12-08T16:11:55.000+08:00"
       },
       {
-        "title": "今年已发布近百项航空器国家标准！助力“航空强国”建设",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744892.shtml",
-        "publishedAt": "2026-12-08T15:50:14.000+08:00"
+        "title": "从深空探宝到天选超市 航天技术加速从“天上”走向“身边”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744902.shtml",
+        "publishedAt": "2026-12-08T16:11:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T16:13:14.966+08:00",
+    "fetchedAt": "2026-12-08T16:23:27.615+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T16:13:15.717+08:00",
+      "fetchedAt": "2026-12-08T16:23:28.398+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T21:13:17.000+08:00"
+          "resetAt": "2026-12-08T21:23:30.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T16:13:15.720+08:00",
+      "fetchedAt": "2026-12-08T16:23:28.401+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T16:13:15.729+08:00",
+      "fetchedAt": "2026-12-08T16:23:28.411+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T16:13:15.729+08:00",
+      "fetchedAt": "2026-12-08T16:23:28.411+08:00",
       "error": "未启用",
       "disabled": true
     }
