@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T18:36:43.394+08:00",
+  "updatedAt": "2026-12-08T18:46:56.828+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.8,
-    "feelsLikeC": 9.6,
+    "tempC": 11.6,
+    "feelsLikeC": 9.2,
     "humidity": 80,
-    "windKph": 12.2,
+    "windKph": 13,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T18:36:43.395+08:00",
+    "observedAt": "2026-12-08T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T18:46:56.828+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "无印良品回应“过度服务”争议：反馈集中的服务已取消",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745013.shtml",
-        "publishedAt": "2026-12-08T18:22:40.000+08:00"
+        "title": "一张网一枚码一座棚 托起“神舟家园”戍边牧民新生活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745029.shtml",
+        "publishedAt": "2026-12-08T18:44:39.000+08:00"
       },
       {
-        "title": "中国最高检挂牌督办福建宁德吉坑隧道火灾事故案",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745018.shtml",
-        "publishedAt": "2026-12-08T18:18:44.000+08:00"
+        "title": "广东省人大常委会原委员何宁卡被开除党籍：不正确履行职责，造成严重后果",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745031.shtml",
+        "publishedAt": "2026-12-08T18:44:37.000+08:00"
       },
       {
-        "title": "本轮大范围降雪降温进入尾声 后续两股冷空气接连来袭",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745019.shtml",
-        "publishedAt": "2026-12-08T18:17:14.000+08:00"
+        "title": "内地十省区及香港名兰广州“论剑”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10745032.shtml",
+        "publishedAt": "2026-12-08T18:44:33.000+08:00"
       },
       {
-        "title": "骨科医生提醒：雪天摔倒后，千万先别着急站起来",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10745005.shtml",
-        "publishedAt": "2026-12-08T18:15:12.000+08:00"
+        "title": "陕西迎大范围雨雪天气 多景区闭园",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745033.shtml",
+        "publishedAt": "2026-12-08T18:44:31.000+08:00"
       },
       {
-        "title": "青海省成品油市场智慧监管平台全面建成投运",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
-        "publishedAt": "2026-12-08T18:05:23.000+08:00"
+        "title": "山东东营“鸟浪IP”架起鲁台交流连心桥",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745036.shtml",
+        "publishedAt": "2026-12-08T18:43:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T18:36:40.016+08:00",
+    "fetchedAt": "2026-12-08T18:46:53.799+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T18:36:40.784+08:00",
+      "fetchedAt": "2026-12-08T18:46:54.446+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T18:36:40.788+08:00",
+      "fetchedAt": "2026-12-08T18:46:54.449+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T18:36:40.797+08:00",
+      "fetchedAt": "2026-12-08T18:46:54.459+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T18:36:40.798+08:00",
+      "fetchedAt": "2026-12-08T18:46:54.460+08:00",
       "error": "未启用",
       "disabled": true
     }
