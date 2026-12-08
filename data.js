@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T19:38:02.985+08:00",
+  "updatedAt": "2026-12-08T19:48:38.545+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 10.7,
-    "feelsLikeC": 8.1,
-    "humidity": 84,
-    "windKph": 14.1,
+    "tempC": 10.4,
+    "feelsLikeC": 7.8,
+    "humidity": 87,
+    "windKph": 14.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T19:38:02.985+08:00",
+    "observedAt": "2026-12-08T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T19:48:38.545+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "苏翊鸣荣膺国际奥协最佳男子运动员奖",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745074.shtml",
-        "publishedAt": "2026-12-08T19:30:08.000+08:00"
+        "title": "兰西城市群建设“十五五”规划出炉：优化发展空间 推动生态共治",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745073.shtml",
+        "publishedAt": "2026-12-08T19:35:56.000+08:00"
       },
       {
-        "title": "下雪不冷化雪冷！雪后的寒意到底从哪来",
-        "url": "https://www.chinanews.com.cn/life/2026/12-08/10745069.shtml",
-        "publishedAt": "2026-12-08T19:23:17.000+08:00"
+        "title": "覃东海当选清远市人民政府市长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745072.shtml",
+        "publishedAt": "2026-12-08T19:35:52.000+08:00"
       },
       {
-        "title": "中俄举行战略安全磋商",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745055.shtml",
-        "publishedAt": "2026-12-08T19:22:19.000+08:00"
+        "title": "今年以来山西破获食药假冒伪劣刑事案件1473起 涉案4.5亿余元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745071.shtml",
+        "publishedAt": "2026-12-08T19:35:50.000+08:00"
       },
       {
-        "title": "习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745053.shtml",
-        "publishedAt": "2026-12-08T19:20:41.000+08:00"
+        "title": "（乡村行·看振兴）福建洋墩柑橘“出海”红火",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745070.shtml",
+        "publishedAt": "2026-12-08T19:35:48.000+08:00"
       },
       {
-        "title": "中国驻莫桑比克使馆再次提醒中国公民谨慎前往莫桑比克德尔加杜角省",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-08/10745007.shtml",
-        "publishedAt": "2026-12-08T19:19:55.000+08:00"
+        "title": "野生东北虎现踪中俄界江冰面",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745057.shtml",
+        "publishedAt": "2026-12-08T19:35:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T19:38:00.331+08:00",
+    "fetchedAt": "2026-12-08T19:48:17.782+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T19:38:01.138+08:00",
+      "fetchedAt": "2026-12-08T19:48:18.529+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-08T19:38:01.141+08:00",
-      "error": null
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-08T19:48:18.532+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T19:38:01.150+08:00",
+      "fetchedAt": "2026-12-08T19:48:18.542+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T19:38:01.150+08:00",
+      "fetchedAt": "2026-12-08T19:48:18.542+08:00",
       "error": "未启用",
       "disabled": true
     }
