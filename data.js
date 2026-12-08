@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T09:10:32.752+08:00",
+  "updatedAt": "2026-12-08T09:30:58.591+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.3,
-    "feelsLikeC": 9.5,
-    "humidity": 86,
-    "windKph": 10.7,
+    "tempC": 11.5,
+    "feelsLikeC": 9.8,
+    "humidity": 85,
+    "windKph": 9.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T09:10:32.753+08:00",
+    "observedAt": "2026-12-08T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T09:30:58.591+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新雪季到来，冰雪消费“暖”意渐浓",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744628.shtml",
-        "publishedAt": "2026-12-08T09:02:50.000+08:00"
+        "title": "香港“盛事经济”点燃全城烟火气",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744636.shtml",
+        "publishedAt": "2026-12-08T09:25:35.000+08:00"
       },
       {
-        "title": "存量时代的城市中，办公室如何“接住”年轻人的梦想？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744627.shtml",
-        "publishedAt": "2026-12-08T08:59:22.000+08:00"
+        "title": "【诗画中国】天冷了，这些诗一读就暖和",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213188.shtml",
+        "publishedAt": "2026-12-08T09:20:57.000+08:00"
       },
       {
-        "title": "AI代聊、虚假人设：网络交友小心踩雷",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744626.shtml",
-        "publishedAt": "2026-12-08T08:52:43.000+08:00"
+        "title": "引优秀品牌，促多元消费，县里的店越来越好逛",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744633.shtml",
+        "publishedAt": "2026-12-08T09:19:17.000+08:00"
       },
       {
-        "title": "警惕！一顿炸鸡配可乐，诱发急性胰腺炎",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744625.shtml",
-        "publishedAt": "2026-12-08T08:48:57.000+08:00"
+        "title": "一条铁路，见证老挝五年之变",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744632.shtml",
+        "publishedAt": "2026-12-08T09:11:34.000+08:00"
       },
       {
-        "title": "高温烫伤、触电……警惕“拼豆”玩具的安全隐患",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744624.shtml",
-        "publishedAt": "2026-12-08T08:34:02.000+08:00"
+        "title": "陪诊服务如何“各归其位”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744629.shtml",
+        "publishedAt": "2026-12-08T09:06:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T09:10:26.634+08:00",
+    "fetchedAt": "2026-12-08T09:30:52.502+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T09:10:27.374+08:00",
+      "fetchedAt": "2026-12-08T09:30:53.250+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T09:10:27.377+08:00"
+      "lastAttemptAt": "2026-12-08T09:30:53.253+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T09:10:27.383+08:00",
+      "fetchedAt": "2026-12-08T09:30:53.262+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T09:10:27.383+08:00",
+      "fetchedAt": "2026-12-08T09:30:53.263+08:00",
       "error": "未启用",
       "disabled": true
     }
