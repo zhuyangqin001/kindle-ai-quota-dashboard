@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T22:02:12.656+08:00",
+  "updatedAt": "2026-12-08T22:42:53.134+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.7,
-    "feelsLikeC": 6.4,
+    "tempC": 8.6,
+    "feelsLikeC": 6.2,
     "humidity": 93,
     "windKph": 11.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T22:02:12.656+08:00",
+    "observedAt": "2026-12-08T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T22:42:53.134+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026—2027赛季国际雪联高山滑雪远东杯在河北崇礼开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745160.shtml",
-        "publishedAt": "2026-12-08T21:54:32.000+08:00"
+        "title": "第十六届中国航展首个专业观众日人气旺",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745163.shtml",
+        "publishedAt": "2026-12-08T22:24:01.000+08:00"
       },
       {
-        "title": "一粒种子聚同心 安江农校纪念园绘就最大同心圆",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745162.shtml",
-        "publishedAt": "2026-12-08T21:52:21.000+08:00"
+        "title": "浙江义乌：仿真花迎来出口旺季",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745153.shtml",
+        "publishedAt": "2026-12-08T22:22:31.000+08:00"
       },
       {
-        "title": "云南鲁甸“慈善商超+积分互助”打造易地搬迁社区互助新模式",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745161.shtml",
-        "publishedAt": "2026-12-08T21:51:15.000+08:00"
+        "title": "千灯璀璨耀山城 市民沉浸式体验光影艺术",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745152.shtml",
+        "publishedAt": "2026-12-08T22:21:05.000+08:00"
       },
       {
-        "title": "西安机场全力做好今冬首场降雪保障工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745158.shtml",
-        "publishedAt": "2026-12-08T21:49:35.000+08:00"
+        "title": "迎销售旺季 浙江嵊州小笼包工厂生产忙",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745150.shtml",
+        "publishedAt": "2026-12-08T22:20:05.000+08:00"
       },
       {
-        "title": "四川西昌至宁南高速荞窝特大桥主桥“骨架”成型完工",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745157.shtml",
-        "publishedAt": "2026-12-08T21:47:23.000+08:00"
+        "title": "高校青年走进成都产业一线影像成果开展",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745130.shtml",
+        "publishedAt": "2026-12-08T22:16:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T22:02:06.585+08:00",
+    "fetchedAt": "2026-12-08T22:42:47.111+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T22:02:07.331+08:00",
+      "fetchedAt": "2026-12-08T22:42:47.836+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
-          "resetAt": "2026-12-08T22:07:30.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-09T03:42:52.000+08:00"
         },
         {
           "name": "周",
@@ -72,10 +72,8 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T21:41:45.556+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-08T22:02:07.334+08:00"
+      "fetchedAt": "2026-12-08T22:42:47.839+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T22:02:07.344+08:00",
+      "fetchedAt": "2026-12-08T22:42:47.849+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T22:02:07.344+08:00",
+      "fetchedAt": "2026-12-08T22:42:47.849+08:00",
       "error": "未启用",
       "disabled": true
     }
