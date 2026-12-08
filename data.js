@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T16:23:31.288+08:00",
+  "updatedAt": "2026-12-08T16:33:45.430+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 12.2,
-    "feelsLikeC": 10.2,
+    "feelsLikeC": 10.3,
     "humidity": 82,
-    "windKph": 11.6,
-    "windDir": "西北风",
+    "windKph": 11.5,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T16:23:31.288+08:00",
+    "observedAt": "2026-12-08T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T16:33:45.430+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "贵州省贵阳市委原常委、政法委原书记彭容江接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744928.shtml",
-        "publishedAt": "2026-12-08T16:15:51.000+08:00"
+        "title": "纪念孙中山先生诞辰160周年艺术作品展在福州开幕",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744930.shtml",
+        "publishedAt": "2026-12-08T16:27:50.000+08:00"
       },
       {
-        "title": "中国工艺美术馆展示馆藏景德镇陶瓷",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213281.shtml",
-        "publishedAt": "2026-12-08T16:15:44.000+08:00"
+        "title": "红星照耀中国丨一根“百年纱线”始终绷着实业报国的力道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744939.shtml",
+        "publishedAt": "2026-12-08T16:27:50.000+08:00"
       },
       {
-        "title": "李家超：香港具备成为全球AI发展枢纽的独特优势",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744910.shtml",
-        "publishedAt": "2026-12-08T16:11:59.000+08:00"
+        "title": "盐宜高铁长江隧道盾构机转入长江水域掘进",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744927.shtml",
+        "publishedAt": "2026-12-08T16:26:54.000+08:00"
       },
       {
-        "title": "英国计划将社交媒体账号使用年龄门槛提高至16岁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744918.shtml",
-        "publishedAt": "2026-12-08T16:11:55.000+08:00"
+        "title": "国网黑龙江电力：鹤岗500千伏变电站220千伏送出工程投运",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744925.shtml",
+        "publishedAt": "2026-12-08T16:26:32.000+08:00"
       },
       {
-        "title": "从深空探宝到天选超市 航天技术加速从“天上”走向“身边”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744902.shtml",
-        "publishedAt": "2026-12-08T16:11:53.000+08:00"
+        "title": "聚焦生态系统保护修复 助塞上江南攒厚绿色家底——民进中央黄河流域生态保护和高质量发展民主监督调研纪实",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744924.shtml",
+        "publishedAt": "2026-12-08T16:25:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T16:23:27.615+08:00",
+    "fetchedAt": "2026-12-08T16:33:41.249+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T16:23:28.398+08:00",
+      "fetchedAt": "2026-12-08T16:33:41.992+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T21:23:30.000+08:00"
+          "resetAt": "2026-12-08T21:33:45.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T16:23:28.401+08:00",
+      "fetchedAt": "2026-12-08T16:33:41.995+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T16:23:28.411+08:00",
+      "fetchedAt": "2026-12-08T16:33:42.005+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T16:23:28.411+08:00",
+      "fetchedAt": "2026-12-08T16:33:42.005+08:00",
       "error": "未启用",
       "disabled": true
     }
