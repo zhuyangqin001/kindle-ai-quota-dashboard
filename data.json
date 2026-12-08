@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T07:58:47.575+08:00",
+  "updatedAt": "2026-12-08T08:08:58.324+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.3,
-    "feelsLikeC": 10.1,
-    "humidity": 90,
-    "windKph": 7.9,
+    "tempC": 10.9,
+    "feelsLikeC": 9.5,
+    "humidity": 93,
+    "windKph": 9.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T07:58:47.575+08:00",
+    "observedAt": "2026-12-08T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-08T08:08:58.324+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中央气象台发布暴雪、寒潮蓝色预警",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744610.shtml",
+        "publishedAt": "2026-12-08T08:03:31.000+08:00"
+      },
+      {
+        "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744611.shtml",
+        "publishedAt": "2026-12-08T08:01:39.000+08:00"
+      },
       {
         "title": "CBA常规赛：北京控股队战胜四川锦城队",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213184.shtml",
@@ -33,19 +43,9 @@
         "title": "免疫力长期低下增加癌症风险！记住“3做2不做”帮你提升免疫力",
         "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744607.shtml",
         "publishedAt": "2026-12-08T07:44:50.000+08:00"
-      },
-      {
-        "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
-        "publishedAt": "2026-12-08T07:34:13.000+08:00"
-      },
-      {
-        "title": "习言道｜中国共产党从成立之日起就把建设民族的科学的大众的中华民族新文化作为自己的使命",
-        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-08/news1077142.shtml",
-        "publishedAt": "2026-12-08T07:31:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T07:58:45.622+08:00",
+    "fetchedAt": "2026-12-08T08:08:55.583+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T07:58:46.369+08:00",
+      "fetchedAt": "2026-12-08T08:08:56.242+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-08T12:58:47.000+08:00"
+          "usedPct": 3,
+          "resetAt": "2026-12-08T13:01:56.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T07:58:46.372+08:00",
+      "fetchedAt": "2026-12-08T08:08:56.245+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T07:58:46.382+08:00",
+      "fetchedAt": "2026-12-08T08:08:56.255+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T07:58:46.382+08:00",
+      "fetchedAt": "2026-12-08T08:08:56.255+08:00",
       "error": "未启用",
       "disabled": true
     }
