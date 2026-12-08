@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T10:12:36.890+08:00",
+  "updatedAt": "2026-12-08T10:23:08.853+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.8,
-    "feelsLikeC": 10.2,
-    "humidity": 83,
-    "windKph": 8.7,
+    "tempC": 11.9,
+    "feelsLikeC": 10.4,
+    "humidity": 82,
+    "windKph": 8.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T10:12:36.890+08:00",
+    "observedAt": "2026-12-08T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T10:23:08.853+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“期待中国继续在全球金融治理中发挥重要作用”——访金融稳定理事会主席、英格兰银行行长安德鲁·贝利",
+        "url": "https://www.chinanews.com.cn/kong/2026/12-08/10744682.shtml",
+        "publishedAt": "2026-12-08T10:18:12.000+08:00"
+      },
+      {
+        "title": "是文艺的故事，也是时代的故事",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744680.shtml",
+        "publishedAt": "2026-12-08T10:15:36.000+08:00"
+      },
+      {
+        "title": "AI时代 手搓为何能成为年度流行语？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744679.shtml",
+        "publishedAt": "2026-12-08T10:13:16.000+08:00"
+      },
+      {
+        "title": "新疆生产建设兵团发展和改革委员会原副主任梁琦接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744677.shtml",
+        "publishedAt": "2026-12-08T10:12:36.000+08:00"
+      },
+      {
         "title": "滁河发生2026年第2号洪水",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744675.shtml",
         "publishedAt": "2026-12-08T10:09:41.000+08:00"
-      },
-      {
-        "title": "中新网评马拉松选手向志愿者吐水：赛道失德不能一禁了之",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744673.shtml",
-        "publishedAt": "2026-12-08T10:07:37.000+08:00"
-      },
-      {
-        "title": "水利部原党组成员、副部长田学斌被提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744672.shtml",
-        "publishedAt": "2026-12-08T10:01:21.000+08:00"
-      },
-      {
-        "title": "黑龙江省工商联亮出民营经济服务成绩单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744667.shtml",
-        "publishedAt": "2026-12-08T09:58:49.000+08:00"
-      },
-      {
-        "title": "大雪节气 广西南宁上演“冬日反差”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744665.shtml",
-        "publishedAt": "2026-12-08T09:58:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T10:12:30.691+08:00",
+    "fetchedAt": "2026-12-08T10:23:02.662+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T10:12:31.437+08:00",
+      "fetchedAt": "2026-12-08T10:23:03.408+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T10:12:31.440+08:00"
+      "lastAttemptAt": "2026-12-08T10:23:03.411+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T10:12:31.450+08:00",
+      "fetchedAt": "2026-12-08T10:23:03.421+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T10:12:31.450+08:00",
+      "fetchedAt": "2026-12-08T10:23:03.421+08:00",
       "error": "未启用",
       "disabled": true
     }
