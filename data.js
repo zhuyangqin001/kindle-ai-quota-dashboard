@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T23:55:11.629+08:00",
+  "updatedAt": "2026-12-09T00:05:27.889+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.3,
     "feelsLikeC": 5.9,
     "humidity": 95,
-    "windKph": 11.8,
+    "windKph": 11.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:55:11.629+08:00",
+    "observedAt": "2026-12-09T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T00:05:27.890+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“陇原助残创”助残障人士指尖技艺变“指尖经济”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745198.shtml",
-        "publishedAt": "2026-12-08T23:33:55.000+08:00"
+        "title": "中船黄埔文冲签约建造第二艘万吨级大型海事巡逻船",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745219.shtml",
+        "publishedAt": "2026-12-08T23:59:58.000+08:00"
       },
       {
-        "title": "第三届全国青少年三大球运动会迎来首场比赛 重庆U16男足首战告捷",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745203.shtml",
-        "publishedAt": "2026-12-08T23:32:25.000+08:00"
+        "title": "柬埔寨第五座“澜湄书屋”在金边启用",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745218.shtml",
+        "publishedAt": "2026-12-08T23:59:36.000+08:00"
       },
       {
-        "title": "2026年西藏墨脱县文旅宣传暨招商引资推介会在拉萨举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745202.shtml",
-        "publishedAt": "2026-12-08T23:31:03.000+08:00"
+        "title": "“鼓韵华章 山海和鸣——从滇地岭南到中华大地”展在西安开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745217.shtml",
+        "publishedAt": "2026-12-08T23:59:06.000+08:00"
       },
       {
-        "title": "应对极端天气 西藏统筹推进“地空天”一体化综合气象观测体系建设",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745201.shtml",
-        "publishedAt": "2026-12-08T23:30:01.000+08:00"
+        "title": "中国自主研制民用搜救机预计年内完成适航批准",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745216.shtml",
+        "publishedAt": "2026-12-08T23:57:54.000+08:00"
       },
       {
-        "title": "中国航展三十年，一场展如何重写一座城",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745200.shtml",
-        "publishedAt": "2026-12-08T23:28:43.000+08:00"
+        "title": "浙江衢州古城获评5A景区 将为游客发放“百万鸭头”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745214.shtml",
+        "publishedAt": "2026-12-08T23:57:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:55:06.784+08:00",
+    "fetchedAt": "2026-12-09T00:05:24.159+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T23:55:07.520+08:00",
+      "fetchedAt": "2026-12-09T00:05:24.916+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T04:55:10.000+08:00"
+          "resetAt": "2026-12-09T05:05:26.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 34,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T23:55:07.524+08:00",
+      "fetchedAt": "2026-12-09T00:05:24.919+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T23:55:07.533+08:00",
+      "fetchedAt": "2026-12-09T00:05:24.928+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T23:55:07.533+08:00",
+      "fetchedAt": "2026-12-09T00:05:24.929+08:00",
       "error": "未启用",
       "disabled": true
     }
