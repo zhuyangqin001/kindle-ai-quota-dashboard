@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T21:41:49.092+08:00",
+  "updatedAt": "2026-12-08T22:02:12.656+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.8,
-    "feelsLikeC": 6.3,
+    "tempC": 8.7,
+    "feelsLikeC": 6.4,
     "humidity": 93,
-    "windKph": 12.5,
+    "windKph": 11.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T21:41:49.092+08:00",
+    "observedAt": "2026-12-08T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-08T22:02:12.656+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "首届潮生大会（浙港科创论坛）在杭州举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745146.shtml",
-        "publishedAt": "2026-12-08T21:32:26.000+08:00"
+        "title": "2026—2027赛季国际雪联高山滑雪远东杯在河北崇礼开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745160.shtml",
+        "publishedAt": "2026-12-08T21:54:32.000+08:00"
       },
       {
-        "title": "湖北“二手经济”持续升温 青年成消费主力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745144.shtml",
-        "publishedAt": "2026-12-08T21:31:16.000+08:00"
+        "title": "一粒种子聚同心 安江农校纪念园绘就最大同心圆",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745162.shtml",
+        "publishedAt": "2026-12-08T21:52:21.000+08:00"
       },
       {
-        "title": "苏翊鸣获国际奥协最佳男子运动员奖，称2026年是圆梦的一年，李家超、马龙共同为其颁奖",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745151.shtml",
-        "publishedAt": "2026-12-08T21:28:40.000+08:00"
+        "title": "云南鲁甸“慈善商超+积分互助”打造易地搬迁社区互助新模式",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745161.shtml",
+        "publishedAt": "2026-12-08T21:51:15.000+08:00"
       },
       {
-        "title": "日本三季度GDP按年率计算萎缩0.8%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745145.shtml",
-        "publishedAt": "2026-12-08T21:26:18.000+08:00"
+        "title": "西安机场全力做好今冬首场降雪保障工作",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745158.shtml",
+        "publishedAt": "2026-12-08T21:49:35.000+08:00"
       },
       {
-        "title": "巴基斯坦西北部一客车坠谷 至少9死6伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745117.shtml",
-        "publishedAt": "2026-12-08T21:25:46.000+08:00"
+        "title": "四川西昌至宁南高速荞窝特大桥主桥“骨架”成型完工",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745157.shtml",
+        "publishedAt": "2026-12-08T21:47:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T21:41:44.814+08:00",
+    "fetchedAt": "2026-12-08T22:02:06.585+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T21:41:45.553+08:00",
+      "fetchedAt": "2026-12-08T22:02:07.331+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-08T21:41:45.556+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-08T22:02:07.334+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T21:41:45.566+08:00",
+      "fetchedAt": "2026-12-08T22:02:07.344+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T21:41:45.566+08:00",
+      "fetchedAt": "2026-12-08T22:02:07.344+08:00",
       "error": "未启用",
       "disabled": true
     }
