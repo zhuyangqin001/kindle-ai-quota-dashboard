@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T23:03:35.003+08:00",
+  "updatedAt": "2026-12-08T23:13:51.481+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:03:35.003+08:00",
+    "fetchedAt": "2026-12-08T23:13:51.481+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第十六届中国航展首个专业观众日人气旺",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745163.shtml",
-        "publishedAt": "2026-12-08T22:24:01.000+08:00"
+        "title": "“欧盟皇家艺术团福建行”揭幕仪式在福州举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745180.shtml",
+        "publishedAt": "2026-12-08T23:05:51.000+08:00"
       },
       {
-        "title": "浙江义乌：仿真花迎来出口旺季",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745153.shtml",
-        "publishedAt": "2026-12-08T22:22:31.000+08:00"
+        "title": "簸箕当画案 画乡笔墨点亮沈阳市井风情",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745179.shtml",
+        "publishedAt": "2026-12-08T23:00:23.000+08:00"
       },
       {
-        "title": "千灯璀璨耀山城 市民沉浸式体验光影艺术",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745152.shtml",
-        "publishedAt": "2026-12-08T22:21:05.000+08:00"
+        "title": "冰雪大世界门票预售“助燃” 哈尔滨元旦假期旅游订单起量",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745178.shtml",
+        "publishedAt": "2026-12-08T22:59:13.000+08:00"
       },
       {
-        "title": "迎销售旺季 浙江嵊州小笼包工厂生产忙",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745150.shtml",
-        "publishedAt": "2026-12-08T22:20:05.000+08:00"
+        "title": "两岸青年走进“中国小吃之乡”——福建沙县：掌勺以味会友",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745191.shtml",
+        "publishedAt": "2026-12-08T22:57:51.000+08:00"
       },
       {
-        "title": "高校青年走进成都产业一线影像成果开展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745130.shtml",
-        "publishedAt": "2026-12-08T22:16:35.000+08:00"
+        "title": "5位全国道德模范代表走进国新办 诠释向上向善的精神品格",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745176.shtml",
+        "publishedAt": "2026-12-08T22:57:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:03:28.953+08:00",
+    "fetchedAt": "2026-12-08T23:13:47.558+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T23:03:29.702+08:00",
+      "fetchedAt": "2026-12-08T23:13:48.237+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,18 +64,16 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T03:42:52.000+08:00"
+          "resetAt": "2026-12-09T04:13:50.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 34,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T22:42:47.839+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-08T23:03:29.705+08:00"
+      "fetchedAt": "2026-12-08T23:13:48.241+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T23:03:29.715+08:00",
+      "fetchedAt": "2026-12-08T23:13:48.251+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T23:03:29.715+08:00",
+      "fetchedAt": "2026-12-08T23:13:48.252+08:00",
       "error": "未启用",
       "disabled": true
     }
