@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T16:03:04.412+08:00",
+  "updatedAt": "2026-12-08T16:13:17.968+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T16:03:04.412+08:00",
+    "fetchedAt": "2026-12-08T16:13:17.968+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（经济观察）加力“四稳”，中国酝酿宏观政策提效",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744897.shtml",
+        "publishedAt": "2026-12-08T16:00:00.000+08:00"
+      },
+      {
+        "title": "（经济观察）中国外贸延续强劲增势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744898.shtml",
+        "publishedAt": "2026-12-08T15:59:46.000+08:00"
+      },
       {
         "title": "经纬度｜拿“数据造假”唱衰中国经济，是结论先行的臆断",
         "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744905.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "今年已发布近百项航空器国家标准！助力“航空强国”建设",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744892.shtml",
         "publishedAt": "2026-12-08T15:50:14.000+08:00"
-      },
-      {
-        "title": "陈茂波：内地企业出海正从产品转向技术与产供链",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744890.shtml",
-        "publishedAt": "2026-12-08T15:50:08.000+08:00"
-      },
-      {
-        "title": "泰国驻华大使：泰中友谊将由新一代继续传承和发扬",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744838.shtml",
-        "publishedAt": "2026-12-08T15:49:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T16:03:00.390+08:00",
+    "fetchedAt": "2026-12-08T16:13:14.966+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T16:03:01.135+08:00",
+      "fetchedAt": "2026-12-08T16:13:15.717+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T21:03:04.000+08:00"
+          "resetAt": "2026-12-08T21:13:17.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T16:03:01.138+08:00",
+      "fetchedAt": "2026-12-08T16:13:15.720+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T16:03:01.147+08:00",
+      "fetchedAt": "2026-12-08T16:13:15.729+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T16:03:01.148+08:00",
+      "fetchedAt": "2026-12-08T16:13:15.729+08:00",
       "error": "未启用",
       "disabled": true
     }
