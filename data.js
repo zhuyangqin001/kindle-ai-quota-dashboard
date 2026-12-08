@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T23:13:51.481+08:00",
+  "updatedAt": "2026-12-08T23:24:19.399+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.5,
+    "tempC": 8.4,
     "feelsLikeC": 6.1,
     "humidity": 94,
     "windKph": 11.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:13:51.481+08:00",
+    "observedAt": "2026-12-08T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T23:24:19.400+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“欧盟皇家艺术团福建行”揭幕仪式在福州举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745180.shtml",
-        "publishedAt": "2026-12-08T23:05:51.000+08:00"
+        "title": "银川提质升级两大城市湖泊 完善城南15分钟亲水生活圈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745195.shtml",
+        "publishedAt": "2026-12-08T23:20:36.000+08:00"
       },
       {
-        "title": "簸箕当画案 画乡笔墨点亮沈阳市井风情",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745179.shtml",
-        "publishedAt": "2026-12-08T23:00:23.000+08:00"
+        "title": "四川“十五五”将实施“三州”民族地区医疗卫生帮扶提升行动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745194.shtml",
+        "publishedAt": "2026-12-08T23:19:22.000+08:00"
       },
       {
-        "title": "冰雪大世界门票预售“助燃” 哈尔滨元旦假期旅游订单起量",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745178.shtml",
-        "publishedAt": "2026-12-08T22:59:13.000+08:00"
+        "title": "把服务前移至高校科创策源最前沿 第二十届上海“金洽会”闭幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745193.shtml",
+        "publishedAt": "2026-12-08T23:18:36.000+08:00"
       },
       {
-        "title": "两岸青年走进“中国小吃之乡”——福建沙县：掌勺以味会友",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745191.shtml",
-        "publishedAt": "2026-12-08T22:57:51.000+08:00"
+        "title": "中新网评：“WANPY顽皮”卖个宠物粮，何须拿AI擦边",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745187.shtml",
+        "publishedAt": "2026-12-08T23:16:10.000+08:00"
       },
       {
-        "title": "5位全国道德模范代表走进国新办 诠释向上向善的精神品格",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745176.shtml",
-        "publishedAt": "2026-12-08T22:57:47.000+08:00"
+        "title": "“灵境星座”首批“九星工程”亮相中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745181.shtml",
+        "publishedAt": "2026-12-08T23:11:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:13:47.558+08:00",
+    "fetchedAt": "2026-12-08T23:24:09.862+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T23:13:48.237+08:00",
+      "fetchedAt": "2026-12-08T23:24:10.619+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T04:13:50.000+08:00"
+          "resetAt": "2026-12-09T04:24:18.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T23:13:48.241+08:00",
+      "fetchedAt": "2026-12-08T23:24:10.621+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T23:13:48.251+08:00",
+      "fetchedAt": "2026-12-08T23:24:10.625+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T23:13:48.252+08:00",
+      "fetchedAt": "2026-12-08T23:24:10.625+08:00",
       "error": "未启用",
       "disabled": true
     }
