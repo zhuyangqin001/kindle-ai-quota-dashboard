@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T17:35:19.243+08:00",
+  "updatedAt": "2026-12-08T17:45:32.032+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 12.2,
     "feelsLikeC": 10.4,
     "humidity": 82,
-    "windKph": 10.8,
+    "windKph": 10.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T17:35:19.243+08:00",
+    "observedAt": "2026-12-08T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T17:45:32.032+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台湾一项军购超支585倍？岛内网友怒问：钱花得跟抽卫生纸一样？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745000.shtml",
-        "publishedAt": "2026-12-08T17:28:47.000+08:00"
+        "title": "宁夏银川探路算力词元化交易",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
+        "publishedAt": "2026-12-08T17:38:40.000+08:00"
       },
       {
-        "title": "婴幼儿服装国家标准升级 强化重金属等化学物质限量管控",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744986.shtml",
-        "publishedAt": "2026-12-08T17:27:33.000+08:00"
+        "title": "新疆泽普县大棚养出加州鲈鱼和石斑鱼",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744998.shtml",
+        "publishedAt": "2026-12-08T17:37:42.000+08:00"
       },
       {
-        "title": "气温起伏超25℃！全国多地上演夏冬极端穿越",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744996.shtml",
-        "publishedAt": "2026-12-08T17:24:41.000+08:00"
+        "title": "星有灵犀·智启灵境｜灵境星座（太空AI）产业共链与生态共建大会成功举办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744994.shtml",
+        "publishedAt": "2026-12-08T17:37:10.000+08:00"
       },
       {
-        "title": "中国邮政集团广西壮族自治区分公司副总经理成利接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744991.shtml",
-        "publishedAt": "2026-12-08T17:24:09.000+08:00"
+        "title": "第三十届沙县小吃产业发展论坛举行 聚焦非遗小吃数智化转型与品牌出海",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744995.shtml",
+        "publishedAt": "2026-12-08T17:36:24.000+08:00"
       },
       {
-        "title": "广东省人大常委会原委员何宁卡被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744990.shtml",
-        "publishedAt": "2026-12-08T17:23:23.000+08:00"
+        "title": "文明实践站成传习新阵地：渝东南非遗在重庆酉阳同台“赶集”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744993.shtml",
+        "publishedAt": "2026-12-08T17:36:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T17:35:16.201+08:00",
+    "fetchedAt": "2026-12-08T17:45:29.006+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T17:35:16.956+08:00",
+      "fetchedAt": "2026-12-08T17:45:29.761+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T17:35:16.959+08:00",
+      "fetchedAt": "2026-12-08T17:45:29.764+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T17:35:16.968+08:00",
+      "fetchedAt": "2026-12-08T17:45:29.774+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T17:35:16.969+08:00",
+      "fetchedAt": "2026-12-08T17:45:29.774+08:00",
       "error": "未启用",
       "disabled": true
     }
