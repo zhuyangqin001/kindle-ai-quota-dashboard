@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:01:03.515+08:00",
+  "updatedAt": "2026-12-08T15:11:28.133+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-08T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T15:01:03.515+08:00",
+    "fetchedAt": "2026-12-08T15:11:28.133+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从“留住观众”到“加速出海” 业界人士三亚探寻电影新路径",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744825.shtml",
-        "publishedAt": "2026-12-08T14:57:55.000+08:00"
+        "title": "国防部：反对任何无端渲染所谓“中国太空威胁”的行为",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744847.shtml",
+        "publishedAt": "2026-12-08T15:08:08.000+08:00"
       },
       {
-        "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744827.shtml",
-        "publishedAt": "2026-12-08T14:55:31.000+08:00"
+        "title": "全国工商联创新型成长型民营企业赋能对接活动在珠海举行 聚焦低空经济产业链合作",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744834.shtml",
+        "publishedAt": "2026-12-08T15:07:02.000+08:00"
       },
       {
-        "title": "银行计息每年将多出5天，“含金量”高在哪？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744808.shtml",
-        "publishedAt": "2026-12-08T14:52:39.000+08:00"
+        "title": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744846.shtml",
+        "publishedAt": "2026-12-08T15:06:17.000+08:00"
       },
       {
-        "title": "贲德院士寄语年轻一代科研人员：以笨功夫、硬骨头、大视野促成长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744820.shtml",
-        "publishedAt": "2026-12-08T14:51:23.000+08:00"
+        "title": "聚焦人工智能赋能高质量发展 第三届“京沪论坛”在京举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744832.shtml",
+        "publishedAt": "2026-12-08T15:04:15.000+08:00"
       },
       {
-        "title": "内蒙古杭锦后旗委统战部开展社保政策进宗教活动场所专题宣传活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744822.shtml",
-        "publishedAt": "2026-12-08T14:50:37.000+08:00"
+        "title": "山东长岛南北长山旅游景区获评国家5A级旅游景区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744828.shtml",
+        "publishedAt": "2026-12-08T15:02:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T15:00:57.350+08:00",
+    "fetchedAt": "2026-12-08T15:11:22.072+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T15:00:58.088+08:00",
+      "fetchedAt": "2026-12-08T15:11:22.806+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-08T08:49:48.629+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-08T15:00:58.091+08:00"
+      "lastAttemptAt": "2026-12-08T15:11:22.809+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T15:00:58.101+08:00",
+      "fetchedAt": "2026-12-08T15:11:22.818+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T15:00:58.101+08:00",
+      "fetchedAt": "2026-12-08T15:11:22.818+08:00",
       "error": "未启用",
       "disabled": true
     }
