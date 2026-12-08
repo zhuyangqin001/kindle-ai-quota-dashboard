@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T19:27:47.777+08:00",
+  "updatedAt": "2026-12-08T19:38:02.985+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.1,
-    "feelsLikeC": 8.5,
-    "humidity": 81,
-    "windKph": 13.9,
+    "tempC": 10.7,
+    "feelsLikeC": 8.1,
+    "humidity": 84,
+    "windKph": 14.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-08T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T19:27:47.777+08:00",
+    "observedAt": "2026-12-08T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T19:38:02.985+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "元旦假期临近 中国旅游市场持续升温",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745058.shtml",
-        "publishedAt": "2026-12-08T19:14:33.000+08:00"
+        "title": "苏翊鸣荣膺国际奥协最佳男子运动员奖",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745074.shtml",
+        "publishedAt": "2026-12-08T19:30:08.000+08:00"
       },
       {
-        "title": "中国渤海辽东湾进入今冬海冰期",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745060.shtml",
-        "publishedAt": "2026-12-08T19:14:29.000+08:00"
+        "title": "下雪不冷化雪冷！雪后的寒意到底从哪来",
+        "url": "https://www.chinanews.com.cn/life/2026/12-08/10745069.shtml",
+        "publishedAt": "2026-12-08T19:23:17.000+08:00"
       },
       {
-        "title": "人社部等16部门印发通知 部署开展服务业发展促就业行动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745064.shtml",
-        "publishedAt": "2026-12-08T19:14:27.000+08:00"
+        "title": "中俄举行战略安全磋商",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745055.shtml",
+        "publishedAt": "2026-12-08T19:22:19.000+08:00"
       },
       {
-        "title": "山西组建省市县助农主播团队 前10月农村网络零售额257.1亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745066.shtml",
-        "publishedAt": "2026-12-08T19:14:25.000+08:00"
+        "title": "习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745053.shtml",
+        "publishedAt": "2026-12-08T19:20:41.000+08:00"
       },
       {
-        "title": "广西三江侗乡：笙歌嘹亮闹侗年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745062.shtml",
-        "publishedAt": "2026-12-08T19:11:25.000+08:00"
+        "title": "中国驻莫桑比克使馆再次提醒中国公民谨慎前往莫桑比克德尔加杜角省",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-08/10745007.shtml",
+        "publishedAt": "2026-12-08T19:19:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T19:27:45.017+08:00",
+    "fetchedAt": "2026-12-08T19:38:00.331+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-08T19:27:45.762+08:00",
+      "fetchedAt": "2026-12-08T19:38:01.138+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T19:27:45.765+08:00",
+      "fetchedAt": "2026-12-08T19:38:01.141+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T19:27:45.775+08:00",
+      "fetchedAt": "2026-12-08T19:38:01.150+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-08T19:27:45.775+08:00",
+      "fetchedAt": "2026-12-08T19:38:01.150+08:00",
       "error": "未启用",
       "disabled": true
     }
