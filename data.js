@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T20:50:17.536+08:00",
+  "updatedAt": "2026-12-09T21:00:32.675+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.1,
     "feelsLikeC": 5.2,
     "humidity": 80,
-    "windKph": 11,
+    "windKph": 10.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T20:50:17.536+08:00",
+    "observedAt": "2026-12-09T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T21:00:32.675+08:00",
     "error": null
   },
   "news": {
@@ -23,6 +23,11 @@ window.DASH_DATA = {
         "title": "2026空中舞蹈冠军赛在天津举行 舞者空中竞逐展风采",
         "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745743.shtml",
         "publishedAt": "2026-12-09T20:38:44.000+08:00"
+      },
+      {
+        "title": "中国航发系统机载产品系列和“太行”燃机矩阵在航展组团亮相",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745744.shtml",
+        "publishedAt": "2026-12-09T20:38:42.000+08:00"
       },
       {
         "title": "内塔尼亚胡或将失去总理职位",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026光伏储能产业发展大会在四川宜宾举行",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745740.shtml",
         "publishedAt": "2026-12-09T20:29:21.000+08:00"
-      },
-      {
-        "title": "同济大学“熊猫叨叨”培训班开讲 赋能来华留学生讲好中国故事",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745739.shtml",
-        "publishedAt": "2026-12-09T20:28:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T20:50:13.212+08:00",
+    "fetchedAt": "2026-12-09T21:00:29.350+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T20:50:13.940+08:00",
+      "fetchedAt": "2026-12-09T21:00:30.068+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T20:50:13.942+08:00",
+      "fetchedAt": "2026-12-09T21:00:30.071+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T20:50:13.952+08:00",
+      "fetchedAt": "2026-12-09T21:00:30.081+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T20:50:13.952+08:00",
+      "fetchedAt": "2026-12-09T21:00:30.081+08:00",
       "error": "未启用",
       "disabled": true
     }
