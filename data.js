@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T08:54:54.142+08:00",
+  "updatedAt": "2026-12-09T09:05:04.445+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.2,
-    "feelsLikeC": 5.8,
+    "feelsLikeC": 5.7,
     "humidity": 95,
-    "windKph": 12.2,
+    "windKph": 12.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T08:54:54.142+08:00",
+    "observedAt": "2026-12-09T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T09:05:04.445+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745262.shtml",
+        "publishedAt": "2026-12-09T08:52:52.000+08:00"
+      },
       {
         "title": "“廉价”的家教服务 昂贵的中介信息",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745261.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "AI模特展示商品，消费者如何看见“真实”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745259.shtml",
         "publishedAt": "2026-12-09T08:37:17.000+08:00"
-      },
-      {
-        "title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745238.shtml",
-        "publishedAt": "2026-12-09T08:28:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T08:54:51.739+08:00",
+    "fetchedAt": "2026-12-09T09:05:02.197+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T08:54:52.487+08:00",
+      "fetchedAt": "2026-12-09T09:05:02.837+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T08:54:52.490+08:00",
+      "fetchedAt": "2026-12-09T09:05:02.841+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T08:54:52.499+08:00",
+      "fetchedAt": "2026-12-09T09:05:02.850+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T08:54:52.500+08:00",
+      "fetchedAt": "2026-12-09T09:05:02.850+08:00",
       "error": "未启用",
       "disabled": true
     }
