@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T10:26:32.397+08:00",
+  "updatedAt": "2026-12-09T10:36:43.767+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.6,
-    "feelsLikeC": 5.9,
-    "humidity": 91,
-    "windKph": 13.2,
+    "tempC": 8.9,
+    "feelsLikeC": 6.3,
+    "humidity": 88,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:26:32.397+08:00",
+    "observedAt": "2026-12-09T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T10:36:43.768+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "开启金砖合作第三个“金色十年”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745336.shtml",
-        "publishedAt": "2026-12-09T10:19:00.000+08:00"
+        "title": "南南集装箱贸易量增长12.1%，全球集装箱为何“南来南往”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745349.shtml",
+        "publishedAt": "2026-12-09T10:29:31.000+08:00"
       },
       {
-        "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745335.shtml",
-        "publishedAt": "2026-12-09T10:17:34.000+08:00"
+        "title": "国台办：绝不允许任何人、任何势力打着“民主”幌子分裂国家",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745346.shtml",
+        "publishedAt": "2026-12-09T10:28:17.000+08:00"
       },
       {
-        "title": "教主播人设造假，机构也要担责",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745334.shtml",
-        "publishedAt": "2026-12-09T10:17:08.000+08:00"
+        "title": "鸠山由纪夫：日本理应以反省的态度正视历史",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745345.shtml",
+        "publishedAt": "2026-12-09T10:27:55.000+08:00"
       },
       {
-        "title": "外贸连续9月超过4万亿元，中国制造惠及世界",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745333.shtml",
-        "publishedAt": "2026-12-09T10:16:52.000+08:00"
+        "title": "国台办：中餐申遗成功是两岸同胞与有荣焉的事",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745343.shtml",
+        "publishedAt": "2026-12-09T10:25:57.000+08:00"
       },
       {
-        "title": "三十年“四次创业”科伦集团：“做难而正确的事”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745328.shtml",
-        "publishedAt": "2026-12-09T10:14:24.000+08:00"
+        "title": "爱康集团荣登《经济观察报》“受尊敬企业”榜单，创始人张黎刚获评“受尊敬企业家”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745339.shtml",
+        "publishedAt": "2026-12-09T10:22:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:26:28.837+08:00",
+    "fetchedAt": "2026-12-09T10:36:40.522+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T10:26:29.586+08:00",
+      "fetchedAt": "2026-12-09T10:36:41.234+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 3,
-          "resetAt": "2026-12-09T13:04:21.000+08:00"
+          "resetAt": "2026-12-09T13:04:20.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:26:29.589+08:00",
+      "fetchedAt": "2026-12-09T10:36:41.238+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:26:29.598+08:00",
+      "fetchedAt": "2026-12-09T10:36:41.247+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:26:29.598+08:00",
+      "fetchedAt": "2026-12-09T10:36:41.247+08:00",
       "error": "未启用",
       "disabled": true
     }
