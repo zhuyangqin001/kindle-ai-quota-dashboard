@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T10:57:20.596+08:00",
+  "updatedAt": "2026-12-09T11:07:36.667+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.2,
-    "feelsLikeC": 6.6,
-    "humidity": 85,
-    "windKph": 12.1,
+    "tempC": 9.3,
+    "feelsLikeC": 6.7,
+    "humidity": 84,
+    "windKph": 11.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:57:20.596+08:00",
+    "observedAt": "2026-12-09T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T11:07:36.667+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京共有产权房转让拟取消“满5限制”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745365.shtml",
-        "publishedAt": "2026-12-09T10:49:38.000+08:00"
+        "title": "法国官方公布500亿欧元的气候应对计划",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745264.shtml",
+        "publishedAt": "2026-12-09T10:59:55.000+08:00"
       },
       {
-        "title": "国台办：大陆国防实力强大是粉碎“台独”的底气",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745364.shtml",
-        "publishedAt": "2026-12-09T10:48:16.000+08:00"
+        "title": "美国众议院为中国公民梁杰财默哀 众议员：作恶者犯下反人类罪行，联邦政府必须回应",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745373.shtml",
+        "publishedAt": "2026-12-09T10:59:25.000+08:00"
       },
       {
-        "title": "生物制造，哪些增长点将被激发？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745363.shtml",
-        "publishedAt": "2026-12-09T10:48:12.000+08:00"
+        "title": "国台办：中餐申遗成功两岸同胞与有荣焉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745372.shtml",
+        "publishedAt": "2026-12-09T10:58:49.000+08:00"
       },
       {
-        "title": "国台办：欢迎台湾文艺工作者、作家加入大陆文艺社团",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745361.shtml",
-        "publishedAt": "2026-12-09T10:46:56.000+08:00"
+        "title": "观众失望《给阿嬷的情书》未能在台上映 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745369.shtml",
+        "publishedAt": "2026-12-09T10:55:26.000+08:00"
       },
       {
-        "title": "金价反弹，记者实探水贝黄金市场：有人一次性买二三百克黄金，检测要排队",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745360.shtml",
-        "publishedAt": "2026-12-09T10:45:12.000+08:00"
+        "title": "两机构联合发布消费提示：警惕商品包装陷阱",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745362.shtml",
+        "publishedAt": "2026-12-09T10:53:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:57:13.029+08:00",
+    "fetchedAt": "2026-12-09T11:07:33.458+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T10:57:13.750+08:00",
+      "fetchedAt": "2026-12-09T11:07:34.180+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 34,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:57:13.753+08:00",
+      "fetchedAt": "2026-12-09T11:07:34.183+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:57:13.763+08:00",
+      "fetchedAt": "2026-12-09T11:07:34.192+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:57:13.763+08:00",
+      "fetchedAt": "2026-12-09T11:07:34.193+08:00",
       "error": "未启用",
       "disabled": true
     }
