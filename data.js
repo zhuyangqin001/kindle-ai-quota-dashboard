@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T17:15:21.913+08:00",
+  "updatedAt": "2026-12-09T17:25:34.596+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-09T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T17:15:21.913+08:00",
+    "fetchedAt": "2026-12-09T17:25:34.596+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "上海临港升级AI出海服务体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745623.shtml",
-        "publishedAt": "2026-12-09T17:08:37.000+08:00"
+        "title": "学者：非遗美食凝结着中国人的生活智慧",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745631.shtml",
+        "publishedAt": "2026-12-09T17:16:33.000+08:00"
       },
       {
-        "title": "国台办：阻挠两岸旅游交流只会错失大陆客源红利",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745619.shtml",
-        "publishedAt": "2026-12-09T17:08:04.000+08:00"
+        "title": "2026年中国杯国际式摔跤团体赛在江西南昌开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745602.shtml",
+        "publishedAt": "2026-12-09T17:15:27.000+08:00"
       },
       {
-        "title": "四家国有大行，集体“预告”→",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745627.shtml",
-        "publishedAt": "2026-12-09T17:06:54.000+08:00"
+        "title": "2027年澳网正赛名单公布 中国8位选手入围",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745632.shtml",
+        "publishedAt": "2026-12-09T17:14:41.000+08:00"
       },
       {
-        "title": "（经济观察）封关一年，海南与东盟经贸合作之路越走越宽",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-09/10745620.shtml",
-        "publishedAt": "2026-12-09T17:05:02.000+08:00"
+        "title": "厦金大桥（厦门段）举办“交筑·超级工程”公众开放日活动",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745617.shtml",
+        "publishedAt": "2026-12-09T17:12:49.000+08:00"
       },
       {
-        "title": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745625.shtml",
-        "publishedAt": "2026-12-09T17:01:24.000+08:00"
+        "title": "网络主播把普通商品吹成神药遭封号反起诉平台 法院判了",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745628.shtml",
+        "publishedAt": "2026-12-09T17:10:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T17:15:18.032+08:00",
+    "fetchedAt": "2026-12-09T17:25:31.752+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T17:15:18.789+08:00",
+      "fetchedAt": "2026-12-09T17:25:32.272+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T17:15:18.791+08:00",
+      "fetchedAt": "2026-12-09T17:25:32.274+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T17:15:18.800+08:00",
+      "fetchedAt": "2026-12-09T17:25:32.280+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T17:15:18.800+08:00",
+      "fetchedAt": "2026-12-09T17:25:32.280+08:00",
       "error": "未启用",
       "disabled": true
     }
