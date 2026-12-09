@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T14:52:30.128+08:00",
+  "updatedAt": "2026-12-09T15:12:52.258+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.8,
-    "feelsLikeC": 6.6,
+    "tempC": 9.6,
+    "feelsLikeC": 6.4,
     "humidity": 76,
-    "windKph": 14.6,
+    "windKph": 14.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T14:52:30.128+08:00",
+    "observedAt": "2026-12-09T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T15:12:52.258+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆吉木萨尔打造社区幸福驿站",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745485.shtml",
-        "publishedAt": "2026-12-09T14:44:39.000+08:00"
+        "title": "国台办：沈伯洋是伪君子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745506.shtml",
+        "publishedAt": "2026-12-09T15:10:58.000+08:00"
       },
       {
-        "title": "聚焦AI与地球大数据融合应用 小岛屿国家全球能力建设培训班举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745482.shtml",
-        "publishedAt": "2026-12-09T14:41:21.000+08:00"
+        "title": "内蒙古林草碳普惠交易服务平台上线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745504.shtml",
+        "publishedAt": "2026-12-09T15:10:12.000+08:00"
       },
       {
-        "title": "11月新能源乘用车国内零售渗透率达72.6%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745487.shtml",
-        "publishedAt": "2026-12-09T14:40:43.000+08:00"
+        "title": "西安多措并举深化精准治污 绿色生产与智慧监测协同发力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745503.shtml",
+        "publishedAt": "2026-12-09T15:09:34.000+08:00"
       },
       {
-        "title": "广东郁南同乐大山再次记录到中华穿山甲",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745481.shtml",
-        "publishedAt": "2026-12-09T14:38:42.000+08:00"
+        "title": "A股收评：超4400只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745505.shtml",
+        "publishedAt": "2026-12-09T15:07:18.000+08:00"
       },
       {
-        "title": "河南登封：“天地之中”嵩山雪后景色壮丽",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745476.shtml",
-        "publishedAt": "2026-12-09T14:37:28.000+08:00"
+        "title": "第一观察｜构筑起新时代的文艺高峰",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745499.shtml",
+        "publishedAt": "2026-12-09T15:01:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T14:52:26.139+08:00",
+    "fetchedAt": "2026-12-09T15:12:47.471+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T14:52:26.712+08:00",
+      "fetchedAt": "2026-12-09T15:12:48.233+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 6,
+          "usedPct": 14,
           "resetAt": "2026-12-09T18:06:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 43,
+          "usedPct": 44,
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T14:52:26.715+08:00",
+      "fetchedAt": "2026-12-09T15:12:48.236+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T14:52:26.724+08:00",
+      "fetchedAt": "2026-12-09T15:12:48.246+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T14:52:26.724+08:00",
+      "fetchedAt": "2026-12-09T15:12:48.247+08:00",
       "error": "未启用",
       "disabled": true
     }
