@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T10:06:09.189+08:00",
+  "updatedAt": "2026-12-09T10:16:20.196+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.4,
-    "feelsLikeC": 5.7,
-    "humidity": 93,
-    "windKph": 13.5,
+    "tempC": 8.6,
+    "feelsLikeC": 5.9,
+    "humidity": 91,
+    "windKph": 13.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:06:09.189+08:00",
+    "observedAt": "2026-12-09T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T10:16:20.196+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "广州市委全会：以深度融合推动产业科技互促双强",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745315.shtml",
+        "publishedAt": "2026-12-09T10:06:34.000+08:00"
+      },
+      {
+        "title": "精准惩治新型隐性腐败 最高检发布金融领域职务犯罪典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745323.shtml",
+        "publishedAt": "2026-12-09T10:06:00.000+08:00"
+      },
+      {
+        "title": "“九大模块”构建新框架 规则互认升级东盟数字生态",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-09/10745321.shtml",
+        "publishedAt": "2026-12-09T10:04:54.000+08:00"
+      },
+      {
+        "title": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745311.shtml",
+        "publishedAt": "2026-12-09T10:03:34.000+08:00"
+      },
+      {
         "title": "浙川协作三十载：山海携手探寻区域协同共赢之路",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745309.shtml",
         "publishedAt": "2026-12-09T09:58:57.000+08:00"
-      },
-      {
-        "title": "兴边富民助力高质量发展｜以“新”为笔，广西书写兴边富民新答卷",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745313.shtml",
-        "publishedAt": "2026-12-09T09:57:59.000+08:00"
-      },
-      {
-        "title": "兴边富民助力高质量发展｜从“守边”到“兴边”，八桂大地铺展民族团结新画卷",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745312.shtml",
-        "publishedAt": "2026-12-09T09:56:37.000+08:00"
-      },
-      {
-        "title": "统一战线廉洁文化教育基地在中央社院正式“亮相”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745306.shtml",
-        "publishedAt": "2026-12-09T09:53:01.000+08:00"
-      },
-      {
-        "title": "“求职陪跑”类服务悄然走俏，如何让行业守好规矩",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745310.shtml",
-        "publishedAt": "2026-12-09T09:52:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:06:06.416+08:00",
+    "fetchedAt": "2026-12-09T10:16:17.679+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T10:06:07.165+08:00",
+      "fetchedAt": "2026-12-09T10:16:18.388+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:06:07.168+08:00",
+      "fetchedAt": "2026-12-09T10:16:18.392+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:06:07.177+08:00",
+      "fetchedAt": "2026-12-09T10:16:18.401+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:06:07.178+08:00",
+      "fetchedAt": "2026-12-09T10:16:18.401+08:00",
       "error": "未启用",
       "disabled": true
     }
