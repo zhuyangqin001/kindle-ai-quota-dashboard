@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T22:43:23.977+08:00",
+  "updatedAt": "2026-12-09T22:53:43.024+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.2,
     "feelsLikeC": 4.2,
     "humidity": 80,
-    "windKph": 10.1,
+    "windKph": 10,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:43:23.977+08:00",
+    "observedAt": "2026-12-09T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T22:53:43.024+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml",
+        "publishedAt": "2026-12-09T22:43:45.000+08:00"
+      },
+      {
+        "title": "香港特区政府成立“香港五年规划督导委员会”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745851.shtml",
+        "publishedAt": "2026-12-09T22:41:21.000+08:00"
+      },
+      {
+        "title": "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745852.shtml",
+        "publishedAt": "2026-12-09T22:39:08.000+08:00"
+      },
+      {
+        "title": "中新网评：顺丰网点岂能沦为坑老骗局的便利通道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml",
+        "publishedAt": "2026-12-09T22:37:02.000+08:00"
+      },
+      {
         "title": "《南亚营商环境报告2025/2026》在云南发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml",
         "publishedAt": "2026-12-09T22:36:12.000+08:00"
-      },
-      {
-        "title": "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745848.shtml",
-        "publishedAt": "2026-12-09T22:35:24.000+08:00"
-      },
-      {
-        "title": "普京要求俄军继续打击乌军工综合体和后勤设施",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745847.shtml",
-        "publishedAt": "2026-12-09T22:34:44.000+08:00"
-      },
-      {
-        "title": "泰国工业园区2026财年投资额创历史新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745846.shtml",
-        "publishedAt": "2026-12-09T22:33:10.000+08:00"
-      },
-      {
-        "title": "作家蒋胜男：以实地行走书写多民族交融的历史",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745845.shtml",
-        "publishedAt": "2026-12-09T22:32:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:43:20.322+08:00",
+    "fetchedAt": "2026-12-09T22:53:39.471+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T22:43:21.057+08:00",
+      "fetchedAt": "2026-12-09T22:53:40.099+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:43:21.060+08:00",
+      "fetchedAt": "2026-12-09T22:53:40.102+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T22:43:21.069+08:00",
+      "fetchedAt": "2026-12-09T22:53:40.112+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T22:43:21.070+08:00",
+      "fetchedAt": "2026-12-09T22:53:40.113+08:00",
       "error": "未启用",
       "disabled": true
     }
