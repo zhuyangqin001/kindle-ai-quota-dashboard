@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T13:20:51.851+08:00",
+  "updatedAt": "2026-12-09T13:31:14.755+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.4,
-    "feelsLikeC": 6.5,
-    "humidity": 86,
-    "windKph": 14.7,
+    "tempC": 9.6,
+    "feelsLikeC": 6.7,
+    "humidity": 83,
+    "windKph": 14.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T13:20:51.852+08:00",
+    "observedAt": "2026-12-09T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T13:31:14.755+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "皖港澳法律服务合作交流会将在合肥启幕",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745436.shtml",
+        "publishedAt": "2026-12-09T13:21:26.000+08:00"
+      },
+      {
+        "title": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml",
+        "publishedAt": "2026-12-09T13:19:06.000+08:00"
+      },
+      {
+        "title": "寒江起琼花 吉林迎来今冬首场“五星级”雾凇",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745432.shtml",
+        "publishedAt": "2026-12-09T13:16:36.000+08:00"
+      },
+      {
+        "title": "沉到基层，奔向一线，砥砺奋进谋发展（党旗在基层一线高高飘扬·特别策划）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745411.shtml",
+        "publishedAt": "2026-12-09T13:16:10.000+08:00"
+      },
+      {
         "title": "11月中国PPI环比由涨转降",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745430.shtml",
         "publishedAt": "2026-12-09T13:15:56.000+08:00"
-      },
-      {
-        "title": "白宫通讯主任张振熙宣布将离职",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml",
-        "publishedAt": "2026-12-09T13:14:36.000+08:00"
-      },
-      {
-        "title": "韩正会见英国伦敦金融城市长马博睿",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745424.shtml",
-        "publishedAt": "2026-12-09T13:13:02.000+08:00"
-      },
-      {
-        "title": "11月中国CPI同比涨幅回落至0.6%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
-        "publishedAt": "2026-12-09T13:02:55.000+08:00"
-      },
-      {
-        "title": "贵州—非洲国家经贸投资合作推介会在贵阳举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745426.shtml",
-        "publishedAt": "2026-12-09T13:02:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T13:20:45.764+08:00",
+    "fetchedAt": "2026-12-09T13:31:08.690+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T13:20:46.498+08:00",
+      "fetchedAt": "2026-12-09T13:31:09.383+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-09T13:00:19.418+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-09T13:20:46.501+08:00"
+      "lastAttemptAt": "2026-12-09T13:31:09.386+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T13:20:46.512+08:00",
+      "fetchedAt": "2026-12-09T13:31:09.395+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T13:20:46.512+08:00",
+      "fetchedAt": "2026-12-09T13:31:09.395+08:00",
       "error": "未启用",
       "disabled": true
     }
