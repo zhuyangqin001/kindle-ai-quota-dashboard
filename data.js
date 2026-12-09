@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T10:36:43.767+08:00",
+  "updatedAt": "2026-12-09T10:46:57.266+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.9,
-    "feelsLikeC": 6.3,
-    "humidity": 88,
-    "windKph": 12.6,
+    "tempC": 9.2,
+    "feelsLikeC": 6.6,
+    "humidity": 85,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:36:43.768+08:00",
+    "observedAt": "2026-12-09T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T10:46:57.266+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "南南集装箱贸易量增长12.1%，全球集装箱为何“南来南往”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745349.shtml",
-        "publishedAt": "2026-12-09T10:29:31.000+08:00"
+        "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745358.shtml",
+        "publishedAt": "2026-12-09T10:41:32.000+08:00"
       },
       {
-        "title": "国台办：绝不允许任何人、任何势力打着“民主”幌子分裂国家",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745346.shtml",
-        "publishedAt": "2026-12-09T10:28:17.000+08:00"
+        "title": "需求爆发，3D打印何以占据商场C位？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745357.shtml",
+        "publishedAt": "2026-12-09T10:41:20.000+08:00"
       },
       {
-        "title": "鸠山由纪夫：日本理应以反省的态度正视历史",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745345.shtml",
-        "publishedAt": "2026-12-09T10:27:55.000+08:00"
+        "title": "国台办：上海台北城市论坛将在台北举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745356.shtml",
+        "publishedAt": "2026-12-09T10:38:19.000+08:00"
       },
       {
-        "title": "国台办：中餐申遗成功是两岸同胞与有荣焉的事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745343.shtml",
-        "publishedAt": "2026-12-09T10:25:57.000+08:00"
+        "title": "国台办：民进党当局应尽快取消大陆电影在台公映的严苛限制",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745332.shtml",
+        "publishedAt": "2026-12-09T10:34:39.000+08:00"
       },
       {
-        "title": "爱康集团荣登《经济观察报》“受尊敬企业”榜单，创始人张黎刚获评“受尊敬企业家”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745339.shtml",
-        "publishedAt": "2026-12-09T10:22:23.000+08:00"
+        "title": "【中国那些事儿】学蜡染、练咏春……“Skillcation”打开中外游客旅行新方式",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745354.shtml",
+        "publishedAt": "2026-12-09T10:34:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:36:40.522+08:00",
+    "fetchedAt": "2026-12-09T10:46:54.134+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T10:36:41.234+08:00",
+      "fetchedAt": "2026-12-09T10:46:54.797+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 34,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:36:41.238+08:00",
+      "fetchedAt": "2026-12-09T10:46:54.799+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:36:41.247+08:00",
+      "fetchedAt": "2026-12-09T10:46:54.809+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:36:41.247+08:00",
+      "fetchedAt": "2026-12-09T10:46:54.810+08:00",
       "error": "未启用",
       "disabled": true
     }
