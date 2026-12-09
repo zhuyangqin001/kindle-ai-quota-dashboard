@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:33:04.293+08:00",
+  "updatedAt": "2026-12-09T22:43:23.977+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-09T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:33:04.293+08:00",
+    "fetchedAt": "2026-12-09T22:43:23.977+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "党外人士谈多党合作：以制度化设计凝聚群体智慧",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745842.shtml",
-        "publishedAt": "2026-12-09T22:19:25.000+08:00"
+        "title": "《南亚营商环境报告2025/2026》在云南发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml",
+        "publishedAt": "2026-12-09T22:36:12.000+08:00"
       },
       {
-        "title": "黑河边境民警巡逻途中救助受伤赤狐",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745841.shtml",
-        "publishedAt": "2026-12-09T22:16:57.000+08:00"
+        "title": "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745848.shtml",
+        "publishedAt": "2026-12-09T22:35:24.000+08:00"
       },
       {
-        "title": "旅客遗落近400克黄金饰品 宁夏铁路部门10分钟寻回",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745840.shtml",
-        "publishedAt": "2026-12-09T22:15:21.000+08:00"
+        "title": "普京要求俄军继续打击乌军工综合体和后勤设施",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745847.shtml",
+        "publishedAt": "2026-12-09T22:34:44.000+08:00"
       },
       {
-        "title": "爱吃虾饺、会说粤语的“洋女婿”：中国这20年来发展太快了，在这里你会感觉很安全丨新闻会客厅",
-        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-09/news1077369.shtml",
-        "publishedAt": "2026-12-09T22:13:30.000+08:00"
+        "title": "泰国工业园区2026财年投资额创历史新高",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745846.shtml",
+        "publishedAt": "2026-12-09T22:33:10.000+08:00"
       },
       {
-        "title": "渝昆高铁云南段配套供电工程全部建成投产",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745839.shtml",
-        "publishedAt": "2026-12-09T22:12:33.000+08:00"
+        "title": "作家蒋胜男：以实地行走书写多民族交融的历史",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745845.shtml",
+        "publishedAt": "2026-12-09T22:32:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:33:00.964+08:00",
+    "fetchedAt": "2026-12-09T22:43:20.322+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T22:33:01.677+08:00",
+      "fetchedAt": "2026-12-09T22:43:21.057+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@
         {
           "name": "周",
           "usedPct": 53,
-          "resetAt": "2026-12-10T19:47:22.000+08:00"
+          "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:33:01.681+08:00",
+      "fetchedAt": "2026-12-09T22:43:21.060+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T22:33:01.691+08:00",
+      "fetchedAt": "2026-12-09T22:43:21.069+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T22:33:01.691+08:00",
+      "fetchedAt": "2026-12-09T22:43:21.070+08:00",
       "error": "未启用",
       "disabled": true
     }
