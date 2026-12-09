@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T16:14:12.417+08:00",
+  "updatedAt": "2026-12-09T16:44:37.932+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.5,
-    "feelsLikeC": 6.6,
-    "humidity": 76,
-    "windKph": 12.3,
+    "tempC": 9.4,
+    "feelsLikeC": 6.5,
+    "humidity": 77,
+    "windKph": 12.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T16:14:12.417+08:00",
+    "observedAt": "2026-12-09T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T16:44:37.932+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "前往西藏日喀则市电子边境管理区通行证恢复签发",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745567.shtml",
-        "publishedAt": "2026-12-09T16:12:26.000+08:00"
+        "title": "山东中国和平统一促进会召开一届五次常务理事会会议",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745597.shtml",
+        "publishedAt": "2026-12-09T16:42:17.000+08:00"
       },
       {
-        "title": "多领域代表“中国网谷”共探AI时代网络安全",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745563.shtml",
-        "publishedAt": "2026-12-09T16:06:31.000+08:00"
+        "title": "虚拟空间先“试手” 沈阳以仿真技术赋能装备产业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745596.shtml",
+        "publishedAt": "2026-12-09T16:41:27.000+08:00"
       },
       {
-        "title": "山西万荣：雪霁孤峰山银装素裹",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745564.shtml",
-        "publishedAt": "2026-12-09T16:05:39.000+08:00"
+        "title": "北京市气象台发布道路结冰黄色预警信号",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745584.shtml",
+        "publishedAt": "2026-12-09T16:40:05.000+08:00"
       },
       {
-        "title": "上海澳门联谊会第二届理事会就职典礼在沪举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745560.shtml",
-        "publishedAt": "2026-12-09T16:03:59.000+08:00"
+        "title": "十年筑基，“中国网谷”何以成谷？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745582.shtml",
+        "publishedAt": "2026-12-09T16:36:53.000+08:00"
       },
       {
-        "title": "2026广州马拉松12月20日鸣枪起跑 赛事规模3万人",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745530.shtml",
-        "publishedAt": "2026-12-09T16:03:53.000+08:00"
+        "title": "第二十二届长沙国际车展开幕 新品首发见证新能源汽车升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745587.shtml",
+        "publishedAt": "2026-12-09T16:34:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T16:14:08.163+08:00",
+    "fetchedAt": "2026-12-09T16:44:33.906+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T16:14:08.903+08:00",
+      "fetchedAt": "2026-12-09T16:44:34.560+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T16:14:08.906+08:00",
+      "fetchedAt": "2026-12-09T16:44:34.563+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T16:14:08.916+08:00",
+      "fetchedAt": "2026-12-09T16:44:34.574+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T16:14:08.916+08:00",
+      "fetchedAt": "2026-12-09T16:44:34.574+08:00",
       "error": "未启用",
       "disabled": true
     }
