@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T08:14:16.440+08:00",
+  "updatedAt": "2026-12-09T08:24:25.503+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.2,
     "feelsLikeC": 6,
     "humidity": 95,
-    "windKph": 10.5,
+    "windKph": 10.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T08:14:16.440+08:00",
+    "observedAt": "2026-12-09T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T08:24:25.504+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国海警驱离日非法进入我钓鱼岛领海船只",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745253.shtml",
+        "publishedAt": "2026-12-09T08:13:40.000+08:00"
+      },
+      {
+        "title": "巴西宣布首次在华发行熊猫债 拟募资50亿元人民币",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745250.shtml",
+        "publishedAt": "2026-12-09T08:11:09.000+08:00"
+      },
+      {
+        "title": "马克龙宣布法国将新建8座核反应堆",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745240.shtml",
+        "publishedAt": "2026-12-09T08:10:33.000+08:00"
+      },
+      {
+        "title": "美财政部制裁协助伊朗的全球运输网络",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml",
+        "publishedAt": "2026-12-09T08:10:27.000+08:00"
+      },
+      {
         "title": "2026年1—11月医保基金预付927亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745252.shtml",
         "publishedAt": "2026-12-09T08:03:27.000+08:00"
-      },
-      {
-        "title": "日渔船非法进入我钓鱼岛及其附属岛屿领海 中国海警依法警告驱离",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745251.shtml",
-        "publishedAt": "2026-12-09T08:02:23.000+08:00"
-      },
-      {
-        "title": "华盛顿举办2026年度“冬日国际”大使馆展会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213343.shtml",
-        "publishedAt": "2026-12-09T07:56:21.000+08:00"
-      },
-      {
-        "title": "为特朗普效力十年 白宫通讯主任宣布将离职",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml",
-        "publishedAt": "2026-12-09T07:52:24.000+08:00"
-      },
-      {
-        "title": "历史剧，到底该多真实？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745247.shtml",
-        "publishedAt": "2026-12-09T07:50:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T08:14:14.393+08:00",
+    "fetchedAt": "2026-12-09T08:24:23.606+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T08:14:15.138+08:00",
+      "fetchedAt": "2026-12-09T08:24:24.308+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T08:14:15.142+08:00",
+      "fetchedAt": "2026-12-09T08:24:24.312+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T08:14:15.151+08:00",
+      "fetchedAt": "2026-12-09T08:24:24.321+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T08:14:15.152+08:00",
+      "fetchedAt": "2026-12-09T08:24:24.321+08:00",
       "error": "未启用",
       "disabled": true
     }
