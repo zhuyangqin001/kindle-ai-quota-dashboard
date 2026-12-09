@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T10:46:57.266+08:00",
+  "updatedAt": "2026-12-09T10:57:20.596+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-09T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:46:57.266+08:00",
+    "fetchedAt": "2026-12-09T10:57:20.596+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745358.shtml",
-        "publishedAt": "2026-12-09T10:41:32.000+08:00"
+        "title": "北京共有产权房转让拟取消“满5限制”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745365.shtml",
+        "publishedAt": "2026-12-09T10:49:38.000+08:00"
       },
       {
-        "title": "需求爆发，3D打印何以占据商场C位？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745357.shtml",
-        "publishedAt": "2026-12-09T10:41:20.000+08:00"
+        "title": "国台办：大陆国防实力强大是粉碎“台独”的底气",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745364.shtml",
+        "publishedAt": "2026-12-09T10:48:16.000+08:00"
       },
       {
-        "title": "国台办：上海台北城市论坛将在台北举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745356.shtml",
-        "publishedAt": "2026-12-09T10:38:19.000+08:00"
+        "title": "生物制造，哪些增长点将被激发？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745363.shtml",
+        "publishedAt": "2026-12-09T10:48:12.000+08:00"
       },
       {
-        "title": "国台办：民进党当局应尽快取消大陆电影在台公映的严苛限制",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745332.shtml",
-        "publishedAt": "2026-12-09T10:34:39.000+08:00"
+        "title": "国台办：欢迎台湾文艺工作者、作家加入大陆文艺社团",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745361.shtml",
+        "publishedAt": "2026-12-09T10:46:56.000+08:00"
       },
       {
-        "title": "【中国那些事儿】学蜡染、练咏春……“Skillcation”打开中外游客旅行新方式",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745354.shtml",
-        "publishedAt": "2026-12-09T10:34:07.000+08:00"
+        "title": "金价反弹，记者实探水贝黄金市场：有人一次性买二三百克黄金，检测要排队",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745360.shtml",
+        "publishedAt": "2026-12-09T10:45:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:46:54.134+08:00",
+    "fetchedAt": "2026-12-09T10:57:13.029+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T10:46:54.797+08:00",
+      "fetchedAt": "2026-12-09T10:57:13.750+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,10 +69,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 34,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:46:54.799+08:00",
+      "fetchedAt": "2026-12-09T10:57:13.753+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:46:54.809+08:00",
+      "fetchedAt": "2026-12-09T10:57:13.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:46:54.810+08:00",
+      "fetchedAt": "2026-12-09T10:57:13.763+08:00",
       "error": "未启用",
       "disabled": true
     }
