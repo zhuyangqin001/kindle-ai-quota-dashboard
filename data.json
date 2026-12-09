@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:35:36.324+08:00",
+  "updatedAt": "2026-12-09T09:45:46.806+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@
     "tempC": 8.3,
     "feelsLikeC": 5.6,
     "humidity": 94,
-    "windKph": 13.3,
+    "windKph": 13.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T09:35:36.324+08:00",
+    "observedAt": "2026-12-09T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T09:45:46.806+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月9日人民币对美元中间价报6.7081 下调19个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745278.shtml",
-        "publishedAt": "2026-12-09T09:29:46.000+08:00"
+        "title": "A股开盘：超4000只个股飘绿，三大指数集体低开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745296.shtml",
+        "publishedAt": "2026-12-09T09:37:36.000+08:00"
       },
       {
-        "title": "流感进入高发期，三种毒株同时活跃 专家提醒：明确病原再精准用药",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745283.shtml",
-        "publishedAt": "2026-12-09T09:27:32.000+08:00"
+        "title": "珠海航展重要提醒：雨势较大，适当调整参展参观安排",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745286.shtml",
+        "publishedAt": "2026-12-09T09:35:48.000+08:00"
       },
       {
-        "title": "中国代表在联合国人权理事会涉缅甸特别会议呼吁妥善解决若开邦问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745277.shtml",
-        "publishedAt": "2026-12-09T09:24:45.000+08:00"
+        "title": "斗鱼Q3毛利率同比改善，沉淀业务底盘重视财务韧性",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745288.shtml",
+        "publishedAt": "2026-12-09T09:34:20.000+08:00"
       },
       {
-        "title": "AI微短剧爆发式增长，如何从流量狂欢到技术向善",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745280.shtml",
-        "publishedAt": "2026-12-09T09:23:41.000+08:00"
+        "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+        "publishedAt": "2026-12-09T09:33:32.000+08:00"
       },
       {
-        "title": "同框2026｜镜头定格下那些跨越山海的相遇",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213350.shtml",
-        "publishedAt": "2026-12-09T09:21:36.000+08:00"
+        "title": "2026年11月份居民消费价格同比上涨0.6%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745289.shtml",
+        "publishedAt": "2026-12-09T09:32:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T09:35:33.782+08:00",
+    "fetchedAt": "2026-12-09T09:45:44.260+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T09:35:34.523+08:00",
+      "fetchedAt": "2026-12-09T09:45:44.939+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T09:35:34.525+08:00",
+      "fetchedAt": "2026-12-09T09:45:44.942+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T09:35:34.532+08:00",
+      "fetchedAt": "2026-12-09T09:45:44.951+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T09:35:34.532+08:00",
+      "fetchedAt": "2026-12-09T09:45:44.951+08:00",
       "error": "未启用",
       "disabled": true
     }
