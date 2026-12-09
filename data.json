@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:12:52.258+08:00",
+  "updatedAt": "2026-12-09T15:23:12.736+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 9.6,
     "feelsLikeC": 6.4,
     "humidity": 76,
-    "windKph": 14.5,
+    "windKph": 14.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T15:12:52.258+08:00",
+    "observedAt": "2026-12-09T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T15:23:12.736+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办：沈伯洋是伪君子",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745506.shtml",
-        "publishedAt": "2026-12-09T15:10:58.000+08:00"
+        "title": "VR演唱会、赛事直播、AI漫剧，影院还能看什么？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745527.shtml",
+        "publishedAt": "2026-12-09T15:21:55.000+08:00"
       },
       {
-        "title": "内蒙古林草碳普惠交易服务平台上线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745504.shtml",
-        "publishedAt": "2026-12-09T15:10:12.000+08:00"
+        "title": "筑梦赣西锂乡 善行汇聚力量——宜丰县工业园商会深耕本土、履责向善公益纪实",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745514.shtml",
+        "publishedAt": "2026-12-09T15:21:09.000+08:00"
       },
       {
-        "title": "西安多措并举深化精准治污 绿色生产与智慧监测协同发力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745503.shtml",
-        "publishedAt": "2026-12-09T15:09:34.000+08:00"
+        "title": "国台办：欢迎更多台湾文艺工作者、作家加入大陆文艺社团",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745511.shtml",
+        "publishedAt": "2026-12-09T15:19:59.000+08:00"
       },
       {
-        "title": "A股收评：超4400只个股飘绿，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745505.shtml",
-        "publishedAt": "2026-12-09T15:07:18.000+08:00"
+        "title": "国台办：“地狱景象”言论暴露美方一些势力险恶用心",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745510.shtml",
+        "publishedAt": "2026-12-09T15:18:41.000+08:00"
       },
       {
-        "title": "第一观察｜构筑起新时代的文艺高峰",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745499.shtml",
-        "publishedAt": "2026-12-09T15:01:20.000+08:00"
+        "title": "强冷空气携强降雨袭粤 珠海多地停课",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745509.shtml",
+        "publishedAt": "2026-12-09T15:18:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T15:12:47.471+08:00",
+    "fetchedAt": "2026-12-09T15:23:06.671+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T15:12:48.233+08:00",
+      "fetchedAt": "2026-12-09T15:23:07.413+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@
         }
       ],
       "fetchedAt": "2026-12-09T15:12:48.236+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-09T15:23:07.416+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T15:12:48.246+08:00",
+      "fetchedAt": "2026-12-09T15:23:07.425+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T15:12:48.247+08:00",
+      "fetchedAt": "2026-12-09T15:23:07.425+08:00",
       "error": "未启用",
       "disabled": true
     }
