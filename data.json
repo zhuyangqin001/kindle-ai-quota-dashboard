@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:16:20.196+08:00",
+  "updatedAt": "2026-12-09T10:26:32.397+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-09T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:16:20.196+08:00",
+    "fetchedAt": "2026-12-09T10:26:32.397+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广州市委全会：以深度融合推动产业科技互促双强",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745315.shtml",
-        "publishedAt": "2026-12-09T10:06:34.000+08:00"
+        "title": "开启金砖合作第三个“金色十年”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745336.shtml",
+        "publishedAt": "2026-12-09T10:19:00.000+08:00"
       },
       {
-        "title": "精准惩治新型隐性腐败 最高检发布金融领域职务犯罪典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745323.shtml",
-        "publishedAt": "2026-12-09T10:06:00.000+08:00"
+        "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745335.shtml",
+        "publishedAt": "2026-12-09T10:17:34.000+08:00"
       },
       {
-        "title": "“九大模块”构建新框架 规则互认升级东盟数字生态",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-09/10745321.shtml",
-        "publishedAt": "2026-12-09T10:04:54.000+08:00"
+        "title": "教主播人设造假，机构也要担责",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745334.shtml",
+        "publishedAt": "2026-12-09T10:17:08.000+08:00"
       },
       {
-        "title": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745311.shtml",
-        "publishedAt": "2026-12-09T10:03:34.000+08:00"
+        "title": "外贸连续9月超过4万亿元，中国制造惠及世界",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745333.shtml",
+        "publishedAt": "2026-12-09T10:16:52.000+08:00"
       },
       {
-        "title": "浙川协作三十载：山海携手探寻区域协同共赢之路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745309.shtml",
-        "publishedAt": "2026-12-09T09:58:57.000+08:00"
+        "title": "三十年“四次创业”科伦集团：“做难而正确的事”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745328.shtml",
+        "publishedAt": "2026-12-09T10:14:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:16:17.679+08:00",
+    "fetchedAt": "2026-12-09T10:26:28.837+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T10:16:18.388+08:00",
+      "fetchedAt": "2026-12-09T10:26:29.586+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 3,
-          "resetAt": "2026-12-09T13:04:20.000+08:00"
+          "resetAt": "2026-12-09T13:04:21.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:16:18.392+08:00",
+      "fetchedAt": "2026-12-09T10:26:29.589+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:16:18.401+08:00",
+      "fetchedAt": "2026-12-09T10:26:29.598+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T10:16:18.401+08:00",
+      "fetchedAt": "2026-12-09T10:26:29.598+08:00",
       "error": "未启用",
       "disabled": true
     }
