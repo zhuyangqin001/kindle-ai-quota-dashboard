@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T17:56:16.317+08:00",
+  "updatedAt": "2026-12-09T18:06:28.788+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.2,
-    "feelsLikeC": 6.3,
+    "tempC": 9.1,
+    "feelsLikeC": 6.2,
     "humidity": 77,
-    "windKph": 11.7,
+    "windKph": 11.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T17:56:16.317+08:00",
+    "observedAt": "2026-12-09T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T18:06:28.789+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "安徽省政协原党组成员、副主席姚玉舟严重违纪违法被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745668.shtml",
+        "publishedAt": "2026-12-09T18:02:49.000+08:00"
+      },
+      {
+        "title": "国家国防科工局原党组成员、副局长卞志刚严重违纪违法被开除党籍和公职",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745666.shtml",
+        "publishedAt": "2026-12-09T18:01:49.000+08:00"
+      },
+      {
+        "title": "江苏省侨界青年未来产业交流实践活动在无锡举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745653.shtml",
+        "publishedAt": "2026-12-09T17:59:21.000+08:00"
+      },
       {
         "title": "（乡村行·看振兴）福建大田：雪山萝卜采收忙 高山“双宝”成富民产业",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745654.shtml",
@@ -28,24 +43,9 @@
         "title": "湖北恩施：从“远客难至”到“客满山乡”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745652.shtml",
         "publishedAt": "2026-12-09T17:50:41.000+08:00"
-      },
-      {
-        "title": "山区企业如何破解引才困境？畲乡景宁探索人才共享机制",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745651.shtml",
-        "publishedAt": "2026-12-09T17:50:25.000+08:00"
-      },
-      {
-        "title": "两岸种苗厦门“联姻” 从“单向输入”到“两向奔赴”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745650.shtml",
-        "publishedAt": "2026-12-09T17:49:27.000+08:00"
-      },
-      {
-        "title": "欧美同学会第四届国际智库论坛在深圳开幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745649.shtml",
-        "publishedAt": "2026-12-09T17:46:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T17:56:12.962+08:00",
+    "fetchedAt": "2026-12-09T18:06:25.678+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T17:56:13.711+08:00",
+      "fetchedAt": "2026-12-09T18:06:26.449+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 14,
-          "resetAt": "2026-12-09T18:06:05.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-09T23:06:28.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T17:56:13.714+08:00",
+      "fetchedAt": "2026-12-09T18:06:26.452+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T17:56:13.724+08:00",
+      "fetchedAt": "2026-12-09T18:06:26.463+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T17:56:13.724+08:00",
+      "fetchedAt": "2026-12-09T18:06:26.463+08:00",
       "error": "未启用",
       "disabled": true
     }
