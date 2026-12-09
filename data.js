@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T11:28:02.667+08:00",
+  "updatedAt": "2026-12-09T11:38:16.844+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.3,
-    "feelsLikeC": 6.7,
+    "tempC": 9.2,
+    "feelsLikeC": 6.5,
     "humidity": 84,
-    "windKph": 12.1,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T11:28:02.668+08:00",
+    "observedAt": "2026-12-09T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T11:38:16.844+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海外赤子赓续长征精神 泰国海外侨团开展纪念红军长征胜利90周年活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745387.shtml",
-        "publishedAt": "2026-12-09T11:22:50.000+08:00"
+        "title": "中国公安机关摧毁一个向境外非法销售敏感化学品违法犯罪网络",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745396.shtml",
+        "publishedAt": "2026-12-09T11:29:48.000+08:00"
       },
       {
-        "title": "勇毅前行开新局——2026年中国经济回望丨我国持续推进高水平对外开放",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745390.shtml",
-        "publishedAt": "2026-12-09T11:22:16.000+08:00"
+        "title": "锐意进取 稳健前行——“十五五”开局之年高质量发展扎实推进",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745397.shtml",
+        "publishedAt": "2026-12-09T11:28:56.000+08:00"
       },
       {
-        "title": "网传家电以旧换新补贴“额度告急” 是真的吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745389.shtml",
-        "publishedAt": "2026-12-09T11:21:56.000+08:00"
+        "title": "中非人文交流纪录片《同心而行》先导片",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745348.shtml",
+        "publishedAt": "2026-12-09T11:28:56.000+08:00"
       },
       {
-        "title": "云岭动态第五十八期",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745386.shtml",
-        "publishedAt": "2026-12-09T11:21:44.000+08:00"
+        "title": "趋同交易有了基准 惩治内幕交易与“老鼠仓”新规拟出台",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745394.shtml",
+        "publishedAt": "2026-12-09T11:27:02.000+08:00"
       },
       {
-        "title": "明年经济工作，“稳”是关键字",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745388.shtml",
-        "publishedAt": "2026-12-09T11:20:56.000+08:00"
+        "title": "把准经济工作正确政治方向",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745392.shtml",
+        "publishedAt": "2026-12-09T11:25:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T11:27:59.080+08:00",
+    "fetchedAt": "2026-12-09T11:38:14.144+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T11:27:59.717+08:00",
+      "fetchedAt": "2026-12-09T11:38:14.887+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
+          "usedPct": 23,
           "resetAt": "2026-12-09T13:04:20.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 34,
+          "usedPct": 37,
           "resetAt": "2026-12-10T19:47:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T11:27:59.720+08:00",
+      "fetchedAt": "2026-12-09T11:38:14.891+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T11:27:59.730+08:00",
+      "fetchedAt": "2026-12-09T11:38:14.901+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T11:27:59.730+08:00",
+      "fetchedAt": "2026-12-09T11:38:14.901+08:00",
       "error": "未启用",
       "disabled": true
     }
