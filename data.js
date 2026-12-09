@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T15:23:12.736+08:00",
+  "updatedAt": "2026-12-09T15:43:43.270+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.6,
+    "tempC": 9.5,
     "feelsLikeC": 6.4,
     "humidity": 76,
-    "windKph": 14.1,
+    "windKph": 13.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-09T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T15:23:12.736+08:00",
+    "observedAt": "2026-12-09T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T15:43:43.270+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "VR演唱会、赛事直播、AI漫剧，影院还能看什么？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745527.shtml",
-        "publishedAt": "2026-12-09T15:21:55.000+08:00"
+        "title": "醉驾撞树翻车找人顶包 谎言当场露了馅",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745526.shtml",
+        "publishedAt": "2026-12-09T15:37:26.000+08:00"
       },
       {
-        "title": "筑梦赣西锂乡 善行汇聚力量——宜丰县工业园商会深耕本土、履责向善公益纪实",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745514.shtml",
-        "publishedAt": "2026-12-09T15:21:09.000+08:00"
+        "title": "房企以“五年回购”为噱头非法集资九百余万元",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745501.shtml",
+        "publishedAt": "2026-12-09T15:36:28.000+08:00"
       },
       {
-        "title": "国台办：欢迎更多台湾文艺工作者、作家加入大陆文艺社团",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745511.shtml",
-        "publishedAt": "2026-12-09T15:19:59.000+08:00"
+        "title": "吉林市召开铸牢中华民族共同体意识思政课程建设交流研讨会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745543.shtml",
+        "publishedAt": "2026-12-09T15:35:13.000+08:00"
       },
       {
-        "title": "国台办：“地狱景象”言论暴露美方一些势力险恶用心",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745510.shtml",
-        "publishedAt": "2026-12-09T15:18:41.000+08:00"
+        "title": "阎崇年推出四十二万字新作 解读功过交织的历史面相",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745528.shtml",
+        "publishedAt": "2026-12-09T15:33:39.000+08:00"
       },
       {
-        "title": "强冷空气携强降雨袭粤 珠海多地停课",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745509.shtml",
-        "publishedAt": "2026-12-09T15:18:09.000+08:00"
+        "title": "云南勐腊县多方联动，救助一只被困中华鬣羚",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745525.shtml",
+        "publishedAt": "2026-12-09T15:32:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T15:23:06.671+08:00",
+    "fetchedAt": "2026-12-09T15:43:33.388+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T15:23:07.413+08:00",
+      "fetchedAt": "2026-12-09T15:43:34.133+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,13 +69,11 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 44,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T15:12:48.236+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-09T15:23:07.416+08:00"
+      "fetchedAt": "2026-12-09T15:43:34.136+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T15:23:07.425+08:00",
+      "fetchedAt": "2026-12-09T15:43:34.145+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T15:23:07.425+08:00",
+      "fetchedAt": "2026-12-09T15:43:34.146+08:00",
       "error": "未启用",
       "disabled": true
     }
