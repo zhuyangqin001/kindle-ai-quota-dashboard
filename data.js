@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T23:04:02.424+08:00",
+  "updatedAt": "2026-12-09T23:14:21.890+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-09T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T23:04:02.424+08:00",
+    "fetchedAt": "2026-12-09T23:14:21.890+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "第三十四届台湾民情学术研讨会在西安举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745854.shtml",
+        "publishedAt": "2026-12-09T23:05:06.000+08:00"
+      },
       {
         "title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中新网评：顺丰网点岂能沦为坑老骗局的便利通道",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml",
         "publishedAt": "2026-12-09T22:37:02.000+08:00"
-      },
-      {
-        "title": "《南亚营商环境报告2025/2026》在云南发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml",
-        "publishedAt": "2026-12-09T22:36:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T23:03:56.549+08:00",
+    "fetchedAt": "2026-12-09T23:14:17.168+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-09T23:03:57.141+08:00",
+      "fetchedAt": "2026-12-09T23:14:17.892+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,13 +69,11 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 53,
-          "resetAt": "2026-12-10T19:47:21.000+08:00"
+          "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:53:40.102+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-09T23:03:57.144+08:00"
+      "fetchedAt": "2026-12-09T23:14:17.895+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T23:03:57.153+08:00",
+      "fetchedAt": "2026-12-09T23:14:17.905+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-09T23:03:57.154+08:00",
+      "fetchedAt": "2026-12-09T23:14:17.905+08:00",
       "error": "未启用",
       "disabled": true
     }
