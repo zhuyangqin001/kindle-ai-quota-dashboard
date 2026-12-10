@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T20:16:31.517+08:00",
+  "updatedAt": "2026-12-10T20:27:33.488+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.3,
-    "feelsLikeC": 6.2,
+    "feelsLikeC": 6.7,
     "humidity": 67,
-    "windKph": 10.3,
-    "windDir": "西北风",
+    "windKph": 7.2,
+    "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-10T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T20:16:31.518+08:00",
+    "fetchedAt": "2026-12-10T20:27:33.488+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml",
-        "publishedAt": "2026-12-10T20:08:07.000+08:00"
+        "title": "河北任丘就业增收“有门路” “技能照亮前程”惠及4000人",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746428.shtml",
+        "publishedAt": "2026-12-10T20:15:31.000+08:00"
       },
       {
-        "title": "上海统一战线推动民营企业家向新而行、引领时代",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746421.shtml",
-        "publishedAt": "2026-12-10T20:07:33.000+08:00"
+        "title": "2026中国（贵州）—东盟国际民间科技人文交流活动在贵阳启幕",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10746429.shtml",
+        "publishedAt": "2026-12-10T20:13:19.000+08:00"
       },
       {
-        "title": "福建明溪首次记录中华秋沙鸭影像 印证湿地生态持续向好",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746420.shtml",
-        "publishedAt": "2026-12-10T20:06:33.000+08:00"
+        "title": "天津组建津贸集团 助力通道经济向港口经济跃升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746427.shtml",
+        "publishedAt": "2026-12-10T20:12:07.000+08:00"
       },
       {
-        "title": "我国牵头的鲍鱼繁育养殖ISO国际标准成功立项",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746384.shtml",
-        "publishedAt": "2026-12-10T20:04:57.000+08:00"
+        "title": "北京亦庄综合保税区进出口总额突破176亿 共享保税维修检测平台投入使用",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746426.shtml",
+        "publishedAt": "2026-12-10T20:11:29.000+08:00"
       },
       {
-        "title": "“江村故事的世界回响”中英学术交流活动在伦敦举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746405.shtml",
-        "publishedAt": "2026-12-10T20:02:20.000+08:00"
+        "title": "WCBA：陕西榆林天泽女篮斩获开局两连胜 将迎榆林主场首战",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746425.shtml",
+        "publishedAt": "2026-12-10T20:11:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T20:16:10.755+08:00",
+    "fetchedAt": "2026-12-10T20:27:12.738+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T20:16:11.503+08:00",
+      "fetchedAt": "2026-12-10T20:27:13.474+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T20:16:11.506+08:00"
+      "lastAttemptAt": "2026-12-10T20:27:13.477+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:16:11.515+08:00",
+      "fetchedAt": "2026-12-10T20:27:13.486+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:16:11.515+08:00",
+      "fetchedAt": "2026-12-10T20:27:13.486+08:00",
       "error": "未启用",
       "disabled": true
     }
