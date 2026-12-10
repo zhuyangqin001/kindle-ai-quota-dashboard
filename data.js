@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T23:13:14.058+08:00",
+  "updatedAt": "2026-12-10T23:24:17.386+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 8.4,
-    "feelsLikeC": 6,
+    "feelsLikeC": 6.1,
     "humidity": 74,
-    "windKph": 6,
+    "windKph": 5.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T23:13:14.059+08:00",
+    "observedAt": "2026-12-10T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T23:24:17.386+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一张贴纸“造”出微缩世界 浙江龙港“造景贴纸”走俏市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746561.shtml",
+        "publishedAt": "2026-12-10T23:12:41.000+08:00"
+      },
       {
         "title": "拓外资合作新机遇 广东外商投资企业（汕头）合作交流会举行",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746560.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "海内外专家学者在香港探讨气候变化与城市韧性",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746554.shtml",
         "publishedAt": "2026-12-10T23:07:55.000+08:00"
-      },
-      {
-        "title": "云南迪庆：藏于日常光阴里的非遗技艺",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746552.shtml",
-        "publishedAt": "2026-12-10T23:06:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T23:12:53.208+08:00",
+    "fetchedAt": "2026-12-10T23:23:56.634+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T23:12:54.043+08:00",
+      "fetchedAt": "2026-12-10T23:23:57.371+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T23:12:54.046+08:00"
+      "lastAttemptAt": "2026-12-10T23:23:57.374+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T23:12:54.056+08:00",
+      "fetchedAt": "2026-12-10T23:23:57.384+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T23:12:54.057+08:00",
+      "fetchedAt": "2026-12-10T23:23:57.384+08:00",
       "error": "未启用",
       "disabled": true
     }
