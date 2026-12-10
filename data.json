@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T00:44:35.117+08:00",
+  "updatedAt": "2026-12-11T01:00:32.079+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 8.4,
     "feelsLikeC": 6.1,
-    "humidity": 74,
-    "windKph": 6,
+    "humidity": 75,
+    "windKph": 6.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T00:44:35.117+08:00",
+    "observedAt": "2026-12-11T01:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T01:00:32.079+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-10T23:55:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T00:44:14.372+08:00",
+    "fetchedAt": "2026-12-11T01:00:11.322+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T00:44:15.103+08:00",
+      "fetchedAt": "2026-12-11T01:00:12.063+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T00:44:15.106+08:00"
+      "lastAttemptAt": "2026-12-11T01:00:12.067+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T00:44:15.115+08:00",
+      "fetchedAt": "2026-12-11T01:00:12.076+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T00:44:15.115+08:00",
+      "fetchedAt": "2026-12-11T01:00:12.077+08:00",
       "error": "未启用",
       "disabled": true
     }
