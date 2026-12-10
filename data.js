@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T17:15:30.033+08:00",
+  "updatedAt": "2026-12-10T17:26:30.560+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-10T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T17:15:30.034+08:00",
+    "fetchedAt": "2026-12-10T17:26:30.561+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中央最新部署！读懂明年经济三大关键信号",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746297.shtml",
-        "publishedAt": "2026-12-10T17:11:27.000+08:00"
+        "title": "山东荣成冬日“松弛观鸟”走热",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746307.shtml",
+        "publishedAt": "2026-12-10T17:21:46.000+08:00"
       },
       {
-        "title": "印度特伦甘纳邦尼帕病毒感染已致5人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746244.shtml",
-        "publishedAt": "2026-12-10T17:08:15.000+08:00"
+        "title": "“佩戴现代艺术：黛安·维内艺术家首饰收藏展”亮相嘉德艺术中心",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746303.shtml",
+        "publishedAt": "2026-12-10T17:20:04.000+08:00"
       },
       {
-        "title": "哈萨克斯坦前11个月GDP增4.7% 制造业增速创16年新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746278.shtml",
-        "publishedAt": "2026-12-10T17:07:25.000+08:00"
+        "title": "加入世贸组织25年中国经济总量增长超11倍",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746305.shtml",
+        "publishedAt": "2026-12-10T17:19:56.000+08:00"
       },
       {
-        "title": "重点布局机器人等前沿赛道 第四批创新联合体公布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746292.shtml",
-        "publishedAt": "2026-12-10T17:05:43.000+08:00"
+        "title": "黄土沟壑寻真相：西安法院实地勘验厘清知产案件迷局",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-10/10746300.shtml",
+        "publishedAt": "2026-12-10T17:17:48.000+08:00"
       },
       {
-        "title": "从喝热水到来华旅游 中式生活何以走红海外",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746290.shtml",
-        "publishedAt": "2026-12-10T17:04:43.000+08:00"
+        "title": "第五届深圳核博会全景呈现产业链前沿成果",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746299.shtml",
+        "publishedAt": "2026-12-10T17:17:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T17:15:09.281+08:00",
+    "fetchedAt": "2026-12-10T17:26:09.797+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T17:15:10.018+08:00",
+      "fetchedAt": "2026-12-10T17:26:10.547+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T17:15:10.021+08:00"
+      "lastAttemptAt": "2026-12-10T17:26:10.550+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:15:10.031+08:00",
+      "fetchedAt": "2026-12-10T17:26:10.559+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:15:10.031+08:00",
+      "fetchedAt": "2026-12-10T17:26:10.560+08:00",
       "error": "未启用",
       "disabled": true
     }
