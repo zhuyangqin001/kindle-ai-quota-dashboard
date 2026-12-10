@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T21:05:29.610+08:00",
+  "updatedAt": "2026-12-10T21:16:28.824+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.6,
-    "feelsLikeC": 6.1,
+    "tempC": 8.5,
+    "feelsLikeC": 6,
     "humidity": 73,
     "windKph": 7.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T21:05:29.611+08:00",
+    "observedAt": "2026-12-10T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T21:16:28.824+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南万宁“一月八赛、山海联动” 滨海运动城市IP凸显",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746450.shtml",
-        "publishedAt": "2026-12-10T20:47:09.000+08:00"
+        "title": "百余位境外采购商赴辽宁寻商机",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746460.shtml",
+        "publishedAt": "2026-12-10T21:09:38.000+08:00"
       },
       {
-        "title": "全球最大级别甲醇双燃料集装箱船从江苏南通出江试航",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746448.shtml",
-        "publishedAt": "2026-12-10T20:47:07.000+08:00"
+        "title": "商务部：中方愿与各方就产业补贴问题加强沟通",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746461.shtml",
+        "publishedAt": "2026-12-10T21:09:30.000+08:00"
       },
       {
-        "title": "云南昆明：一河见美景 滇朴披金甲",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746447.shtml",
-        "publishedAt": "2026-12-10T20:47:07.000+08:00"
+        "title": "辽宁：政银企合作推动文旅产业高质量发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746473.shtml",
+        "publishedAt": "2026-12-10T21:09:06.000+08:00"
       },
       {
-        "title": "山西省消协发布七方面乡村消费提示 涉及农资选购、直播带货等",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746446.shtml",
-        "publishedAt": "2026-12-10T20:47:05.000+08:00"
+        "title": "海南环岛旅游公路自行车赛收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746472.shtml",
+        "publishedAt": "2026-12-10T21:09:04.000+08:00"
       },
       {
-        "title": "共筑陆海联动大通道 2026共建共用新亚欧陆海联运通道恳谈会在连云港举行",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-10/10746444.shtml",
-        "publishedAt": "2026-12-10T20:47:03.000+08:00"
+        "title": "上海小洋山北作业区又一码头投产运营 每年新增通过能力150万标箱",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746471.shtml",
+        "publishedAt": "2026-12-10T21:09:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T21:05:08.866+08:00",
+    "fetchedAt": "2026-12-10T21:16:08.240+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T21:05:09.595+08:00",
+      "fetchedAt": "2026-12-10T21:16:08.811+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T21:05:09.598+08:00"
+      "lastAttemptAt": "2026-12-10T21:16:08.813+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T21:05:09.608+08:00",
+      "fetchedAt": "2026-12-10T21:16:08.820+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T21:05:09.608+08:00",
+      "fetchedAt": "2026-12-10T21:16:08.820+08:00",
       "error": "未启用",
       "disabled": true
     }
