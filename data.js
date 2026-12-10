@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T07:39:21.268+08:00",
+  "updatedAt": "2026-12-11T07:52:03.675+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
-    "feelsLikeC": 6.2,
+    "tempC": 7.9,
+    "feelsLikeC": 6.3,
     "humidity": 80,
-    "windKph": 1.8,
-    "windDir": "东北风",
+    "windKph": 1.9,
+    "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T07:39:21.268+08:00",
+    "observedAt": "2026-12-11T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T07:52:03.675+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "CBA常规赛：北京首钢队战胜长白山恩都里队",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213641.shtml",
+        "publishedAt": "2026-12-11T07:45:48.000+08:00"
+      },
+      {
+        "title": "内塔尼亚胡，下台！艾森科特，任新总理；以色列政坛“一夜变天”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746627.shtml",
+        "publishedAt": "2026-12-11T07:44:55.000+08:00"
+      },
+      {
+        "title": "火车站内就能值机！还可享高铁票8折优惠！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746624.shtml",
+        "publishedAt": "2026-12-11T07:32:56.000+08:00"
+      },
       {
         "title": "冬天别错过这种应季水果 这样吃暖身又润燥",
         "url": "https://www.chinanews.com.cn/life/2026/12-11/10746623.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "特朗普签行政令：再提梁杰财遇害案，拟对严重暴力罪行未成年嫌犯按成人起诉",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746622.shtml",
         "publishedAt": "2026-12-11T07:23:40.000+08:00"
-      },
-      {
-        "title": "睡个好觉，有哪些好办法",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746620.shtml",
-        "publishedAt": "2026-12-11T07:17:03.000+08:00"
-      },
-      {
-        "title": "从军营走向权力巅峰，艾森科特凭什么击败内塔尼亚胡？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746621.shtml",
-        "publishedAt": "2026-12-11T07:16:55.000+08:00"
-      },
-      {
-        "title": "近300名美国师生在纽约参加“青春遇见中国”开放日活动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746618.shtml",
-        "publishedAt": "2026-12-11T07:00:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T07:39:00.532+08:00",
+    "fetchedAt": "2026-12-11T07:51:43.009+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T07:39:01.253+08:00",
+      "fetchedAt": "2026-12-11T07:51:43.661+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T07:39:01.256+08:00"
+      "lastAttemptAt": "2026-12-11T07:51:43.664+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T07:39:01.266+08:00",
+      "fetchedAt": "2026-12-11T07:51:43.673+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T07:39:01.266+08:00",
+      "fetchedAt": "2026-12-11T07:51:43.673+08:00",
       "error": "未启用",
       "disabled": true
     }
