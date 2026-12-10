@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T06:55:25.106+08:00",
+  "updatedAt": "2026-12-11T07:06:24.500+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.6,
-    "feelsLikeC": 5.8,
+    "tempC": 7.7,
+    "feelsLikeC": 5.9,
     "humidity": 80,
-    "windKph": 2.9,
+    "windKph": 2.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T06:55:25.106+08:00",
+    "observedAt": "2026-12-11T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T07:06:24.501+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "试飞前写下遗书、“升空不久意外就发生了”......空军试飞员亮相中国航展分享背后故事",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746617.shtml",
+        "publishedAt": "2026-12-11T06:53:08.000+08:00"
+      },
       {
         "title": "12月11日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-11/10746616.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "黎巴嫩总理发表电视讲话 强调维护国家安全",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746613.shtml",
         "publishedAt": "2026-12-11T05:56:05.000+08:00"
-      },
-      {
-        "title": "西藏阿里地区改则县发生3.9级地震 震源深度10千米",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746612.shtml",
-        "publishedAt": "2026-12-11T05:55:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T06:55:04.354+08:00",
+    "fetchedAt": "2026-12-11T07:06:03.749+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T06:55:05.091+08:00",
+      "fetchedAt": "2026-12-11T07:06:04.486+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T06:55:05.094+08:00"
+      "lastAttemptAt": "2026-12-11T07:06:04.490+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T06:55:05.103+08:00",
+      "fetchedAt": "2026-12-11T07:06:04.498+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T06:55:05.104+08:00",
+      "fetchedAt": "2026-12-11T07:06:04.499+08:00",
       "error": "未启用",
       "disabled": true
     }
