@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T17:37:30.282+08:00",
+  "updatedAt": "2026-12-10T17:48:30.620+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.1,
     "feelsLikeC": 7.1,
-    "humidity": 64,
-    "windKph": 10.4,
+    "humidity": 65,
+    "windKph": 10.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T17:37:30.282+08:00",
+    "observedAt": "2026-12-10T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T17:48:30.620+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "韩国国会通过最高法院院长弹劾案",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746191.shtml",
-        "publishedAt": "2026-12-10T17:31:48.000+08:00"
+        "title": "新疆兵团：冬羔生产迎高峰 特色养殖拓宽增收路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746326.shtml",
+        "publishedAt": "2026-12-10T17:42:45.000+08:00"
       },
       {
-        "title": "80万亿服务业需要怎样的金融创新？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746291.shtml",
-        "publishedAt": "2026-12-10T17:29:54.000+08:00"
+        "title": "周末大范围低温雨雪冰冻上线！雪线将跨过长江，南北方多地冷如三九",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746329.shtml",
+        "publishedAt": "2026-12-10T17:41:27.000+08:00"
       },
       {
-        "title": "北京发布供暖“升温令”：加大供热负荷 加强低温小区室温监测",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746310.shtml",
-        "publishedAt": "2026-12-10T17:29:08.000+08:00"
+        "title": "美食博主诬陷商家“调包活虾”，法院判了",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-10/10746210.shtml",
+        "publishedAt": "2026-12-10T17:40:01.000+08:00"
       },
       {
-        "title": "韩媒：韩国国会表决通过弹劾最高法院院长动议案",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746315.shtml",
-        "publishedAt": "2026-12-10T17:23:34.000+08:00"
+        "title": "锡林郭勒冬季雪原限定：牧民们开展“马背”选拔赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746239.shtml",
+        "publishedAt": "2026-12-10T17:36:47.000+08:00"
       },
       {
-        "title": "航展问天 掘金太空经济：我们离手机直连低轨宽带卫星，还差几步？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746314.shtml",
-        "publishedAt": "2026-12-10T17:23:02.000+08:00"
+        "title": "仅约15株 云南富宁发现极危新物种",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746325.shtml",
+        "publishedAt": "2026-12-10T17:36:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T17:37:09.527+08:00",
+    "fetchedAt": "2026-12-10T17:48:09.867+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T17:37:10.267+08:00",
+      "fetchedAt": "2026-12-10T17:48:10.606+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T17:37:10.270+08:00"
+      "lastAttemptAt": "2026-12-10T17:48:10.609+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:37:10.279+08:00",
+      "fetchedAt": "2026-12-10T17:48:10.618+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:37:10.280+08:00",
+      "fetchedAt": "2026-12-10T17:48:10.619+08:00",
       "error": "未启用",
       "disabled": true
     }
