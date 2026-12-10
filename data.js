@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T23:02:14.532+08:00",
+  "updatedAt": "2026-12-10T23:13:14.058+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-10T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T23:02:14.532+08:00",
+    "fetchedAt": "2026-12-10T23:13:14.059+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "上海宗教界聚力以文化润教厚植我国宗教中国化根基",
-        "url": "https://www.chinanews.com.cn/zj/2026/12-10/10746548.shtml",
-        "publishedAt": "2026-12-10T22:55:26.000+08:00"
+        "title": "拓外资合作新机遇 广东外商投资企业（汕头）合作交流会举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746560.shtml",
+        "publishedAt": "2026-12-10T23:11:41.000+08:00"
       },
       {
-        "title": "都江堰通报女子赵公山失联情况 已找到无生命体征",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746547.shtml",
-        "publishedAt": "2026-12-10T22:53:58.000+08:00"
+        "title": "“企呼即应、接诉即办” 海南儋州以改革活水护航企业发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746557.shtml",
+        "publishedAt": "2026-12-10T23:09:41.000+08:00"
       },
       {
-        "title": "台湾歌手吴克群：走过各地，多了“家人”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746559.shtml",
-        "publishedAt": "2026-12-10T22:53:30.000+08:00"
+        "title": "2027年粤港澳大湾区灯会（庙会）元旦亮灯",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746556.shtml",
+        "publishedAt": "2026-12-10T23:08:47.000+08:00"
       },
       {
-        "title": "广州地铁将再开两条新段 “硬骨头”车站建筑面积为标准站三倍",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746546.shtml",
-        "publishedAt": "2026-12-10T22:52:52.000+08:00"
+        "title": "海内外专家学者在香港探讨气候变化与城市韧性",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746554.shtml",
+        "publishedAt": "2026-12-10T23:07:55.000+08:00"
       },
       {
-        "title": "深圳统一战线主题文艺展演启动 重现文化名人大营救场景",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746545.shtml",
-        "publishedAt": "2026-12-10T22:51:54.000+08:00"
+        "title": "云南迪庆：藏于日常光阴里的非遗技艺",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746552.shtml",
+        "publishedAt": "2026-12-10T23:06:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T23:01:53.802+08:00",
+    "fetchedAt": "2026-12-10T23:12:53.208+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T23:01:54.518+08:00",
+      "fetchedAt": "2026-12-10T23:12:54.043+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T23:01:54.521+08:00"
+      "lastAttemptAt": "2026-12-10T23:12:54.046+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T23:01:54.530+08:00",
+      "fetchedAt": "2026-12-10T23:12:54.056+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T23:01:54.531+08:00",
+      "fetchedAt": "2026-12-10T23:12:54.057+08:00",
       "error": "未启用",
       "disabled": true
     }
