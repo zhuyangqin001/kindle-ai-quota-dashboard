@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T21:59:25.472+08:00",
+  "updatedAt": "2026-12-10T22:11:51.477+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 8.4,
-    "feelsLikeC": 6,
-    "humidity": 73,
-    "windKph": 6.9,
+    "feelsLikeC": 5.9,
+    "humidity": 74,
+    "windKph": 6.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T21:59:25.472+08:00",
+    "observedAt": "2026-12-10T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T22:11:51.478+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京新春音乐会将在小年夜如约而至 曲目凸显民族特色",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746483.shtml",
-        "publishedAt": "2026-12-10T21:51:36.000+08:00"
+        "title": "宇树科技王兴兴：机器人未来可能免费提供服务",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746512.shtml",
+        "publishedAt": "2026-12-10T22:05:51.000+08:00"
       },
       {
-        "title": "青藏高原首个国家中医区域医疗中心即将开诊",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746475.shtml",
-        "publishedAt": "2026-12-10T21:51:28.000+08:00"
+        "title": "衢丽铁路建设迎关键突破 智能技术助万吨梁体精准“转身”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746505.shtml",
+        "publishedAt": "2026-12-10T22:05:41.000+08:00"
       },
       {
-        "title": "以高质量发展促进居民增收",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746509.shtml",
-        "publishedAt": "2026-12-10T21:48:46.000+08:00"
+        "title": "广东珠海：俄罗斯联邦空天军“勇士”飞行表演队蓝天炫技",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746489.shtml",
+        "publishedAt": "2026-12-10T22:03:31.000+08:00"
       },
       {
-        "title": "内蒙古高校30名师生赴民族文化宫、蒙藏学校旧址开展研学",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746474.shtml",
-        "publishedAt": "2026-12-10T21:47:48.000+08:00"
+        "title": "东西问丨吐送江·依明：敦煌胡语文献何以见证中华文明多元一体？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-10/10746507.shtml",
+        "publishedAt": "2026-12-10T22:03:09.000+08:00"
       },
       {
-        "title": "西宁至成都铁路四川段玛莫柯2号隧道贯通",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746468.shtml",
-        "publishedAt": "2026-12-10T21:46:32.000+08:00"
+        "title": "四川攀枝花美丽异木棉盛放引游人",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746482.shtml",
+        "publishedAt": "2026-12-10T22:02:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T21:59:04.724+08:00",
+    "fetchedAt": "2026-12-10T22:11:30.768+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T21:59:05.457+08:00",
+      "fetchedAt": "2026-12-10T22:11:31.463+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T21:59:05.461+08:00"
+      "lastAttemptAt": "2026-12-10T22:11:31.467+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T21:59:05.470+08:00",
+      "fetchedAt": "2026-12-10T22:11:31.476+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T21:59:05.470+08:00",
+      "fetchedAt": "2026-12-10T22:11:31.476+08:00",
       "error": "未启用",
       "disabled": true
     }
