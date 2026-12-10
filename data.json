@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:34:28.190+08:00",
+  "updatedAt": "2026-12-10T18:45:27.699+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 9.9,
     "feelsLikeC": 7.1,
     "humidity": 66,
-    "windKph": 9.1,
-    "windDir": "北风",
+    "windKph": 8.8,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T18:34:28.191+08:00",
+    "observedAt": "2026-12-10T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T18:45:27.700+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "宁夏财政厅原副厅长朱剑被提起公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746350.shtml",
+        "publishedAt": "2026-12-10T18:36:52.000+08:00"
+      },
+      {
+        "title": "我国提出的IEC农业生产系统电气化技术委员会正式成立",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746351.shtml",
+        "publishedAt": "2026-12-10T18:35:08.000+08:00"
+      },
       {
         "title": "美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746345.shtml",
@@ -33,19 +43,9 @@
         "title": "我国牵头的鲍鱼繁育养殖ISO国际标准成功立项",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746344.shtml",
         "publishedAt": "2026-12-10T18:04:32.000+08:00"
-      },
-      {
-        "title": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
-        "publishedAt": "2026-12-10T18:00:12.000+08:00"
-      },
-      {
-        "title": "“滇批”里的国防线——抗战烽火中的信义与廉洁",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746323.shtml",
-        "publishedAt": "2026-12-10T18:00:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T18:34:07.446+08:00",
+    "fetchedAt": "2026-12-10T18:45:06.973+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T18:34:08.178+08:00",
+      "fetchedAt": "2026-12-10T18:45:07.684+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T18:34:08.181+08:00"
+      "lastAttemptAt": "2026-12-10T18:45:07.688+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T18:34:08.190+08:00",
+      "fetchedAt": "2026-12-10T18:45:07.697+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T18:34:08.191+08:00",
+      "fetchedAt": "2026-12-10T18:45:07.697+08:00",
       "error": "未启用",
       "disabled": true
     }
