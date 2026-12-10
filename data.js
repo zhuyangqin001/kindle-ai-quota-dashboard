@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T22:27:52.882+08:00",
+  "updatedAt": "2026-12-10T22:40:08.873+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.4,
     "feelsLikeC": 6,
     "humidity": 74,
-    "windKph": 6.5,
+    "windKph": 6.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T22:27:52.882+08:00",
+    "observedAt": "2026-12-10T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T22:40:08.873+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第十六届中国航展最后一个专业观众日：运油-20A、运-20B、歼-11BS亮相",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746520.shtml",
-        "publishedAt": "2026-12-10T22:17:18.000+08:00"
+        "title": "世界花样滑冰大奖赛总决赛在重庆开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746522.shtml",
+        "publishedAt": "2026-12-10T22:30:26.000+08:00"
       },
       {
-        "title": "2026年“青春华章·青知讲说人”网络大思政课在京举行",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746504.shtml",
-        "publishedAt": "2026-12-10T22:07:55.000+08:00"
+        "title": "广西资源隘门界迎来今冬首场雾凇 冰雪仙境引客来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746521.shtml",
+        "publishedAt": "2026-12-10T22:27:50.000+08:00"
       },
       {
-        "title": "侨商侨领广西北部湾畔寻新机",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-10/10746487.shtml",
-        "publishedAt": "2026-12-10T22:06:37.000+08:00"
+        "title": "东西问丨短评：世界人权日，请让“梁杰财”们免于恐惧、平安回家",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-10/10746525.shtml",
+        "publishedAt": "2026-12-10T22:27:20.000+08:00"
       },
       {
-        "title": "侨商侨领广西探寻先进制造和文旅产业合作新机遇",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-10/10746486.shtml",
-        "publishedAt": "2026-12-10T22:06:35.000+08:00"
+        "title": "第十六届中国航展最后一个专业观众日：中国空军歼-20A亮相",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746530.shtml",
+        "publishedAt": "2026-12-10T22:24:06.000+08:00"
       },
       {
-        "title": "宇树科技王兴兴：机器人未来可能免费提供服务",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746512.shtml",
-        "publishedAt": "2026-12-10T22:05:51.000+08:00"
+        "title": "第十六届中国航展最后一个专业观众日：中国空军歼-35A亮相",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746532.shtml",
+        "publishedAt": "2026-12-10T22:23:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T22:27:32.193+08:00",
+    "fetchedAt": "2026-12-10T22:39:48.130+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T22:27:32.866+08:00",
+      "fetchedAt": "2026-12-10T22:39:48.859+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T22:27:32.870+08:00"
+      "lastAttemptAt": "2026-12-10T22:39:48.863+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T22:27:32.879+08:00",
+      "fetchedAt": "2026-12-10T22:39:48.872+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T22:27:32.880+08:00",
+      "fetchedAt": "2026-12-10T22:39:48.872+08:00",
       "error": "未启用",
       "disabled": true
     }
