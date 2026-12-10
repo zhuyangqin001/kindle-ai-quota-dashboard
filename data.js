@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T21:48:19.756+08:00",
+  "updatedAt": "2026-12-10T21:59:25.472+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-10T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T21:48:19.756+08:00",
+    "fetchedAt": "2026-12-10T21:59:25.472+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆铁路签约2027年协议运量2.14亿吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746465.shtml",
-        "publishedAt": "2026-12-10T21:41:36.000+08:00"
+        "title": "北京新春音乐会将在小年夜如约而至 曲目凸显民族特色",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746483.shtml",
+        "publishedAt": "2026-12-10T21:51:36.000+08:00"
       },
       {
-        "title": "海南万宁市发布暴雨红色预警",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml",
-        "publishedAt": "2026-12-10T21:40:28.000+08:00"
+        "title": "青藏高原首个国家中医区域医疗中心即将开诊",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746475.shtml",
+        "publishedAt": "2026-12-10T21:51:28.000+08:00"
       },
       {
-        "title": "中外专家杭州共话AI公共产品开放共享促技术向善",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746464.shtml",
-        "publishedAt": "2026-12-10T21:38:22.000+08:00"
+        "title": "以高质量发展促进居民增收",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746509.shtml",
+        "publishedAt": "2026-12-10T21:48:46.000+08:00"
       },
       {
-        "title": "机器人、智能座舱等多款未来出行黑科技亮相沈阳",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
-        "publishedAt": "2026-12-10T21:37:58.000+08:00"
+        "title": "内蒙古高校30名师生赴民族文化宫、蒙藏学校旧址开展研学",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746474.shtml",
+        "publishedAt": "2026-12-10T21:47:48.000+08:00"
       },
       {
-        "title": "浙江省无人机安全防控检测实训研究基地等平台正式启动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746491.shtml",
-        "publishedAt": "2026-12-10T21:37:18.000+08:00"
+        "title": "西宁至成都铁路四川段玛莫柯2号隧道贯通",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746468.shtml",
+        "publishedAt": "2026-12-10T21:46:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T21:47:58.998+08:00",
+    "fetchedAt": "2026-12-10T21:59:04.724+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T21:47:59.741+08:00",
+      "fetchedAt": "2026-12-10T21:59:05.457+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T21:47:59.745+08:00"
+      "lastAttemptAt": "2026-12-10T21:59:05.461+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T21:47:59.754+08:00",
+      "fetchedAt": "2026-12-10T21:59:05.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T21:47:59.754+08:00",
+      "fetchedAt": "2026-12-10T21:59:05.470+08:00",
       "error": "未启用",
       "disabled": true
     }
