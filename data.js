@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T16:43:00.033+08:00",
+  "updatedAt": "2026-12-10T16:53:29.941+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.6,
-    "feelsLikeC": 7.5,
-    "humidity": 61,
+    "tempC": 10.4,
+    "feelsLikeC": 7.3,
+    "humidity": 62,
     "windKph": 10.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T16:43:00.034+08:00",
+    "observedAt": "2026-12-10T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T16:53:29.941+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "供给向好 11月份电商物流指数稳中有升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746206.shtml",
-        "publishedAt": "2026-12-10T16:36:35.000+08:00"
+        "title": "重庆将实施农村公路新改建工程3000公里",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746263.shtml",
+        "publishedAt": "2026-12-10T16:47:10.000+08:00"
       },
       {
-        "title": "海南补短板推进物流网建设",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746240.shtml",
-        "publishedAt": "2026-12-10T16:35:31.000+08:00"
+        "title": "欧洲汽配市场机会显现 成都卖家跨境掘金",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746262.shtml",
+        "publishedAt": "2026-12-10T16:47:04.000+08:00"
       },
       {
-        "title": "台湾65岁及以上人口占比升至20.88%",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746242.shtml",
-        "publishedAt": "2026-12-10T16:35:27.000+08:00"
+        "title": "从“资源大县”到“能源强县” 山西寿阳以三链融合推进“十五五”能源转型",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746261.shtml",
+        "publishedAt": "2026-12-10T16:46:30.000+08:00"
       },
       {
-        "title": "慎用“小太阳”取暖器 严防非职业性一氧化碳中毒",
-        "url": "https://www.chinanews.com.cn/life/2026/12-10/10746157.shtml",
-        "publishedAt": "2026-12-10T16:35:17.000+08:00"
+        "title": "国际动物考古研究：许多现代犬起源于千年之前",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746260.shtml",
+        "publishedAt": "2026-12-10T16:46:16.000+08:00"
       },
       {
-        "title": "西部陆海新通道航运安全发展联盟成员达成多项合作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746236.shtml",
-        "publishedAt": "2026-12-10T16:33:59.000+08:00"
+        "title": "山西寿阳明确“十五五”县域经济发力方向：扬优势、融大局、优环境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746258.shtml",
+        "publishedAt": "2026-12-10T16:45:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T16:42:58.801+08:00",
+    "fetchedAt": "2026-12-10T16:53:09.224+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T16:42:59.524+08:00",
+      "fetchedAt": "2026-12-10T16:53:09.928+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,9 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T16:42:59.526+08:00"
+      "lastAttemptAt": "2026-12-10T16:53:09.931+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T16:42:59.533+08:00",
+      "fetchedAt": "2026-12-10T16:53:09.939+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T16:42:59.533+08:00",
+      "fetchedAt": "2026-12-10T16:53:09.939+08:00",
       "error": "未启用",
       "disabled": true
     }
