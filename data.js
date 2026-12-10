@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T17:48:30.620+08:00",
+  "updatedAt": "2026-12-10T17:59:29.818+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-10T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T17:48:30.620+08:00",
+    "fetchedAt": "2026-12-10T17:59:29.818+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "《新花路放》节目镜头下新疆兵团边境团场的深情与荣光",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746336.shtml",
+        "publishedAt": "2026-12-10T17:52:03.000+08:00"
+      },
+      {
+        "title": "河南宁陵警方辟谣“逻岗镇英雄救人出意外壮烈牺牲”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746280.shtml",
+        "publishedAt": "2026-12-10T17:51:09.000+08:00"
+      },
+      {
+        "title": "国际智库专家走进河套深港科技创新合作区",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746283.shtml",
+        "publishedAt": "2026-12-10T17:44:19.000+08:00"
+      },
+      {
+        "title": "专家学者湖北五峰共促万里茶道申遗与文旅融合",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746324.shtml",
+        "publishedAt": "2026-12-10T17:43:55.000+08:00"
+      },
+      {
         "title": "新疆兵团：冬羔生产迎高峰 特色养殖拓宽增收路",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746326.shtml",
         "publishedAt": "2026-12-10T17:42:45.000+08:00"
-      },
-      {
-        "title": "周末大范围低温雨雪冰冻上线！雪线将跨过长江，南北方多地冷如三九",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746329.shtml",
-        "publishedAt": "2026-12-10T17:41:27.000+08:00"
-      },
-      {
-        "title": "美食博主诬陷商家“调包活虾”，法院判了",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-10/10746210.shtml",
-        "publishedAt": "2026-12-10T17:40:01.000+08:00"
-      },
-      {
-        "title": "锡林郭勒冬季雪原限定：牧民们开展“马背”选拔赛",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746239.shtml",
-        "publishedAt": "2026-12-10T17:36:47.000+08:00"
-      },
-      {
-        "title": "仅约15株 云南富宁发现极危新物种",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746325.shtml",
-        "publishedAt": "2026-12-10T17:36:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T17:48:09.867+08:00",
+    "fetchedAt": "2026-12-10T17:59:09.069+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T17:48:10.606+08:00",
+      "fetchedAt": "2026-12-10T17:59:09.803+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T17:48:10.609+08:00"
+      "lastAttemptAt": "2026-12-10T17:59:09.806+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:48:10.618+08:00",
+      "fetchedAt": "2026-12-10T17:59:09.816+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:48:10.619+08:00",
+      "fetchedAt": "2026-12-10T17:59:09.816+08:00",
       "error": "未启用",
       "disabled": true
     }
