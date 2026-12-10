@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T20:05:32.872+08:00",
+  "updatedAt": "2026-12-10T20:16:31.517+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.4,
-    "feelsLikeC": 6.4,
+    "tempC": 9.3,
+    "feelsLikeC": 6.2,
     "humidity": 67,
-    "windKph": 10.2,
+    "windKph": 10.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T20:05:32.872+08:00",
+    "observedAt": "2026-12-10T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T20:16:31.518+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "湖北发布农业低温雨雪冰冻灾害风险预警",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746415.shtml",
-        "publishedAt": "2026-12-10T19:59:22.000+08:00"
+        "title": "-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml",
+        "publishedAt": "2026-12-10T20:08:07.000+08:00"
       },
       {
-        "title": "上海无目的地海上游将转入常态化运营",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746412.shtml",
-        "publishedAt": "2026-12-10T19:59:18.000+08:00"
+        "title": "上海统一战线推动民营企业家向新而行、引领时代",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746421.shtml",
+        "publishedAt": "2026-12-10T20:07:33.000+08:00"
       },
       {
-        "title": "数智赋能产销 拓宽出海通道：浙江嘉兴专业市场加速突围",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746406.shtml",
-        "publishedAt": "2026-12-10T19:58:00.000+08:00"
+        "title": "福建明溪首次记录中华秋沙鸭影像 印证湿地生态持续向好",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746420.shtml",
+        "publishedAt": "2026-12-10T20:06:33.000+08:00"
       },
       {
-        "title": "江西南昌：草莓丰收采摘忙 特色产业促振兴",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746407.shtml",
-        "publishedAt": "2026-12-10T19:57:56.000+08:00"
+        "title": "我国牵头的鲍鱼繁育养殖ISO国际标准成功立项",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746384.shtml",
+        "publishedAt": "2026-12-10T20:04:57.000+08:00"
       },
       {
-        "title": "完善腐蚀检测标准体系 新标准实施赋能装备安全保障",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746403.shtml",
-        "publishedAt": "2026-12-10T19:57:52.000+08:00"
+        "title": "“江村故事的世界回响”中英学术交流活动在伦敦举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746405.shtml",
+        "publishedAt": "2026-12-10T20:02:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T20:05:12.234+08:00",
+    "fetchedAt": "2026-12-10T20:16:10.755+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T20:05:12.857+08:00",
+      "fetchedAt": "2026-12-10T20:16:11.503+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T20:05:12.860+08:00"
+      "lastAttemptAt": "2026-12-10T20:16:11.506+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:05:12.869+08:00",
+      "fetchedAt": "2026-12-10T20:16:11.515+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:05:12.870+08:00",
+      "fetchedAt": "2026-12-10T20:16:11.515+08:00",
       "error": "未启用",
       "disabled": true
     }
