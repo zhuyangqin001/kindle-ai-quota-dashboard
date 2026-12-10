@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T12:30:18.122+08:00",
+  "updatedAt": "2026-12-10T16:43:00.033+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.6,
-    "feelsLikeC": 8.9,
-    "humidity": 58,
-    "windKph": 7.6,
+    "tempC": 10.6,
+    "feelsLikeC": 7.5,
+    "humidity": 61,
+    "windKph": 10.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T12:30:18.122+08:00",
+    "observedAt": "2026-12-10T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T16:43:00.034+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "多家车企宣布将对智驾收费 权责边界要厘清",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746037.shtml",
-        "publishedAt": "2026-12-10T12:18:23.000+08:00"
+        "title": "供给向好 11月份电商物流指数稳中有升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746206.shtml",
+        "publishedAt": "2026-12-10T16:36:35.000+08:00"
       },
       {
-        "title": "全球单月平均气温首次较工业化前高出2摄氏度",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746071.shtml",
-        "publishedAt": "2026-12-10T12:18:05.000+08:00"
+        "title": "海南补短板推进物流网建设",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746240.shtml",
+        "publishedAt": "2026-12-10T16:35:31.000+08:00"
       },
       {
-        "title": "河南年内进出口规模首次突破万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746068.shtml",
-        "publishedAt": "2026-12-10T12:11:59.000+08:00"
+        "title": "台湾65岁及以上人口占比升至20.88%",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746242.shtml",
+        "publishedAt": "2026-12-10T16:35:27.000+08:00"
       },
       {
-        "title": "浙江推进统战理论政策进高校 统筹赋能高校统战与思政育人",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746062.shtml",
-        "publishedAt": "2026-12-10T12:10:51.000+08:00"
+        "title": "慎用“小太阳”取暖器 严防非职业性一氧化碳中毒",
+        "url": "https://www.chinanews.com.cn/life/2026/12-10/10746157.shtml",
+        "publishedAt": "2026-12-10T16:35:17.000+08:00"
       },
       {
-        "title": "从“装得多”到“用得好” 中国光伏产业探索光储融合新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746052.shtml",
-        "publishedAt": "2026-12-10T12:10:27.000+08:00"
+        "title": "西部陆海新通道航运安全发展联盟成员达成多项合作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746236.shtml",
+        "publishedAt": "2026-12-10T16:33:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T12:30:14.310+08:00",
+    "fetchedAt": "2026-12-10T16:42:58.801+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T12:30:15.025+08:00",
+      "fetchedAt": "2026-12-10T16:42:59.524+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-10T16:42:59.526+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T12:30:15.038+08:00",
+      "fetchedAt": "2026-12-10T16:42:59.533+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T12:30:15.038+08:00",
+      "fetchedAt": "2026-12-10T16:42:59.533+08:00",
       "error": "未启用",
       "disabled": true
     }
