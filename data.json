@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T20:27:33.488+08:00",
+  "updatedAt": "2026-12-10T20:38:34.674+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.3,
-    "feelsLikeC": 6.7,
-    "humidity": 67,
+    "tempC": 8.6,
+    "feelsLikeC": 6.1,
+    "humidity": 73,
     "windKph": 7.2,
-    "windDir": "北风",
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T20:27:33.488+08:00",
+    "observedAt": "2026-12-10T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T20:38:34.674+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河北任丘就业增收“有门路” “技能照亮前程”惠及4000人",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746428.shtml",
-        "publishedAt": "2026-12-10T20:15:31.000+08:00"
+        "title": "珠江水系航运综合信息公共服务平台建设提速",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746435.shtml",
+        "publishedAt": "2026-12-10T20:27:30.000+08:00"
       },
       {
-        "title": "2026中国（贵州）—东盟国际民间科技人文交流活动在贵阳启幕",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10746429.shtml",
-        "publishedAt": "2026-12-10T20:13:19.000+08:00"
+        "title": "中央经济工作会议，极简版要点来了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746433.shtml",
+        "publishedAt": "2026-12-10T20:25:52.000+08:00"
       },
       {
-        "title": "天津组建津贸集团 助力通道经济向港口经济跃升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746427.shtml",
-        "publishedAt": "2026-12-10T20:12:07.000+08:00"
+        "title": "多地政府参事在沪聚焦智慧城市建设与超大城市高效能治理",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746434.shtml",
+        "publishedAt": "2026-12-10T20:24:36.000+08:00"
       },
       {
-        "title": "北京亦庄综合保税区进出口总额突破176亿 共享保税维修检测平台投入使用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746426.shtml",
-        "publishedAt": "2026-12-10T20:11:29.000+08:00"
+        "title": "台湾“Z世代”青年福州推广巧固球 从拓荒到扎根",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746432.shtml",
+        "publishedAt": "2026-12-10T20:22:16.000+08:00"
       },
       {
-        "title": "WCBA：陕西榆林天泽女篮斩获开局两连胜 将迎榆林主场首战",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746425.shtml",
-        "publishedAt": "2026-12-10T20:11:25.000+08:00"
+        "title": "西宁至成都铁路四川段玛莫柯2号隧道贯通",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213617.shtml",
+        "publishedAt": "2026-12-10T20:17:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T20:27:12.738+08:00",
+    "fetchedAt": "2026-12-10T20:38:13.940+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T20:27:13.474+08:00",
+      "fetchedAt": "2026-12-10T20:38:14.659+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T20:27:13.477+08:00"
+      "lastAttemptAt": "2026-12-10T20:38:14.662+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:27:13.486+08:00",
+      "fetchedAt": "2026-12-10T20:38:14.672+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:27:13.486+08:00",
+      "fetchedAt": "2026-12-10T20:38:14.672+08:00",
       "error": "未启用",
       "disabled": true
     }
