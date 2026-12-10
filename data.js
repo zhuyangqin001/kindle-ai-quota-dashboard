@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T11:49:20.048+08:00",
+  "updatedAt": "2026-12-10T11:59:33.627+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-10T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T11:49:20.048+08:00",
+    "fetchedAt": "2026-12-10T11:59:33.628+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "CPI温和上涨 PPI涨幅有所回落——透视11月物价数据",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746060.shtml",
+        "publishedAt": "2026-12-10T11:53:08.000+08:00"
+      },
+      {
+        "title": "“北上追雪”拓宽冰雪消费新空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746059.shtml",
+        "publishedAt": "2026-12-10T11:52:48.000+08:00"
+      },
+      {
+        "title": "视频 | 2026年“中非人文交流年”：全球南方的互鉴之约",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746057.shtml",
+        "publishedAt": "2026-12-10T11:50:08.000+08:00"
+      },
+      {
+        "title": "守护地球，中国值得一张“感谢卡”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746056.shtml",
+        "publishedAt": "2026-12-10T11:50:06.000+08:00"
+      },
+      {
         "title": "“奥运争光计划”来了！国家体育总局提出2035年目标",
         "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746055.shtml",
         "publishedAt": "2026-12-10T11:48:30.000+08:00"
-      },
-      {
-        "title": "日媒曝“允许运进核武器”已被写入日本安保战略草案",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746054.shtml",
-        "publishedAt": "2026-12-10T11:47:16.000+08:00"
-      },
-      {
-        "title": "印度学者：中国在人工智能的倡议和发展走在世界前列",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746053.shtml",
-        "publishedAt": "2026-12-10T11:45:15.000+08:00"
-      },
-      {
-        "title": "日政府被曝企图绕开国会 强行修订“安保三文件”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746051.shtml",
-        "publishedAt": "2026-12-10T11:42:55.000+08:00"
-      },
-      {
-        "title": "把合作共识转化为务实举措",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-10/10746050.shtml",
-        "publishedAt": "2026-12-10T11:42:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T11:49:15.783+08:00",
+    "fetchedAt": "2026-12-10T11:59:30.177+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T11:49:16.482+08:00",
+      "fetchedAt": "2026-12-10T11:59:30.891+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T19:47:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T11:49:16.485+08:00",
+      "fetchedAt": "2026-12-10T11:59:30.894+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T11:49:16.495+08:00",
+      "fetchedAt": "2026-12-10T11:59:30.904+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T11:49:16.495+08:00",
+      "fetchedAt": "2026-12-10T11:59:30.904+08:00",
       "error": "未启用",
       "disabled": true
     }
