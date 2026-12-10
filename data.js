@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T20:38:34.674+08:00",
+  "updatedAt": "2026-12-10T20:54:30.444+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 7.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T20:38:34.674+08:00",
+    "observedAt": "2026-12-10T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T20:54:30.445+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "珠江水系航运综合信息公共服务平台建设提速",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746435.shtml",
-        "publishedAt": "2026-12-10T20:27:30.000+08:00"
+        "title": "海南万宁“一月八赛、山海联动” 滨海运动城市IP凸显",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746450.shtml",
+        "publishedAt": "2026-12-10T20:47:09.000+08:00"
       },
       {
-        "title": "中央经济工作会议，极简版要点来了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746433.shtml",
-        "publishedAt": "2026-12-10T20:25:52.000+08:00"
+        "title": "全球最大级别甲醇双燃料集装箱船从江苏南通出江试航",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746448.shtml",
+        "publishedAt": "2026-12-10T20:47:07.000+08:00"
       },
       {
-        "title": "多地政府参事在沪聚焦智慧城市建设与超大城市高效能治理",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746434.shtml",
-        "publishedAt": "2026-12-10T20:24:36.000+08:00"
+        "title": "云南昆明：一河见美景 滇朴披金甲",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746447.shtml",
+        "publishedAt": "2026-12-10T20:47:07.000+08:00"
       },
       {
-        "title": "台湾“Z世代”青年福州推广巧固球 从拓荒到扎根",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746432.shtml",
-        "publishedAt": "2026-12-10T20:22:16.000+08:00"
+        "title": "山西省消协发布七方面乡村消费提示 涉及农资选购、直播带货等",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746446.shtml",
+        "publishedAt": "2026-12-10T20:47:05.000+08:00"
       },
       {
-        "title": "西宁至成都铁路四川段玛莫柯2号隧道贯通",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213617.shtml",
-        "publishedAt": "2026-12-10T20:17:40.000+08:00"
+        "title": "共筑陆海联动大通道 2026共建共用新亚欧陆海联运通道恳谈会在连云港举行",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-10/10746444.shtml",
+        "publishedAt": "2026-12-10T20:47:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T20:38:13.940+08:00",
+    "fetchedAt": "2026-12-10T20:54:09.686+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T20:38:14.659+08:00",
+      "fetchedAt": "2026-12-10T20:54:10.430+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T20:38:14.662+08:00"
+      "lastAttemptAt": "2026-12-10T20:54:10.433+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:38:14.672+08:00",
+      "fetchedAt": "2026-12-10T20:54:10.442+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T20:38:14.672+08:00",
+      "fetchedAt": "2026-12-10T20:54:10.442+08:00",
       "error": "未启用",
       "disabled": true
     }
