@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T06:33:12.869+08:00",
+  "updatedAt": "2026-12-11T06:44:56.423+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-11T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T06:33:12.869+08:00",
+    "fetchedAt": "2026-12-11T06:44:56.423+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国新增4个联合国旅游组织“最佳旅游乡村”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746615.shtml",
+        "publishedAt": "2026-12-11T06:32:49.000+08:00"
+      },
       {
         "title": "欧盟第22轮对俄制裁谈判陷入僵局",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746614.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "以色列新一届政府宣誓就职 埃森科特出任总理",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746611.shtml",
         "publishedAt": "2026-12-11T05:52:19.000+08:00"
-      },
-      {
-        "title": "美国30年期贷款利率升至7.23%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746610.shtml",
-        "publishedAt": "2026-12-11T05:50:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T06:32:52.117+08:00",
+    "fetchedAt": "2026-12-11T06:44:55.436+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T06:32:52.855+08:00",
+      "fetchedAt": "2026-12-11T06:44:56.135+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,9 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
-      "error": "Codex app-server 查询超时",
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T06:32:52.858+08:00"
+      "lastAttemptAt": "2026-12-11T06:44:56.138+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T06:32:52.868+08:00",
+      "fetchedAt": "2026-12-11T06:44:56.147+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T06:32:52.868+08:00",
+      "fetchedAt": "2026-12-11T06:44:56.147+08:00",
       "error": "未启用",
       "disabled": true
     }
