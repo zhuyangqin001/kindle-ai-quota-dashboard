@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T17:59:29.818+08:00",
+  "updatedAt": "2026-12-10T18:12:28.486+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.1,
+    "tempC": 10,
     "feelsLikeC": 7.1,
     "humidity": 65,
-    "windKph": 10.3,
+    "windKph": 10,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-10T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T17:59:29.818+08:00",
+    "observedAt": "2026-12-10T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T18:12:28.486+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "《新花路放》节目镜头下新疆兵团边境团场的深情与荣光",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746336.shtml",
-        "publishedAt": "2026-12-10T17:52:03.000+08:00"
+        "title": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
+        "publishedAt": "2026-12-10T18:00:12.000+08:00"
       },
       {
-        "title": "河南宁陵警方辟谣“逻岗镇英雄救人出意外壮烈牺牲”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746280.shtml",
-        "publishedAt": "2026-12-10T17:51:09.000+08:00"
+        "title": "“滇批”里的国防线——抗战烽火中的信义与廉洁",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746323.shtml",
+        "publishedAt": "2026-12-10T18:00:04.000+08:00"
       },
       {
-        "title": "国际智库专家走进河套深港科技创新合作区",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746283.shtml",
-        "publishedAt": "2026-12-10T17:44:19.000+08:00"
+        "title": "上海打造国际组织落地发展首选地和集聚新高地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746335.shtml",
+        "publishedAt": "2026-12-10T17:55:50.000+08:00"
       },
       {
-        "title": "专家学者湖北五峰共促万里茶道申遗与文旅融合",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746324.shtml",
-        "publishedAt": "2026-12-10T17:43:55.000+08:00"
+        "title": "肖捷将出席马来西亚东海岸铁路运营启动仪式",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746334.shtml",
+        "publishedAt": "2026-12-10T17:54:32.000+08:00"
       },
       {
-        "title": "新疆兵团：冬羔生产迎高峰 特色养殖拓宽增收路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746326.shtml",
-        "publishedAt": "2026-12-10T17:42:45.000+08:00"
+        "title": "2026年烟台港中非件杂货班轮发运量突破1000万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746338.shtml",
+        "publishedAt": "2026-12-10T17:52:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T17:59:09.069+08:00",
+    "fetchedAt": "2026-12-10T18:12:07.740+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-10T17:59:09.803+08:00",
+      "fetchedAt": "2026-12-10T18:12:08.471+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-10T17:59:09.806+08:00"
+      "lastAttemptAt": "2026-12-10T18:12:08.475+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:59:09.816+08:00",
+      "fetchedAt": "2026-12-10T18:12:08.484+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-10T17:59:09.816+08:00",
+      "fetchedAt": "2026-12-10T18:12:08.484+08:00",
       "error": "未启用",
       "disabled": true
     }
