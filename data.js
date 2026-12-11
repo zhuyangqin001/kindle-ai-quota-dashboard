@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T08:53:18.969+08:00",
+  "updatedAt": "2026-12-11T09:04:17.440+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.5,
-    "feelsLikeC": 6.9,
+    "tempC": 8.6,
+    "feelsLikeC": 7,
     "humidity": 78,
-    "windKph": 2,
-    "windDir": "东北风",
+    "windKph": 2.4,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T08:53:18.969+08:00",
+    "observedAt": "2026-12-11T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T09:04:17.440+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "智能手表粘在高铁玻璃上拿不下来？到底是什么原因？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746646.shtml",
+        "publishedAt": "2026-12-11T09:00:01.000+08:00"
+      },
+      {
+        "title": "脂肪肝不只是胖人的烦恼",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746645.shtml",
+        "publishedAt": "2026-12-11T08:55:17.000+08:00"
+      },
+      {
+        "title": "今天，我们如何以美育人、以文化人",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746644.shtml",
+        "publishedAt": "2026-12-11T08:50:57.000+08:00"
+      },
+      {
+        "title": "劳动教育课的“圈粉”密码",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746643.shtml",
+        "publishedAt": "2026-12-11T08:46:26.000+08:00"
+      },
+      {
         "title": "中央气象台：12日起中东部将有低温雨雪冰冻天气",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746638.shtml",
         "publishedAt": "2026-12-11T08:39:48.000+08:00"
-      },
-      {
-        "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
-        "publishedAt": "2026-12-11T08:29:07.000+08:00"
-      },
-      {
-        "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746633.shtml",
-        "publishedAt": "2026-12-11T08:24:19.000+08:00"
-      },
-      {
-        "title": "叱咤风云近二十载，内塔尼亚胡下台，以色列真能走出“内塔尼亚胡时代”吗？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746625.shtml",
-        "publishedAt": "2026-12-11T08:18:07.000+08:00"
-      },
-      {
-        "title": "下雪后，这些小地方最容易让人滑倒，很多人还不知道！",
-        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746632.shtml",
-        "publishedAt": "2026-12-11T08:12:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T08:52:58.217+08:00",
+    "fetchedAt": "2026-12-11T09:03:56.669+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T08:52:58.954+08:00",
+      "fetchedAt": "2026-12-11T09:03:57.424+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T08:52:58.958+08:00"
+      "lastAttemptAt": "2026-12-11T09:03:57.428+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T08:52:58.967+08:00",
+      "fetchedAt": "2026-12-11T09:03:57.437+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T08:52:58.967+08:00",
+      "fetchedAt": "2026-12-11T09:03:57.438+08:00",
       "error": "未启用",
       "disabled": true
     }
