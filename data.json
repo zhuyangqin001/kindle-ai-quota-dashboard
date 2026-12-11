@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T19:23:18.127+08:00",
+  "updatedAt": "2026-12-11T19:34:23.877+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.3,
+    "tempC": 9.4,
     "feelsLikeC": 6.3,
     "humidity": 80,
     "windKph": 13.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T19:23:18.127+08:00",
+    "observedAt": "2026-12-11T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T19:34:23.877+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "以多元创作探索艺术新边界 青年艺术100年度颁奖活动在北京举办",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747101.shtml",
-        "publishedAt": "2026-12-11T19:12:58.000+08:00"
+        "title": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747116.shtml",
+        "publishedAt": "2026-12-11T19:23:51.000+08:00"
       },
       {
-        "title": "跨越4600公里的坚守：浙江能源建设者天山脚下守气源暖万家",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747100.shtml",
-        "publishedAt": "2026-12-11T19:12:48.000+08:00"
+        "title": "雾凇云海齐现张家界天子山",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747098.shtml",
+        "publishedAt": "2026-12-11T19:17:56.000+08:00"
       },
       {
-        "title": "重庆全面加强鸟类等陆生野生动物保护",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747086.shtml",
-        "publishedAt": "2026-12-11T19:12:44.000+08:00"
+        "title": "第十六届中国航展首个公众日：冷雨不减观展热潮",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747095.shtml",
+        "publishedAt": "2026-12-11T19:16:10.000+08:00"
       },
       {
-        "title": "海外华人科技社团境内代表处集聚区（天津）交流活动举行 9组中外机构签约",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747089.shtml",
-        "publishedAt": "2026-12-11T19:09:14.000+08:00"
+        "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
+        "publishedAt": "2026-12-11T19:14:22.000+08:00"
       },
       {
-        "title": "青海海北让民生实事从“政府配餐”变“群众点菜”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747091.shtml",
-        "publishedAt": "2026-12-11T19:09:10.000+08:00"
+        "title": "山西太原：外国留学生体验晋剧文化",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747093.shtml",
+        "publishedAt": "2026-12-11T19:13:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T19:22:57.379+08:00",
+    "fetchedAt": "2026-12-11T19:34:03.134+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T19:22:58.110+08:00",
+      "fetchedAt": "2026-12-11T19:34:03.860+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T19:22:58.113+08:00"
+      "lastAttemptAt": "2026-12-11T19:34:03.863+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:22:58.125+08:00",
+      "fetchedAt": "2026-12-11T19:34:03.874+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:22:58.125+08:00",
+      "fetchedAt": "2026-12-11T19:34:03.874+08:00",
       "error": "未启用",
       "disabled": true
     }
