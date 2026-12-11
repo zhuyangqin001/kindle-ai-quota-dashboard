@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T16:16:40.976+08:00",
+  "updatedAt": "2026-12-11T16:27:41.616+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-11T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:16:40.976+08:00",
+    "fetchedAt": "2026-12-11T16:27:41.616+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "17岁少女为何瞒着家人打赏50万元？钱款能否追回？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746911.shtml",
+        "publishedAt": "2026-12-11T16:15:03.000+08:00"
+      },
+      {
+        "title": "雪落嵩山 千年古建绘水墨意境",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746916.shtml",
+        "publishedAt": "2026-12-11T16:11:22.000+08:00"
+      },
       {
         "title": "海南洋浦：今年前10月粮食进口超160万吨",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746915.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "浙江宁波北仑一厂房起火致3人死亡33人受伤",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746909.shtml",
         "publishedAt": "2026-12-11T16:06:14.000+08:00"
-      },
-      {
-        "title": "关系肉、盐、奶等 23项食品安全新国标“亮相”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746913.shtml",
-        "publishedAt": "2026-12-11T16:04:46.000+08:00"
-      },
-      {
-        "title": "新疆兵团节水设备企业冬闲赶订单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746907.shtml",
-        "publishedAt": "2026-12-11T16:04:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:16:20.199+08:00",
+    "fetchedAt": "2026-12-11T16:27:20.852+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T16:16:20.958+08:00",
+      "fetchedAt": "2026-12-11T16:27:21.601+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T16:16:20.961+08:00"
+      "lastAttemptAt": "2026-12-11T16:27:21.604+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:16:20.974+08:00",
+      "fetchedAt": "2026-12-11T16:27:21.614+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:16:20.974+08:00",
+      "fetchedAt": "2026-12-11T16:27:21.614+08:00",
       "error": "未启用",
       "disabled": true
     }
