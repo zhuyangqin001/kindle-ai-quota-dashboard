@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T19:34:23.877+08:00",
+  "updatedAt": "2026-12-11T19:46:49.706+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.4,
-    "feelsLikeC": 6.3,
-    "humidity": 80,
-    "windKph": 13.9,
+    "feelsLikeC": 6.4,
+    "humidity": 79,
+    "windKph": 13.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T19:34:23.877+08:00",
+    "observedAt": "2026-12-11T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T19:46:49.706+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747116.shtml",
-        "publishedAt": "2026-12-11T19:23:51.000+08:00"
+        "title": "“风景”变“课堂” 海南环岛专列引游人来康养旅居",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747112.shtml",
+        "publishedAt": "2026-12-11T19:41:14.000+08:00"
       },
       {
-        "title": "雾凇云海齐现张家界天子山",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747098.shtml",
-        "publishedAt": "2026-12-11T19:17:56.000+08:00"
+        "title": "不见“海”，亦有“鲜”：新疆盐碱水里的特色水产",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747111.shtml",
+        "publishedAt": "2026-12-11T19:40:08.000+08:00"
       },
       {
-        "title": "第十六届中国航展首个公众日：冷雨不减观展热潮",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747095.shtml",
-        "publishedAt": "2026-12-11T19:16:10.000+08:00"
+        "title": "贵州黎平举行侗年千人盛装大巡游",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747108.shtml",
+        "publishedAt": "2026-12-11T19:39:04.000+08:00"
       },
       {
-        "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
-        "publishedAt": "2026-12-11T19:14:22.000+08:00"
+        "title": "“通”当选2026海峡两岸年度汉字",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747107.shtml",
+        "publishedAt": "2026-12-11T19:37:10.000+08:00"
       },
       {
-        "title": "山西太原：外国留学生体验晋剧文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747093.shtml",
-        "publishedAt": "2026-12-11T19:13:56.000+08:00"
+        "title": "东西问丨布鲁诺·布里斯杰拉：同一种“编木拱”造桥智慧，为何在东西方走向不同命运？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-11/10747106.shtml",
+        "publishedAt": "2026-12-11T19:34:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T19:34:03.134+08:00",
+    "fetchedAt": "2026-12-11T19:46:28.962+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T19:34:03.860+08:00",
+      "fetchedAt": "2026-12-11T19:46:29.689+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T19:34:03.863+08:00"
+      "lastAttemptAt": "2026-12-11T19:46:29.692+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:34:03.874+08:00",
+      "fetchedAt": "2026-12-11T19:46:29.703+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:34:03.874+08:00",
+      "fetchedAt": "2026-12-11T19:46:29.704+08:00",
       "error": "未启用",
       "disabled": true
     }
