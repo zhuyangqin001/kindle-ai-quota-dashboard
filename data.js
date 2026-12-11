@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T09:15:16.300+08:00",
+  "updatedAt": "2026-12-11T09:27:43.039+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.6,
-    "feelsLikeC": 6.9,
-    "humidity": 79,
-    "windKph": 3.2,
+    "tempC": 8.8,
+    "feelsLikeC": 7.1,
+    "humidity": 78,
+    "windKph": 3.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T09:15:16.300+08:00",
+    "observedAt": "2026-12-11T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-11T09:27:43.039+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "长江湖北段新添双层过江通道 鄂州长江大桥通车运营",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746657.shtml",
+        "publishedAt": "2026-12-11T09:21:40.000+08:00"
+      },
+      {
+        "title": "2026年流行语里的中国经济新动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746654.shtml",
+        "publishedAt": "2026-12-11T09:15:06.000+08:00"
+      },
+      {
+        "title": "广东海南岛等地降雨较强 雨雪冰冻天气即将开启",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746651.shtml",
+        "publishedAt": "2026-12-11T09:14:52.000+08:00"
+      },
+      {
+        "title": "我国新增4个联合国旅游组织“最佳旅游乡村”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746648.shtml",
+        "publishedAt": "2026-12-11T09:07:33.000+08:00"
+      },
+      {
         "title": "微短剧防沉迷应踩好提醒“刹车”，管好推送“油门”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746647.shtml",
         "publishedAt": "2026-12-11T09:05:31.000+08:00"
-      },
-      {
-        "title": "智能手表粘在高铁玻璃上拿不下来？到底是什么原因？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746646.shtml",
-        "publishedAt": "2026-12-11T09:00:01.000+08:00"
-      },
-      {
-        "title": "脂肪肝不只是胖人的烦恼",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746645.shtml",
-        "publishedAt": "2026-12-11T08:55:17.000+08:00"
-      },
-      {
-        "title": "今天，我们如何以美育人、以文化人",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746644.shtml",
-        "publishedAt": "2026-12-11T08:50:57.000+08:00"
-      },
-      {
-        "title": "劳动教育课的“圈粉”密码",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746643.shtml",
-        "publishedAt": "2026-12-11T08:46:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T09:14:55.554+08:00",
+    "fetchedAt": "2026-12-11T09:27:22.286+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T09:14:56.286+08:00",
+      "fetchedAt": "2026-12-11T09:27:23.023+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T09:14:56.289+08:00"
+      "lastAttemptAt": "2026-12-11T09:27:23.027+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:14:56.299+08:00",
+      "fetchedAt": "2026-12-11T09:27:23.036+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:14:56.299+08:00",
+      "fetchedAt": "2026-12-11T09:27:23.036+08:00",
       "error": "未启用",
       "disabled": true
     }
