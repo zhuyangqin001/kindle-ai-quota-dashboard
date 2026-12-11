@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T06:56:34.555+08:00",
+  "updatedAt": "2026-12-12T07:06:43.835+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.3,
     "feelsLikeC": 4.1,
     "humidity": 78,
-    "windKph": 19.6,
+    "windKph": 20,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T06:56:34.555+08:00",
+    "observedAt": "2026-12-12T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T07:06:43.835+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月12日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-12/10747283.shtml",
+        "publishedAt": "2026-12-12T06:56:57.000+08:00"
+      },
       {
         "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747282.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "刚果（金）埃博拉疫情持续近7个月 逾1.3万例确诊",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747279.shtml",
         "publishedAt": "2026-12-12T06:36:56.000+08:00"
-      },
-      {
-        "title": "2027年巴西女足世界杯分组揭晓 中国队与加拿大、意大利同组",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747278.shtml",
-        "publishedAt": "2026-12-12T06:36:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T06:56:32.246+08:00",
+    "fetchedAt": "2026-12-12T07:06:41.650+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T06:56:32.992+08:00",
+      "fetchedAt": "2026-12-12T07:06:42.233+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T11:56:34.000+08:00"
+          "resetAt": "2026-12-12T12:06:43.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-18T12:37:50.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T06:56:32.996+08:00",
+      "fetchedAt": "2026-12-12T07:06:42.235+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T06:56:33.005+08:00",
+      "fetchedAt": "2026-12-12T07:06:42.246+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T06:56:33.006+08:00",
+      "fetchedAt": "2026-12-12T07:06:42.247+08:00",
       "error": "未启用",
       "disabled": true
     }
