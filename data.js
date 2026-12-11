@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T16:40:12.290+08:00",
+  "updatedAt": "2026-12-11T16:57:32.162+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10,
-    "feelsLikeC": 7.2,
-    "humidity": 76,
-    "windKph": 12.4,
+    "tempC": 9.8,
+    "feelsLikeC": 7,
+    "humidity": 77,
+    "windKph": 11.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:40:12.290+08:00",
+    "observedAt": "2026-12-11T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T16:57:32.162+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "探访陕西杨凌仿真圣诞树的“诞生之旅”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746932.shtml",
-        "publishedAt": "2026-12-11T16:30:09.000+08:00"
+        "title": "打造消费新场景 激发冬季消费活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746966.shtml",
+        "publishedAt": "2026-12-11T16:50:36.000+08:00"
       },
       {
-        "title": "“太原—海口—新加坡”国际航线恢复运营",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10746935.shtml",
-        "publishedAt": "2026-12-11T16:29:37.000+08:00"
+        "title": "第五届国际茶日纪念活动在联合国教科文巴黎总部举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746955.shtml",
+        "publishedAt": "2026-12-11T16:50:28.000+08:00"
       },
       {
-        "title": "黑龙江省人大常委会原委员李皎被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746936.shtml",
-        "publishedAt": "2026-12-11T16:29:25.000+08:00"
+        "title": "中柬民间友好交流会在柬埔寨暹粒市举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746922.shtml",
+        "publishedAt": "2026-12-11T16:50:00.000+08:00"
       },
       {
-        "title": "从安全穹盾到对陆“急先锋” 航天科工近百项装备亮相中国航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746934.shtml",
-        "publishedAt": "2026-12-11T16:28:41.000+08:00"
+        "title": "2026年全国粮食单产首次突破400公斤",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746964.shtml",
+        "publishedAt": "2026-12-11T16:48:56.000+08:00"
       },
       {
-        "title": "碑石无言 铭记劫难",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746926.shtml",
-        "publishedAt": "2026-12-11T16:27:09.000+08:00"
+        "title": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746961.shtml",
+        "publishedAt": "2026-12-11T16:47:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:39:51.539+08:00",
+    "fetchedAt": "2026-12-11T16:57:11.404+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T16:39:52.274+08:00",
+      "fetchedAt": "2026-12-11T16:57:12.147+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T16:39:52.278+08:00"
+      "lastAttemptAt": "2026-12-11T16:57:12.150+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:39:52.287+08:00",
+      "fetchedAt": "2026-12-11T16:57:12.160+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:39:52.288+08:00",
+      "fetchedAt": "2026-12-11T16:57:12.160+08:00",
       "error": "未启用",
       "disabled": true
     }
