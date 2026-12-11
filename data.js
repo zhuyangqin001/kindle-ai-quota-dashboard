@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T11:19:06.781+08:00",
+  "updatedAt": "2026-12-11T11:30:06.080+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-11T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T11:19:06.781+08:00",
+    "fetchedAt": "2026-12-11T11:30:06.080+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "理响中国·党校微讲堂 | 第二讲：新大众文艺新在哪，如何繁荣？",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746756.shtml",
-        "publishedAt": "2026-12-11T11:12:24.000+08:00"
+        "title": "（乡村行·看振兴）广西融安小金桔串起百亿大产业 带动10多万人从业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746766.shtml",
+        "publishedAt": "2026-12-11T11:22:29.000+08:00"
       },
       {
-        "title": "从零售市场到高技术赛道 外资加码中国的“新流向”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746751.shtml",
-        "publishedAt": "2026-12-11T11:06:54.000+08:00"
+        "title": "外贸“量稳质升”，以“进”的确定性为世界注入中国信心之源",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746762.shtml",
+        "publishedAt": "2026-12-11T11:22:19.000+08:00"
       },
       {
-        "title": "金观平：“积极有为”底色不变 “效”字提上新高度",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746748.shtml",
-        "publishedAt": "2026-12-11T11:06:10.000+08:00"
+        "title": "一线调研丨从30天到11天 一船大豆如何提速入川？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746768.shtml",
+        "publishedAt": "2026-12-11T11:21:11.000+08:00"
       },
       {
-        "title": "睡觉时被窝突然起火！使用电热毯睡前一定要自查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746754.shtml",
-        "publishedAt": "2026-12-11T11:05:34.000+08:00"
+        "title": "新华时评丨加入世贸组织25载，开放中国惠及世界",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746712.shtml",
+        "publishedAt": "2026-12-11T11:20:23.000+08:00"
       },
       {
-        "title": "北京市海淀医院获批成为北京大学第十临床医学院",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746749.shtml",
-        "publishedAt": "2026-12-11T11:04:42.000+08:00"
+        "title": "从中央经济工作会议看2027年经济工作如何发力",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746695.shtml",
+        "publishedAt": "2026-12-11T11:20:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T11:18:46.062+08:00",
+    "fetchedAt": "2026-12-11T11:29:45.338+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T11:18:46.766+08:00",
+      "fetchedAt": "2026-12-11T11:29:46.065+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T11:18:46.770+08:00"
+      "lastAttemptAt": "2026-12-11T11:29:46.069+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T11:18:46.779+08:00",
+      "fetchedAt": "2026-12-11T11:29:46.077+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T11:18:46.779+08:00",
+      "fetchedAt": "2026-12-11T11:29:46.078+08:00",
       "error": "未启用",
       "disabled": true
     }
