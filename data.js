@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T12:46:13.860+08:00",
+  "updatedAt": "2026-12-11T12:57:34.405+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-11T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T12:46:13.860+08:00",
+    "fetchedAt": "2026-12-11T12:57:34.405+08:00",
     "error": null
   },
   "news": {
@@ -20,7 +20,17 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙江宁波一厂房发生火灾 造成3人死亡、33人受伤",
+        "title": "（走进中国乡村）千年橘乡丰收 台州涌泉拉长产业链致富",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746790.shtml",
+        "publishedAt": "2026-12-11T12:49:23.000+08:00"
+      },
+      {
+        "title": "（走进中国乡村）“最佳旅游乡村”安徽西溪南：湿地会轮休 流量能共享",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746788.shtml",
+        "publishedAt": "2026-12-11T12:48:19.000+08:00"
+      },
+      {
+        "title": "浙江宁波一厂房火灾致3死33伤 企业涉事人员被控制",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746789.shtml",
         "publishedAt": "2026-12-11T12:39:31.000+08:00"
       },
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "A股多个指数样本调整 新经济权重抬升",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746786.shtml",
         "publishedAt": "2026-12-11T12:23:14.000+08:00"
-      },
-      {
-        "title": "第十六届中国航展迎来首个公众开放日 兵器馆内“顶流”人气旺",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746785.shtml",
-        "publishedAt": "2026-12-11T12:19:44.000+08:00"
-      },
-      {
-        "title": "15岁小将周苡竹单板U池世界杯首秀即夺冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746783.shtml",
-        "publishedAt": "2026-12-11T12:11:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T12:46:09.003+08:00",
+    "fetchedAt": "2026-12-11T12:57:13.640+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T12:46:09.735+08:00",
+      "fetchedAt": "2026-12-11T12:57:14.390+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
-      "error": null
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-11T12:57:14.393+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T12:46:09.747+08:00",
+      "fetchedAt": "2026-12-11T12:57:14.403+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T12:46:09.748+08:00",
+      "fetchedAt": "2026-12-11T12:57:14.403+08:00",
       "error": "未启用",
       "disabled": true
     }
