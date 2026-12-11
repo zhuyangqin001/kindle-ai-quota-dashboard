@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T14:07:05.065+08:00",
+  "updatedAt": "2026-12-11T14:38:20.729+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 8.9,
-    "feelsLikeC": 6.3,
-    "humidity": 91,
-    "windKph": 13,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 9.2,
+    "feelsLikeC": 6.4,
+    "humidity": 86,
+    "windKph": 14,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T14:07:05.065+08:00",
+    "observedAt": "2026-12-11T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T14:38:20.729+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "宁夏实现志愿服务联合会区市县三级全覆盖 让志愿力量赋能基层治理",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746814.shtml",
-        "publishedAt": "2026-12-11T13:58:51.000+08:00"
+        "title": "反复心慌、出冷汗、眩晕，又不是低血糖 55岁女子患上少见的胰岛细胞瘤",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746849.shtml",
+        "publishedAt": "2026-12-11T14:31:19.000+08:00"
       },
       {
-        "title": "从《我爱我家》到《爱情公寓》，律师解读AI续写经典剧集的法律边界",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10746813.shtml",
-        "publishedAt": "2026-12-11T13:55:59.000+08:00"
+        "title": "车祸受伤诱发其他疾病死亡，怎么赔？法院判决来了",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746844.shtml",
+        "publishedAt": "2026-12-11T14:31:03.000+08:00"
       },
       {
-        "title": "“开盒”、裸聊威胁……起底网络恶势力“蝎门”黑恶敛财链",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746818.shtml",
-        "publishedAt": "2026-12-11T13:54:53.000+08:00"
+        "title": "中国驻委内瑞拉使馆再次提醒在委中国公民注意人身安全",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-11/10746840.shtml",
+        "publishedAt": "2026-12-11T14:30:43.000+08:00"
       },
       {
-        "title": "前11月广东外贸进出口破10万亿元创历史同期新高",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10746809.shtml",
-        "publishedAt": "2026-12-11T13:54:33.000+08:00"
+        "title": "从太空归来到田埂“阅卷”：四川凉山土地里的科技密码",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746846.shtml",
+        "publishedAt": "2026-12-11T14:30:37.000+08:00"
       },
       {
-        "title": "新疆拜城县：让互嵌成为一座城的日常",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746816.shtml",
-        "publishedAt": "2026-12-11T13:53:55.000+08:00"
+        "title": "新一轮雨雪冰冻天气即将开启，交通运输部启动低温雨雪冰冻四级防御响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746850.shtml",
+        "publishedAt": "2026-12-11T14:30:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T14:06:44.377+08:00",
+    "fetchedAt": "2026-12-11T14:38:00.193+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T14:06:45.051+08:00",
+      "fetchedAt": "2026-12-11T14:38:00.720+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T14:06:45.053+08:00"
+      "lastAttemptAt": "2026-12-11T14:38:00.723+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T14:06:45.063+08:00",
+      "fetchedAt": "2026-12-11T14:38:00.728+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T14:06:45.064+08:00",
+      "fetchedAt": "2026-12-11T14:38:00.728+08:00",
       "error": "未启用",
       "disabled": true
     }
