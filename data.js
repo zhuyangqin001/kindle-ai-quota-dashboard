@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T23:38:26.623+08:00",
+  "updatedAt": "2026-12-11T23:48:39.360+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "晴",
+    "iconKey": "clear",
     "tempC": 7.6,
-    "feelsLikeC": 4.2,
+    "feelsLikeC": 4,
     "humidity": 84,
-    "windKph": 15.2,
-    "windDir": "东北风",
+    "windKph": 15.9,
+    "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T23:38:26.623+08:00",
+    "observedAt": "2026-12-11T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T23:48:39.360+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "张军扩：中国消费和投资潜力仍然很大",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747259.shtml",
-        "publishedAt": "2026-12-11T23:34:24.000+08:00"
+        "title": "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml",
+        "publishedAt": "2026-12-11T23:40:29.000+08:00"
       },
       {
-        "title": "中国官方连打“虎”：王晓东被“双开”、朱昌杰被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747258.shtml",
-        "publishedAt": "2026-12-11T23:34:06.000+08:00"
+        "title": "国家发改委部署明年重点任务 要求激活民间投资",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747268.shtml",
+        "publishedAt": "2026-12-11T23:40:23.000+08:00"
       },
       {
-        "title": "泰国多地PM2.5浓度超标 未来一周污染或加重",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747257.shtml",
-        "publishedAt": "2026-12-11T23:33:02.000+08:00"
+        "title": "日本拟大幅增加未来5年防卫预算",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747266.shtml",
+        "publishedAt": "2026-12-11T23:39:15.000+08:00"
       },
       {
-        "title": "广东新能源装机容量突破1亿千瓦",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747256.shtml",
-        "publishedAt": "2026-12-11T23:32:54.000+08:00"
+        "title": "国际汽联主席：期待与中国在汽车可持续发展方面展开合作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747267.shtml",
+        "publishedAt": "2026-12-11T23:39:07.000+08:00"
       },
       {
-        "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747255.shtml",
-        "publishedAt": "2026-12-11T23:32:10.000+08:00"
+        "title": "王毅会见英国首相国家安全事务顾问鲍威尔",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747265.shtml",
+        "publishedAt": "2026-12-11T23:37:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T23:38:24.039+08:00",
+    "fetchedAt": "2026-12-11T23:48:35.491+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T23:38:24.793+08:00",
+      "fetchedAt": "2026-12-11T23:48:36.232+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-18T12:37:50.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T23:38:24.796+08:00",
+      "fetchedAt": "2026-12-11T23:48:36.235+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T23:38:24.805+08:00",
+      "fetchedAt": "2026-12-11T23:48:36.244+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T23:38:24.806+08:00",
+      "fetchedAt": "2026-12-11T23:48:36.245+08:00",
       "error": "未启用",
       "disabled": true
     }
