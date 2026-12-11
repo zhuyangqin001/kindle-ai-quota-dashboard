@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T16:03:57.935+08:00",
+  "updatedAt": "2026-12-11T16:16:40.976+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.4,
-    "feelsLikeC": 7.5,
+    "tempC": 10.2,
+    "feelsLikeC": 7.3,
     "humidity": 75,
-    "windKph": 13.1,
+    "windKph": 12.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:03:57.935+08:00",
+    "observedAt": "2026-12-11T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-11T16:16:40.976+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中航集团下属中国国际货运航空股份有限公司副总裁王洪岩接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746891.shtml",
-        "publishedAt": "2026-12-11T15:59:24.000+08:00"
+        "title": "海南洋浦：今年前10月粮食进口超160万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746915.shtml",
+        "publishedAt": "2026-12-11T16:09:28.000+08:00"
       },
       {
-        "title": "广东律师三倍速刷五百多部AI短剧后卸载App 这种戒断方法有效吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746906.shtml",
-        "publishedAt": "2026-12-11T15:57:02.000+08:00"
+        "title": "雪中执勤的警犬只有三条腿？对，而且业务能力很强",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746905.shtml",
+        "publishedAt": "2026-12-11T16:09:08.000+08:00"
       },
       {
-        "title": "以剧忆史：南京大屠杀幸存者第四代接力传承真相",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746901.shtml",
-        "publishedAt": "2026-12-11T15:56:44.000+08:00"
+        "title": "浙江宁波北仑一厂房起火致3人死亡33人受伤",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746909.shtml",
+        "publishedAt": "2026-12-11T16:06:14.000+08:00"
       },
       {
-        "title": "九成AI短剧半年难回本 千亿短剧赛道如何“去虚火”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746866.shtml",
-        "publishedAt": "2026-12-11T15:56:36.000+08:00"
+        "title": "关系肉、盐、奶等 23项食品安全新国标“亮相”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746913.shtml",
+        "publishedAt": "2026-12-11T16:04:46.000+08:00"
       },
       {
-        "title": "习近平将赴美国出席二十国集团领导人峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746880.shtml",
-        "publishedAt": "2026-12-11T15:51:53.000+08:00"
+        "title": "新疆兵团节水设备企业冬闲赶订单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746907.shtml",
+        "publishedAt": "2026-12-11T16:04:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:03:37.265+08:00",
+    "fetchedAt": "2026-12-11T16:16:20.199+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T16:03:37.919+08:00",
+      "fetchedAt": "2026-12-11T16:16:20.958+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T16:03:37.922+08:00"
+      "lastAttemptAt": "2026-12-11T16:16:20.961+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:03:37.933+08:00",
+      "fetchedAt": "2026-12-11T16:16:20.974+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:03:37.934+08:00",
+      "fetchedAt": "2026-12-11T16:16:20.974+08:00",
       "error": "未启用",
       "disabled": true
     }
