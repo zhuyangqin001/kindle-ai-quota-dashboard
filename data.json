@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T01:00:02.220+08:00",
+  "updatedAt": "2026-12-12T01:10:14.166+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.4,
     "feelsLikeC": 3.8,
-    "humidity": 85,
-    "windKph": 15.9,
+    "humidity": 84,
+    "windKph": 15.6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T00:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T01:00:02.221+08:00",
+    "observedAt": "2026-12-12T01:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T01:10:14.166+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-11T23:39:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T00:59:59.748+08:00",
+    "fetchedAt": "2026-12-12T01:10:11.630+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T01:00:00.494+08:00",
+      "fetchedAt": "2026-12-12T01:10:12.356+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 30,
+          "usedPct": 31,
           "resetAt": "2026-12-12T02:13:21.000+08:00"
         },
         {
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-18T12:37:50.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T01:00:00.498+08:00",
+      "fetchedAt": "2026-12-12T01:10:12.359+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T01:00:00.507+08:00",
+      "fetchedAt": "2026-12-12T01:10:12.369+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T01:00:00.508+08:00",
+      "fetchedAt": "2026-12-12T01:10:12.369+08:00",
       "error": "未启用",
       "disabled": true
     }
