@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T09:04:17.440+08:00",
+  "updatedAt": "2026-12-11T09:15:16.300+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 8.6,
-    "feelsLikeC": 7,
-    "humidity": 78,
-    "windKph": 2.4,
-    "windDir": "北风",
+    "feelsLikeC": 6.9,
+    "humidity": 79,
+    "windKph": 3.2,
+    "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-11T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T09:04:17.440+08:00",
+    "fetchedAt": "2026-12-11T09:15:16.300+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "微短剧防沉迷应踩好提醒“刹车”，管好推送“油门”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746647.shtml",
+        "publishedAt": "2026-12-11T09:05:31.000+08:00"
+      },
       {
         "title": "智能手表粘在高铁玻璃上拿不下来？到底是什么原因？",
         "url": "https://www.chinanews.com.cn/life/2026/12-11/10746646.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "劳动教育课的“圈粉”密码",
         "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746643.shtml",
         "publishedAt": "2026-12-11T08:46:26.000+08:00"
-      },
-      {
-        "title": "中央气象台：12日起中东部将有低温雨雪冰冻天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746638.shtml",
-        "publishedAt": "2026-12-11T08:39:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T09:03:56.669+08:00",
+    "fetchedAt": "2026-12-11T09:14:55.554+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T09:03:57.424+08:00",
+      "fetchedAt": "2026-12-11T09:14:56.286+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T09:03:57.428+08:00"
+      "lastAttemptAt": "2026-12-11T09:14:56.289+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:03:57.437+08:00",
+      "fetchedAt": "2026-12-11T09:14:56.299+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:03:57.438+08:00",
+      "fetchedAt": "2026-12-11T09:14:56.299+08:00",
       "error": "未启用",
       "disabled": true
     }
