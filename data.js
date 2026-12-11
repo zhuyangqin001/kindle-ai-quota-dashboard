@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T20:10:16.628+08:00",
+  "updatedAt": "2026-12-11T20:22:54.279+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.4,
-    "feelsLikeC": 6.4,
+    "feelsLikeC": 6.3,
     "humidity": 79,
-    "windKph": 13.8,
+    "windKph": 14.1,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T20:10:16.628+08:00",
+    "observedAt": "2026-12-11T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-11T20:22:54.279+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "再现古都气象 国家大剧院原创话剧《元大都》首演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747122.shtml",
-        "publishedAt": "2026-12-11T20:00:11.000+08:00"
+        "title": "重庆司法机关受理盗窃案件数量近三年逐年下降",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10747128.shtml",
+        "publishedAt": "2026-12-11T20:09:13.000+08:00"
       },
       {
-        "title": "前10个月河南民企贷款余额2.7万亿元 融资成本持续下行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747121.shtml",
-        "publishedAt": "2026-12-11T19:59:37.000+08:00"
+        "title": "推百余场公益活动 国家大剧院2026年公众开放日艺术节将启",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747127.shtml",
+        "publishedAt": "2026-12-11T20:07:31.000+08:00"
       },
       {
-        "title": "敖仓·智创空间在北京发布 打造人工智能赋能科技创新一体化平台",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747123.shtml",
-        "publishedAt": "2026-12-11T19:58:35.000+08:00"
+        "title": "历经56次比对 上海警方助63岁男子圆梦寻亲",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747130.shtml",
+        "publishedAt": "2026-12-11T20:06:39.000+08:00"
       },
       {
-        "title": "船行碧波无烟尘 江南水乡浙江长兴以“绿”赋能水运经济",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747124.shtml",
-        "publishedAt": "2026-12-11T19:58:19.000+08:00"
+        "title": "演员侯京健：打动观众的，永远是最真实的那一面",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747119.shtml",
+        "publishedAt": "2026-12-11T20:06:33.000+08:00"
       },
       {
-        "title": "重庆与陕西联合举行公路低温雨雪冰冻保通保畅应急演练",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747125.shtml",
-        "publishedAt": "2026-12-11T19:57:23.000+08:00"
+        "title": "青海今年累计助力近4.6万残疾人就业",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747129.shtml",
+        "publishedAt": "2026-12-11T20:05:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T20:09:55.869+08:00",
+    "fetchedAt": "2026-12-11T20:22:33.542+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T20:09:56.614+08:00",
+      "fetchedAt": "2026-12-11T20:22:34.264+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T20:09:56.617+08:00"
+      "lastAttemptAt": "2026-12-11T20:22:34.267+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T20:09:56.627+08:00",
+      "fetchedAt": "2026-12-11T20:22:34.277+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T20:09:56.628+08:00",
+      "fetchedAt": "2026-12-11T20:22:34.277+08:00",
       "error": "未启用",
       "disabled": true
     }
