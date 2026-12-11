@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T19:57:48.713+08:00",
+  "updatedAt": "2026-12-11T20:10:16.628+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 13.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T19:57:48.713+08:00",
+    "observedAt": "2026-12-11T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T20:10:16.628+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "模拟寒潮大风天气险情 平陆运河通航以来首次水上突发事件综合应急演练举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747120.shtml",
-        "publishedAt": "2026-12-11T19:48:00.000+08:00"
+        "title": "再现古都气象 国家大剧院原创话剧《元大都》首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747122.shtml",
+        "publishedAt": "2026-12-11T20:00:11.000+08:00"
       },
       {
-        "title": "“风景”变“课堂” 海南环岛专列引游人来康养旅居",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747112.shtml",
-        "publishedAt": "2026-12-11T19:41:14.000+08:00"
+        "title": "前10个月河南民企贷款余额2.7万亿元 融资成本持续下行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747121.shtml",
+        "publishedAt": "2026-12-11T19:59:37.000+08:00"
       },
       {
-        "title": "不见“海”，亦有“鲜”：新疆盐碱水里的特色水产",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747111.shtml",
-        "publishedAt": "2026-12-11T19:40:08.000+08:00"
+        "title": "敖仓·智创空间在北京发布 打造人工智能赋能科技创新一体化平台",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747123.shtml",
+        "publishedAt": "2026-12-11T19:58:35.000+08:00"
       },
       {
-        "title": "贵州黎平举行侗年千人盛装大巡游",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747108.shtml",
-        "publishedAt": "2026-12-11T19:39:04.000+08:00"
+        "title": "船行碧波无烟尘 江南水乡浙江长兴以“绿”赋能水运经济",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747124.shtml",
+        "publishedAt": "2026-12-11T19:58:19.000+08:00"
       },
       {
-        "title": "“通”当选2026海峡两岸年度汉字",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747107.shtml",
-        "publishedAt": "2026-12-11T19:37:10.000+08:00"
+        "title": "重庆与陕西联合举行公路低温雨雪冰冻保通保畅应急演练",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747125.shtml",
+        "publishedAt": "2026-12-11T19:57:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T19:57:27.976+08:00",
+    "fetchedAt": "2026-12-11T20:09:55.869+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T19:57:28.698+08:00",
+      "fetchedAt": "2026-12-11T20:09:56.614+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T19:57:28.702+08:00"
+      "lastAttemptAt": "2026-12-11T20:09:56.617+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:57:28.712+08:00",
+      "fetchedAt": "2026-12-11T20:09:56.627+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:57:28.712+08:00",
+      "fetchedAt": "2026-12-11T20:09:56.628+08:00",
       "error": "未启用",
       "disabled": true
     }
