@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T16:57:32.162+08:00",
+  "updatedAt": "2026-12-11T17:08:31.484+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.8,
-    "feelsLikeC": 7,
-    "humidity": 77,
-    "windKph": 11.7,
+    "tempC": 9.6,
+    "feelsLikeC": 6.8,
+    "humidity": 78,
+    "windKph": 11.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:57:32.162+08:00",
+    "observedAt": "2026-12-11T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T17:08:31.484+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "打造消费新场景 激发冬季消费活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746966.shtml",
-        "publishedAt": "2026-12-11T16:50:36.000+08:00"
+        "title": "波及20余省份！两轮大范围雨雪冰冻无缝衔接 雪线将抵今冬来最南",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746978.shtml",
+        "publishedAt": "2026-12-11T17:01:27.000+08:00"
       },
       {
-        "title": "第五届国际茶日纪念活动在联合国教科文巴黎总部举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746955.shtml",
-        "publishedAt": "2026-12-11T16:50:28.000+08:00"
+        "title": "从家门口的烟火气到街巷里的国际范 成都让老空间焕发新活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746972.shtml",
+        "publishedAt": "2026-12-11T16:58:57.000+08:00"
       },
       {
-        "title": "中柬民间友好交流会在柬埔寨暹粒市举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746922.shtml",
-        "publishedAt": "2026-12-11T16:50:00.000+08:00"
+        "title": "电影贺岁档票房超5亿 岁末大银幕等着你！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746970.shtml",
+        "publishedAt": "2026-12-11T16:57:11.000+08:00"
       },
       {
-        "title": "2026年全国粮食单产首次突破400公斤",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746964.shtml",
-        "publishedAt": "2026-12-11T16:48:56.000+08:00"
+        "title": "德国国家科学与工程院院士葛兴福：“我很高兴自己像个中国人”丨新闻会客厅",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746965.shtml",
+        "publishedAt": "2026-12-11T16:56:29.000+08:00"
       },
       {
-        "title": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746961.shtml",
-        "publishedAt": "2026-12-11T16:47:18.000+08:00"
+        "title": "如何选购添加活性菌种的糕点面包？新国标给出三个要点",
+        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746947.shtml",
+        "publishedAt": "2026-12-11T16:53:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:57:11.404+08:00",
+    "fetchedAt": "2026-12-11T17:08:10.721+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T16:57:12.147+08:00",
+      "fetchedAt": "2026-12-11T17:08:11.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T16:57:12.150+08:00"
+      "lastAttemptAt": "2026-12-11T17:08:11.473+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:57:12.160+08:00",
+      "fetchedAt": "2026-12-11T17:08:11.484+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:57:12.160+08:00",
+      "fetchedAt": "2026-12-11T17:08:11.484+08:00",
       "error": "未启用",
       "disabled": true
     }
