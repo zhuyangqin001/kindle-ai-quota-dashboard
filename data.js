@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T07:52:03.675+08:00",
+  "updatedAt": "2026-12-11T08:03:02.882+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.9,
-    "feelsLikeC": 6.3,
+    "tempC": 8,
+    "feelsLikeC": 6.4,
     "humidity": 80,
-    "windKph": 1.9,
+    "windKph": 2.2,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T07:52:03.675+08:00",
+    "observedAt": "2026-12-11T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T08:03:02.882+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "孩子有4个表现需警惕先天性心脏病 这份提示请收好",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746630.shtml",
+        "publishedAt": "2026-12-11T07:54:37.000+08:00"
+      },
+      {
+        "title": "网传“无人机打药坑害百姓”，是谣言！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746629.shtml",
+        "publishedAt": "2026-12-11T07:51:25.000+08:00"
+      },
+      {
+        "title": "WTT香港总决赛：孙颖莎战胜陈幸同 晋级女单八强",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213650.shtml",
+        "publishedAt": "2026-12-11T07:50:50.000+08:00"
+      },
       {
         "title": "CBA常规赛：北京首钢队战胜长白山恩都里队",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213641.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "内塔尼亚胡，下台！艾森科特，任新总理；以色列政坛“一夜变天”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746627.shtml",
         "publishedAt": "2026-12-11T07:44:55.000+08:00"
-      },
-      {
-        "title": "火车站内就能值机！还可享高铁票8折优惠！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746624.shtml",
-        "publishedAt": "2026-12-11T07:32:56.000+08:00"
-      },
-      {
-        "title": "冬天别错过这种应季水果 这样吃暖身又润燥",
-        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746623.shtml",
-        "publishedAt": "2026-12-11T07:26:44.000+08:00"
-      },
-      {
-        "title": "特朗普签行政令：再提梁杰财遇害案，拟对严重暴力罪行未成年嫌犯按成人起诉",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746622.shtml",
-        "publishedAt": "2026-12-11T07:23:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T07:51:43.009+08:00",
+    "fetchedAt": "2026-12-11T08:02:42.123+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T07:51:43.661+08:00",
+      "fetchedAt": "2026-12-11T08:02:42.866+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T07:51:43.664+08:00"
+      "lastAttemptAt": "2026-12-11T08:02:42.869+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T07:51:43.673+08:00",
+      "fetchedAt": "2026-12-11T08:02:42.879+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T07:51:43.673+08:00",
+      "fetchedAt": "2026-12-11T08:02:42.880+08:00",
       "error": "未启用",
       "disabled": true
     }
