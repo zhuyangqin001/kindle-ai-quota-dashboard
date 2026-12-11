@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T09:38:41.703+08:00",
+  "updatedAt": "2026-12-11T09:49:42.174+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.9,
-    "feelsLikeC": 7.2,
+    "tempC": 9.1,
+    "feelsLikeC": 7.4,
     "humidity": 78,
     "windKph": 3.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T09:38:41.704+08:00",
+    "observedAt": "2026-12-11T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T09:49:42.174+08:00",
     "error": null
   },
   "news": {
@@ -20,7 +20,17 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家统计局关于2026年粮食产量数据的公告",
+        "title": "12月11日央行开展2560亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746668.shtml",
+        "publishedAt": "2026-12-11T09:42:13.000+08:00"
+      },
+      {
+        "title": "日本民众反对政府部署远程导弹：“煽动对立”“脱离理性轨道”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746667.shtml",
+        "publishedAt": "2026-12-11T09:37:39.000+08:00"
+      },
+      {
+        "title": "国家统计局：2026年全国粮食总产量72235万吨",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746669.shtml",
         "publishedAt": "2026-12-11T09:33:07.000+08:00"
       },
@@ -33,19 +43,9 @@
         "title": "前沿部署工程师成秋招热门选项，什么人能站上FDE的风口？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746665.shtml",
         "publishedAt": "2026-12-11T09:25:20.000+08:00"
-      },
-      {
-        "title": "12月11日人民币对美元中间价报6.7088 下调35个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746662.shtml",
-        "publishedAt": "2026-12-11T09:23:52.000+08:00"
-      },
-      {
-        "title": "长江湖北段新添双层过江通道 鄂州长江大桥通车运营",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746657.shtml",
-        "publishedAt": "2026-12-11T09:21:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T09:38:20.945+08:00",
+    "fetchedAt": "2026-12-11T09:49:21.415+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T09:38:21.688+08:00",
+      "fetchedAt": "2026-12-11T09:49:22.159+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T09:38:21.692+08:00"
+      "lastAttemptAt": "2026-12-11T09:49:22.163+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:38:21.701+08:00",
+      "fetchedAt": "2026-12-11T09:49:22.172+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:38:21.701+08:00",
+      "fetchedAt": "2026-12-11T09:49:22.172+08:00",
       "error": "未启用",
       "disabled": true
     }
