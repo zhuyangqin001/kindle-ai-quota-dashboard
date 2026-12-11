@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:01:44.254+08:00",
+  "updatedAt": "2026-12-11T19:12:16.760+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-11T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T19:01:44.254+08:00",
+    "fetchedAt": "2026-12-11T19:12:16.760+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年贵州法院执结涉农民工工资执行案件15509件",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747072.shtml",
-        "publishedAt": "2026-12-11T18:57:27.000+08:00"
+        "title": "云南“东方人类故乡”元谋县冬暖旅居客",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747082.shtml",
+        "publishedAt": "2026-12-11T19:07:58.000+08:00"
       },
       {
-        "title": "王沪宁出席纪念西安事变90周年座谈会并讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747077.shtml",
-        "publishedAt": "2026-12-11T18:55:13.000+08:00"
+        "title": "香港立法会2026年会期通过18项法案 批准拨款逾1400亿港元",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747078.shtml",
+        "publishedAt": "2026-12-11T19:06:46.000+08:00"
       },
       {
-        "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747071.shtml",
-        "publishedAt": "2026-12-11T18:54:19.000+08:00"
+        "title": "陈茂波：西部地区开放势能强劲 香港愿伴航科创企业走向全球",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747080.shtml",
+        "publishedAt": "2026-12-11T19:06:30.000+08:00"
       },
       {
-        "title": "广西海警局系列纪念活动缅怀谯禾林烈士",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747067.shtml",
-        "publishedAt": "2026-12-11T18:47:55.000+08:00"
+        "title": "中国援莱索托医疗队多地义诊 普及慢病防治",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747074.shtml",
+        "publishedAt": "2026-12-11T19:05:46.000+08:00"
       },
       {
-        "title": "贵阳警方开展“筑安”工作以来 累计破获各类刑事案件1300余起",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747070.shtml",
-        "publishedAt": "2026-12-11T18:44:47.000+08:00"
+        "title": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+        "publishedAt": "2026-12-11T19:04:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T19:01:42.690+08:00",
+    "fetchedAt": "2026-12-11T19:11:56.009+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T19:01:43.418+08:00",
+      "fetchedAt": "2026-12-11T19:11:56.746+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,9 +73,9 @@
         }
       ],
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T19:01:43.421+08:00"
+      "lastAttemptAt": "2026-12-11T19:11:56.749+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:01:43.431+08:00",
+      "fetchedAt": "2026-12-11T19:11:56.759+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:01:43.431+08:00",
+      "fetchedAt": "2026-12-11T19:11:56.760+08:00",
       "error": "未启用",
       "disabled": true
     }
