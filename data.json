@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T09:27:43.039+08:00",
+  "updatedAt": "2026-12-11T09:38:41.703+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.8,
-    "feelsLikeC": 7.1,
+    "tempC": 8.9,
+    "feelsLikeC": 7.2,
     "humidity": 78,
-    "windKph": 3.4,
+    "windKph": 3.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T09:27:43.039+08:00",
+    "observedAt": "2026-12-11T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T09:38:41.704+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "国家统计局关于2026年粮食产量数据的公告",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746669.shtml",
+        "publishedAt": "2026-12-11T09:33:07.000+08:00"
+      },
+      {
+        "title": "【中新画报】从仰望到并肩，三十年航迹熠熠如星",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213652.shtml",
+        "publishedAt": "2026-12-11T09:26:24.000+08:00"
+      },
+      {
+        "title": "前沿部署工程师成秋招热门选项，什么人能站上FDE的风口？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746665.shtml",
+        "publishedAt": "2026-12-11T09:25:20.000+08:00"
+      },
+      {
+        "title": "12月11日人民币对美元中间价报6.7088 下调35个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746662.shtml",
+        "publishedAt": "2026-12-11T09:23:52.000+08:00"
+      },
+      {
         "title": "长江湖北段新添双层过江通道 鄂州长江大桥通车运营",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746657.shtml",
         "publishedAt": "2026-12-11T09:21:40.000+08:00"
-      },
-      {
-        "title": "2026年流行语里的中国经济新动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746654.shtml",
-        "publishedAt": "2026-12-11T09:15:06.000+08:00"
-      },
-      {
-        "title": "广东海南岛等地降雨较强 雨雪冰冻天气即将开启",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746651.shtml",
-        "publishedAt": "2026-12-11T09:14:52.000+08:00"
-      },
-      {
-        "title": "我国新增4个联合国旅游组织“最佳旅游乡村”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746648.shtml",
-        "publishedAt": "2026-12-11T09:07:33.000+08:00"
-      },
-      {
-        "title": "微短剧防沉迷应踩好提醒“刹车”，管好推送“油门”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746647.shtml",
-        "publishedAt": "2026-12-11T09:05:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T09:27:22.286+08:00",
+    "fetchedAt": "2026-12-11T09:38:20.945+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T09:27:23.023+08:00",
+      "fetchedAt": "2026-12-11T09:38:21.688+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T09:27:23.027+08:00"
+      "lastAttemptAt": "2026-12-11T09:38:21.692+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:27:23.036+08:00",
+      "fetchedAt": "2026-12-11T09:38:21.701+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T09:27:23.036+08:00",
+      "fetchedAt": "2026-12-11T09:38:21.701+08:00",
       "error": "未启用",
       "disabled": true
     }
