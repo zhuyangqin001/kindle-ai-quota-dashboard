@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T17:56:38.510+08:00",
+  "updatedAt": "2026-12-11T18:12:33.235+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.2,
-    "feelsLikeC": 6.4,
+    "feelsLikeC": 6.3,
     "humidity": 80,
-    "windKph": 12,
+    "windKph": 12.6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T17:56:38.510+08:00",
+    "observedAt": "2026-12-11T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T18:12:33.235+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "图灵奖得主共建！不靠人类演示，北京这家“幼儿园”让机器人从零开始“试错成长”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747022.shtml",
-        "publishedAt": "2026-12-11T17:49:56.000+08:00"
+        "title": "雪线跨过长江，河南湖北等地局地将迎大暴雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747030.shtml",
+        "publishedAt": "2026-12-11T18:04:46.000+08:00"
       },
       {
-        "title": "英国工人党领袖驳斥“中国产能过剩”论：西方虚伪双标暴露无遗",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747018.shtml",
-        "publishedAt": "2026-12-11T17:40:15.000+08:00"
+        "title": "定调2027！这些新提法与你有关→",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747028.shtml",
+        "publishedAt": "2026-12-11T18:01:34.000+08:00"
       },
       {
-        "title": "探访南京大屠杀幸存者｜刘民生：再也没有人敢来欺负我们中国人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747017.shtml",
-        "publishedAt": "2026-12-11T17:40:09.000+08:00"
+        "title": "内地-澳门跨境支付通14日上线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747027.shtml",
+        "publishedAt": "2026-12-11T18:01:24.000+08:00"
       },
       {
-        "title": "查明实际打赏人 细化未成年人退款规则",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747014.shtml",
-        "publishedAt": "2026-12-11T17:39:41.000+08:00"
+        "title": "四问超强厄尔尼诺：预计冬季气温整体偏高 为何寒潮还会频繁出现？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747024.shtml",
+        "publishedAt": "2026-12-11T17:57:04.000+08:00"
       },
       {
-        "title": "从看剧到入戏，外国游客用“落地签”打开中国故事",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747016.shtml",
-        "publishedAt": "2026-12-11T17:39:21.000+08:00"
+        "title": "以开放作答 与世界共赢（和音）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746984.shtml",
+        "publishedAt": "2026-12-11T17:55:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T17:56:17.750+08:00",
+    "fetchedAt": "2026-12-11T18:12:12.640+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T17:56:18.491+08:00",
+      "fetchedAt": "2026-12-11T18:12:13.219+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T17:56:18.494+08:00"
+      "lastAttemptAt": "2026-12-11T18:12:13.223+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T17:56:18.507+08:00",
+      "fetchedAt": "2026-12-11T18:12:13.234+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T17:56:18.507+08:00",
+      "fetchedAt": "2026-12-11T18:12:13.234+08:00",
       "error": "未启用",
       "disabled": true
     }
