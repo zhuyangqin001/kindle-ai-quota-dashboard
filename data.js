@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T20:55:06.665+08:00",
+  "updatedAt": "2026-12-11T21:05:53.092+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.3,
-    "feelsLikeC": 6,
-    "humidity": 77,
-    "windKph": 15,
+    "tempC": 9.2,
+    "feelsLikeC": 6.2,
+    "humidity": 80,
+    "windKph": 13.2,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T20:55:06.665+08:00",
+    "observedAt": "2026-12-11T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T21:05:53.092+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "首个陪诊国标实施月余 陪诊服务快速升温 如何放心托付？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746971.shtml",
+        "publishedAt": "2026-12-11T20:56:20.000+08:00"
+      },
+      {
+        "title": "事关国民经济！国新办将举行重要发布会",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746920.shtml",
+        "publishedAt": "2026-12-11T20:53:26.000+08:00"
+      },
       {
         "title": "市场监管总局：前三季度严厉打击侵权假冒 查处相关案件55.5万件",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746990.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "沪深北交易所：住宅房地产开发企业新增发行债券募集资金可以用于建设、收购住宅项目",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747141.shtml",
         "publishedAt": "2026-12-11T20:39:07.000+08:00"
-      },
-      {
-        "title": "旅韩双胞胎大熊猫在韩最后一次公开亮相",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213747.shtml",
-        "publishedAt": "2026-12-11T20:32:45.000+08:00"
-      },
-      {
-        "title": "西成铁路客运专线陕西有限责任公司原董事长晋志毅接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747025.shtml",
-        "publishedAt": "2026-12-11T20:31:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T20:54:45.905+08:00",
+    "fetchedAt": "2026-12-11T21:05:51.696+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T20:54:46.647+08:00",
+      "fetchedAt": "2026-12-11T21:05:52.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,9 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
-      "error": "Codex app-server 查询超时",
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T20:54:46.651+08:00"
+      "lastAttemptAt": "2026-12-11T21:05:52.331+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T20:54:46.662+08:00",
+      "fetchedAt": "2026-12-11T21:05:52.342+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T20:54:46.663+08:00",
+      "fetchedAt": "2026-12-11T21:05:52.342+08:00",
       "error": "未启用",
       "disabled": true
     }
