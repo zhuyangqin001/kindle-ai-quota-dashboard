@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T06:36:11.553+08:00",
+  "updatedAt": "2026-12-12T06:46:23.962+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 8.3,
-    "feelsLikeC": 4.2,
+    "feelsLikeC": 4.1,
     "humidity": 78,
-    "windKph": 18.8,
+    "windKph": 19.6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T06:36:11.554+08:00",
+    "observedAt": "2026-12-12T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T06:46:23.963+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "德国前三季度企业破产申请数量同比增长7.3%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747274.shtml",
-        "publishedAt": "2026-12-12T06:33:58.000+08:00"
+        "title": "法国国民议会否决对勒科尔尼政府的不信任动议",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747280.shtml",
+        "publishedAt": "2026-12-12T06:37:02.000+08:00"
       },
       {
-        "title": "报告显示在欧中企对欧盟营商环境评价连续7年下降",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747273.shtml",
-        "publishedAt": "2026-12-12T06:33:48.000+08:00"
+        "title": "刚果（金）埃博拉疫情持续近7个月 逾1.3万例确诊",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747279.shtml",
+        "publishedAt": "2026-12-12T06:36:56.000+08:00"
       },
       {
-        "title": "德国大众汽车将自主研发芯片",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747272.shtml",
-        "publishedAt": "2026-12-12T06:33:10.000+08:00"
+        "title": "2027年巴西女足世界杯分组揭晓 中国队与加拿大、意大利同组",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747278.shtml",
+        "publishedAt": "2026-12-12T06:36:16.000+08:00"
       },
       {
-        "title": "世界羽联总决赛：国羽四单项闯入半决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747271.shtml",
-        "publishedAt": "2026-12-12T06:33:00.000+08:00"
+        "title": "俄美总统通电话 普京提议俄乌“节日停火”并大规模换俘",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml",
+        "publishedAt": "2026-12-12T06:35:52.000+08:00"
       },
       {
-        "title": "世界花样滑冰大奖赛总决赛决出五金 美国选手马里宁夺四连冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747270.shtml",
-        "publishedAt": "2026-12-12T00:45:29.000+08:00"
+        "title": "英国10月经济增长停滞",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747276.shtml",
+        "publishedAt": "2026-12-12T06:34:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T06:36:09.337+08:00",
+    "fetchedAt": "2026-12-12T06:46:19.577+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T06:36:10.083+08:00",
+      "fetchedAt": "2026-12-12T06:46:20.339+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T11:36:11.000+08:00"
+          "resetAt": "2026-12-12T11:46:23.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-18T12:37:50.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T06:36:10.086+08:00",
+      "fetchedAt": "2026-12-12T06:46:20.342+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T06:36:10.095+08:00",
+      "fetchedAt": "2026-12-12T06:46:20.352+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T06:36:10.096+08:00",
+      "fetchedAt": "2026-12-12T06:46:20.352+08:00",
       "error": "未启用",
       "disabled": true
     }
