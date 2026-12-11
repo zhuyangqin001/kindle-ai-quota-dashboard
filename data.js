@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T16:27:41.616+08:00",
+  "updatedAt": "2026-12-11T16:40:12.290+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.2,
-    "feelsLikeC": 7.3,
-    "humidity": 75,
-    "windKph": 12.8,
+    "tempC": 10,
+    "feelsLikeC": 7.2,
+    "humidity": 76,
+    "windKph": 12.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:27:41.616+08:00",
+    "observedAt": "2026-12-11T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T16:40:12.290+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "17岁少女为何瞒着家人打赏50万元？钱款能否追回？",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746911.shtml",
-        "publishedAt": "2026-12-11T16:15:03.000+08:00"
+        "title": "探访陕西杨凌仿真圣诞树的“诞生之旅”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746932.shtml",
+        "publishedAt": "2026-12-11T16:30:09.000+08:00"
       },
       {
-        "title": "雪落嵩山 千年古建绘水墨意境",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746916.shtml",
-        "publishedAt": "2026-12-11T16:11:22.000+08:00"
+        "title": "“太原—海口—新加坡”国际航线恢复运营",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10746935.shtml",
+        "publishedAt": "2026-12-11T16:29:37.000+08:00"
       },
       {
-        "title": "海南洋浦：今年前10月粮食进口超160万吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746915.shtml",
-        "publishedAt": "2026-12-11T16:09:28.000+08:00"
+        "title": "黑龙江省人大常委会原委员李皎被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746936.shtml",
+        "publishedAt": "2026-12-11T16:29:25.000+08:00"
       },
       {
-        "title": "雪中执勤的警犬只有三条腿？对，而且业务能力很强",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746905.shtml",
-        "publishedAt": "2026-12-11T16:09:08.000+08:00"
+        "title": "从安全穹盾到对陆“急先锋” 航天科工近百项装备亮相中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746934.shtml",
+        "publishedAt": "2026-12-11T16:28:41.000+08:00"
       },
       {
-        "title": "浙江宁波北仑一厂房起火致3人死亡33人受伤",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746909.shtml",
-        "publishedAt": "2026-12-11T16:06:14.000+08:00"
+        "title": "碑石无言 铭记劫难",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746926.shtml",
+        "publishedAt": "2026-12-11T16:27:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:27:20.852+08:00",
+    "fetchedAt": "2026-12-11T16:39:51.539+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T16:27:21.601+08:00",
+      "fetchedAt": "2026-12-11T16:39:52.274+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-11T12:46:09.738+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T16:27:21.604+08:00"
+      "lastAttemptAt": "2026-12-11T16:39:52.278+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:27:21.614+08:00",
+      "fetchedAt": "2026-12-11T16:39:52.287+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:27:21.614+08:00",
+      "fetchedAt": "2026-12-11T16:39:52.288+08:00",
       "error": "未启用",
       "disabled": true
     }
