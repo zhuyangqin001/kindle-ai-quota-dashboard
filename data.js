@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T08:31:21.215+08:00",
+  "updatedAt": "2026-12-11T08:42:19.910+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-11T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T08:31:21.216+08:00",
+    "fetchedAt": "2026-12-11T08:42:19.910+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
+        "publishedAt": "2026-12-11T08:29:07.000+08:00"
+      },
       {
         "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746633.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "孩子有4个表现需警惕先天性心脏病 这份提示请收好",
         "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746630.shtml",
         "publishedAt": "2026-12-11T07:54:37.000+08:00"
-      },
-      {
-        "title": "网传“无人机打药坑害百姓”，是谣言！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746629.shtml",
-        "publishedAt": "2026-12-11T07:51:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T08:31:00.441+08:00",
+    "fetchedAt": "2026-12-11T08:41:59.172+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T08:31:01.200+08:00",
+      "fetchedAt": "2026-12-11T08:41:59.897+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T08:31:01.204+08:00"
+      "lastAttemptAt": "2026-12-11T08:41:59.901+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T08:31:01.213+08:00",
+      "fetchedAt": "2026-12-11T08:41:59.910+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T08:31:01.213+08:00",
+      "fetchedAt": "2026-12-11T08:41:59.910+08:00",
       "error": "未启用",
       "disabled": true
     }
