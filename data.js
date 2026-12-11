@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T10:44:42.171+08:00",
+  "updatedAt": "2026-12-11T10:57:07.716+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.6,
+    "tempC": 9.8,
     "feelsLikeC": 7.7,
     "humidity": 78,
-    "windKph": 6,
+    "windKph": 7.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-11T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T10:44:42.172+08:00",
+    "observedAt": "2026-12-11T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T10:57:07.716+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "南京大屠杀幸存者后人夏媛：外婆的八十九年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746723.shtml",
-        "publishedAt": "2026-12-11T10:36:36.000+08:00"
+        "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746730.shtml",
+        "publishedAt": "2026-12-11T10:52:43.000+08:00"
       },
       {
-        "title": "中国越发展，世界越受益",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746717.shtml",
-        "publishedAt": "2026-12-11T10:36:10.000+08:00"
+        "title": "“世界遗产·中国味道”中餐申遗成功庆祝活动在巴黎举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746736.shtml",
+        "publishedAt": "2026-12-11T10:52:21.000+08:00"
       },
       {
-        "title": "西藏米林：以赛促养兴畜牧 良种赋能促振兴",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746716.shtml",
-        "publishedAt": "2026-12-11T10:31:38.000+08:00"
+        "title": "德国六分之一家庭配备智能能源管理系统",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746708.shtml",
+        "publishedAt": "2026-12-11T10:51:47.000+08:00"
       },
       {
-        "title": "习语丨“锐始者必图其终，成功者先计于始”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746676.shtml",
-        "publishedAt": "2026-12-11T10:31:12.000+08:00"
+        "title": "马为何具有强大奔跑能力？最新研究揭示以有毒硫化合物提升“马力”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746706.shtml",
+        "publishedAt": "2026-12-11T10:51:09.000+08:00"
       },
       {
-        "title": "西藏拉萨：严查交通违法乱象 筑牢道路安全防线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746715.shtml",
-        "publishedAt": "2026-12-11T10:31:00.000+08:00"
+        "title": "法媒称法国商铺空置率创新高",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746702.shtml",
+        "publishedAt": "2026-12-11T10:50:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T10:44:21.420+08:00",
+    "fetchedAt": "2026-12-11T10:56:46.952+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-11T10:44:22.156+08:00",
+      "fetchedAt": "2026-12-11T10:56:47.700+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-10T12:30:15.028+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-11T10:44:22.159+08:00"
+      "lastAttemptAt": "2026-12-11T10:56:47.704+08:00"
     },
     "mimo": {
       "ok": false,
@@ -83,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T10:44:22.168+08:00",
+      "fetchedAt": "2026-12-11T10:56:47.713+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T10:44:22.169+08:00",
+      "fetchedAt": "2026-12-11T10:56:47.713+08:00",
       "error": "未启用",
       "disabled": true
     }
