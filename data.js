@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T22:42:54.339+08:00",
+  "updatedAt": "2026-12-12T22:53:05.570+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 11.6,
-    "feelsLikeC": 10.8,
+    "tempC": 11.5,
+    "feelsLikeC": 10.7,
     "humidity": 97,
-    "windKph": 7.7,
+    "windKph": 7.9,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T22:42:54.339+08:00",
+    "observedAt": "2026-12-12T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T22:53:05.570+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml",
+        "publishedAt": "2026-12-12T22:37:56.000+08:00"
+      },
       {
         "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
         "publishedAt": "2026-12-12T22:28:41.000+08:00"
-      },
-      {
-        "title": "旅澳艺术家陈妍音：以笔墨心境，寻艺术本心",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747614.shtml",
-        "publishedAt": "2026-12-12T22:27:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T22:42:51.677+08:00",
+    "fetchedAt": "2026-12-12T22:53:02.919+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T22:42:52.422+08:00",
+      "fetchedAt": "2026-12-12T22:53:03.633+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 75,
+          "usedPct": 86,
           "resetAt": "2026-12-12T23:34:30.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 17,
+          "usedPct": 19,
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T22:42:52.425+08:00",
+      "fetchedAt": "2026-12-12T22:53:03.636+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T22:42:52.435+08:00",
+      "fetchedAt": "2026-12-12T22:53:03.646+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T22:42:52.435+08:00",
+      "fetchedAt": "2026-12-12T22:53:03.647+08:00",
       "error": "未启用",
       "disabled": true
     }
