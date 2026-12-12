@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T22:53:05.570+08:00",
+  "updatedAt": "2026-12-12T23:03:15.395+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 7.9,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T22:53:05.570+08:00",
+    "observedAt": "2026-12-12T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T23:03:15.395+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "西藏隆子：千里取“医”经 常隆续“医”缘",
+        "url": "https://www.chinanews.com.cn/mz/2026/12-12/10747627.shtml",
+        "publishedAt": "2026-12-12T22:51:58.000+08:00"
+      },
       {
         "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "一铺一折一冲一泡见真功 山西餐饮饭店服务业精英角逐“技能状元”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747616.shtml",
         "publishedAt": "2026-12-12T22:30:25.000+08:00"
-      },
-      {
-        "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
-        "publishedAt": "2026-12-12T22:28:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T22:53:02.919+08:00",
+    "fetchedAt": "2026-12-12T23:03:13.146+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T22:53:03.633+08:00",
+      "fetchedAt": "2026-12-12T23:03:13.885+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 86,
+          "usedPct": 92,
           "resetAt": "2026-12-12T23:34:30.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 19,
+          "usedPct": 20,
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T22:53:03.636+08:00",
+      "fetchedAt": "2026-12-12T23:03:13.888+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T22:53:03.646+08:00",
+      "fetchedAt": "2026-12-12T23:03:13.897+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T22:53:03.647+08:00",
+      "fetchedAt": "2026-12-12T23:03:13.898+08:00",
       "error": "未启用",
       "disabled": true
     }
