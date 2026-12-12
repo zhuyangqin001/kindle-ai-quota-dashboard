@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T11:51:37.766+08:00",
+  "updatedAt": "2026-12-12T12:01:48.161+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.2,
-    "feelsLikeC": 11.8,
+    "tempC": 13.4,
+    "feelsLikeC": 12,
     "humidity": 67,
-    "windKph": 4.5,
+    "windKph": 4.2,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T11:51:37.766+08:00",
+    "observedAt": "2026-12-12T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T12:01:48.161+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全球洞察｜美国学者：中国推动创新 与世界共享发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747342.shtml",
+        "publishedAt": "2026-12-12T11:55:05.000+08:00"
+      },
+      {
+        "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747339.shtml",
+        "publishedAt": "2026-12-12T11:49:35.000+08:00"
+      },
+      {
+        "title": "两岸交流门户厦门翔安国际机场将于2027年1月投用",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747337.shtml",
+        "publishedAt": "2026-12-12T11:45:24.000+08:00"
+      },
       {
         "title": "经纬线·三个引擎 一盘大棋｜京津冀协同发展",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747318.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "我眼中的习主席｜平易近人的领袖",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747316.shtml",
         "publishedAt": "2026-12-12T11:05:12.000+08:00"
-      },
-      {
-        "title": "封关一年聚力奋进 海南工会多举措服务171.9万职工",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747331.shtml",
-        "publishedAt": "2026-12-12T10:57:18.000+08:00"
-      },
-      {
-        "title": "“中国味道”推介活动在尼泊尔举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747330.shtml",
-        "publishedAt": "2026-12-12T10:43:05.000+08:00"
-      },
-      {
-        "title": "“中国味道·旅途有味”主题推介会在巴黎举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747328.shtml",
-        "publishedAt": "2026-12-12T10:42:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T11:51:35.455+08:00",
+    "fetchedAt": "2026-12-12T12:01:45.822+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T11:51:36.174+08:00",
+      "fetchedAt": "2026-12-12T12:01:46.547+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
-          "resetAt": "2026-12-12T13:02:17.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-12T17:01:48.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 6,
-          "resetAt": "2026-12-18T12:37:50.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-19T12:01:48.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T11:51:36.178+08:00",
+      "fetchedAt": "2026-12-12T12:01:46.550+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T11:51:36.188+08:00",
+      "fetchedAt": "2026-12-12T12:01:46.559+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T11:51:36.188+08:00",
+      "fetchedAt": "2026-12-12T12:01:46.560+08:00",
       "error": "未启用",
       "disabled": true
     }
