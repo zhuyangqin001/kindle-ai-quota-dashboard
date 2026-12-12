@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T22:12:21.413+08:00",
+  "updatedAt": "2026-12-12T22:22:32.608+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
+    "description": "阵雨",
     "iconKey": "rain",
     "tempC": 11.6,
     "feelsLikeC": 10.9,
     "humidity": 98,
-    "windKph": 7.3,
+    "windKph": 7.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T22:12:21.413+08:00",
+    "observedAt": "2026-12-12T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T22:22:32.608+08:00",
     "error": null
   },
   "news": {
@@ -35,17 +35,17 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-12T21:50:19.000+08:00"
       },
       {
+        "title": "联播+｜定调2027：新部署里的民生主线",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747607.shtml",
+        "publishedAt": "2026-12-12T21:49:47.000+08:00"
+      },
+      {
         "title": "我眼中的习主席｜一位可靠的伙伴",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747587.shtml",
         "publishedAt": "2026-12-12T21:47:49.000+08:00"
-      },
-      {
-        "title": "第一观察｜多个维度领会明年经济工作要把握的重大问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747599.shtml",
-        "publishedAt": "2026-12-12T21:43:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T22:12:19.124+08:00",
+    "fetchedAt": "2026-12-12T22:22:29.810+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T22:12:19.871+08:00",
+      "fetchedAt": "2026-12-12T22:22:30.557+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T22:12:19.873+08:00",
+      "fetchedAt": "2026-12-12T22:22:30.560+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T22:12:19.882+08:00",
+      "fetchedAt": "2026-12-12T22:22:30.570+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T22:12:19.883+08:00",
+      "fetchedAt": "2026-12-12T22:22:30.570+08:00",
       "error": "未启用",
       "disabled": true
     }
