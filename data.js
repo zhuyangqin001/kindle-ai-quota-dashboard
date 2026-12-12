@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T16:16:13.110+08:00",
+  "updatedAt": "2026-12-12T16:26:23.581+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-12T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T16:16:13.110+08:00",
+    "fetchedAt": "2026-12-12T16:26:23.581+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "壹时评：读懂高质量发展的底气和信心",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-12/10747447.shtml",
+        "publishedAt": "2026-12-12T16:09:33.000+08:00"
+      },
       {
         "title": "金观平：以战略全局眼光把握经济工作重大问题",
         "url": "https://www.chinanews.com.cn/ll/2026/12-12/10747446.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "海外客商看中国航展：创新规模与系统能力令人赞叹",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747441.shtml",
         "publishedAt": "2026-12-12T15:56:52.000+08:00"
-      },
-      {
-        "title": "湖南祁剧晋京展演在北京长安大戏院举行 一展五百年剧种底蕴",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747437.shtml",
-        "publishedAt": "2026-12-12T15:56:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T16:16:10.537+08:00",
+    "fetchedAt": "2026-12-12T16:26:21.218+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T16:16:11.283+08:00",
+      "fetchedAt": "2026-12-12T16:26:21.957+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:11.286+08:00",
+      "fetchedAt": "2026-12-12T16:26:21.960+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T16:16:11.296+08:00",
+      "fetchedAt": "2026-12-12T16:26:21.969+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T16:16:11.297+08:00",
+      "fetchedAt": "2026-12-12T16:26:21.970+08:00",
       "error": "未启用",
       "disabled": true
     }
