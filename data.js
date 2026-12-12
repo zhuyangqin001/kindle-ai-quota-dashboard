@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T15:55:51.878+08:00",
+  "updatedAt": "2026-12-12T16:06:02.380+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 12.8,
-    "feelsLikeC": 12.3,
+    "tempC": 12.7,
+    "feelsLikeC": 12.2,
     "humidity": 94,
-    "windKph": 7.1,
+    "windKph": 6.9,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T15:55:51.878+08:00",
+    "observedAt": "2026-12-12T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T16:06:02.380+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆阿勒泰：2026新疆热雪节启幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747436.shtml",
-        "publishedAt": "2026-12-12T15:51:02.000+08:00"
+        "title": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747445.shtml",
+        "publishedAt": "2026-12-12T16:04:14.000+08:00"
       },
       {
-        "title": "长江国家文化公园建设保护交流展示活动启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747434.shtml",
-        "publishedAt": "2026-12-12T15:50:36.000+08:00"
+        "title": "从“三不管”到“一起管” 这里如何共建统一大市场？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747444.shtml",
+        "publishedAt": "2026-12-12T16:02:20.000+08:00"
       },
       {
-        "title": "（经济观察）封关一年，海南商业航天加速出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747433.shtml",
-        "publishedAt": "2026-12-12T15:47:52.000+08:00"
+        "title": "海外客商看中国航展：创新规模与系统能力令人赞叹",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747441.shtml",
+        "publishedAt": "2026-12-12T15:56:52.000+08:00"
       },
       {
-        "title": "老挝副总理高度评价云南与老挝北部合作成果 期待进一步深化合作",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747431.shtml",
-        "publishedAt": "2026-12-12T15:40:33.000+08:00"
+        "title": "湖南祁剧晋京展演在北京长安大戏院举行 一展五百年剧种底蕴",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747437.shtml",
+        "publishedAt": "2026-12-12T15:56:48.000+08:00"
       },
       {
-        "title": "四川电网首次对直流控制保护系统实施改造",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747429.shtml",
-        "publishedAt": "2026-12-12T15:23:54.000+08:00"
+        "title": "数览中国脉动丨老树发新芽 产业升级里藏着哪些惊喜",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747443.shtml",
+        "publishedAt": "2026-12-12T15:56:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T15:55:49.569+08:00",
+    "fetchedAt": "2026-12-12T16:05:59.998+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T15:55:50.316+08:00",
+      "fetchedAt": "2026-12-12T16:06:00.750+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T15:55:50.319+08:00",
+      "fetchedAt": "2026-12-12T16:06:00.753+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T15:55:50.328+08:00",
+      "fetchedAt": "2026-12-12T16:06:00.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T15:55:50.328+08:00",
+      "fetchedAt": "2026-12-12T16:06:00.763+08:00",
       "error": "未启用",
       "disabled": true
     }
