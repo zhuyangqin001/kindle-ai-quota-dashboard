@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T20:10:10.609+08:00",
+  "updatedAt": "2026-12-12T20:20:21.183+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 11.2,
-    "feelsLikeC": 10,
+    "tempC": 11.3,
+    "feelsLikeC": 10.1,
     "humidity": 98,
-    "windKph": 9.4,
+    "windKph": 10.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T20:10:10.609+08:00",
+    "observedAt": "2026-12-12T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T20:20:21.183+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中韩餐饮业者共探饮食风味创新",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747530.shtml",
-        "publishedAt": "2026-12-12T20:05:01.000+08:00"
+        "title": "专家：警惕日本“存亡危机”老话术的新包装",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747562.shtml",
+        "publishedAt": "2026-12-12T20:15:12.000+08:00"
       },
       {
-        "title": "良好开局看成效|织密扎牢新就业群体权益保障网",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747555.shtml",
-        "publishedAt": "2026-12-12T20:04:49.000+08:00"
+        "title": "加入世贸组织25周年 中国恪守承诺 推动共同发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747560.shtml",
+        "publishedAt": "2026-12-12T20:12:44.000+08:00"
       },
       {
-        "title": "一线调研丨自主育种+跨境畅通 解锁云花产业升级密码",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747552.shtml",
-        "publishedAt": "2026-12-12T20:02:17.000+08:00"
+        "title": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml",
+        "publishedAt": "2026-12-12T20:10:54.000+08:00"
       },
       {
-        "title": "14名中国公民受塞尔维亚军工厂爆炸波及留院治疗",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747551.shtml",
-        "publishedAt": "2026-12-12T19:58:15.000+08:00"
+        "title": "【外链】通栏图：习近平赴美国出席二十国集团领导人峰会",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-12/10747561.shtml",
+        "publishedAt": "2026-12-12T20:09:06.000+08:00"
       },
       {
-        "title": "湾区速评丨三艘船里的外贸新答案",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml",
-        "publishedAt": "2026-12-12T19:56:27.000+08:00"
+        "title": "全球洞察│世行前副行长：“六张网”建设支持中国经济释放潜能、增强韧性",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747558.shtml",
+        "publishedAt": "2026-12-12T20:07:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T20:10:08.095+08:00",
+    "fetchedAt": "2026-12-12T20:20:18.754+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T20:10:08.834+08:00",
+      "fetchedAt": "2026-12-12T20:20:19.401+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T20:10:08.836+08:00",
+      "fetchedAt": "2026-12-12T20:20:19.404+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T20:10:08.846+08:00",
+      "fetchedAt": "2026-12-12T20:20:19.414+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T20:10:08.847+08:00",
+      "fetchedAt": "2026-12-12T20:20:19.414+08:00",
       "error": "未启用",
       "disabled": true
     }
