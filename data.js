@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T14:54:43.827+08:00",
+  "updatedAt": "2026-12-12T15:04:53.952+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 14.9,
-    "feelsLikeC": 14.1,
-    "humidity": 78,
-    "windKph": 7.8,
-    "windDir": "西北风",
+    "tempC": 13.5,
+    "feelsLikeC": 13,
+    "humidity": 89,
+    "windKph": 6.3,
+    "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:54:43.828+08:00",
+    "observedAt": "2026-12-12T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T15:04:53.953+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "澳门举办“腾风展艺体操大汇演” 国家金牌运动员呈献精彩演出",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747412.shtml",
-        "publishedAt": "2026-12-12T14:47:54.000+08:00"
+        "title": "定调2027 中国经济这样干！扩大内需与就业优先协同推进",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747421.shtml",
+        "publishedAt": "2026-12-12T14:55:27.000+08:00"
       },
       {
-        "title": "百支队伍齐聚湖南张家界 第四届“贺龙杯”湖南省气排球比赛开幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747411.shtml",
-        "publishedAt": "2026-12-12T14:46:46.000+08:00"
+        "title": "2026年“悦动银川”冬季体育赛事促消费系列活动举办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747419.shtml",
+        "publishedAt": "2026-12-12T14:52:39.000+08:00"
       },
       {
-        "title": "柬埔寨首家全本土资本国际医院在金边奠基",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747410.shtml",
-        "publishedAt": "2026-12-12T14:46:40.000+08:00"
+        "title": "赋能零碳货运走廊建设 交能融合AI智能系统发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747418.shtml",
+        "publishedAt": "2026-12-12T14:52:33.000+08:00"
       },
       {
-        "title": "中国对世界经济的贡献正在跃升",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747417.shtml",
-        "publishedAt": "2026-12-12T14:46:32.000+08:00"
+        "title": "山东省招考院回应艺考生睫毛被剪：相关人员受到严肃批评教育",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747415.shtml",
+        "publishedAt": "2026-12-12T14:51:27.000+08:00"
       },
       {
-        "title": "国际随笔丨这些中国乡村，何以“世界最佳”？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747413.shtml",
-        "publishedAt": "2026-12-12T14:34:34.000+08:00"
+        "title": "一路山海一路跑 2026宁德马拉松鸣枪开跑",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747414.shtml",
+        "publishedAt": "2026-12-12T14:48:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:54:41.362+08:00",
+    "fetchedAt": "2026-12-12T15:04:51.729+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T14:54:42.091+08:00",
+      "fetchedAt": "2026-12-12T15:04:52.467+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:54:42.094+08:00",
+      "fetchedAt": "2026-12-12T15:04:52.470+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T14:54:42.103+08:00",
+      "fetchedAt": "2026-12-12T15:04:52.480+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T14:54:42.104+08:00",
+      "fetchedAt": "2026-12-12T15:04:52.480+08:00",
       "error": "未启用",
       "disabled": true
     }
