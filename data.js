@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T17:37:36.899+08:00",
+  "updatedAt": "2026-12-12T17:47:47.307+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12,
-    "feelsLikeC": 11.5,
+    "tempC": 11.8,
+    "feelsLikeC": 11,
     "humidity": 96,
-    "windKph": 6.4,
+    "windKph": 7.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T17:37:36.899+08:00",
+    "observedAt": "2026-12-12T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T17:47:47.307+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "哈尔滨冰雪大世界与迪士尼中国联名推出“冰雪奇缘”主题雪糕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747477.shtml",
-        "publishedAt": "2026-12-12T17:30:01.000+08:00"
+        "title": "柬埔寨吊销或暂停全国49家赌场营业执照",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747476.shtml",
+        "publishedAt": "2026-12-12T17:39:06.000+08:00"
       },
       {
-        "title": "第十六届中国航展飞行表演精彩纷呈",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747475.shtml",
-        "publishedAt": "2026-12-12T17:29:47.000+08:00"
+        "title": "2026柬埔寨中文教育年终工作交流会在金边举行",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747488.shtml",
+        "publishedAt": "2026-12-12T17:39:00.000+08:00"
       },
       {
-        "title": "美籍华人鲁照宁捐赠南京大屠杀史料二十载：对真相的打捞永不停止",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747470.shtml",
-        "publishedAt": "2026-12-12T17:29:17.000+08:00"
+        "title": "2026人才势能大会在沪举行 共探AI时代人才发展新路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747487.shtml",
+        "publishedAt": "2026-12-12T17:37:01.000+08:00"
       },
       {
-        "title": "太锡铁路河北段进入铺轨施工阶段",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747468.shtml",
-        "publishedAt": "2026-12-12T17:28:23.000+08:00"
+        "title": "全球首艘11.4万吨阿芙拉型甲醇双燃料油船在扬州首航出境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747486.shtml",
+        "publishedAt": "2026-12-12T17:36:53.000+08:00"
       },
       {
-        "title": "广珠（澳）高铁鹤洲至横琴段正式开工",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747466.shtml",
-        "publishedAt": "2026-12-12T17:28:17.000+08:00"
+        "title": "把混凝土变浪漫：奥斯卡·尼迈耶“流动的曲线”首次亮相北京",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747481.shtml",
+        "publishedAt": "2026-12-12T17:36:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T17:37:34.718+08:00",
+    "fetchedAt": "2026-12-12T17:47:45.014+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T17:37:35.456+08:00",
+      "fetchedAt": "2026-12-12T17:47:45.757+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T17:37:35.460+08:00",
+      "fetchedAt": "2026-12-12T17:47:45.760+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T17:37:35.469+08:00",
+      "fetchedAt": "2026-12-12T17:47:45.770+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T17:37:35.469+08:00",
+      "fetchedAt": "2026-12-12T17:47:45.770+08:00",
       "error": "未启用",
       "disabled": true
     }
