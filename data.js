@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T23:13:26.176+08:00",
+  "updatedAt": "2026-12-12T23:23:37.423+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
     "tempC": 11.5,
-    "feelsLikeC": 10.7,
+    "feelsLikeC": 10.6,
     "humidity": 97,
-    "windKph": 7.9,
-    "windDir": "东北风",
+    "windKph": 8.1,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T23:13:26.176+08:00",
+    "observedAt": "2026-12-12T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T23:23:37.423+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“寻美中国·新农人创育空间”（赫章站）落成启动仪式暨第一期培训班开班式在赫章举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-12/10747632.shtml",
+        "publishedAt": "2026-12-12T23:13:20.000+08:00"
+      },
+      {
+        "title": "千万辆出口背后 看动力电池如何把整条产业链带向全球",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml",
+        "publishedAt": "2026-12-12T23:07:31.000+08:00"
+      },
+      {
+        "title": "军事科学院国防科技创新研究院研究员常超——矢志国防科研，向“无人区”挺进",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747629.shtml",
+        "publishedAt": "2026-12-12T23:05:31.000+08:00"
+      },
       {
         "title": "点“经”之笔丨关键时期，我国经济如何争取主动权？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747628.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "西藏隆子：千里取“医”经 常隆续“医”缘",
         "url": "https://www.chinanews.com.cn/mz/2026/12-12/10747627.shtml",
         "publishedAt": "2026-12-12T22:51:58.000+08:00"
-      },
-      {
-        "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml",
-        "publishedAt": "2026-12-12T22:37:56.000+08:00"
-      },
-      {
-        "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
-        "publishedAt": "2026-12-12T22:32:17.000+08:00"
-      },
-      {
-        "title": "巴彦淖尔百年乡土年俗进城 冬日年猪宴烹出浓浓河套年味",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747617.shtml",
-        "publishedAt": "2026-12-12T22:31:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T23:13:23.579+08:00",
+    "fetchedAt": "2026-12-12T23:23:34.792+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T23:13:24.350+08:00",
+      "fetchedAt": "2026-12-12T23:23:35.543+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 99,
+          "usedPct": 100,
           "resetAt": "2026-12-12T23:34:30.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T23:13:24.356+08:00",
+      "fetchedAt": "2026-12-12T23:23:35.546+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T23:13:24.368+08:00",
+      "fetchedAt": "2026-12-12T23:23:35.555+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T23:13:24.369+08:00",
+      "fetchedAt": "2026-12-12T23:23:35.555+08:00",
       "error": "未启用",
       "disabled": true
     }
