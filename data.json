@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T16:06:02.380+08:00",
+  "updatedAt": "2026-12-12T16:16:13.110+08:00",
   "weather": {
     "ok": true,
-    "description": "阵雨",
+    "description": "雨",
     "iconKey": "rain",
-    "tempC": 12.7,
+    "tempC": 12.6,
     "feelsLikeC": 12.2,
-    "humidity": 94,
-    "windKph": 6.9,
-    "windDir": "西风",
+    "humidity": 95,
+    "windKph": 6.2,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T16:06:02.380+08:00",
+    "observedAt": "2026-12-12T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T16:16:13.110+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "金观平：以战略全局眼光把握经济工作重大问题",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-12/10747446.shtml",
+        "publishedAt": "2026-12-12T16:06:39.000+08:00"
+      },
       {
         "title": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747445.shtml",
@@ -38,14 +43,9 @@
         "title": "湖南祁剧晋京展演在北京长安大戏院举行 一展五百年剧种底蕴",
         "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747437.shtml",
         "publishedAt": "2026-12-12T15:56:48.000+08:00"
-      },
-      {
-        "title": "数览中国脉动丨老树发新芽 产业升级里藏着哪些惊喜",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747443.shtml",
-        "publishedAt": "2026-12-12T15:56:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T16:05:59.998+08:00",
+    "fetchedAt": "2026-12-12T16:16:10.537+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T16:06:00.750+08:00",
+      "fetchedAt": "2026-12-12T16:16:11.283+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T16:06:00.753+08:00",
+      "fetchedAt": "2026-12-12T16:16:11.286+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T16:06:00.763+08:00",
+      "fetchedAt": "2026-12-12T16:16:11.296+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T16:06:00.763+08:00",
+      "fetchedAt": "2026-12-12T16:16:11.297+08:00",
       "error": "未启用",
       "disabled": true
     }
