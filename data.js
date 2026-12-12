@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T20:30:31.560+08:00",
+  "updatedAt": "2026-12-12T20:40:42.140+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-12T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T20:30:31.560+08:00",
+    "fetchedAt": "2026-12-12T20:40:42.140+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026传感器大会在河南郑州举办",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747485.shtml",
+        "publishedAt": "2026-12-12T20:36:35.000+08:00"
+      },
+      {
+        "title": "焦点访谈｜把握好六个重大问题 中央经济工作会议释放重磅政策信号",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747420.shtml",
+        "publishedAt": "2026-12-12T20:30:17.000+08:00"
+      },
+      {
+        "title": "为共同发展汇聚合力 为全球治理注入信心（和音）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747422.shtml",
+        "publishedAt": "2026-12-12T20:26:55.000+08:00"
+      },
+      {
+        "title": "新华社评论员：不断续写“两大奇迹”新篇章——论学习贯彻中央经济工作会议精神",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-12/10747416.shtml",
+        "publishedAt": "2026-12-12T20:23:36.000+08:00"
+      },
+      {
         "title": "法国学者：从深圳到迈阿密，两场会议，一次“大考”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747564.shtml",
         "publishedAt": "2026-12-12T20:19:00.000+08:00"
-      },
-      {
-        "title": "专家：警惕日本“存亡危机”老话术的新包装",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747562.shtml",
-        "publishedAt": "2026-12-12T20:15:12.000+08:00"
-      },
-      {
-        "title": "加入世贸组织25周年 中国恪守承诺 推动共同发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747560.shtml",
-        "publishedAt": "2026-12-12T20:12:44.000+08:00"
-      },
-      {
-        "title": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml",
-        "publishedAt": "2026-12-12T20:10:54.000+08:00"
-      },
-      {
-        "title": "【外链】通栏图：习近平赴美国出席二十国集团领导人峰会",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-12/10747561.shtml",
-        "publishedAt": "2026-12-12T20:09:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T20:30:29.245+08:00",
+    "fetchedAt": "2026-12-12T20:40:39.723+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T20:30:29.998+08:00",
+      "fetchedAt": "2026-12-12T20:40:40.459+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T20:30:30.001+08:00",
+      "fetchedAt": "2026-12-12T20:40:40.462+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T20:30:30.011+08:00",
+      "fetchedAt": "2026-12-12T20:40:40.472+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T20:30:30.011+08:00",
+      "fetchedAt": "2026-12-12T20:40:40.472+08:00",
       "error": "未启用",
       "disabled": true
     }
