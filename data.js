@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T14:24:10.297+08:00",
+  "updatedAt": "2026-12-12T14:34:20.784+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 14.5,
-    "feelsLikeC": 13.6,
+    "tempC": 14.7,
+    "feelsLikeC": 13.8,
     "humidity": 71,
-    "windKph": 5.1,
+    "windKph": 5.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:24:10.297+08:00",
+    "observedAt": "2026-12-12T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T14:34:20.784+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747403.shtml",
-        "publishedAt": "2026-12-12T14:17:31.000+08:00"
+        "title": "特朗普的“私人度假村”，何以成为G20峰会主会场？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747409.shtml",
+        "publishedAt": "2026-12-12T14:30:01.000+08:00"
       },
       {
-        "title": "交通运输部启动低温雨雪冰冻三级防御响应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747402.shtml",
-        "publishedAt": "2026-12-12T14:16:47.000+08:00"
+        "title": "长春经银川至芒市航线开通 搭建东北通往滇西空中走廊",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747408.shtml",
+        "publishedAt": "2026-12-12T14:29:23.000+08:00"
       },
       {
-        "title": "西藏阿里发布公告：严禁非法穿越羌塘国家级自然保护区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747359.shtml",
-        "publishedAt": "2026-12-12T14:14:25.000+08:00"
+        "title": "联动文旅业态 第七届庐山国际爱情电影周将打造爱情文旅场景",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747407.shtml",
+        "publishedAt": "2026-12-12T14:28:31.000+08:00"
       },
       {
-        "title": "福州新增一条至新加坡往返定期直飞航线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747401.shtml",
-        "publishedAt": "2026-12-12T14:09:50.000+08:00"
+        "title": "以汉语为桥话交流 2026江西高校人文交流周闭幕",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747405.shtml",
+        "publishedAt": "2026-12-12T14:28:07.000+08:00"
       },
       {
-        "title": "以“村气排”为媒 全国600余名球友汇聚闽南小城切磋球艺",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747400.shtml",
-        "publishedAt": "2026-12-12T14:08:44.000+08:00"
+        "title": "北海道政界人士：日本政府在北海道部署导弹加剧紧张局势",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747406.shtml",
+        "publishedAt": "2026-12-12T14:25:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:24:07.713+08:00",
+    "fetchedAt": "2026-12-12T14:34:18.474+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T14:24:08.432+08:00",
+      "fetchedAt": "2026-12-12T14:34:19.216+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:24:08.435+08:00",
+      "fetchedAt": "2026-12-12T14:34:19.220+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T14:24:08.445+08:00",
+      "fetchedAt": "2026-12-12T14:34:19.229+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T14:24:08.445+08:00",
+      "fetchedAt": "2026-12-12T14:34:19.229+08:00",
       "error": "未启用",
       "disabled": true
     }
