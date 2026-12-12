@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T00:34:48.531+08:00",
+  "updatedAt": "2026-12-13T00:44:58.906+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T00:34:48.531+08:00",
+    "fetchedAt": "2026-12-13T00:44:58.906+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年泰国登革热病例累计逾4万例 年末疫情防控压力持续",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747646.shtml",
+        "publishedAt": "2026-12-13T00:39:03.000+08:00"
+      },
       {
         "title": "总台记者观察丨日本拟大幅增加防卫费遭舆论批评",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747645.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "青春华章·青知讲说人|青春这道题，他们这样作答",
         "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747643.shtml",
         "publishedAt": "2026-12-12T23:37:21.000+08:00"
-      },
-      {
-        "title": "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747641.shtml",
-        "publishedAt": "2026-12-12T23:33:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T00:34:46.266+08:00",
+    "fetchedAt": "2026-12-13T00:44:56.652+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T00:34:46.907+08:00",
+      "fetchedAt": "2026-12-13T00:44:57.363+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T00:34:46.910+08:00",
+      "fetchedAt": "2026-12-13T00:44:57.366+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T00:34:46.919+08:00",
+      "fetchedAt": "2026-12-13T00:44:57.375+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T00:34:46.919+08:00",
+      "fetchedAt": "2026-12-13T00:44:57.376+08:00",
       "error": "未启用",
       "disabled": true
     }
