@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T20:40:42.140+08:00",
+  "updatedAt": "2026-12-12T20:50:53.312+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 11.5,
-    "feelsLikeC": 10.2,
+    "tempC": 11.7,
+    "feelsLikeC": 10.4,
     "humidity": 97,
-    "windKph": 10.8,
+    "windKph": 11.3,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T20:40:42.140+08:00",
+    "observedAt": "2026-12-12T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T20:50:53.313+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml",
+        "publishedAt": "2026-12-12T20:44:20.000+08:00"
+      },
+      {
+        "title": "游客“林都”伊春邂逅冰瀑玫瑰浪漫",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747547.shtml",
+        "publishedAt": "2026-12-12T20:37:53.000+08:00"
+      },
+      {
         "title": "2026传感器大会在河南郑州举办",
         "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747485.shtml",
         "publishedAt": "2026-12-12T20:36:35.000+08:00"
       },
       {
+        "title": "高端访谈丨专访世界贸易组织总干事伊维拉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747435.shtml",
+        "publishedAt": "2026-12-12T20:33:45.000+08:00"
+      },
+      {
         "title": "焦点访谈｜把握好六个重大问题 中央经济工作会议释放重磅政策信号",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747420.shtml",
         "publishedAt": "2026-12-12T20:30:17.000+08:00"
-      },
-      {
-        "title": "为共同发展汇聚合力 为全球治理注入信心（和音）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747422.shtml",
-        "publishedAt": "2026-12-12T20:26:55.000+08:00"
-      },
-      {
-        "title": "新华社评论员：不断续写“两大奇迹”新篇章——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-12/10747416.shtml",
-        "publishedAt": "2026-12-12T20:23:36.000+08:00"
-      },
-      {
-        "title": "法国学者：从深圳到迈阿密，两场会议，一次“大考”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747564.shtml",
-        "publishedAt": "2026-12-12T20:19:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T20:40:39.723+08:00",
+    "fetchedAt": "2026-12-12T20:50:51.111+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T20:40:40.459+08:00",
+      "fetchedAt": "2026-12-12T20:50:51.875+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T20:40:40.462+08:00",
+      "fetchedAt": "2026-12-12T20:50:51.878+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T20:40:40.472+08:00",
+      "fetchedAt": "2026-12-12T20:50:51.887+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T20:40:40.472+08:00",
+      "fetchedAt": "2026-12-12T20:50:51.888+08:00",
       "error": "未启用",
       "disabled": true
     }
