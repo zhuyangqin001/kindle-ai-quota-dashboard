@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T10:20:01.274+08:00",
+  "updatedAt": "2026-12-12T10:30:11.864+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.1,
-    "feelsLikeC": 8.4,
-    "humidity": 71,
-    "windKph": 11.6,
+    "tempC": 11.7,
+    "feelsLikeC": 9.3,
+    "humidity": 70,
+    "windKph": 9.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T10:20:01.274+08:00",
+    "observedAt": "2026-12-12T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T10:30:11.864+08:00",
     "error": null
   },
   "news": {
@@ -35,17 +35,17 @@
         "publishedAt": "2026-12-12T10:15:06.000+08:00"
       },
       {
+        "title": "习近平主席为全球经济治理把脉开方",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747312.shtml",
+        "publishedAt": "2026-12-12T10:14:26.000+08:00"
+      },
+      {
         "title": "播客节目谈及影视圈里约定俗成的“条条框框”引热议，赖冠霖：我现在致力于打破这些",
         "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747322.shtml",
         "publishedAt": "2026-12-12T10:13:01.000+08:00"
-      },
-      {
-        "title": "公安部公布4起涉敏感化学品典型案件",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747320.shtml",
-        "publishedAt": "2026-12-12T10:02:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T10:19:58.864+08:00",
+    "fetchedAt": "2026-12-12T10:30:09.619+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T10:19:59.594+08:00",
+      "fetchedAt": "2026-12-12T10:30:10.361+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-18T12:37:50.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T10:19:59.598+08:00",
+      "fetchedAt": "2026-12-12T10:30:10.364+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T10:19:59.607+08:00",
+      "fetchedAt": "2026-12-12T10:30:10.373+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T10:19:59.607+08:00",
+      "fetchedAt": "2026-12-12T10:30:10.373+08:00",
       "error": "未启用",
       "disabled": true
     }
