@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T21:41:48.305+08:00",
+  "updatedAt": "2026-12-12T21:51:59.501+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 11.5,
-    "feelsLikeC": 10.6,
+    "feelsLikeC": 10.8,
     "humidity": 98,
-    "windKph": 8.2,
+    "windKph": 7.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T21:41:48.305+08:00",
+    "observedAt": "2026-12-12T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T21:51:59.501+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
-        "publishedAt": "2026-12-12T21:31:52.000+08:00"
+        "title": "学者研讨边疆治理：制度设计与地方实践怎样衔接",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747602.shtml",
+        "publishedAt": "2026-12-12T21:41:25.000+08:00"
       },
       {
-        "title": "第六届ATEC科技精英赛在港开赛 机器人挑战真实山地环境",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747585.shtml",
-        "publishedAt": "2026-12-12T21:30:22.000+08:00"
+        "title": "特写：内蒙古牛羊肉上海飘香记",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747601.shtml",
+        "publishedAt": "2026-12-12T21:40:39.000+08:00"
       },
       {
-        "title": "新时代研学旅行大会在湖北武当山举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747584.shtml",
-        "publishedAt": "2026-12-12T21:29:16.000+08:00"
+        "title": "第三届“西部青训杯”青少年足球交流赛在江西赣州开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747600.shtml",
+        "publishedAt": "2026-12-12T21:38:52.000+08:00"
       },
       {
-        "title": "WTT香港总决赛：“莎头”组合混双夺冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747598.shtml",
-        "publishedAt": "2026-12-12T21:26:48.000+08:00"
+        "title": "西藏区内外专家学者聚拉萨 共话人大工作与理论研究",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747597.shtml",
+        "publishedAt": "2026-12-12T21:38:02.000+08:00"
       },
       {
-        "title": "巨额防卫预算拉锯暴露日本扩军野心",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747593.shtml",
-        "publishedAt": "2026-12-12T21:23:08.000+08:00"
+        "title": "有眼骨针技术如何由亚传欧？研究首次揭示或由冰期人群迁徙推动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747596.shtml",
+        "publishedAt": "2026-12-12T21:36:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T21:41:45.817+08:00",
+    "fetchedAt": "2026-12-12T21:51:56.864+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T21:41:46.569+08:00",
+      "fetchedAt": "2026-12-12T21:51:57.624+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T21:41:46.572+08:00",
+      "fetchedAt": "2026-12-12T21:51:57.627+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T21:41:46.581+08:00",
+      "fetchedAt": "2026-12-12T21:51:57.637+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T21:41:46.582+08:00",
+      "fetchedAt": "2026-12-12T21:51:57.637+08:00",
       "error": "未启用",
       "disabled": true
     }
