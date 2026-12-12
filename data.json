@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:17:16.442+08:00",
+  "updatedAt": "2026-12-12T17:27:26.658+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-12T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T17:17:16.442+08:00",
+    "fetchedAt": "2026-12-12T17:27:26.659+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "江西省委原常委、宣传部原部长卢小青接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747472.shtml",
+        "publishedAt": "2026-12-12T17:18:40.000+08:00"
+      },
+      {
+        "title": "第三届“西部青训杯”青少年足球交流赛在江西赣州开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747473.shtml",
+        "publishedAt": "2026-12-12T17:16:56.000+08:00"
+      },
+      {
+        "title": "2026中国国际旅游交易会在海口开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747471.shtml",
+        "publishedAt": "2026-12-12T17:14:58.000+08:00"
+      },
       {
         "title": "（走进中国乡村）乡村游成新风尚 长沙望城为民众带来新体验",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747460.shtml",
@@ -28,24 +43,9 @@
         "title": "青海西宁：百余名冰球小将同台竞技",
         "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747469.shtml",
         "publishedAt": "2026-12-12T17:12:32.000+08:00"
-      },
-      {
-        "title": "记者手记：在迈阿密，走进百年“中国村”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747458.shtml",
-        "publishedAt": "2026-12-12T17:11:18.000+08:00"
-      },
-      {
-        "title": "江西省委原常委、宣传部原部长卢小青被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747467.shtml",
-        "publishedAt": "2026-12-12T17:02:28.000+08:00"
-      },
-      {
-        "title": "东西问丨马丁·乔赞帕：从移动支付到AI，中美合作机遇何在？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-12/10747457.shtml",
-        "publishedAt": "2026-12-12T16:58:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T17:17:13.932+08:00",
+    "fetchedAt": "2026-12-12T17:27:24.411+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T17:17:14.661+08:00",
+      "fetchedAt": "2026-12-12T17:27:25.183+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T17:17:14.664+08:00",
+      "fetchedAt": "2026-12-12T17:27:25.186+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T17:17:14.674+08:00",
+      "fetchedAt": "2026-12-12T17:27:25.195+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T17:17:14.674+08:00",
+      "fetchedAt": "2026-12-12T17:27:25.195+08:00",
       "error": "未启用",
       "disabled": true
     }
