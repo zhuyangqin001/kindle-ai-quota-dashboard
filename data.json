@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T14:03:52.587+08:00",
+  "updatedAt": "2026-12-12T14:24:10.297+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 14.3,
-    "feelsLikeC": 13.4,
+    "tempC": 14.5,
+    "feelsLikeC": 13.6,
     "humidity": 71,
-    "windKph": 4.7,
+    "windKph": 5.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:03:52.587+08:00",
+    "observedAt": "2026-12-12T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T14:24:10.297+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "濮存昕领衔《建筑大师》首演二十周年纪念版登陆天津大剧院",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747360.shtml",
-        "publishedAt": "2026-12-12T13:50:45.000+08:00"
+        "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747403.shtml",
+        "publishedAt": "2026-12-12T14:17:31.000+08:00"
       },
       {
-        "title": "临床试验乱象背后：谁来为受试者的安全“兜底”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747394.shtml",
-        "publishedAt": "2026-12-12T13:46:01.000+08:00"
+        "title": "交通运输部启动低温雨雪冰冻三级防御响应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747402.shtml",
+        "publishedAt": "2026-12-12T14:16:47.000+08:00"
       },
       {
-        "title": "“算启万象·科创未来”人工智能赋能高质量发展论坛在京举行",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747387.shtml",
-        "publishedAt": "2026-12-12T13:41:09.000+08:00"
+        "title": "西藏阿里发布公告：严禁非法穿越羌塘国家级自然保护区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747359.shtml",
+        "publishedAt": "2026-12-12T14:14:25.000+08:00"
       },
       {
-        "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
-        "publishedAt": "2026-12-12T13:32:36.000+08:00"
+        "title": "福州新增一条至新加坡往返定期直飞航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747401.shtml",
+        "publishedAt": "2026-12-12T14:09:50.000+08:00"
       },
       {
-        "title": "武汉科研团队发现植物新种粉花石莲",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747386.shtml",
-        "publishedAt": "2026-12-12T13:31:58.000+08:00"
+        "title": "以“村气排”为媒 全国600余名球友汇聚闽南小城切磋球艺",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747400.shtml",
+        "publishedAt": "2026-12-12T14:08:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:03:50.012+08:00",
+    "fetchedAt": "2026-12-12T14:24:07.713+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T14:03:50.774+08:00",
+      "fetchedAt": "2026-12-12T14:24:08.432+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:03:50.777+08:00",
+      "fetchedAt": "2026-12-12T14:24:08.435+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T14:03:50.786+08:00",
+      "fetchedAt": "2026-12-12T14:24:08.445+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T14:03:50.787+08:00",
+      "fetchedAt": "2026-12-12T14:24:08.445+08:00",
       "error": "未启用",
       "disabled": true
     }
