@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T17:57:56.982+08:00",
+  "updatedAt": "2026-12-12T18:08:06.670+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.8,
-    "feelsLikeC": 11,
+    "tempC": 11.7,
+    "feelsLikeC": 10.8,
     "humidity": 96,
-    "windKph": 7.7,
+    "windKph": 8.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-12T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T17:57:56.982+08:00",
+    "observedAt": "2026-12-12T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T18:08:06.670+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747479.shtml",
+        "publishedAt": "2026-12-12T17:54:42.000+08:00"
+      },
       {
         "title": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747492.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "河南柘城：人造金刚石生产忙",
         "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747482.shtml",
         "publishedAt": "2026-12-12T17:41:46.000+08:00"
-      },
-      {
-        "title": "（乡村行·看振兴）浙江乡村拔河邀请赛三进畲族镇 一根绳拉旺乡村产业",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747489.shtml",
-        "publishedAt": "2026-12-12T17:40:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T17:57:54.944+08:00",
+    "fetchedAt": "2026-12-12T18:08:04.018+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-12T17:57:55.371+08:00",
+      "fetchedAt": "2026-12-12T18:08:04.363+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T17:57:55.375+08:00",
+      "fetchedAt": "2026-12-12T18:08:04.366+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T17:57:55.380+08:00",
+      "fetchedAt": "2026-12-12T18:08:04.373+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T17:57:55.380+08:00",
+      "fetchedAt": "2026-12-12T18:08:04.373+08:00",
       "error": "未启用",
       "disabled": true
     }
