@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T12:26:58.448+08:00",
+  "updatedAt": "2026-12-13T12:37:08.811+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 10.6,
-    "feelsLikeC": 8.6,
+    "tempC": 10.4,
+    "feelsLikeC": 8.3,
     "humidity": 94,
     "windKph": 12.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T12:26:58.448+08:00",
+    "observedAt": "2026-12-13T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T12:37:08.811+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "金正恩视察食品设备综合厂",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747750.shtml",
+        "publishedAt": "2026-12-13T12:27:43.000+08:00"
+      },
       {
         "title": "WCBA常规赛：山西竹叶青酒胜山东赤水河酒",
         "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747711.shtml",
@@ -38,14 +43,9 @@
         "title": "龙门石窟药方洞藏着150多个千年药方",
         "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747729.shtml",
         "publishedAt": "2026-12-13T12:19:09.000+08:00"
-      },
-      {
-        "title": "北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747749.shtml",
-        "publishedAt": "2026-12-13T12:17:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T12:26:56.019+08:00",
+    "fetchedAt": "2026-12-13T12:37:06.570+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T12:26:56.755+08:00",
+      "fetchedAt": "2026-12-13T12:37:07.294+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T12:26:56.758+08:00",
+      "fetchedAt": "2026-12-13T12:37:07.297+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T12:26:56.768+08:00",
+      "fetchedAt": "2026-12-13T12:37:07.306+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T12:26:56.768+08:00",
+      "fetchedAt": "2026-12-13T12:37:07.306+08:00",
       "error": "未启用",
       "disabled": true
     }
