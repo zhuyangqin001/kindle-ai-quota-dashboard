@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T00:19:13.904+08:00",
+  "updatedAt": "2026-12-14T00:29:24.056+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T00:19:13.904+08:00",
+    "fetchedAt": "2026-12-14T00:29:24.056+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平抵达迈阿密，将出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748028.shtml",
+        "publishedAt": "2026-12-14T00:18:20.000+08:00"
+      },
       {
         "title": "世界羽联巡回赛总决赛：国羽3金2银收官",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748027.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "孙颖莎夺WTT香港总决赛女单冠军 称2026年胜利收官“意义很大”",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748023.shtml",
         "publishedAt": "2026-12-13T22:39:28.000+08:00"
-      },
-      {
-        "title": "全球20台机器人挑战香港行山径 清华大学团队夺冠",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748022.shtml",
-        "publishedAt": "2026-12-13T22:38:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T00:19:11.751+08:00",
+    "fetchedAt": "2026-12-14T00:29:21.706+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T00:19:12.375+08:00",
+      "fetchedAt": "2026-12-14T00:29:22.459+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 14,
-          "resetAt": "2026-12-14T00:24:30.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-14T05:29:23.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T00:19:12.377+08:00",
+      "fetchedAt": "2026-12-14T00:29:22.462+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T00:19:12.388+08:00",
+      "fetchedAt": "2026-12-14T00:29:22.472+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T00:19:12.388+08:00",
+      "fetchedAt": "2026-12-14T00:29:22.472+08:00",
       "error": "未启用",
       "disabled": true
     }
