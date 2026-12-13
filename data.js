@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T07:46:59.552+08:00",
+  "updatedAt": "2026-12-14T07:57:09.967+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T07:46:59.552+08:00",
+    "fetchedAt": "2026-12-14T07:57:09.967+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从街头小吃到漂洋过海！谁悄悄占领了中国人的早餐桌？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748068.shtml",
+        "publishedAt": "2026-12-14T07:50:26.000+08:00"
+      },
       {
         "title": "甘肃白银市会宁县发生5.8级地震 中国地震局启动三级应急响应",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748067.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "什么样的思政教师不会被AI替代",
         "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748063.shtml",
         "publishedAt": "2026-12-14T07:13:42.000+08:00"
-      },
-      {
-        "title": "以军空袭加沙地带 已造成7人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748062.shtml",
-        "publishedAt": "2026-12-14T07:12:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T07:46:57.229+08:00",
+    "fetchedAt": "2026-12-14T07:57:07.748+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T07:46:57.979+08:00",
+      "fetchedAt": "2026-12-14T07:57:08.374+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T12:46:59.000+08:00"
+          "resetAt": "2026-12-14T12:57:09.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T07:46:57.982+08:00",
+      "fetchedAt": "2026-12-14T07:57:08.378+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T07:46:57.990+08:00",
+      "fetchedAt": "2026-12-14T07:57:08.388+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T07:46:57.991+08:00",
+      "fetchedAt": "2026-12-14T07:57:08.388+08:00",
       "error": "未启用",
       "disabled": true
     }
