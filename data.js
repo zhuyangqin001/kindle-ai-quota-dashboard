@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T12:47:19.126+08:00",
+  "updatedAt": "2026-12-13T12:57:29.527+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T12:47:19.126+08:00",
+    "fetchedAt": "2026-12-13T12:57:29.527+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "谋篇布局明年经济工作 领会这“六个重大问题”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747715.shtml",
+        "publishedAt": "2026-12-13T12:53:44.000+08:00"
+      },
+      {
+        "title": "“为世界共同繁荣注入更多正能量”——访非盟委员会前副主席姆温查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747701.shtml",
+        "publishedAt": "2026-12-13T12:53:36.000+08:00"
+      },
+      {
+        "title": "记者手记：从“蒲氏荔枝”到凯特芒，果香里的中美农业交流",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747751.shtml",
+        "publishedAt": "2026-12-13T12:42:20.000+08:00"
+      },
       {
         "title": "金正恩视察食品设备综合厂",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747750.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "WCBA常规赛：山西竹叶青酒胜山东赤水河酒",
         "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747711.shtml",
         "publishedAt": "2026-12-13T12:23:23.000+08:00"
-      },
-      {
-        "title": "美学者：大国良性互动将为世界注入稳定性和确定性",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747699.shtml",
-        "publishedAt": "2026-12-13T12:19:45.000+08:00"
-      },
-      {
-        "title": "南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747705.shtml",
-        "publishedAt": "2026-12-13T12:19:29.000+08:00"
-      },
-      {
-        "title": "龙门石窟药方洞藏着150多个千年药方",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747729.shtml",
-        "publishedAt": "2026-12-13T12:19:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T12:47:16.908+08:00",
+    "fetchedAt": "2026-12-13T12:57:27.127+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T12:47:17.649+08:00",
+      "fetchedAt": "2026-12-13T12:57:27.871+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T12:47:17.652+08:00",
+      "fetchedAt": "2026-12-13T12:57:27.875+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T12:47:17.662+08:00",
+      "fetchedAt": "2026-12-13T12:57:27.884+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T12:47:17.662+08:00",
+      "fetchedAt": "2026-12-13T12:57:27.884+08:00",
       "error": "未启用",
       "disabled": true
     }
