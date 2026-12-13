@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T07:16:28.453+08:00",
+  "updatedAt": "2026-12-14T07:26:38.656+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T07:16:28.453+08:00",
+    "fetchedAt": "2026-12-14T07:26:38.656+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗军队宣布击落一架美军MQ-9无人机",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748064.shtml",
+        "publishedAt": "2026-12-14T07:16:15.000+08:00"
+      },
+      {
+        "title": "什么样的思政教师不会被AI替代",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748063.shtml",
+        "publishedAt": "2026-12-14T07:13:42.000+08:00"
+      },
       {
         "title": "以军空袭加沙地带 已造成7人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748062.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748060.shtml",
         "publishedAt": "2026-12-14T07:08:30.000+08:00"
-      },
-      {
-        "title": "旅德侨界与德国友人共同缅怀约翰·拉贝",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213917.shtml",
-        "publishedAt": "2026-12-14T06:58:35.000+08:00"
-      },
-      {
-        "title": "塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748058.shtml",
-        "publishedAt": "2026-12-14T06:51:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T07:16:25.728+08:00",
+    "fetchedAt": "2026-12-14T07:26:36.285+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T07:16:26.469+08:00",
+      "fetchedAt": "2026-12-14T07:26:37.027+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T12:16:27.000+08:00"
+          "resetAt": "2026-12-14T12:26:38.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T07:16:26.472+08:00",
+      "fetchedAt": "2026-12-14T07:26:37.031+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T07:16:26.481+08:00",
+      "fetchedAt": "2026-12-14T07:26:37.040+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T07:16:26.482+08:00",
+      "fetchedAt": "2026-12-14T07:26:37.041+08:00",
       "error": "未启用",
       "disabled": true
     }
