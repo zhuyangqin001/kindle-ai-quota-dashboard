@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T09:03:35.424+08:00",
+  "updatedAt": "2026-12-13T09:13:46.428+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T09:03:35.424+08:00",
+    "fetchedAt": "2026-12-13T09:13:46.428+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习言道｜G20峰会上，习近平曾提及这些关键词",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747654.shtml",
+        "publishedAt": "2026-12-13T09:03:02.000+08:00"
+      },
+      {
+        "title": "中东部将有大范围雨雪 贵州湖南等地有冻雨",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747657.shtml",
+        "publishedAt": "2026-12-13T08:58:08.000+08:00"
+      },
       {
         "title": "AI心理咨询 真能缓解情绪困扰吗？",
         "url": "https://www.chinanews.com.cn/jk/2026/12-13/10747665.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "塞尔维亚军工厂爆炸致11死1772伤，20余名中方员工受伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747663.shtml",
         "publishedAt": "2026-12-13T08:52:49.000+08:00"
-      },
-      {
-        "title": "用AI篡改历史？ 南京地图上这些铁证永远抹不掉！｜真相",
-        "url": "http://www.chinanews.com.cn/shipin/2026/12-13/news1077679.shtml",
-        "publishedAt": "2026-12-13T08:43:30.000+08:00"
-      },
-      {
-        "title": "国家公祭日：只要记得，这段历史便活着",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747656.shtml",
-        "publishedAt": "2026-12-13T08:16:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T09:03:33.056+08:00",
+    "fetchedAt": "2026-12-13T09:13:44.150+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T09:03:33.785+08:00",
+      "fetchedAt": "2026-12-13T09:13:44.898+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T09:03:33.788+08:00",
+      "fetchedAt": "2026-12-13T09:13:44.900+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T09:03:33.798+08:00",
+      "fetchedAt": "2026-12-13T09:13:44.910+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T09:03:33.798+08:00",
+      "fetchedAt": "2026-12-13T09:13:44.910+08:00",
       "error": "未启用",
       "disabled": true
     }
