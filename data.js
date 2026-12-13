@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T21:56:44.232+08:00",
+  "updatedAt": "2026-12-13T22:06:55.313+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.2,
     "feelsLikeC": 5.3,
     "humidity": 81,
-    "windKph": 11.8,
+    "windKph": 11.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T21:56:44.232+08:00",
+    "observedAt": "2026-12-13T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T22:06:55.313+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "第十六届中国航展参展装备透露出三重信号",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748014.shtml",
+        "publishedAt": "2026-12-13T21:56:00.000+08:00"
+      },
+      {
+        "title": "两岸音乐人聚首沈葆桢故居共谱“海峡和鸣”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748015.shtml",
+        "publishedAt": "2026-12-13T21:55:52.000+08:00"
+      },
+      {
+        "title": "上海合作组织青少年在北京“走近”机器人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10748013.shtml",
+        "publishedAt": "2026-12-13T21:55:28.000+08:00"
+      },
+      {
+        "title": "南京大屠杀死难者“烛光祭”：荧荧微光汇聚和平力量",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748016.shtml",
+        "publishedAt": "2026-12-13T21:54:56.000+08:00"
+      },
+      {
         "title": "WTT香港总决赛：孙颖莎夺得女单冠军",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748012.shtml",
         "publishedAt": "2026-12-13T21:30:42.000+08:00"
-      },
-      {
-        "title": "2026世界羽联巡回赛总决赛：韩国组合获男双冠军",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747978.shtml",
-        "publishedAt": "2026-12-13T21:19:04.000+08:00"
-      },
-      {
-        "title": "新疆禾木：雪村冬日引客来",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747977.shtml",
-        "publishedAt": "2026-12-13T21:18:00.000+08:00"
-      },
-      {
-        "title": "新疆阿勒泰：中外选手竞逐世界野雪巡回赛三星赛场",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747976.shtml",
-        "publishedAt": "2026-12-13T21:17:00.000+08:00"
-      },
-      {
-        "title": "非洲智库：期待中国在G20发挥引领作用 推动全球公平发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748011.shtml",
-        "publishedAt": "2026-12-13T21:16:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T21:56:42.000+08:00",
+    "fetchedAt": "2026-12-13T22:06:52.843+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T21:56:42.731+08:00",
+      "fetchedAt": "2026-12-13T22:06:53.539+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T21:56:42.734+08:00",
+      "fetchedAt": "2026-12-13T22:06:53.542+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T21:56:42.744+08:00",
+      "fetchedAt": "2026-12-13T22:06:53.551+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T21:56:42.744+08:00",
+      "fetchedAt": "2026-12-13T22:06:53.552+08:00",
       "error": "未启用",
       "disabled": true
     }
