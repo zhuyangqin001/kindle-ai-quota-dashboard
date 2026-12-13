@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T01:40:37.941+08:00",
+  "updatedAt": "2026-12-14T01:50:48.269+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.5,
-    "feelsLikeC": 4.7,
+    "tempC": 7.4,
+    "feelsLikeC": 4.6,
     "humidity": 81,
-    "windKph": 9.8,
+    "windKph": 9.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T01:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T01:40:37.941+08:00",
+    "observedAt": "2026-12-14T01:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T01:50:48.269+08:00",
     "error": null
   },
   "news": {
@@ -20,14 +20,14 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748033.shtml",
+        "publishedAt": "2026-12-14T01:41:11.000+08:00"
+      },
+      {
         "title": "新华图讯｜习近平抵达迈阿密",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748030.shtml",
         "publishedAt": "2026-12-14T01:16:09.000+08:00"
-      },
-      {
-        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748029.shtml",
-        "publishedAt": "2026-12-14T00:51:28.000+08:00"
       },
       {
         "title": "习近平抵达迈阿密，将出席二十国集团领导人第二十一次峰会",
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-13T22:50:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T01:40:35.578+08:00",
+    "fetchedAt": "2026-12-14T01:50:45.942+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T01:40:36.309+08:00",
+      "fetchedAt": "2026-12-14T01:50:46.678+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T06:40:37.000+08:00"
+          "resetAt": "2026-12-14T06:50:48.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T01:40:36.311+08:00",
+      "fetchedAt": "2026-12-14T01:50:46.681+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T01:40:36.316+08:00",
+      "fetchedAt": "2026-12-14T01:50:46.690+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T01:40:36.317+08:00",
+      "fetchedAt": "2026-12-14T01:50:46.690+08:00",
       "error": "未启用",
       "disabled": true
     }
