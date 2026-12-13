@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T22:37:26.715+08:00",
+  "updatedAt": "2026-12-13T22:47:37.063+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
-    "feelsLikeC": 5.2,
+    "tempC": 8,
+    "feelsLikeC": 5.1,
     "humidity": 81,
     "windKph": 11.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T22:37:26.715+08:00",
+    "observedAt": "2026-12-13T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T22:47:37.063+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "菲律宾马尼拉一直升机坠毁 5人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10748024.shtml",
+        "publishedAt": "2026-12-13T22:40:26.000+08:00"
+      },
+      {
+        "title": "孙颖莎夺WTT香港总决赛女单冠军 称2026年胜利收官“意义很大”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748023.shtml",
+        "publishedAt": "2026-12-13T22:39:28.000+08:00"
+      },
+      {
+        "title": "全球20台机器人挑战香港行山径 清华大学团队夺冠",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748022.shtml",
+        "publishedAt": "2026-12-13T22:38:10.000+08:00"
+      },
       {
         "title": "把群众“心头事”办成“放心事”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-13/10748006.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "第十六届中国航展参展装备透露出三重信号",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748014.shtml",
         "publishedAt": "2026-12-13T21:56:00.000+08:00"
-      },
-      {
-        "title": "两岸音乐人聚首沈葆桢故居共谱“海峡和鸣”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748015.shtml",
-        "publishedAt": "2026-12-13T21:55:52.000+08:00"
-      },
-      {
-        "title": "上海合作组织青少年在北京“走近”机器人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10748013.shtml",
-        "publishedAt": "2026-12-13T21:55:28.000+08:00"
-      },
-      {
-        "title": "南京大屠杀死难者“烛光祭”：荧荧微光汇聚和平力量",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748016.shtml",
-        "publishedAt": "2026-12-13T21:54:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T22:37:24.277+08:00",
+    "fetchedAt": "2026-12-13T22:47:34.760+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T22:37:25.024+08:00",
+      "fetchedAt": "2026-12-13T22:47:35.504+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T22:37:25.027+08:00",
+      "fetchedAt": "2026-12-13T22:47:35.507+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T22:37:25.036+08:00",
+      "fetchedAt": "2026-12-13T22:47:35.517+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T22:37:25.037+08:00",
+      "fetchedAt": "2026-12-13T22:47:35.517+08:00",
       "error": "未启用",
       "disabled": true
     }
