@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T11:46:16.686+08:00",
+  "updatedAt": "2026-12-13T11:56:27.841+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T11:46:16.686+08:00",
+    "fetchedAt": "2026-12-13T11:56:27.841+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "香江观澜：两条中试线启动，香港打开半导体产业链“芯”空间",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747733.shtml",
-        "publishedAt": "2026-12-13T11:42:33.000+08:00"
+        "title": "中国与亚行合作40周年庆祝招待会在菲律宾马尼拉举行",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-13/10747738.shtml",
+        "publishedAt": "2026-12-13T11:47:49.000+08:00"
       },
       {
-        "title": "赋能银发经济 2026深圳智能养老服务机器人大赛启幕",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747730.shtml",
-        "publishedAt": "2026-12-13T11:41:33.000+08:00"
+        "title": "从“蓝魔”到G20：多拉尔球场，将迎来“大场面”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747740.shtml",
+        "publishedAt": "2026-12-13T11:46:23.000+08:00"
       },
       {
-        "title": "世界花样滑冰大奖赛总决赛：列夫·拉扎列夫获青年组男单冠军",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747707.shtml",
-        "publishedAt": "2026-12-13T11:41:13.000+08:00"
+        "title": "2026—2027伊春市冰雪旅游系列活动（南岔站·金林站）启动",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747710.shtml",
+        "publishedAt": "2026-12-13T11:44:03.000+08:00"
       },
       {
-        "title": "浙江桐乡：子恺小镇“微改造”激活文旅新业态",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747696.shtml",
-        "publishedAt": "2026-12-13T11:37:12.000+08:00"
+        "title": "从深圳APEC到迈阿密G20：一朵三角梅的“双城记”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747734.shtml",
+        "publishedAt": "2026-12-13T11:43:25.000+08:00"
       },
       {
-        "title": "2026高校街舞联赛总决赛在成都举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747693.shtml",
-        "publishedAt": "2026-12-13T11:36:26.000+08:00"
+        "title": "世界花样滑冰大奖赛总决赛：德国组合获成年组双人滑冠军",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747709.shtml",
+        "publishedAt": "2026-12-13T11:42:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T11:46:14.222+08:00",
+    "fetchedAt": "2026-12-13T11:56:25.404+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T11:46:14.986+08:00",
+      "fetchedAt": "2026-12-13T11:56:26.169+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T11:46:14.989+08:00",
+      "fetchedAt": "2026-12-13T11:56:26.172+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T11:46:14.999+08:00",
+      "fetchedAt": "2026-12-13T11:56:26.182+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T11:46:14.999+08:00",
+      "fetchedAt": "2026-12-13T11:56:26.182+08:00",
       "error": "未启用",
       "disabled": true
     }
