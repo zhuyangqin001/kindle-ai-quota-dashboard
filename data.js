@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T15:19:56.312+08:00",
+  "updatedAt": "2026-12-13T15:30:06.465+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.2,
     "feelsLikeC": 7.6,
-    "humidity": 86,
-    "windKph": 14.4,
+    "humidity": 85,
+    "windKph": 14.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T15:19:56.313+08:00",
+    "observedAt": "2026-12-13T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T15:30:06.465+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "关于1937，两份独家“祭”忆",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747821.shtml",
+        "publishedAt": "2026-12-13T15:24:27.000+08:00"
+      },
+      {
+        "title": "当好“超级买家” 明年我国将适当扩大进口",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747817.shtml",
+        "publishedAt": "2026-12-13T15:21:58.000+08:00"
+      },
+      {
+        "title": "北京西城：党建引领 靠前服务 助力经济高质量发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747816.shtml",
+        "publishedAt": "2026-12-13T15:20:54.000+08:00"
+      },
+      {
+        "title": "在希望的田野上感受——文学的力量",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747815.shtml",
+        "publishedAt": "2026-12-13T15:17:50.000+08:00"
+      },
+      {
         "title": "稳就业就是稳岗位、稳收入、稳预期",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747814.shtml",
         "publishedAt": "2026-12-13T15:15:46.000+08:00"
-      },
-      {
-        "title": "各地重大工程扎实推进",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747810.shtml",
-        "publishedAt": "2026-12-13T15:08:42.000+08:00"
-      },
-      {
-        "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747808.shtml",
-        "publishedAt": "2026-12-13T15:06:12.000+08:00"
-      },
-      {
-        "title": "26万亿资金流向“六张网” 你的机会在哪里？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747807.shtml",
-        "publishedAt": "2026-12-13T15:04:54.000+08:00"
-      },
-      {
-        "title": "甘肃开启大众冰雪季",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747778.shtml",
-        "publishedAt": "2026-12-13T15:04:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T15:19:53.880+08:00",
+    "fetchedAt": "2026-12-13T15:30:04.203+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T15:19:54.544+08:00",
+      "fetchedAt": "2026-12-13T15:30:04.815+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T15:19:54.548+08:00",
+      "fetchedAt": "2026-12-13T15:30:04.818+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T15:19:54.558+08:00",
+      "fetchedAt": "2026-12-13T15:30:04.825+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T15:19:54.558+08:00",
+      "fetchedAt": "2026-12-13T15:30:04.826+08:00",
       "error": "未启用",
       "disabled": true
     }
