@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T10:45:13.260+08:00",
+  "updatedAt": "2026-12-13T10:55:24.140+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T10:45:13.261+08:00",
+    "fetchedAt": "2026-12-13T10:55:24.140+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "外媒：中央经济工作会议释放重要政策信号",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747712.shtml",
+        "publishedAt": "2026-12-13T10:47:16.000+08:00"
+      },
+      {
+        "title": "军费五年大增54%还要减税？高市政权藏不住的功利算计",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747706.shtml",
+        "publishedAt": "2026-12-13T10:45:12.000+08:00"
+      },
+      {
+        "title": "不断推动中美建设性战略稳定关系取得新进展（大使随笔）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747681.shtml",
+        "publishedAt": "2026-12-13T10:44:57.000+08:00"
+      },
       {
         "title": "菲律宾一居民区发生大规模火灾",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747691.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "抹不掉的侵略历史罪状，藏不住的再军事化野心",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747704.shtml",
         "publishedAt": "2026-12-13T10:37:31.000+08:00"
-      },
-      {
-        "title": "美国纽约、华盛顿民众悼念声援梁杰财",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213807.shtml",
-        "publishedAt": "2026-12-13T10:35:37.000+08:00"
-      },
-      {
-        "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747702.shtml",
-        "publishedAt": "2026-12-13T10:35:27.000+08:00"
-      },
-      {
-        "title": "“由一代代美中青年接力守护的民间友谊”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747700.shtml",
-        "publishedAt": "2026-12-13T10:27:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T10:45:11.023+08:00",
+    "fetchedAt": "2026-12-13T10:55:21.606+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T10:45:11.769+08:00",
+      "fetchedAt": "2026-12-13T10:55:22.355+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T10:45:11.772+08:00",
+      "fetchedAt": "2026-12-13T10:55:22.358+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T10:45:11.782+08:00",
+      "fetchedAt": "2026-12-13T10:55:22.367+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T10:45:11.782+08:00",
+      "fetchedAt": "2026-12-13T10:55:22.368+08:00",
       "error": "未启用",
       "disabled": true
     }
