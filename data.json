@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:16:48.293+08:00",
+  "updatedAt": "2026-12-13T12:26:58.448+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T12:16:48.293+08:00",
+    "fetchedAt": "2026-12-13T12:26:58.448+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "境外媒体探访广西“世界裤都”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747713.shtml",
-        "publishedAt": "2026-12-13T12:06:52.000+08:00"
+        "title": "WCBA常规赛：山西竹叶青酒胜山东赤水河酒",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747711.shtml",
+        "publishedAt": "2026-12-13T12:23:23.000+08:00"
       },
       {
-        "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747721.shtml",
-        "publishedAt": "2026-12-13T11:59:24.000+08:00"
+        "title": "美学者：大国良性互动将为世界注入稳定性和确定性",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747699.shtml",
+        "publishedAt": "2026-12-13T12:19:45.000+08:00"
       },
       {
-        "title": "区域国别学热潮下 浙江如何“读懂世界”？",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747743.shtml",
-        "publishedAt": "2026-12-13T11:57:01.000+08:00"
+        "title": "南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747705.shtml",
+        "publishedAt": "2026-12-13T12:19:29.000+08:00"
       },
       {
-        "title": "降温雨雪频繁 田间作物如何科学管护？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747742.shtml",
-        "publishedAt": "2026-12-13T11:54:51.000+08:00"
+        "title": "龙门石窟药方洞藏着150多个千年药方",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747729.shtml",
+        "publishedAt": "2026-12-13T12:19:09.000+08:00"
       },
       {
-        "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747741.shtml",
-        "publishedAt": "2026-12-13T11:50:59.000+08:00"
+        "title": "北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747749.shtml",
+        "publishedAt": "2026-12-13T12:17:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T12:16:45.869+08:00",
+    "fetchedAt": "2026-12-13T12:26:56.019+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T12:16:46.605+08:00",
+      "fetchedAt": "2026-12-13T12:26:56.755+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T12:16:46.609+08:00",
+      "fetchedAt": "2026-12-13T12:26:56.758+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T12:16:46.620+08:00",
+      "fetchedAt": "2026-12-13T12:26:56.768+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T12:16:46.620+08:00",
+      "fetchedAt": "2026-12-13T12:26:56.768+08:00",
       "error": "未启用",
       "disabled": true
     }
