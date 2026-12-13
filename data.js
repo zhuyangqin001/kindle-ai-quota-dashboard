@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T16:21:05.141+08:00",
+  "updatedAt": "2026-12-13T16:31:14.775+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.3,
+    "tempC": 10.2,
     "feelsLikeC": 7.7,
     "humidity": 83,
-    "windKph": 13.2,
+    "windKph": 12.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T16:21:05.141+08:00",
+    "observedAt": "2026-12-13T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T16:31:14.775+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日作家：日本应正视侵略历史 承担责任",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747868.shtml",
+        "publishedAt": "2026-12-13T16:24:34.000+08:00"
+      },
+      {
+        "title": "聚焦G20之约：中国务实方案回应全球南方发展关切",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747866.shtml",
+        "publishedAt": "2026-12-13T16:19:48.000+08:00"
+      },
       {
         "title": "联合国前副秘书长：期待G20峰会推动合作共赢 中国绿色发展理念值得借鉴",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747862.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "世界未来学校联盟在沪成立 探索数智时代学校教育的可能未来",
         "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747838.shtml",
         "publishedAt": "2026-12-13T16:02:37.000+08:00"
-      },
-      {
-        "title": "陈金敦：大湾区正成为联通中国科创生态与泰国市场的关键纽带",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747840.shtml",
-        "publishedAt": "2026-12-13T16:02:17.000+08:00"
-      },
-      {
-        "title": "土山货不“土” 重庆苗乡在深山刨“薯”光",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747841.shtml",
-        "publishedAt": "2026-12-13T16:01:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T16:21:02.962+08:00",
+    "fetchedAt": "2026-12-13T16:31:12.464+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T16:21:03.625+08:00",
+      "fetchedAt": "2026-12-13T16:31:13.154+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T16:21:03.628+08:00",
+      "fetchedAt": "2026-12-13T16:31:13.157+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T16:21:03.638+08:00",
+      "fetchedAt": "2026-12-13T16:31:13.165+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T16:21:03.638+08:00",
+      "fetchedAt": "2026-12-13T16:31:13.165+08:00",
       "error": "未启用",
       "disabled": true
     }
