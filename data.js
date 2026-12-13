@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T17:52:36.824+08:00",
+  "updatedAt": "2026-12-13T18:02:47.286+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.9,
-    "feelsLikeC": 7.5,
-    "humidity": 82,
+    "tempC": 9.8,
+    "feelsLikeC": 7.4,
+    "humidity": 83,
     "windKph": 11.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T17:52:36.824+08:00",
+    "observedAt": "2026-12-13T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T18:02:47.286+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747902.shtml",
-        "publishedAt": "2026-12-13T17:45:22.000+08:00"
+        "title": "追小偷后不幸离世 见义勇为者的家属能否要求补偿？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-13/10747904.shtml",
+        "publishedAt": "2026-12-13T17:57:29.000+08:00"
       },
       {
-        "title": "WTT香港总决赛：王艺迪晋级将与孙颖莎会师决赛 中国队锁定女单冠亚军",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213865.shtml",
-        "publishedAt": "2026-12-13T17:44:50.000+08:00"
+        "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747884.shtml",
+        "publishedAt": "2026-12-13T17:55:23.000+08:00"
       },
       {
-        "title": "2026中国设计智造大奖颁奖盛典在杭州举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747887.shtml",
-        "publishedAt": "2026-12-13T17:41:44.000+08:00"
+        "title": "断联环境下也能自主决策：四足机器人亮相中国航展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747898.shtml",
+        "publishedAt": "2026-12-13T17:55:17.000+08:00"
       },
       {
-        "title": "“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747886.shtml",
-        "publishedAt": "2026-12-13T17:40:46.000+08:00"
+        "title": "中国光谷着力培育技术经理人 加速科技成果转化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747899.shtml",
+        "publishedAt": "2026-12-13T17:54:53.000+08:00"
       },
       {
-        "title": "审判日本战犯专题展在中国人民抗日战争纪念馆举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747883.shtml",
-        "publishedAt": "2026-12-13T17:39:40.000+08:00"
+        "title": "深圳罗湖口岸出入境客流突破7000万人次",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747900.shtml",
+        "publishedAt": "2026-12-13T17:54:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T17:52:34.488+08:00",
+    "fetchedAt": "2026-12-13T18:02:45.021+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T17:52:35.206+08:00",
+      "fetchedAt": "2026-12-13T18:02:45.685+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T17:52:35.209+08:00",
+      "fetchedAt": "2026-12-13T18:02:45.688+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T17:52:35.218+08:00",
+      "fetchedAt": "2026-12-13T18:02:45.698+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T17:52:35.218+08:00",
+      "fetchedAt": "2026-12-13T18:02:45.698+08:00",
       "error": "未启用",
       "disabled": true
     }
