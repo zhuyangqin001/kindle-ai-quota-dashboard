@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T13:28:00.774+08:00",
+  "updatedAt": "2026-12-13T13:38:11.064+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 10.1,
-    "feelsLikeC": 7.9,
-    "humidity": 92,
-    "windKph": 13.3,
+    "feelsLikeC": 7.8,
+    "humidity": 91,
+    "windKph": 13.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T13:28:00.774+08:00",
+    "observedAt": "2026-12-13T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T13:38:11.064+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "驶向东海岸：中国铁路标准随马东铁落地马来西亚",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-13/10747772.shtml",
-        "publishedAt": "2026-12-13T13:18:54.000+08:00"
+        "title": "美媒：特朗普称普京将线上参加G20峰会",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747784.shtml",
+        "publishedAt": "2026-12-13T13:28:48.000+08:00"
       },
       {
-        "title": "湾区XAIR大会：粤港澳携手，AI向实而生",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747771.shtml",
-        "publishedAt": "2026-12-13T13:17:30.000+08:00"
+        "title": "一名基诺族学者观察到的“中国多民族交融共生样本”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-13/10747757.shtml",
+        "publishedAt": "2026-12-13T13:25:40.000+08:00"
       },
       {
-        "title": "试飞英雄走进科创节：把“未知新域”交给孩子去闯",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747769.shtml",
-        "publishedAt": "2026-12-13T13:14:34.000+08:00"
+        "title": "首届北京智力运动汇开赛 点亮全民健身新赛道",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747770.shtml",
+        "publishedAt": "2026-12-13T13:23:10.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）福建沙县：“一院三堂”让留守老人暖胃又暖心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747773.shtml",
-        "publishedAt": "2026-12-13T13:14:04.000+08:00"
+        "title": "迈阿密掠影",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213828.shtml",
+        "publishedAt": "2026-12-13T13:22:10.000+08:00"
       },
       {
-        "title": "（经济观察）四川一般贸易“换挡”加速",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747767.shtml",
-        "publishedAt": "2026-12-13T13:12:50.000+08:00"
+        "title": "湖南芷江受降地获捐日军侵华铁证史料",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747780.shtml",
+        "publishedAt": "2026-12-13T13:22:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T13:27:58.358+08:00",
+    "fetchedAt": "2026-12-13T13:38:08.724+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T13:27:59.090+08:00",
+      "fetchedAt": "2026-12-13T13:38:09.449+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T18:28:00.000+08:00"
+          "resetAt": "2026-12-13T18:38:10.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T13:27:59.093+08:00",
+      "fetchedAt": "2026-12-13T13:38:09.453+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T13:27:59.102+08:00",
+      "fetchedAt": "2026-12-13T13:38:09.462+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T13:27:59.103+08:00",
+      "fetchedAt": "2026-12-13T13:38:09.462+08:00",
       "error": "未启用",
       "disabled": true
     }
