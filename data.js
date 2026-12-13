@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T14:49:25.033+08:00",
+  "updatedAt": "2026-12-13T14:59:35.535+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T14:49:25.033+08:00",
+    "fetchedAt": "2026-12-13T14:59:35.535+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "三部门调拨1.5万件中央救灾物资支持豫鄂湘低温雨雪冰冻救灾救助",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747800.shtml",
+        "publishedAt": "2026-12-13T14:41:02.000+08:00"
+      },
       {
         "title": "宁夏固原发布餐饮公共品牌IP 解锁六盘山地道风味",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747798.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "台青参加南京大屠杀死难者国家公祭仪式：为积攒和平力量不断“加一”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747791.shtml",
         "publishedAt": "2026-12-13T14:20:29.000+08:00"
-      },
-      {
-        "title": "（洋话香江）香港芭蕾舞团艺术总监卫承天：一见钟情近十载 舞步翩跹写香江",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747790.shtml",
-        "publishedAt": "2026-12-13T14:19:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T14:49:22.635+08:00",
+    "fetchedAt": "2026-12-13T14:59:33.297+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T14:49:23.371+08:00",
+      "fetchedAt": "2026-12-13T14:59:34.035+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T14:49:23.374+08:00",
+      "fetchedAt": "2026-12-13T14:59:34.038+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T14:49:23.383+08:00",
+      "fetchedAt": "2026-12-13T14:59:34.048+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T14:49:23.383+08:00",
+      "fetchedAt": "2026-12-13T14:59:34.048+08:00",
       "error": "未启用",
       "disabled": true
     }
