@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T19:34:16.947+08:00",
+  "updatedAt": "2026-12-13T19:44:27.142+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T19:34:16.948+08:00",
+    "fetchedAt": "2026-12-13T19:44:27.142+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“四级翻译”热搜第一！月老牵红线、中国算盘等翻译，亮了",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747924.shtml",
-        "publishedAt": "2026-12-13T19:28:36.000+08:00"
+        "title": "香港特区政府举行南京大屠杀死难者国家公祭日纪念仪式",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747930.shtml",
+        "publishedAt": "2026-12-13T19:39:28.000+08:00"
       },
       {
-        "title": "乳制品、糕点面包、食用盐有新标准了，选购要点→",
-        "url": "https://www.chinanews.com.cn/life/2026/12-13/10747923.shtml",
-        "publishedAt": "2026-12-13T19:24:40.000+08:00"
+        "title": "中广核浙江三澳核电项目2号机组首次并网发电",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747929.shtml",
+        "publishedAt": "2026-12-13T19:37:52.000+08:00"
       },
       {
-        "title": "两轮低温雨雪冰冻天气接连来袭，下周开启“冰冻周”！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747922.shtml",
-        "publishedAt": "2026-12-13T19:15:07.000+08:00"
+        "title": "港大经管学院上海中心首批战略伙伴在沪亮相",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747928.shtml",
+        "publishedAt": "2026-12-13T19:37:18.000+08:00"
       },
       {
-        "title": "多部门会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747920.shtml",
-        "publishedAt": "2026-12-13T18:59:34.000+08:00"
+        "title": "莫言对谈刘震云、东西：在AI时代，作家应保留“人味”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747926.shtml",
+        "publishedAt": "2026-12-13T19:35:12.000+08:00"
       },
       {
-        "title": "香港律师代表参观安徽创新馆 探讨法律赋能科创产业发展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747894.shtml",
-        "publishedAt": "2026-12-13T18:47:00.000+08:00"
+        "title": "“火锅在家吃”带来行业新课题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747927.shtml",
+        "publishedAt": "2026-12-13T19:34:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T19:34:14.317+08:00",
+    "fetchedAt": "2026-12-13T19:44:24.966+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T19:34:15.015+08:00",
+      "fetchedAt": "2026-12-13T19:44:25.715+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T19:34:15.017+08:00",
+      "fetchedAt": "2026-12-13T19:44:25.718+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T19:34:15.025+08:00",
+      "fetchedAt": "2026-12-13T19:44:25.728+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T19:34:15.025+08:00",
+      "fetchedAt": "2026-12-13T19:44:25.728+08:00",
       "error": "未启用",
       "disabled": true
     }
