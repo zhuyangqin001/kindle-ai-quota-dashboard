@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T20:14:59.861+08:00",
+  "updatedAt": "2026-12-13T20:25:10.024+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.3,
-    "feelsLikeC": 6.8,
+    "tempC": 9.2,
+    "feelsLikeC": 6.6,
     "humidity": 82,
-    "windKph": 10.5,
+    "windKph": 10.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T20:14:59.861+08:00",
+    "observedAt": "2026-12-13T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-13T20:25:10.024+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "冯彦哲/黄东萍夺得世界羽联巡回赛总决赛混双冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747943.shtml",
-        "publishedAt": "2026-12-13T20:02:34.000+08:00"
+        "title": "南昌新四军军部旧址陈列馆开展国家公祭日悼念活动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747966.shtml",
+        "publishedAt": "2026-12-13T20:19:18.000+08:00"
       },
       {
-        "title": "菲律宾坎拉翁火山连续发生两次喷发",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747937.shtml",
-        "publishedAt": "2026-12-13T20:01:36.000+08:00"
+        "title": "荆楚好味入莞邑 鄂品飘香大湾区",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747967.shtml",
+        "publishedAt": "2026-12-13T20:18:42.000+08:00"
       },
       {
-        "title": "菲律宾发生2亿比索运钞车劫案 警方调查是否涉内部串通",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747932.shtml",
-        "publishedAt": "2026-12-13T20:00:46.000+08:00"
+        "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747956.shtml",
+        "publishedAt": "2026-12-13T20:18:38.000+08:00"
       },
       {
-        "title": "第十六届中国航展: 中国空军八一飞行表演队拉出白烟缅怀英烈告慰先辈",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213885.shtml",
-        "publishedAt": "2026-12-13T19:58:12.000+08:00"
+        "title": "2026-2027吉林国际高山/单板滑雪挑战赛首站在长白山启幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747961.shtml",
+        "publishedAt": "2026-12-13T20:17:50.000+08:00"
       },
       {
-        "title": "全球网络安全事件频发 AI推高网络攻击风险",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747940.shtml",
-        "publishedAt": "2026-12-13T19:55:01.000+08:00"
+        "title": "中国新型政党制度的深圳实践：同心接力 知行践诺",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-13/10747950.shtml",
+        "publishedAt": "2026-12-13T20:17:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T20:14:57.497+08:00",
+    "fetchedAt": "2026-12-13T20:25:07.592+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T20:14:58.230+08:00",
+      "fetchedAt": "2026-12-13T20:25:08.340+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T20:14:58.233+08:00",
+      "fetchedAt": "2026-12-13T20:25:08.344+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T20:14:58.242+08:00",
+      "fetchedAt": "2026-12-13T20:25:08.354+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T20:14:58.242+08:00",
+      "fetchedAt": "2026-12-13T20:25:08.354+08:00",
       "error": "未启用",
       "disabled": true
     }
