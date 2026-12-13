@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T09:44:15.613+08:00",
+  "updatedAt": "2026-12-13T09:54:25.576+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 10.1,
-    "feelsLikeC": 9.6,
+    "tempC": 10.2,
+    "feelsLikeC": 9.3,
     "humidity": 97,
-    "windKph": 2.9,
-    "windDir": "南风",
+    "windKph": 5.6,
+    "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T09:44:15.614+08:00",
+    "observedAt": "2026-12-13T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T09:54:25.576+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（寻味中华丨技艺）千年窑火续“新柴” 淄博琉璃潮出圈",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747680.shtml",
+        "publishedAt": "2026-12-13T09:45:52.000+08:00"
+      },
       {
         "title": "加号有“渠道”，考证有“套路”？陪诊市场乱象仍存",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747679.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习言道｜二十国集团就宛若一座桥",
         "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-13/news1077680.shtml",
         "publishedAt": "2026-12-13T09:28:03.000+08:00"
-      },
-      {
-        "title": "朝鲜官员严厉谴责日本扩军活动：冲击地区安全形势",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747673.shtml",
-        "publishedAt": "2026-12-13T09:23:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T09:44:13.241+08:00",
+    "fetchedAt": "2026-12-13T09:54:23.330+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T09:44:13.964+08:00",
+      "fetchedAt": "2026-12-13T09:54:24.046+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T09:44:13.967+08:00",
+      "fetchedAt": "2026-12-13T09:54:24.049+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T09:44:13.977+08:00",
+      "fetchedAt": "2026-12-13T09:54:24.059+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T09:44:13.977+08:00",
+      "fetchedAt": "2026-12-13T09:54:24.059+08:00",
       "error": "未启用",
       "disabled": true
     }
