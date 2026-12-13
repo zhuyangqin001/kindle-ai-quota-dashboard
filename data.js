@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T08:53:24.855+08:00",
+  "updatedAt": "2026-12-13T09:03:35.424+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
     "tempC": 10.1,
-    "feelsLikeC": 9.9,
+    "feelsLikeC": 9.4,
     "humidity": 97,
-    "windKph": 0.6,
-    "windDir": "东风",
+    "windKph": 4.4,
+    "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-13T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T08:53:24.856+08:00",
+    "observedAt": "2026-12-13T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T09:03:35.424+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "AI心理咨询 真能缓解情绪困扰吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-13/10747665.shtml",
+        "publishedAt": "2026-12-13T08:56:36.000+08:00"
+      },
+      {
+        "title": "“侵略史想赖是赖不掉的”，十万史料铮铮铁证，不能忘、不能赖、不能歪曲！",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747664.shtml",
+        "publishedAt": "2026-12-13T08:55:56.000+08:00"
+      },
+      {
+        "title": "塞尔维亚军工厂爆炸致11死1772伤，20余名中方员工受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747663.shtml",
+        "publishedAt": "2026-12-13T08:52:49.000+08:00"
+      },
       {
         "title": "用AI篡改历史？ 南京地图上这些铁证永远抹不掉！｜真相",
         "url": "http://www.chinanews.com.cn/shipin/2026/12-13/news1077679.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "国家公祭日：只要记得，这段历史便活着",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747656.shtml",
         "publishedAt": "2026-12-13T08:16:45.000+08:00"
-      },
-      {
-        "title": "不唯论文，学位评价的“指挥棒”之变",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747655.shtml",
-        "publishedAt": "2026-12-13T08:13:21.000+08:00"
-      },
-      {
-        "title": "直播：南京大屠杀死难者国家公祭日：勿忘国殇 以史砺行",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-13/10747653.shtml",
-        "publishedAt": "2026-12-13T07:30:51.000+08:00"
-      },
-      {
-        "title": "12月13日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-13/10747652.shtml",
-        "publishedAt": "2026-12-13T07:02:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T08:53:22.620+08:00",
+    "fetchedAt": "2026-12-13T09:03:33.056+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T08:53:23.356+08:00",
+      "fetchedAt": "2026-12-13T09:03:33.785+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T08:53:23.359+08:00",
+      "fetchedAt": "2026-12-13T09:03:33.788+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T08:53:23.369+08:00",
+      "fetchedAt": "2026-12-13T09:03:33.798+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T08:53:23.369+08:00",
+      "fetchedAt": "2026-12-13T09:03:33.798+08:00",
       "error": "未启用",
       "disabled": true
     }
