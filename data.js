@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T21:16:01.646+08:00",
+  "updatedAt": "2026-12-13T21:26:12.491+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-13T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T21:16:01.646+08:00",
+    "fetchedAt": "2026-12-13T21:26:12.491+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "让厚重文物知识融入大众日常 《2027陕博日历·巍巍大唐》新书正式发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10748007.shtml",
-        "publishedAt": "2026-12-13T21:14:10.000+08:00"
+        "title": "2026世界羽联巡回赛总决赛：韩国组合获男双冠军",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747978.shtml",
+        "publishedAt": "2026-12-13T21:19:04.000+08:00"
       },
       {
-        "title": "推动经济持续向新向优向好发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747997.shtml",
-        "publishedAt": "2026-12-13T21:14:04.000+08:00"
+        "title": "新疆禾木：雪村冬日引客来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747977.shtml",
+        "publishedAt": "2026-12-13T21:18:00.000+08:00"
       },
       {
-        "title": "燕山脚下遇知音 中俄青年进行文化交流活动",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747959.shtml",
-        "publishedAt": "2026-12-13T21:13:52.000+08:00"
+        "title": "新疆阿勒泰：中外选手竞逐世界野雪巡回赛三星赛场",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747976.shtml",
+        "publishedAt": "2026-12-13T21:17:00.000+08:00"
       },
       {
-        "title": "日本学者：不反省历史就无法汲取教训",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10748010.shtml",
-        "publishedAt": "2026-12-13T21:13:01.000+08:00"
+        "title": "非洲智库：期待中国在G20发挥引领作用 推动全球公平发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748011.shtml",
+        "publishedAt": "2026-12-13T21:16:14.000+08:00"
       },
       {
-        "title": "探馆旅交会：八方非遗荟萃 古韵焕发新彩",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747958.shtml",
-        "publishedAt": "2026-12-13T21:12:37.000+08:00"
+        "title": "科技赋能出行权利 外方学员体验北京无人驾驶",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748008.shtml",
+        "publishedAt": "2026-12-13T21:15:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T21:15:59.162+08:00",
+    "fetchedAt": "2026-12-13T21:26:09.723+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-13T21:15:59.796+08:00",
+      "fetchedAt": "2026-12-13T21:26:10.448+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T21:15:59.799+08:00",
+      "fetchedAt": "2026-12-13T21:26:10.451+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T21:15:59.810+08:00",
+      "fetchedAt": "2026-12-13T21:26:10.461+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T21:15:59.810+08:00",
+      "fetchedAt": "2026-12-13T21:26:10.461+08:00",
       "error": "未启用",
       "disabled": true
     }
