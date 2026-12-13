@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T07:26:38.656+08:00",
+  "updatedAt": "2026-12-14T07:36:48.975+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.7,
-    "feelsLikeC": 3.7,
+    "tempC": 6.8,
+    "feelsLikeC": 3.8,
     "humidity": 83,
     "windKph": 10.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T07:26:38.656+08:00",
+    "observedAt": "2026-12-14T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T07:36:48.975+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃会宁发生5.8级地震 兰州等多地震感明显",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748065.shtml",
+        "publishedAt": "2026-12-14T07:21:59.000+08:00"
+      },
       {
         "title": "伊朗军队宣布击落一架美军MQ-9无人机",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748064.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "一碗胡辣汤里，是历史为我们留下的日常",
         "url": "https://www.chinanews.com.cn/life/2026/12-14/10748061.shtml",
         "publishedAt": "2026-12-14T07:11:52.000+08:00"
-      },
-      {
-        "title": "习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748060.shtml",
-        "publishedAt": "2026-12-14T07:08:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T07:26:36.285+08:00",
+    "fetchedAt": "2026-12-14T07:36:46.719+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T07:26:37.027+08:00",
+      "fetchedAt": "2026-12-14T07:36:47.472+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T12:26:38.000+08:00"
+          "resetAt": "2026-12-14T12:36:48.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T07:26:37.031+08:00",
+      "fetchedAt": "2026-12-14T07:36:47.475+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T07:26:37.040+08:00",
+      "fetchedAt": "2026-12-14T07:36:47.485+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T07:26:37.041+08:00",
+      "fetchedAt": "2026-12-14T07:36:47.485+08:00",
       "error": "未启用",
       "disabled": true
     }
