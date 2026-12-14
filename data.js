@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T08:58:13.095+08:00",
+  "updatedAt": "2026-12-14T09:08:23.102+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7,
-    "feelsLikeC": 4.1,
+    "feelsLikeC": 4.2,
     "humidity": 83,
-    "windKph": 10.2,
+    "windKph": 10,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T08:58:13.095+08:00",
+    "observedAt": "2026-12-14T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T09:08:23.102+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃会宁5.8级地震造成宁夏西吉县两死一伤",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748087.shtml",
+        "publishedAt": "2026-12-14T09:02:20.000+08:00"
+      },
+      {
+        "title": "甘肃会宁地震已致甘肃14人遇难",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748085.shtml",
+        "publishedAt": "2026-12-14T08:55:04.000+08:00"
+      },
       {
         "title": "多部门部署明年经济工作重点，信息量大→",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748082.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "讨薪遇上“老赖”，辛苦钱如何要回",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748080.shtml",
         "publishedAt": "2026-12-14T08:35:09.000+08:00"
-      },
-      {
-        "title": "中卢媒体圆桌会在基加利举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748079.shtml",
-        "publishedAt": "2026-12-14T08:27:36.000+08:00"
-      },
-      {
-        "title": "视频丨习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748072.shtml",
-        "publishedAt": "2026-12-14T08:27:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T08:58:10.735+08:00",
+    "fetchedAt": "2026-12-14T09:08:20.921+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T08:58:11.480+08:00",
+      "fetchedAt": "2026-12-14T09:08:21.603+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T08:58:11.483+08:00",
+      "fetchedAt": "2026-12-14T09:08:21.606+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T08:58:11.492+08:00",
+      "fetchedAt": "2026-12-14T09:08:21.615+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T08:58:11.492+08:00",
+      "fetchedAt": "2026-12-14T09:08:21.616+08:00",
       "error": "未启用",
       "disabled": true
     }
