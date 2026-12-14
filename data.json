@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T21:21:22.955+08:00",
+  "updatedAt": "2026-12-14T21:31:36.348+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.3,
-    "feelsLikeC": 4.1,
+    "feelsLikeC": 4.2,
     "humidity": 69,
-    "windKph": 9.7,
+    "windKph": 9.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T21:21:22.955+08:00",
+    "observedAt": "2026-12-14T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T21:31:36.348+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国央行将开展5000亿元6个月期买断式逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748621.shtml",
-        "publishedAt": "2026-12-14T21:14:26.000+08:00"
+        "title": "时政微周刊丨总书记的一周（12月7日—12月13日）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748581.shtml",
+        "publishedAt": "2026-12-14T21:25:07.000+08:00"
       },
       {
-        "title": "东北第一城，又迎榜一大哥",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748608.shtml",
-        "publishedAt": "2026-12-14T21:13:56.000+08:00"
+        "title": "第五届中国设计大展及公共艺术专题展将在浙江杭州举办",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748630.shtml",
+        "publishedAt": "2026-12-14T21:24:31.000+08:00"
       },
       {
-        "title": "我国北斗产业应用规模持续拓展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748627.shtml",
-        "publishedAt": "2026-12-14T21:13:44.000+08:00"
+        "title": "外籍人士走进义乌感受治理活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748632.shtml",
+        "publishedAt": "2026-12-14T21:24:29.000+08:00"
       },
       {
-        "title": "第三期经济、社会及文化权利人才研修班学员感受义乌多元发展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748625.shtml",
-        "publishedAt": "2026-12-14T21:10:16.000+08:00"
+        "title": "从收费岗亭到复合窗口 浙江台州高速服务提质增效",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml",
+        "publishedAt": "2026-12-14T21:24:27.000+08:00"
       },
       {
-        "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
-        "publishedAt": "2026-12-14T21:04:58.000+08:00"
+        "title": "第二十二届中华青少年生命教育论坛在京举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748635.shtml",
+        "publishedAt": "2026-12-14T21:24:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T21:21:17.003+08:00",
+    "fetchedAt": "2026-12-14T21:31:33.579+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T21:21:17.683+08:00",
+      "fetchedAt": "2026-12-14T21:31:34.299+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,10 +72,8 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T21:11:02.733+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-14T21:21:17.686+08:00"
+      "fetchedAt": "2026-12-14T21:31:34.302+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T21:21:17.696+08:00",
+      "fetchedAt": "2026-12-14T21:31:34.312+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T21:21:17.696+08:00",
+      "fetchedAt": "2026-12-14T21:31:34.312+08:00",
       "error": "未启用",
       "disabled": true
     }
