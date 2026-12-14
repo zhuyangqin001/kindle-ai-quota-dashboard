@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T11:51:14.027+08:00",
+  "updatedAt": "2026-12-14T12:11:30.851+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9,
-    "feelsLikeC": 6,
-    "humidity": 74,
+    "tempC": 9.2,
+    "feelsLikeC": 6.1,
+    "humidity": 73,
     "windKph": 11.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T11:51:14.027+08:00",
+    "observedAt": "2026-12-14T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T12:11:30.851+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "经济日报评论员：把内需潜力变为发展势能——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748210.shtml",
-        "publishedAt": "2026-12-14T11:44:23.000+08:00"
+        "title": "视频丨把握主动 实干担当 奋力开创高质量发展新局面——中央经济工作会议精神引发热烈反响",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748168.shtml",
+        "publishedAt": "2026-12-14T11:57:54.000+08:00"
       },
       {
-        "title": "“每年百元控慢病”让民生福利成色更足",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748206.shtml",
-        "publishedAt": "2026-12-14T11:42:21.000+08:00"
+        "title": "老挝国家主席：老中铁路开启老挝历史新篇章",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748212.shtml",
+        "publishedAt": "2026-12-14T11:57:38.000+08:00"
       },
       {
-        "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748192.shtml",
-        "publishedAt": "2026-12-14T11:41:17.000+08:00"
+        "title": "夯实崇廉拒腐思想根基",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748200.shtml",
+        "publishedAt": "2026-12-14T11:56:52.000+08:00"
       },
       {
-        "title": "甘肃会宁对通往震中区域道路实施交通管制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748209.shtml",
-        "publishedAt": "2026-12-14T11:40:11.000+08:00"
+        "title": "乐见“不问远近”的“牵手”（人民时评）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748197.shtml",
+        "publishedAt": "2026-12-14T11:55:56.000+08:00"
       },
       {
-        "title": "大学英语四、六级考题话题刷屏网络，学科专家给出备考建议",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748190.shtml",
-        "publishedAt": "2026-12-14T11:40:05.000+08:00"
+        "title": "世界变局中，看见中国经济的确定性力量",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748195.shtml",
+        "publishedAt": "2026-12-14T11:54:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T11:51:11.551+08:00",
+    "fetchedAt": "2026-12-14T12:11:28.155+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T11:51:12.295+08:00",
+      "fetchedAt": "2026-12-14T12:11:28.883+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T11:51:12.298+08:00",
+      "fetchedAt": "2026-12-14T12:11:28.886+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T11:51:12.307+08:00",
+      "fetchedAt": "2026-12-14T12:11:28.896+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T11:51:12.308+08:00",
+      "fetchedAt": "2026-12-14T12:11:28.896+08:00",
       "error": "未启用",
       "disabled": true
     }
