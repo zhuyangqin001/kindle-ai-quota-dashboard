@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T15:04:32.438+08:00",
+  "updatedAt": "2026-12-14T15:14:44.498+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T15:04:32.438+08:00",
+    "fetchedAt": "2026-12-14T15:14:44.498+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "产学研齐聚浙江社院 共议文化“新三样”出海",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748280.shtml",
-        "publishedAt": "2026-12-14T14:56:46.000+08:00"
+        "title": "（走进中国乡村）雪原骑马带火乡村“冷资源” 唤醒古村“新生机”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748305.shtml",
+        "publishedAt": "2026-12-14T15:12:43.000+08:00"
       },
       {
-        "title": "科斯塔、冯德莱恩发帖：很高兴同习近平主席会面，欧中保持持续对话至关重要",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748310.shtml",
-        "publishedAt": "2026-12-14T14:56:00.000+08:00"
+        "title": "加拿大前总理保罗·马丁去世",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748299.shtml",
+        "publishedAt": "2026-12-14T15:10:54.000+08:00"
       },
       {
-        "title": "河南发布社会治理蓝皮书 聚焦省域社会治理现代化",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748279.shtml",
-        "publishedAt": "2026-12-14T14:55:24.000+08:00"
+        "title": "A股收评：小奇迹日，超3700只个股飘红，三大指数集体收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748318.shtml",
+        "publishedAt": "2026-12-14T15:07:06.000+08:00"
       },
       {
-        "title": "链群同构赋能乡村振兴 陕西持续壮大特色农业优势",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748278.shtml",
-        "publishedAt": "2026-12-14T14:51:17.000+08:00"
+        "title": "海边 “体校” 走红海南万宁 青年解锁运动度假新风尚",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748297.shtml",
+        "publishedAt": "2026-12-14T15:04:44.000+08:00"
       },
       {
-        "title": "国资委公布3户中央企业外部董事职务变动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748293.shtml",
-        "publishedAt": "2026-12-14T14:50:05.000+08:00"
+        "title": "皖港澳深化法律服务合作 共育涉外法律专业人才",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748287.shtml",
+        "publishedAt": "2026-12-14T15:03:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T15:04:28.163+08:00",
+    "fetchedAt": "2026-12-14T15:14:40.601+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T15:04:28.923+08:00",
+      "fetchedAt": "2026-12-14T15:14:41.351+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T15:04:28.926+08:00",
+      "fetchedAt": "2026-12-14T15:14:41.354+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T15:04:28.936+08:00",
+      "fetchedAt": "2026-12-14T15:14:41.364+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T15:04:28.936+08:00",
+      "fetchedAt": "2026-12-14T15:14:41.365+08:00",
       "error": "未启用",
       "disabled": true
     }
