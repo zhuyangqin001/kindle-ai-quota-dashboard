@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T20:09:58.411+08:00",
+  "updatedAt": "2026-12-14T20:20:08.593+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.6,
     "feelsLikeC": 4.1,
     "humidity": 68,
-    "windKph": 11.8,
+    "windKph": 11.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T20:09:58.411+08:00",
+    "observedAt": "2026-12-14T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T20:20:08.593+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "首届青年壁画作品展览在渝开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748558.shtml",
+        "publishedAt": "2026-12-14T20:08:37.000+08:00"
+      },
+      {
+        "title": "贷款“明白纸”、工业“标准地” 山西晋中为民营企业降本减负",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748552.shtml",
+        "publishedAt": "2026-12-14T20:06:23.000+08:00"
+      },
+      {
+        "title": "四川：14项引领性改革激活发展内生动力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748551.shtml",
+        "publishedAt": "2026-12-14T20:06:19.000+08:00"
+      },
+      {
+        "title": "一封感谢信背后的警医守护：天津警方斩断医院倒号黑链条",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748559.shtml",
+        "publishedAt": "2026-12-14T20:06:11.000+08:00"
+      },
+      {
         "title": "四川航空集团有限责任公司原副总经理徐云接受纪律审查和监察调查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748553.shtml",
         "publishedAt": "2026-12-14T20:05:30.000+08:00"
-      },
-      {
-        "title": "青海五年投入936亿元完善公路水路交通运输",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748554.shtml",
-        "publishedAt": "2026-12-14T20:05:28.000+08:00"
-      },
-      {
-        "title": "今年前11个月访港旅客约5048万人次 超过2025年全年",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748555.shtml",
-        "publishedAt": "2026-12-14T20:05:26.000+08:00"
-      },
-      {
-        "title": "首届青年壁画作品展览在渝开幕 221件作品亮相引围观",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748557.shtml",
-        "publishedAt": "2026-12-14T20:05:24.000+08:00"
-      },
-      {
-        "title": "十年绘就《潮剧衣箱》 “90后”设计师为潮剧留根",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748556.shtml",
-        "publishedAt": "2026-12-14T20:03:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T20:09:55.952+08:00",
+    "fetchedAt": "2026-12-14T20:20:06.155+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T20:09:56.657+08:00",
+      "fetchedAt": "2026-12-14T20:20:06.685+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T20:09:56.660+08:00",
+      "fetchedAt": "2026-12-14T20:20:06.688+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T20:09:56.669+08:00",
+      "fetchedAt": "2026-12-14T20:20:06.693+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T20:09:56.669+08:00",
+      "fetchedAt": "2026-12-14T20:20:06.693+08:00",
       "error": "未启用",
       "disabled": true
     }
