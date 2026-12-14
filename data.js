@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T09:59:14.678+08:00",
+  "updatedAt": "2026-12-14T10:09:25.746+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.4,
-    "feelsLikeC": 4.5,
+    "tempC": 7.5,
+    "feelsLikeC": 4.7,
     "humidity": 80,
     "windKph": 9.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T09:59:14.678+08:00",
+    "observedAt": "2026-12-14T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T10:09:25.746+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "深圳亚太人文交流活动启幕，中国平安发布“非遗传承综合服务计划”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748112.shtml",
+        "publishedAt": "2026-12-14T10:02:36.000+08:00"
+      },
+      {
+        "title": "一提肠道病毒，只想到手足口病？脑膜炎也要警惕！",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748110.shtml",
+        "publishedAt": "2026-12-14T09:56:05.000+08:00"
+      },
+      {
+        "title": "习近平会见德国总理默茨",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748109.shtml",
+        "publishedAt": "2026-12-14T09:54:53.000+08:00"
+      },
+      {
+        "title": "国家统计局：12月上旬流通领域重要生产资料19种产品价格上涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748105.shtml",
+        "publishedAt": "2026-12-14T09:53:47.000+08:00"
+      },
+      {
         "title": "甘肃省委书记、省长第一时间调度并赶赴会宁地震灾区",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748107.shtml",
         "publishedAt": "2026-12-14T09:47:53.000+08:00"
-      },
-      {
-        "title": "爱康集团发布《2026版中国企业家健康绿皮书》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748104.shtml",
-        "publishedAt": "2026-12-14T09:46:59.000+08:00"
-      },
-      {
-        "title": "织密基层医疗网 “15分钟服务圈”不仅可达而且可靠",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748106.shtml",
-        "publishedAt": "2026-12-14T09:46:53.000+08:00"
-      },
-      {
-        "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748103.shtml",
-        "publishedAt": "2026-12-14T09:42:57.000+08:00"
-      },
-      {
-        "title": "基础教育新政，释放哪些信号？",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748102.shtml",
-        "publishedAt": "2026-12-14T09:37:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T09:59:11.954+08:00",
+    "fetchedAt": "2026-12-14T10:09:23.394+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T09:59:12.714+08:00",
+      "fetchedAt": "2026-12-14T10:09:24.108+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T09:59:12.718+08:00",
+      "fetchedAt": "2026-12-14T10:09:24.111+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T09:59:12.727+08:00",
+      "fetchedAt": "2026-12-14T10:09:24.121+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T09:59:12.727+08:00",
+      "fetchedAt": "2026-12-14T10:09:24.121+08:00",
       "error": "未启用",
       "disabled": true
     }
