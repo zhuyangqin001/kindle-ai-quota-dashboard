@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T21:11:07.347+08:00",
+  "updatedAt": "2026-12-14T21:21:22.955+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.4,
+    "tempC": 7.3,
     "feelsLikeC": 4.1,
     "humidity": 69,
-    "windKph": 10.2,
+    "windKph": 9.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T21:11:07.347+08:00",
+    "observedAt": "2026-12-14T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T21:21:22.955+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国央行将开展5000亿元6个月期买断式逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748621.shtml",
+        "publishedAt": "2026-12-14T21:14:26.000+08:00"
+      },
+      {
+        "title": "东北第一城，又迎榜一大哥",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748608.shtml",
+        "publishedAt": "2026-12-14T21:13:56.000+08:00"
+      },
+      {
+        "title": "我国北斗产业应用规模持续拓展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748627.shtml",
+        "publishedAt": "2026-12-14T21:13:44.000+08:00"
+      },
+      {
+        "title": "第三期经济、社会及文化权利人才研修班学员感受义乌多元发展",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748625.shtml",
+        "publishedAt": "2026-12-14T21:10:16.000+08:00"
+      },
+      {
         "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
         "publishedAt": "2026-12-14T21:04:58.000+08:00"
-      },
-      {
-        "title": "告别打卡即走 湖南双牌孕育全域文旅业态留客",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748607.shtml",
-        "publishedAt": "2026-12-14T21:04:56.000+08:00"
-      },
-      {
-        "title": "邓亚萍在港谈AI与体育：数据分析不能代替赛场判断",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748604.shtml",
-        "publishedAt": "2026-12-14T21:02:38.000+08:00"
-      },
-      {
-        "title": "（侨乡新貌）广西侨乡容县：科技赋能 沙田柚香飘海内外",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-14/10748603.shtml",
-        "publishedAt": "2026-12-14T21:00:47.000+08:00"
-      },
-      {
-        "title": "中投公司年报：对外投资过去十年累计年化净收益率为8.6%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748575.shtml",
-        "publishedAt": "2026-12-14T21:00:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T21:11:02.033+08:00",
+    "fetchedAt": "2026-12-14T21:21:17.003+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T21:11:02.730+08:00",
+      "fetchedAt": "2026-12-14T21:21:17.683+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-14T21:11:02.733+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-14T21:21:17.686+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T21:11:02.742+08:00",
+      "fetchedAt": "2026-12-14T21:21:17.696+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T21:11:02.743+08:00",
+      "fetchedAt": "2026-12-14T21:21:17.696+08:00",
       "error": "未启用",
       "disabled": true
     }
