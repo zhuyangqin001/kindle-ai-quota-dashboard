@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T23:03:28.557+08:00",
+  "updatedAt": "2026-12-14T23:13:41.161+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T23:03:28.557+08:00",
+    "fetchedAt": "2026-12-14T23:13:41.161+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "G20迈阿密峰会国际媒体中心：媒体记者开展工作",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213996.shtml",
+        "publishedAt": "2026-12-14T23:06:24.000+08:00"
+      },
       {
         "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "以中国之稳 应世界之变",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748593.shtml",
         "publishedAt": "2026-12-14T22:32:18.000+08:00"
-      },
-      {
-        "title": "以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml",
-        "publishedAt": "2026-12-14T22:31:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T23:03:26.245+08:00",
+    "fetchedAt": "2026-12-14T23:13:36.386+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T23:03:26.965+08:00",
+      "fetchedAt": "2026-12-14T23:13:37.105+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T23:03:26.968+08:00",
+      "fetchedAt": "2026-12-14T23:13:37.108+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T23:03:26.978+08:00",
+      "fetchedAt": "2026-12-14T23:13:37.117+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T23:03:26.978+08:00",
+      "fetchedAt": "2026-12-14T23:13:37.118+08:00",
       "error": "未启用",
       "disabled": true
     }
