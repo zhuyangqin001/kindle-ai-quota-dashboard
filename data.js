@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T09:18:33.211+08:00",
+  "updatedAt": "2026-12-14T09:28:43.561+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T09:18:33.211+08:00",
+    "fetchedAt": "2026-12-14T09:28:43.561+08:00",
     "error": null
   },
   "news": {
@@ -20,12 +20,22 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中东部将有大范围雨雪 贵州湖南等地有冻雨",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748083.shtml",
+        "publishedAt": "2026-12-14T09:17:59.000+08:00"
+      },
+      {
+        "title": "在二手平台卖闲置物品，要缴纳个税吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748093.shtml",
+        "publishedAt": "2026-12-14T09:17:07.000+08:00"
+      },
+      {
         "title": "甘肃5.8级地震已造成66人受伤 医疗救治全面展开",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748091.shtml",
         "publishedAt": "2026-12-14T09:12:59.000+08:00"
       },
       {
-        "title": "甘肃白银市会宁县发生5.8级地震 国务院抗震救灾指挥部、应急管理部派出工作组赶赴震区指导抗震救灾工作",
+        "title": "甘肃白银市会宁县发生5.8级地震 两部门派出工作组赶赴震区指导抗震救灾工作",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748090.shtml",
         "publishedAt": "2026-12-14T09:10:11.000+08:00"
       },
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "甘肃会宁5.8级地震造成宁夏西吉县两死一伤",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748087.shtml",
         "publishedAt": "2026-12-14T09:02:20.000+08:00"
-      },
-      {
-        "title": "甘肃会宁地震已致甘肃14人遇难",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748085.shtml",
-        "publishedAt": "2026-12-14T08:55:04.000+08:00"
-      },
-      {
-        "title": "多部门部署明年经济工作重点，信息量大→",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748082.shtml",
-        "publishedAt": "2026-12-14T08:44:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T09:18:30.969+08:00",
+    "fetchedAt": "2026-12-14T09:28:41.234+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T09:18:31.706+08:00",
+      "fetchedAt": "2026-12-14T09:28:41.969+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T09:18:31.710+08:00",
+      "fetchedAt": "2026-12-14T09:28:41.972+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T09:18:31.719+08:00",
+      "fetchedAt": "2026-12-14T09:28:41.982+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T09:18:31.719+08:00",
+      "fetchedAt": "2026-12-14T09:28:41.982+08:00",
       "error": "未启用",
       "disabled": true
     }
