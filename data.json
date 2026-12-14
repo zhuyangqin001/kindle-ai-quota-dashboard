@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T16:56:36.634+08:00",
+  "updatedAt": "2026-12-14T17:06:47.347+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.4,
-    "feelsLikeC": 6.2,
+    "tempC": 9.2,
+    "feelsLikeC": 6,
     "humidity": 69,
-    "windKph": 11.6,
+    "windKph": 12,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T16:56:36.634+08:00",
+    "observedAt": "2026-12-14T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T17:06:47.348+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "江西上高：一粒毛豆里的统战故事",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748295.shtml",
-        "publishedAt": "2026-12-14T16:48:32.000+08:00"
+        "title": "少林功夫在柬埔寨受青睐",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748387.shtml",
+        "publishedAt": "2026-12-14T16:58:46.000+08:00"
       },
       {
-        "title": "国家安全生产应急救援中心调派队伍参与甘肃会宁5.8级地震抗震救灾工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748381.shtml",
-        "publishedAt": "2026-12-14T16:48:18.000+08:00"
+        "title": "宁夏：初步排查暂未发现地震造成的公路基础设施安全隐患",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748390.shtml",
+        "publishedAt": "2026-12-14T16:58:14.000+08:00"
       },
       {
-        "title": "首批中央救灾物资运抵会宁5.8级地震灾区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748385.shtml",
-        "publishedAt": "2026-12-14T16:46:50.000+08:00"
+        "title": "从高原长风到数字深海 《源生·穿越》“看见”青海三江源",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748389.shtml",
+        "publishedAt": "2026-12-14T16:57:54.000+08:00"
       },
       {
-        "title": "2027年1月1日起 我国调整部分消费税征收环节、税目、税率",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748354.shtml",
-        "publishedAt": "2026-12-14T16:46:50.000+08:00"
+        "title": "HSK3.0全球首考顺利举行，90国近八万考生参考",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748396.shtml",
+        "publishedAt": "2026-12-14T16:57:12.000+08:00"
       },
       {
-        "title": "IFRS 18落地在即 企业联营投资“记账规则”生变",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748294.shtml",
-        "publishedAt": "2026-12-14T16:45:08.000+08:00"
+        "title": "浙江宁波年内出口额首次突破万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748368.shtml",
+        "publishedAt": "2026-12-14T16:56:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T16:56:34.052+08:00",
+    "fetchedAt": "2026-12-14T17:06:44.758+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T16:56:34.789+08:00",
+      "fetchedAt": "2026-12-14T17:06:45.508+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T16:56:34.792+08:00",
+      "fetchedAt": "2026-12-14T17:06:45.512+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T16:56:34.802+08:00",
+      "fetchedAt": "2026-12-14T17:06:45.522+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T16:56:34.802+08:00",
+      "fetchedAt": "2026-12-14T17:06:45.522+08:00",
       "error": "未启用",
       "disabled": true
     }
