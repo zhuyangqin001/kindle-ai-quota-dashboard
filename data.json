@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:18:04.849+08:00",
+  "updatedAt": "2026-12-14T18:28:16.544+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T18:18:04.850+08:00",
+    "fetchedAt": "2026-12-14T18:28:16.544+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国建设银行广东省分行副行长麦文盛接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748447.shtml",
-        "publishedAt": "2026-12-14T18:12:52.000+08:00"
+        "title": "三甲资源下沉 湖南新田医疗帮扶由 “输血” 变 “造血”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748449.shtml",
+        "publishedAt": "2026-12-14T18:24:29.000+08:00"
       },
       {
-        "title": "【有理有句】“荒石包”上长出一座“花木城”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748448.shtml",
-        "publishedAt": "2026-12-14T18:08:22.000+08:00"
+        "title": "应急管理部调派中央企业工程救援力量 驰援甘肃会宁地震抢险救援",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748454.shtml",
+        "publishedAt": "2026-12-14T18:22:57.000+08:00"
       },
       {
-        "title": "稳中求进，夯实经济高质量发展坚实根基",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748446.shtml",
-        "publishedAt": "2026-12-14T18:03:34.000+08:00"
+        "title": "太行精神耀千秋 京长对口合作推动红色文化资源转化",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748453.shtml",
+        "publishedAt": "2026-12-14T18:22:49.000+08:00"
       },
       {
-        "title": "中国科学家在二氧化碳合成液化石油气领域获重大突破",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748439.shtml",
-        "publishedAt": "2026-12-14T18:03:08.000+08:00"
+        "title": "变局之下，G20峰会承载全球期待",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748456.shtml",
+        "publishedAt": "2026-12-14T18:21:27.000+08:00"
       },
       {
-        "title": "“清水北上”六集纪录片《南水北调》上线仪式在京举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748432.shtml",
-        "publishedAt": "2026-12-14T18:00:54.000+08:00"
+        "title": "G20迈阿密峰会举行在即 全球舆论关注核心看点",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748455.shtml",
+        "publishedAt": "2026-12-14T18:19:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T18:18:02.452+08:00",
+    "fetchedAt": "2026-12-14T18:28:14.242+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T18:18:03.193+08:00",
+      "fetchedAt": "2026-12-14T18:28:14.783+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 100,
-          "resetAt": "2026-12-14T18:22:00.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-14T23:28:15.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T18:18:03.196+08:00",
+      "fetchedAt": "2026-12-14T18:28:14.785+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T18:18:03.205+08:00",
+      "fetchedAt": "2026-12-14T18:28:14.789+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T18:18:03.206+08:00",
+      "fetchedAt": "2026-12-14T18:28:14.790+08:00",
       "error": "未启用",
       "disabled": true
     }
