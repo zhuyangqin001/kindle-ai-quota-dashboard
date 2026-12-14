@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:14:44.498+08:00",
+  "updatedAt": "2026-12-14T15:24:55.369+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@
     "windKph": 10.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T15:14:44.498+08:00",
+    "observedAt": "2026-12-14T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T15:24:55.369+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "菲律宾首都地区发生枪击事件 致4死1伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748300.shtml",
+        "publishedAt": "2026-12-14T15:17:39.000+08:00"
+      },
+      {
+        "title": "酿一杯“交融之酒”，迈阿密艺术家在苏州当掌柜",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748298.shtml",
+        "publishedAt": "2026-12-14T15:15:03.000+08:00"
+      },
       {
         "title": "（走进中国乡村）雪原骑马带火乡村“冷资源” 唤醒古村“新生机”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748305.shtml",
@@ -33,19 +43,9 @@
         "title": "A股收评：小奇迹日，超3700只个股飘红，三大指数集体收涨",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748318.shtml",
         "publishedAt": "2026-12-14T15:07:06.000+08:00"
-      },
-      {
-        "title": "海边 “体校” 走红海南万宁 青年解锁运动度假新风尚",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748297.shtml",
-        "publishedAt": "2026-12-14T15:04:44.000+08:00"
-      },
-      {
-        "title": "皖港澳深化法律服务合作 共育涉外法律专业人才",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748287.shtml",
-        "publishedAt": "2026-12-14T15:03:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T15:14:40.601+08:00",
+    "fetchedAt": "2026-12-14T15:24:52.567+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T15:14:41.351+08:00",
+      "fetchedAt": "2026-12-14T15:24:53.311+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T15:14:41.354+08:00",
+      "fetchedAt": "2026-12-14T15:24:53.314+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T15:14:41.364+08:00",
+      "fetchedAt": "2026-12-14T15:24:53.324+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T15:14:41.365+08:00",
+      "fetchedAt": "2026-12-14T15:24:53.324+08:00",
       "error": "未启用",
       "disabled": true
     }
