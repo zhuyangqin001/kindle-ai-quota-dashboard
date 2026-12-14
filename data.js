@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T17:47:32.694+08:00",
+  "updatedAt": "2026-12-14T17:57:43.477+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T17:47:32.694+08:00",
+    "fetchedAt": "2026-12-14T17:57:43.478+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748434.shtml",
+        "publishedAt": "2026-12-14T17:52:51.000+08:00"
+      },
+      {
+        "title": "网传“铁路畅行积分12月31日统一清零”不实（2026·12·14）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748437.shtml",
+        "publishedAt": "2026-12-14T17:49:39.000+08:00"
+      },
+      {
+        "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
+        "publishedAt": "2026-12-14T17:44:55.000+08:00"
+      },
       {
         "title": "中国国家综合性消防救援队伍在会宁5.8级地震中营救99名被困人员",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748426.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "经纬线·习近平主席在G20讲述的中国故事",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748372.shtml",
         "publishedAt": "2026-12-14T17:39:29.000+08:00"
-      },
-      {
-        "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748425.shtml",
-        "publishedAt": "2026-12-14T17:34:46.000+08:00"
-      },
-      {
-        "title": "会宁5.8级地震已造成62人遇难",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748427.shtml",
-        "publishedAt": "2026-12-14T17:32:58.000+08:00"
-      },
-      {
-        "title": "上海“人造太阳”刷新世界纪录 核聚变工程化验证再进一步",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748415.shtml",
-        "publishedAt": "2026-12-14T17:27:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T17:47:27.127+08:00",
+    "fetchedAt": "2026-12-14T17:57:40.916+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T17:47:27.814+08:00",
+      "fetchedAt": "2026-12-14T17:57:41.634+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T17:47:27.818+08:00",
+      "fetchedAt": "2026-12-14T17:57:41.636+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T17:47:27.827+08:00",
+      "fetchedAt": "2026-12-14T17:57:41.645+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T17:47:27.827+08:00",
+      "fetchedAt": "2026-12-14T17:57:41.645+08:00",
       "error": "未启用",
       "disabled": true
     }
