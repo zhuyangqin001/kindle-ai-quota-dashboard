@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T22:53:17.408+08:00",
+  "updatedAt": "2026-12-14T23:03:28.557+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.9,
+    "tempC": 6.8,
     "feelsLikeC": 3.8,
     "humidity": 70,
-    "windKph": 8.1,
+    "windKph": 8.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T22:53:17.408+08:00",
+    "observedAt": "2026-12-14T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T23:03:28.557+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
+        "publishedAt": "2026-12-14T22:53:46.000+08:00"
+      },
+      {
+        "title": "CBA常规赛：辽宁本钢队战胜天津先行者队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748672.shtml",
+        "publishedAt": "2026-12-14T22:48:55.000+08:00"
+      },
       {
         "title": "抵达迈阿密首日，习近平这两场会见意涵深远",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748665.shtml",
@@ -33,19 +43,9 @@
         "title": "以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml",
         "publishedAt": "2026-12-14T22:31:38.000+08:00"
-      },
-      {
-        "title": "推动共同发展、完善全球治理的中国担当",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748601.shtml",
-        "publishedAt": "2026-12-14T22:30:46.000+08:00"
-      },
-      {
-        "title": "全球洞察｜美国学者：元首外交作用无可替代 期待美中合作惠及世界",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml",
-        "publishedAt": "2026-12-14T22:28:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T22:53:14.295+08:00",
+    "fetchedAt": "2026-12-14T23:03:26.245+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T22:53:14.976+08:00",
+      "fetchedAt": "2026-12-14T23:03:26.965+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T22:53:14.978+08:00",
+      "fetchedAt": "2026-12-14T23:03:26.968+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T22:53:14.985+08:00",
+      "fetchedAt": "2026-12-14T23:03:26.978+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T22:53:14.985+08:00",
+      "fetchedAt": "2026-12-14T23:03:26.978+08:00",
       "error": "未启用",
       "disabled": true
     }
