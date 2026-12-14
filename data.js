@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T11:20:42.057+08:00",
+  "updatedAt": "2026-12-14T11:30:52.850+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.8,
-    "feelsLikeC": 5.8,
-    "humidity": 75,
-    "windKph": 11.2,
+    "tempC": 8.9,
+    "feelsLikeC": 5.9,
+    "humidity": 74,
+    "windKph": 11.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T11:20:42.057+08:00",
+    "observedAt": "2026-12-14T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T11:30:52.850+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "甘肃会宁5.8级地震造成宁夏西吉县两死一伤",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748172.shtml",
-        "publishedAt": "2026-12-14T11:05:41.000+08:00"
+        "title": "惠州市第十二届“听到的美好”公益慈善活动启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748189.shtml",
+        "publishedAt": "2026-12-14T11:19:52.000+08:00"
       },
       {
-        "title": "鱼生的“鲜”里藏着危险 发热或是肝吸虫感染预警信号",
-        "url": "https://www.chinanews.com.cn/life/2026/12-14/10748179.shtml",
-        "publishedAt": "2026-12-14T11:05:21.000+08:00"
+        "title": "玉渊谭天丨经济时势：如何看待统筹近中远期问题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748187.shtml",
+        "publishedAt": "2026-12-14T11:19:36.000+08:00"
       },
       {
-        "title": "俄外长拉夫罗夫抵达迈阿密，专机绕飞“不友好国家”耗时21小时20分钟；普京将线上参加G20峰会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748178.shtml",
-        "publishedAt": "2026-12-14T11:05:07.000+08:00"
+        "title": "CBA常规赛：山西92比83逆转击败青岛 暂列联盟第一",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748188.shtml",
+        "publishedAt": "2026-12-14T11:19:02.000+08:00"
       },
       {
-        "title": "中国红十字会总会紧急向甘肃地震灾区调拨救灾物资",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748174.shtml",
-        "publishedAt": "2026-12-14T11:03:03.000+08:00"
+        "title": "宁夏多地出现降雪 最大积雪深度8厘米",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748186.shtml",
+        "publishedAt": "2026-12-14T11:18:48.000+08:00"
       },
       {
-        "title": "直播：甘肃会宁发生5.8级地震 直击救援现场",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748173.shtml",
-        "publishedAt": "2026-12-14T11:02:49.000+08:00"
+        "title": "速度滑冰世界杯挪威斯塔万格站：中国队共获3金1银2铜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748185.shtml",
+        "publishedAt": "2026-12-14T11:17:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T11:20:39.689+08:00",
+    "fetchedAt": "2026-12-14T11:30:50.209+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T11:20:40.423+08:00",
+      "fetchedAt": "2026-12-14T11:30:50.960+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T11:20:40.427+08:00",
+      "fetchedAt": "2026-12-14T11:30:50.963+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T11:20:40.436+08:00",
+      "fetchedAt": "2026-12-14T11:30:50.972+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T11:20:40.437+08:00",
+      "fetchedAt": "2026-12-14T11:30:50.972+08:00",
       "error": "未启用",
       "disabled": true
     }
