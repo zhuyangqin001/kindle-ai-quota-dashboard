@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T12:11:30.851+08:00",
+  "updatedAt": "2026-12-14T12:21:41.355+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.2,
-    "feelsLikeC": 6.1,
-    "humidity": 73,
-    "windKph": 11.7,
+    "tempC": 9.3,
+    "feelsLikeC": 6.3,
+    "humidity": 72,
+    "windKph": 11.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T12:11:30.851+08:00",
+    "observedAt": "2026-12-14T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T12:21:41.355+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃会宁发生5.8级地震 震区江河水情平稳",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748216.shtml",
+        "publishedAt": "2026-12-14T12:09:27.000+08:00"
+      },
+      {
+        "title": "甘肃会宁5.8级地震 消防救援队伍已救出12人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748214.shtml",
+        "publishedAt": "2026-12-14T12:06:10.000+08:00"
+      },
       {
         "title": "视频丨把握主动 实干担当 奋力开创高质量发展新局面——中央经济工作会议精神引发热烈反响",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748168.shtml",
@@ -33,19 +43,9 @@
         "title": "夯实崇廉拒腐思想根基",
         "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748200.shtml",
         "publishedAt": "2026-12-14T11:56:52.000+08:00"
-      },
-      {
-        "title": "乐见“不问远近”的“牵手”（人民时评）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748197.shtml",
-        "publishedAt": "2026-12-14T11:55:56.000+08:00"
-      },
-      {
-        "title": "世界变局中，看见中国经济的确定性力量",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748195.shtml",
-        "publishedAt": "2026-12-14T11:54:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T12:11:28.155+08:00",
+    "fetchedAt": "2026-12-14T12:21:39.141+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T12:11:28.883+08:00",
+      "fetchedAt": "2026-12-14T12:21:39.807+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T12:11:28.886+08:00",
+      "fetchedAt": "2026-12-14T12:21:39.809+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T12:11:28.896+08:00",
+      "fetchedAt": "2026-12-14T12:21:39.817+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T12:11:28.896+08:00",
+      "fetchedAt": "2026-12-14T12:21:39.818+08:00",
       "error": "未启用",
       "disabled": true
     }
