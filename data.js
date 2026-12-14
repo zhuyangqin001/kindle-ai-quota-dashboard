@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T21:00:53.638+08:00",
+  "updatedAt": "2026-12-14T21:11:07.347+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T21:00:53.638+08:00",
+    "fetchedAt": "2026-12-14T21:11:07.347+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "收到地震预警信息后怎么做？这四个动作需牢记",
-        "url": "https://www.chinanews.com.cn/life/2026/12-14/10748614.shtml",
-        "publishedAt": "2026-12-14T20:54:43.000+08:00"
+        "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
+        "publishedAt": "2026-12-14T21:04:58.000+08:00"
       },
       {
-        "title": "2026年第三季度香港本地居民总收入同比上升10.2%",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748576.shtml",
-        "publishedAt": "2026-12-14T20:52:09.000+08:00"
+        "title": "告别打卡即走 湖南双牌孕育全域文旅业态留客",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748607.shtml",
+        "publishedAt": "2026-12-14T21:04:56.000+08:00"
       },
       {
-        "title": "湖南出台办法规范建设项目用地预审与选址",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748589.shtml",
-        "publishedAt": "2026-12-14T20:49:19.000+08:00"
+        "title": "邓亚萍在港谈AI与体育：数据分析不能代替赛场判断",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748604.shtml",
+        "publishedAt": "2026-12-14T21:02:38.000+08:00"
       },
       {
-        "title": "四川探索健全新就业群体劳动权益保障机制",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748591.shtml",
-        "publishedAt": "2026-12-14T20:49:05.000+08:00"
+        "title": "（侨乡新貌）广西侨乡容县：科技赋能 沙田柚香飘海内外",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-14/10748603.shtml",
+        "publishedAt": "2026-12-14T21:00:47.000+08:00"
       },
       {
-        "title": "青海举行民族团结进步模范（先进）集体和个人赴京考察学习交流活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748592.shtml",
-        "publishedAt": "2026-12-14T20:49:03.000+08:00"
+        "title": "中投公司年报：对外投资过去十年累计年化净收益率为8.6%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748575.shtml",
+        "publishedAt": "2026-12-14T21:00:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T21:00:48.650+08:00",
+    "fetchedAt": "2026-12-14T21:11:02.033+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T21:00:49.373+08:00",
+      "fetchedAt": "2026-12-14T21:11:02.730+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T21:00:49.377+08:00",
+      "fetchedAt": "2026-12-14T21:11:02.733+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T21:00:49.386+08:00",
+      "fetchedAt": "2026-12-14T21:11:02.742+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T21:00:49.386+08:00",
+      "fetchedAt": "2026-12-14T21:11:02.743+08:00",
       "error": "未启用",
       "disabled": true
     }
