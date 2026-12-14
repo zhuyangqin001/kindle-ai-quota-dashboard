@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T16:46:25.797+08:00",
+  "updatedAt": "2026-12-14T16:56:36.634+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T16:46:25.797+08:00",
+    "fetchedAt": "2026-12-14T16:56:36.634+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026中剧精品化提速：云合TOP10爱奇艺占8席，单部分账突破6000万元",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748289.shtml",
-        "publishedAt": "2026-12-14T16:43:26.000+08:00"
+        "title": "江西上高：一粒毛豆里的统战故事",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748295.shtml",
+        "publishedAt": "2026-12-14T16:48:32.000+08:00"
       },
       {
-        "title": "内蒙古自治区乌兰察布市：组团式帮扶赋能县域经济高质量发展",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748378.shtml",
-        "publishedAt": "2026-12-14T16:42:29.000+08:00"
+        "title": "国家安全生产应急救援中心调派队伍参与甘肃会宁5.8级地震抗震救灾工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748381.shtml",
+        "publishedAt": "2026-12-14T16:48:18.000+08:00"
       },
       {
-        "title": "直播海报：国新办就2026年11月份国民经济运行情况举行新闻发布会",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748382.shtml",
-        "publishedAt": "2026-12-14T16:41:13.000+08:00"
+        "title": "首批中央救灾物资运抵会宁5.8级地震灾区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748385.shtml",
+        "publishedAt": "2026-12-14T16:46:50.000+08:00"
       },
       {
-        "title": "国家综合性消防救援队伍1568人持续开展甘肃会宁地震抢险救援 已营救99名被困人员",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748366.shtml",
-        "publishedAt": "2026-12-14T16:38:21.000+08:00"
+        "title": "2027年1月1日起 我国调整部分消费税征收环节、税目、税率",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748354.shtml",
+        "publishedAt": "2026-12-14T16:46:50.000+08:00"
       },
       {
-        "title": "中国足协回应“中青赛男子U13组冠军无人入选精英训练营”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748371.shtml",
-        "publishedAt": "2026-12-14T16:35:41.000+08:00"
+        "title": "IFRS 18落地在即 企业联营投资“记账规则”生变",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748294.shtml",
+        "publishedAt": "2026-12-14T16:45:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T16:46:23.410+08:00",
+    "fetchedAt": "2026-12-14T16:56:34.052+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T16:46:24.113+08:00",
+      "fetchedAt": "2026-12-14T16:56:34.789+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T16:46:24.115+08:00",
+      "fetchedAt": "2026-12-14T16:56:34.792+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T16:46:24.125+08:00",
+      "fetchedAt": "2026-12-14T16:56:34.802+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T16:46:24.125+08:00",
+      "fetchedAt": "2026-12-14T16:56:34.802+08:00",
       "error": "未启用",
       "disabled": true
     }
