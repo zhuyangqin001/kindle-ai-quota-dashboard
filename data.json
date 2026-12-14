@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T10:39:58.915+08:00",
+  "updatedAt": "2026-12-14T10:50:09.958+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
-    "feelsLikeC": 5.2,
-    "humidity": 78,
-    "windKph": 10.3,
+    "tempC": 8.3,
+    "feelsLikeC": 5.4,
+    "humidity": 77,
+    "windKph": 10.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T10:39:58.915+08:00",
+    "observedAt": "2026-12-14T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T10:50:09.959+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一展三区，中国航展已远不止是航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748124.shtml",
-        "publishedAt": "2026-12-14T10:33:25.000+08:00"
+        "title": "大庆油田自主研发活性水增注技术 累计为低渗油层增注51万立方米",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748139.shtml",
+        "publishedAt": "2026-12-14T10:43:48.000+08:00"
       },
       {
-        "title": "在东京，听见南京大屠杀幸存者的证言",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748116.shtml",
-        "publishedAt": "2026-12-14T10:32:57.000+08:00"
+        "title": "习近平会见德国总理默茨",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213931.shtml",
+        "publishedAt": "2026-12-14T10:43:32.000+08:00"
       },
       {
-        "title": "商务部新闻发言人就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748143.shtml",
-        "publishedAt": "2026-12-14T10:31:41.000+08:00"
+        "title": "甘肃会宁发生5.8级地震 两部门启动国家地震灾害三级应急响应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748149.shtml",
+        "publishedAt": "2026-12-14T10:43:06.000+08:00"
       },
       {
-        "title": "日媒：历史责任不容淡化 举债扩军不可取",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748113.shtml",
-        "publishedAt": "2026-12-14T10:28:13.000+08:00"
+        "title": "“追风逐日”绘就绿色图景",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748155.shtml",
+        "publishedAt": "2026-12-14T10:42:40.000+08:00"
       },
       {
-        "title": "甘肃会宁5.8级地震已致甘肃37人遇难 宁夏2人遇难",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748128.shtml",
-        "publishedAt": "2026-12-14T10:22:15.000+08:00"
+        "title": "农业农村部部署推进应对超强厄尔尼诺夺农业丰收行动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748136.shtml",
+        "publishedAt": "2026-12-14T10:42:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T10:39:56.424+08:00",
+    "fetchedAt": "2026-12-14T10:50:07.281+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T10:39:57.178+08:00",
+      "fetchedAt": "2026-12-14T10:50:08.002+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T10:39:57.181+08:00",
+      "fetchedAt": "2026-12-14T10:50:08.005+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T10:39:57.190+08:00",
+      "fetchedAt": "2026-12-14T10:50:08.015+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T10:39:57.191+08:00",
+      "fetchedAt": "2026-12-14T10:50:08.015+08:00",
       "error": "未启用",
       "disabled": true
     }
