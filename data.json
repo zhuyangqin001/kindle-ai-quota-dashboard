@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T22:12:27.990+08:00",
+  "updatedAt": "2026-12-14T22:22:41.395+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7,
-    "feelsLikeC": 4.1,
+    "feelsLikeC": 4,
     "humidity": 70,
     "windKph": 7.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T22:12:27.990+08:00",
+    "observedAt": "2026-12-14T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T22:22:41.395+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "于立军，已任中央统战部副部长，全国工商联党组书记（正部长级）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
+        "publishedAt": "2026-12-14T22:13:47.000+08:00"
+      },
+      {
+        "title": "联合国人口基金吁为青年提供更大决策参与空间",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748660.shtml",
+        "publishedAt": "2026-12-14T22:13:21.000+08:00"
+      },
+      {
+        "title": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛在南宁举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748658.shtml",
+        "publishedAt": "2026-12-14T22:12:39.000+08:00"
+      },
       {
         "title": "孙颖莎在港谈输赢：想成为顶尖运动员要经得起失败",
         "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748662.shtml",
@@ -28,24 +43,9 @@
         "title": "菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748657.shtml",
         "publishedAt": "2026-12-14T21:59:43.000+08:00"
-      },
-      {
-        "title": "94岁，她完成人生最后一次“冲锋”——追忆“王兰”原型之一吴炯",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748644.shtml",
-        "publishedAt": "2026-12-14T21:55:22.000+08:00"
-      },
-      {
-        "title": "2026中国品牌全球行在港举行 助力中国品牌走向国际",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748645.shtml",
-        "publishedAt": "2026-12-14T21:54:12.000+08:00"
-      },
-      {
-        "title": "会宁5.8级地震致甘肃60人遇难 共救治伤员142人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
-        "publishedAt": "2026-12-14T21:52:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T22:12:25.370+08:00",
+    "fetchedAt": "2026-12-14T22:22:38.356+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T22:12:26.106+08:00",
+      "fetchedAt": "2026-12-14T22:22:39.071+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T22:12:26.109+08:00",
+      "fetchedAt": "2026-12-14T22:22:39.073+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T22:12:26.118+08:00",
+      "fetchedAt": "2026-12-14T22:22:39.079+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T22:12:26.118+08:00",
+      "fetchedAt": "2026-12-14T22:22:39.079+08:00",
       "error": "未启用",
       "disabled": true
     }
