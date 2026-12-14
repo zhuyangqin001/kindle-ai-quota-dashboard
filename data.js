@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T14:54:19.849+08:00",
+  "updatedAt": "2026-12-14T15:04:32.438+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.1,
-    "feelsLikeC": 7.2,
+    "feelsLikeC": 7.1,
     "humidity": 67,
-    "windKph": 10.4,
+    "windKph": 10.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T14:54:19.849+08:00",
+    "observedAt": "2026-12-14T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T15:04:32.438+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "骗子借WPS协作引流设“钓鱼”陷阱 警方起底新型电诈骗局",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748308.shtml",
-        "publishedAt": "2026-12-14T14:47:15.000+08:00"
+        "title": "产学研齐聚浙江社院 共议文化“新三样”出海",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748280.shtml",
+        "publishedAt": "2026-12-14T14:56:46.000+08:00"
       },
       {
-        "title": "中国—东盟自贸区原产地证书助海南企业深耕东南亚市场",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-14/10748277.shtml",
-        "publishedAt": "2026-12-14T14:46:13.000+08:00"
+        "title": "科斯塔、冯德莱恩发帖：很高兴同习近平主席会面，欧中保持持续对话至关重要",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748310.shtml",
+        "publishedAt": "2026-12-14T14:56:00.000+08:00"
       },
       {
-        "title": "习近平致电祝贺巴罗当选连任冈比亚总统",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748306.shtml",
-        "publishedAt": "2026-12-14T14:45:13.000+08:00"
+        "title": "河南发布社会治理蓝皮书 聚焦省域社会治理现代化",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748279.shtml",
+        "publishedAt": "2026-12-14T14:55:24.000+08:00"
       },
       {
-        "title": "19.5米高 哈尔滨音乐公园“网红大雪人”温暖回归",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748282.shtml",
-        "publishedAt": "2026-12-14T14:45:03.000+08:00"
+        "title": "链群同构赋能乡村振兴 陕西持续壮大特色农业优势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748278.shtml",
+        "publishedAt": "2026-12-14T14:51:17.000+08:00"
       },
       {
-        "title": "乌蒙风情驶入湾区：贵州大方农文旅“组团”亮相广州地铁",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748276.shtml",
-        "publishedAt": "2026-12-14T14:44:27.000+08:00"
+        "title": "国资委公布3户中央企业外部董事职务变动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748293.shtml",
+        "publishedAt": "2026-12-14T14:50:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T14:54:17.469+08:00",
+    "fetchedAt": "2026-12-14T15:04:28.163+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T14:54:18.213+08:00",
+      "fetchedAt": "2026-12-14T15:04:28.923+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T14:54:18.216+08:00",
+      "fetchedAt": "2026-12-14T15:04:28.926+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T14:54:18.226+08:00",
+      "fetchedAt": "2026-12-14T15:04:28.936+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T14:54:18.226+08:00",
+      "fetchedAt": "2026-12-14T15:04:28.936+08:00",
       "error": "未启用",
       "disabled": true
     }
