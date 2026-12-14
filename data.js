@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T20:50:40.387+08:00",
+  "updatedAt": "2026-12-14T21:00:53.638+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.4,
-    "feelsLikeC": 4,
-    "humidity": 68,
-    "windKph": 10.6,
+    "feelsLikeC": 4.1,
+    "humidity": 69,
+    "windKph": 10.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T20:50:40.388+08:00",
+    "observedAt": "2026-12-14T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T21:00:53.638+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国出口万亿级城市添新成员",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-14/10748596.shtml",
-        "publishedAt": "2026-12-14T20:45:35.000+08:00"
+        "title": "收到地震预警信息后怎么做？这四个动作需牢记",
+        "url": "https://www.chinanews.com.cn/life/2026/12-14/10748614.shtml",
+        "publishedAt": "2026-12-14T20:54:43.000+08:00"
       },
       {
-        "title": "走进浙江社院：一株蒲公英的十年远行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748598.shtml",
-        "publishedAt": "2026-12-14T20:45:31.000+08:00"
+        "title": "2026年第三季度香港本地居民总收入同比上升10.2%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748576.shtml",
+        "publishedAt": "2026-12-14T20:52:09.000+08:00"
       },
       {
-        "title": "外资机构看好2027年中国经济发展新动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748574.shtml",
-        "publishedAt": "2026-12-14T20:44:47.000+08:00"
+        "title": "湖南出台办法规范建设项目用地预审与选址",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748589.shtml",
+        "publishedAt": "2026-12-14T20:49:19.000+08:00"
       },
       {
-        "title": "今年以来北京人形机器人出货量全国第一",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748571.shtml",
-        "publishedAt": "2026-12-14T20:33:36.000+08:00"
+        "title": "四川探索健全新就业群体劳动权益保障机制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748591.shtml",
+        "publishedAt": "2026-12-14T20:49:05.000+08:00"
       },
       {
-        "title": "全球首艘智能型LPG船完成海试 搭载中船七〇四所三大智能系统",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748570.shtml",
-        "publishedAt": "2026-12-14T20:30:04.000+08:00"
+        "title": "青海举行民族团结进步模范（先进）集体和个人赴京考察学习交流活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748592.shtml",
+        "publishedAt": "2026-12-14T20:49:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T20:50:37.841+08:00",
+    "fetchedAt": "2026-12-14T21:00:48.650+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T20:50:38.546+08:00",
+      "fetchedAt": "2026-12-14T21:00:49.373+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T20:50:38.548+08:00",
+      "fetchedAt": "2026-12-14T21:00:49.377+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T20:50:38.554+08:00",
+      "fetchedAt": "2026-12-14T21:00:49.386+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T20:50:38.554+08:00",
+      "fetchedAt": "2026-12-14T21:00:49.386+08:00",
       "error": "未启用",
       "disabled": true
     }
