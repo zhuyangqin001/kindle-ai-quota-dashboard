@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T13:53:15.044+08:00",
+  "updatedAt": "2026-12-14T14:03:26.656+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.2,
-    "feelsLikeC": 7.3,
+    "tempC": 10.3,
+    "feelsLikeC": 7.4,
     "humidity": 67,
     "windKph": 10.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T13:53:15.044+08:00",
+    "observedAt": "2026-12-14T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T14:03:26.656+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“中国式现代化与坦桑尼亚农村发展”主题讲座举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748250.shtml",
-        "publishedAt": "2026-12-14T13:43:34.000+08:00"
+        "title": "北京深化开办超市、便利店“一件事”改革 办结时限缩短近八成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748263.shtml",
+        "publishedAt": "2026-12-14T13:54:06.000+08:00"
       },
       {
-        "title": "两部门紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748233.shtml",
-        "publishedAt": "2026-12-14T13:42:28.000+08:00"
+        "title": "传奇攀岩运动员亚历克斯·霍诺德在沪一展身手",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748239.shtml",
+        "publishedAt": "2026-12-14T13:53:48.000+08:00"
       },
       {
-        "title": "中共中央宣传部、中央军委国防动员部印发《新时代全民国防教育大纲》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748229.shtml",
-        "publishedAt": "2026-12-14T13:38:41.000+08:00"
+        "title": "2026年全国智能魔方大赛在广州举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748262.shtml",
+        "publishedAt": "2026-12-14T13:53:02.000+08:00"
       },
       {
-        "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748227.shtml",
-        "publishedAt": "2026-12-14T13:37:55.000+08:00"
+        "title": "海南封关一年 三“新”绘就开放自贸港图景",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748259.shtml",
+        "publishedAt": "2026-12-14T13:52:50.000+08:00"
       },
       {
-        "title": "宁夏银川：赛事引流聚人气 体商融合激活力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748252.shtml",
-        "publishedAt": "2026-12-14T13:30:05.000+08:00"
+        "title": "境外媒体代表参访广西最大侨乡",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748261.shtml",
+        "publishedAt": "2026-12-14T13:52:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T13:53:12.641+08:00",
+    "fetchedAt": "2026-12-14T14:03:22.487+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T13:53:13.283+08:00",
+      "fetchedAt": "2026-12-14T14:03:23.093+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 33,
+          "usedPct": 38,
           "resetAt": "2026-12-14T18:22:00.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T13:53:13.284+08:00",
+      "fetchedAt": "2026-12-14T14:03:23.095+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T13:53:13.293+08:00",
+      "fetchedAt": "2026-12-14T14:03:23.104+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T13:53:13.293+08:00",
+      "fetchedAt": "2026-12-14T14:03:23.104+08:00",
       "error": "未启用",
       "disabled": true
     }
