@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T20:20:08.593+08:00",
+  "updatedAt": "2026-12-14T20:30:19.045+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.6,
-    "feelsLikeC": 4.1,
+    "tempC": 7.5,
+    "feelsLikeC": 4,
     "humidity": 68,
-    "windKph": 11.3,
+    "windKph": 11.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T20:20:08.593+08:00",
+    "observedAt": "2026-12-14T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T20:30:19.045+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本东京发生火灾致1人死亡 30多辆消防车等赶赴现场",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748568.shtml",
+        "publishedAt": "2026-12-14T20:19:49.000+08:00"
+      },
+      {
+        "title": "国家卫健委迅速支持开展甘肃会宁5.8级地震医疗救治工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748562.shtml",
+        "publishedAt": "2026-12-14T20:11:23.000+08:00"
+      },
       {
         "title": "首届青年壁画作品展览在渝开幕",
         "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748558.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "四川：14项引领性改革激活发展内生动力",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748551.shtml",
         "publishedAt": "2026-12-14T20:06:19.000+08:00"
-      },
-      {
-        "title": "一封感谢信背后的警医守护：天津警方斩断医院倒号黑链条",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748559.shtml",
-        "publishedAt": "2026-12-14T20:06:11.000+08:00"
-      },
-      {
-        "title": "四川航空集团有限责任公司原副总经理徐云接受纪律审查和监察调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748553.shtml",
-        "publishedAt": "2026-12-14T20:05:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T20:20:06.155+08:00",
+    "fetchedAt": "2026-12-14T20:30:16.909+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T20:20:06.685+08:00",
+      "fetchedAt": "2026-12-14T20:30:17.639+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T20:20:06.688+08:00",
+      "fetchedAt": "2026-12-14T20:30:17.642+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T20:20:06.693+08:00",
+      "fetchedAt": "2026-12-14T20:30:17.652+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T20:20:06.693+08:00",
+      "fetchedAt": "2026-12-14T20:30:17.652+08:00",
       "error": "未启用",
       "disabled": true
     }
