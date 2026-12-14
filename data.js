@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T06:51:39.626+08:00",
+  "updatedAt": "2026-12-15T07:01:49.685+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.1,
-    "feelsLikeC": 3.8,
-    "humidity": 72,
-    "windKph": 10.9,
+    "feelsLikeC": 3.7,
+    "humidity": 71,
+    "windKph": 11.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-15T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T06:51:39.626+08:00",
+    "observedAt": "2026-12-15T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T07:01:49.685+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748703.shtml",
+        "publishedAt": "2026-12-15T06:51:36.000+08:00"
+      },
+      {
+        "title": "商务部解读中方与贸发会议联合发布G20相关报告",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748700.shtml",
+        "publishedAt": "2026-12-15T06:49:58.000+08:00"
+      },
       {
         "title": "习近平会见法国总统马克龙",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748702.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国与贸发会议联合发布报告回顾展望G20贸易投资",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748699.shtml",
         "publishedAt": "2026-12-15T06:11:10.000+08:00"
-      },
-      {
-        "title": "习近平会见英国首相伯纳姆",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748698.shtml",
-        "publishedAt": "2026-12-15T06:09:40.000+08:00"
-      },
-      {
-        "title": "法国勒科尔尼政府一天内挺过议会四项不信任动议",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748697.shtml",
-        "publishedAt": "2026-12-15T05:00:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T06:51:37.228+08:00",
+    "fetchedAt": "2026-12-15T07:01:47.369+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T06:51:37.936+08:00",
+      "fetchedAt": "2026-12-15T07:01:48.076+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T11:51:39.000+08:00"
+          "resetAt": "2026-12-15T12:01:49.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T06:51:37.939+08:00",
+      "fetchedAt": "2026-12-15T07:01:48.079+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T06:51:37.948+08:00",
+      "fetchedAt": "2026-12-15T07:01:48.088+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T06:51:37.948+08:00",
+      "fetchedAt": "2026-12-15T07:01:48.089+08:00",
       "error": "未启用",
       "disabled": true
     }
