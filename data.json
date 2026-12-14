@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T15:24:55.369+08:00",
+  "updatedAt": "2026-12-14T15:35:09.366+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.1,
-    "feelsLikeC": 7.1,
-    "humidity": 67,
-    "windKph": 10.6,
+    "tempC": 9.8,
+    "feelsLikeC": 6.8,
+    "humidity": 69,
+    "windKph": 11.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-14T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T15:24:55.369+08:00",
+    "observedAt": "2026-12-14T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T15:35:09.366+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "菲律宾首都地区发生枪击事件 致4死1伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748300.shtml",
-        "publishedAt": "2026-12-14T15:17:39.000+08:00"
+        "title": "郑州市气象、城管部门：“郑州下雪走不成路”系不实信息",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748315.shtml",
+        "publishedAt": "2026-12-14T15:26:51.000+08:00"
       },
       {
-        "title": "酿一杯“交融之酒”，迈阿密艺术家在苏州当掌柜",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748298.shtml",
-        "publishedAt": "2026-12-14T15:15:03.000+08:00"
+        "title": "国家卫生健康委：今年国家对重点人群接种流感疫苗出台一系列免费和支持性政策",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748325.shtml",
+        "publishedAt": "2026-12-14T15:26:37.000+08:00"
       },
       {
-        "title": "（走进中国乡村）雪原骑马带火乡村“冷资源” 唤醒古村“新生机”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748305.shtml",
-        "publishedAt": "2026-12-14T15:12:43.000+08:00"
+        "title": "外交部：中方一贯反对北约翻炒所谓“中国威胁”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748324.shtml",
+        "publishedAt": "2026-12-14T15:25:37.000+08:00"
       },
       {
-        "title": "加拿大前总理保罗·马丁去世",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748299.shtml",
-        "publishedAt": "2026-12-14T15:10:54.000+08:00"
+        "title": "中国足协：坚决抵制“饭圈文化”侵入足球领域",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748311.shtml",
+        "publishedAt": "2026-12-14T15:24:53.000+08:00"
       },
       {
-        "title": "A股收评：小奇迹日，超3700只个股飘红，三大指数集体收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748318.shtml",
-        "publishedAt": "2026-12-14T15:07:06.000+08:00"
+        "title": "塞尔维亚一军工厂爆炸事故造成严重人员伤亡 外交部回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748323.shtml",
+        "publishedAt": "2026-12-14T15:23:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T15:24:52.567+08:00",
+    "fetchedAt": "2026-12-14T15:35:03.654+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T15:24:53.311+08:00",
+      "fetchedAt": "2026-12-14T15:35:04.408+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T15:24:53.314+08:00",
+      "fetchedAt": "2026-12-14T15:35:04.411+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T15:24:53.324+08:00",
+      "fetchedAt": "2026-12-14T15:35:04.420+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T15:24:53.324+08:00",
+      "fetchedAt": "2026-12-14T15:35:04.420+08:00",
       "error": "未启用",
       "disabled": true
     }
