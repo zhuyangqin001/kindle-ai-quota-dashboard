@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T07:32:24.795+08:00",
+  "updatedAt": "2026-12-15T07:42:35.346+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-15T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T07:32:24.795+08:00",
+    "fetchedAt": "2026-12-15T07:42:35.346+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“花钱”到“花好钱”：财政政策为何强调“有效”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748709.shtml",
+        "publishedAt": "2026-12-15T07:39:50.000+08:00"
+      },
       {
         "title": "七部门联合部署加强职业技能评价协同监管",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748706.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火",
         "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748703.shtml",
         "publishedAt": "2026-12-15T06:51:36.000+08:00"
-      },
-      {
-        "title": "商务部解读中方与贸发会议联合发布G20相关报告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748700.shtml",
-        "publishedAt": "2026-12-15T06:49:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T07:32:19.593+08:00",
+    "fetchedAt": "2026-12-15T07:42:32.841+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T07:32:20.170+08:00",
+      "fetchedAt": "2026-12-15T07:42:33.543+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T12:32:24.000+08:00"
+          "resetAt": "2026-12-15T12:42:34.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T07:32:20.173+08:00",
+      "fetchedAt": "2026-12-15T07:42:33.546+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T07:32:20.182+08:00",
+      "fetchedAt": "2026-12-15T07:42:33.555+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T07:32:20.182+08:00",
+      "fetchedAt": "2026-12-15T07:42:33.556+08:00",
       "error": "未启用",
       "disabled": true
     }
