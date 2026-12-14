@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:37:19.822+08:00",
+  "updatedAt": "2026-12-15T02:47:30.000+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 6.7,
     "feelsLikeC": 3.6,
     "humidity": 70,
-    "windKph": 8.3,
+    "windKph": 8.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-15T02:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T02:37:19.822+08:00",
+    "observedAt": "2026-12-15T02:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T02:47:30.001+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "尼泊尔西部一客车坠落致5死32伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748693.shtml",
+        "publishedAt": "2026-12-15T02:40:04.000+08:00"
+      },
       {
         "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214000.shtml",
@@ -38,14 +43,9 @@
         "title": "CBA常规赛第13轮：北控队客场“绝杀”广州队 豪取四连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-15/10748689.shtml",
         "publishedAt": "2026-12-15T01:48:17.000+08:00"
-      },
-      {
-        "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748687.shtml",
-        "publishedAt": "2026-12-15T01:12:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T02:37:17.623+08:00",
+    "fetchedAt": "2026-12-15T02:47:27.617+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T02:37:18.355+08:00",
+      "fetchedAt": "2026-12-15T02:47:28.322+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T07:37:19.000+08:00"
+          "resetAt": "2026-12-15T07:47:29.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T02:37:18.358+08:00",
+      "fetchedAt": "2026-12-15T02:47:28.325+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T02:37:18.367+08:00",
+      "fetchedAt": "2026-12-15T02:47:28.334+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T02:37:18.367+08:00",
+      "fetchedAt": "2026-12-15T02:47:28.334+08:00",
       "error": "未启用",
       "disabled": true
     }
