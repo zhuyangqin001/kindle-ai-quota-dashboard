@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T00:45:19.289+08:00",
+  "updatedAt": "2026-12-15T00:55:30.906+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-15T00:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T00:45:19.289+08:00",
+    "fetchedAt": "2026-12-15T00:55:30.906+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748685.shtml",
+        "publishedAt": "2026-12-15T00:47:02.000+08:00"
+      },
       {
         "title": "新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748684.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习近平出席二十国集团领导人第二十一次峰会",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748681.shtml",
         "publishedAt": "2026-12-14T23:58:01.000+08:00"
-      },
-      {
-        "title": "中国地震局全力应急处置甘肃会宁5.8级地震 快速启动联防联建机制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748679.shtml",
-        "publishedAt": "2026-12-14T23:24:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T00:45:16.853+08:00",
+    "fetchedAt": "2026-12-15T00:55:28.237+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T00:45:17.584+08:00",
+      "fetchedAt": "2026-12-15T00:55:28.963+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T05:45:19.000+08:00"
+          "resetAt": "2026-12-15T05:55:30.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T00:45:17.588+08:00",
+      "fetchedAt": "2026-12-15T00:55:28.966+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T00:45:17.597+08:00",
+      "fetchedAt": "2026-12-15T00:55:28.975+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T00:45:17.597+08:00",
+      "fetchedAt": "2026-12-15T00:55:28.975+08:00",
       "error": "未启用",
       "disabled": true
     }
