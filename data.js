@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T08:48:02.701+08:00",
+  "updatedAt": "2026-12-14T08:58:13.095+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-14T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T08:48:02.701+08:00",
+    "fetchedAt": "2026-12-14T08:58:13.095+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多部门部署明年经济工作重点，信息量大→",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748082.shtml",
+        "publishedAt": "2026-12-14T08:44:17.000+08:00"
+      },
       {
         "title": "复合业态经营场所违规接纳未成年人，该由谁来管？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748081.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "视频丨习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748072.shtml",
         "publishedAt": "2026-12-14T08:27:26.000+08:00"
-      },
-      {
-        "title": "中国竞技体育从“重点突破”到“全面均衡”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748078.shtml",
-        "publishedAt": "2026-12-14T08:20:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T08:48:00.315+08:00",
+    "fetchedAt": "2026-12-14T08:58:10.735+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-14T08:48:01.081+08:00",
+      "fetchedAt": "2026-12-14T08:58:11.480+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T08:48:01.083+08:00",
+      "fetchedAt": "2026-12-14T08:58:11.483+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T08:48:01.090+08:00",
+      "fetchedAt": "2026-12-14T08:58:11.492+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-14T08:48:01.090+08:00",
+      "fetchedAt": "2026-12-14T08:58:11.492+08:00",
       "error": "未启用",
       "disabled": true
     }
