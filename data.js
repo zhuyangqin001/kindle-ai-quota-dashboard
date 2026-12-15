@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T05:35:05.266+08:00",
+  "updatedAt": "2026-12-16T05:55:44.509+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 4,
     "feelsLikeC": 0.7,
     "humidity": 95,
-    "windKph": 11.5,
-    "windDir": "北风",
+    "windKph": 11.8,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T05:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T05:35:05.266+08:00",
+    "observedAt": "2026-12-16T05:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T05:55:44.509+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-16T04:44:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T05:34:51.040+08:00",
+    "fetchedAt": "2026-12-16T05:55:38.354+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T05:34:51.790+08:00",
+      "fetchedAt": "2026-12-16T05:55:39.059+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-16T05:34:51.792+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-16T05:55:39.063+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T05:34:51.800+08:00",
+      "fetchedAt": "2026-12-16T05:55:39.072+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T05:34:51.800+08:00",
+      "fetchedAt": "2026-12-16T05:55:39.072+08:00",
       "error": "未启用",
       "disabled": true
     }
