@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T06:36:39.111+08:00",
+  "updatedAt": "2026-12-16T07:37:56.771+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
+    "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 4.1,
-    "feelsLikeC": 1.4,
-    "humidity": 94,
-    "windKph": 7.7,
-    "windDir": "北风",
+    "tempC": 4.3,
+    "feelsLikeC": 2,
+    "humidity": 95,
+    "windKph": 5.2,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T06:36:39.111+08:00",
+    "observedAt": "2026-12-16T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T07:37:56.771+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "习近平继续出席二十国集团领导人第二十一次峰会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214104.shtml",
-        "publishedAt": "2026-12-16T06:27:20.000+08:00"
+        "title": "中国斯诺克年轻一代 悄然改写“世界版图”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749419.shtml",
+        "publishedAt": "2026-12-16T07:28:09.000+08:00"
       },
       {
-        "title": "12月16日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-16/10749404.shtml",
-        "publishedAt": "2026-12-16T06:26:59.000+08:00"
+        "title": "习近平同美国总统特朗普举行会晤",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749418.shtml",
+        "publishedAt": "2026-12-16T07:25:22.000+08:00"
       },
       {
-        "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
-        "publishedAt": "2026-12-16T06:20:49.000+08:00"
+        "title": "心血管病预防从孩子抓起是治本之策",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749416.shtml",
+        "publishedAt": "2026-12-16T07:23:50.000+08:00"
       },
       {
-        "title": "胎压勿乱调、油门别狠踩、智驾快关掉 雪天开车指南请收好",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749401.shtml",
-        "publishedAt": "2026-12-16T06:19:23.000+08:00"
+        "title": "11月社零增速小幅回升，未来能否延续？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749415.shtml",
+        "publishedAt": "2026-12-16T07:22:34.000+08:00"
       },
       {
-        "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
-        "publishedAt": "2026-12-16T06:16:53.000+08:00"
+        "title": "田畴织“网”，菜香出山 看山地农业如何稳产增收？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749414.shtml",
+        "publishedAt": "2026-12-16T07:20:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T06:36:25.984+08:00",
+    "fetchedAt": "2026-12-16T07:37:50.525+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T06:36:26.663+08:00",
+      "fetchedAt": "2026-12-16T07:37:51.264+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-16T06:36:26.666+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-16T07:37:51.267+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T06:36:26.675+08:00",
+      "fetchedAt": "2026-12-16T07:37:51.277+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T06:36:26.676+08:00",
+      "fetchedAt": "2026-12-16T07:37:51.277+08:00",
       "error": "未启用",
       "disabled": true
     }
