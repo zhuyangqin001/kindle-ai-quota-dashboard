@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T10:45:50.050+08:00",
+  "updatedAt": "2026-12-15T10:56:01.230+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-15T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T10:45:50.050+08:00",
+    "fetchedAt": "2026-12-15T10:56:01.231+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "深圳前海移民事务服务中心启用 近百事项“一站式”办理",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748807.shtml",
-        "publishedAt": "2026-12-15T10:38:20.000+08:00"
+        "title": "2026年11月份70个大中城市商品住宅销售价格变动情况",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748808.shtml",
+        "publishedAt": "2026-12-15T10:46:51.000+08:00"
       },
       {
-        "title": "CBA常规赛：末节追平未果 吉林男篮主场负浙江",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-15/10748806.shtml",
-        "publishedAt": "2026-12-15T10:37:40.000+08:00"
+        "title": "中方代表：必须正视侵略和殖民历史 防止军国主义卷土重来",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748817.shtml",
+        "publishedAt": "2026-12-15T10:46:31.000+08:00"
       },
       {
-        "title": "安徽暴雪预警升级 合肥迎明显降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748805.shtml",
-        "publishedAt": "2026-12-15T10:35:20.000+08:00"
+        "title": "美学者：中国发展经验对全球南方具有重要启示",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748815.shtml",
+        "publishedAt": "2026-12-15T10:43:58.000+08:00"
       },
       {
-        "title": "国家统计局：11月份我国工业机器人产量同比增长17.2%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748802.shtml",
-        "publishedAt": "2026-12-15T10:34:12.000+08:00"
+        "title": "中国同联合国贸发会议联合发布报告回顾展望G20贸易投资",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748798.shtml",
+        "publishedAt": "2026-12-15T10:41:04.000+08:00"
       },
       {
-        "title": "（寻味中华｜技艺）传承百年匠心 漳州八宝印泥受两岸民众喜爱",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748799.shtml",
-        "publishedAt": "2026-12-15T10:32:26.000+08:00"
+        "title": "加拿大发布首份《国防关键矿产框架》",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748797.shtml",
+        "publishedAt": "2026-12-15T10:40:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T10:45:47.344+08:00",
+    "fetchedAt": "2026-12-15T10:55:58.499+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T10:45:48.070+08:00",
+      "fetchedAt": "2026-12-15T10:55:59.172+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T10:45:48.073+08:00",
+      "fetchedAt": "2026-12-15T10:55:59.175+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T10:45:48.083+08:00",
+      "fetchedAt": "2026-12-15T10:55:59.184+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T10:45:48.083+08:00",
+      "fetchedAt": "2026-12-15T10:55:59.185+08:00",
       "error": "未启用",
       "disabled": true
     }
