@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T10:04:59.645+08:00",
+  "updatedAt": "2026-12-15T10:15:13.160+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 7.5,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 7.4,
     "feelsLikeC": 4.3,
-    "humidity": 71,
-    "windKph": 9.9,
+    "humidity": 72,
+    "windKph": 9.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-15T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T10:04:59.645+08:00",
+    "observedAt": "2026-12-15T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T10:15:13.160+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "国家统计局：11月份规模以上工业增加值增长4.6%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748778.shtml",
+        "publishedAt": "2026-12-15T10:08:23.000+08:00"
+      },
+      {
+        "title": "11月份我国工业机器人产量同比增长17.2%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748780.shtml",
+        "publishedAt": "2026-12-15T10:07:08.000+08:00"
+      },
+      {
+        "title": "11月我国经济运行总体平稳、向新向优态势明显",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748776.shtml",
+        "publishedAt": "2026-12-15T10:04:12.000+08:00"
+      },
+      {
+        "title": "云岭动态第六十二期",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748766.shtml",
+        "publishedAt": "2026-12-15T10:04:06.000+08:00"
+      },
+      {
         "title": "习近平会见法国总统马克龙",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214014.shtml",
         "publishedAt": "2026-12-15T09:58:32.000+08:00"
-      },
-      {
-        "title": "经典作品遭AI擅用，版权保护要跟上技术脚步",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748758.shtml",
-        "publishedAt": "2026-12-15T09:57:06.000+08:00"
-      },
-      {
-        "title": "习近平会见英国首相伯纳姆",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214012.shtml",
-        "publishedAt": "2026-12-15T09:53:50.000+08:00"
-      },
-      {
-        "title": "市委统战部、市工商联举办天津市民营经济代表人士暨青年企业家培育赋能培训班",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748763.shtml",
-        "publishedAt": "2026-12-15T09:52:42.000+08:00"
-      },
-      {
-        "title": "闽企在行动 紧急驰援甘肃会宁地震灾区",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748753.shtml",
-        "publishedAt": "2026-12-15T09:50:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T10:04:57.227+08:00",
+    "fetchedAt": "2026-12-15T10:15:08.836+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T10:04:57.987+08:00",
+      "fetchedAt": "2026-12-15T10:15:09.572+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T10:04:57.990+08:00",
+      "fetchedAt": "2026-12-15T10:15:09.576+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T10:04:57.999+08:00",
+      "fetchedAt": "2026-12-15T10:15:09.585+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T10:04:57.999+08:00",
+      "fetchedAt": "2026-12-15T10:15:09.585+08:00",
       "error": "未启用",
       "disabled": true
     }
