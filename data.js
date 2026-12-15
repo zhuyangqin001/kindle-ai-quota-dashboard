@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T13:49:06.791+08:00",
+  "updatedAt": "2026-12-15T13:59:16.726+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-15T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T13:49:06.791+08:00",
+    "fetchedAt": "2026-12-15T13:59:16.726+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大厂砸了千亿为何还缺算力？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748908.shtml",
+        "publishedAt": "2026-12-15T13:44:20.000+08:00"
+      },
       {
         "title": "新建重庆至万州高速铁路进入运行试验阶段",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748907.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "《大道之行：我们的“十五五”》第四集｜一家孵化器，何以长出“产业森林”？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748840.shtml",
         "publishedAt": "2026-12-15T13:21:31.000+08:00"
-      },
-      {
-        "title": "午后，三大指数全部翻红，科创50指数拉升涨近1%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748905.shtml",
-        "publishedAt": "2026-12-15T13:19:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T13:49:04.395+08:00",
+    "fetchedAt": "2026-12-15T13:59:14.523+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T13:49:05.128+08:00",
+      "fetchedAt": "2026-12-15T13:59:15.267+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T13:49:05.135+08:00",
+      "fetchedAt": "2026-12-15T13:59:15.271+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T13:49:05.144+08:00",
+      "fetchedAt": "2026-12-15T13:59:15.281+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T13:49:05.144+08:00",
+      "fetchedAt": "2026-12-15T13:59:15.281+08:00",
       "error": "未启用",
       "disabled": true
     }
