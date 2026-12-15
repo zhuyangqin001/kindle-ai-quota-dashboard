@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T11:06:12.618+08:00",
+  "updatedAt": "2026-12-15T11:16:24.534+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.1,
+    "tempC": 7.2,
     "feelsLikeC": 4.2,
     "humidity": 76,
-    "windKph": 9.3,
+    "windKph": 9.2,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-15T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T11:06:12.618+08:00",
+    "observedAt": "2026-12-15T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T11:16:24.535+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "自荐信找实习行得通吗？大学生解锁互联网求职新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748804.shtml",
-        "publishedAt": "2026-12-15T10:59:25.000+08:00"
+        "title": "把加强党性修养作为终身课题",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-15/10748842.shtml",
+        "publishedAt": "2026-12-15T11:08:06.000+08:00"
       },
       {
-        "title": "整治“包过”“代考” 让职业技能证书回归能力本义",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-15/10748768.shtml",
-        "publishedAt": "2026-12-15T10:58:07.000+08:00"
+        "title": "推动经济转型发展谋当前利长远——论学习贯彻中央经济工作会议精神",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748841.shtml",
+        "publishedAt": "2026-12-15T11:07:56.000+08:00"
       },
       {
-        "title": "以闪光Live重塑暗光人像，vivo S70系列正式发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748818.shtml",
-        "publishedAt": "2026-12-15T10:57:25.000+08:00"
+        "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748838.shtml",
+        "publishedAt": "2026-12-15T11:07:08.000+08:00"
       },
       {
-        "title": "焦点访谈丨先进制造业向“融”发力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748826.shtml",
-        "publishedAt": "2026-12-15T10:56:37.000+08:00"
+        "title": "三个维度读懂明年经济工作“施工图”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748836.shtml",
+        "publishedAt": "2026-12-15T11:06:18.000+08:00"
       },
       {
-        "title": "“推动构建开放型世界经济的重要力量”——访沙特利雅得政治和战略研究中心研究员沙巴尼",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748824.shtml",
-        "publishedAt": "2026-12-15T10:52:39.000+08:00"
+        "title": "各地打好供电服务“组合拳” 迎“寒”而上保障群众用电可靠",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748833.shtml",
+        "publishedAt": "2026-12-15T11:02:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T11:06:09.832+08:00",
+    "fetchedAt": "2026-12-15T11:16:22.106+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T11:06:10.561+08:00",
+      "fetchedAt": "2026-12-15T11:16:22.788+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T11:06:10.564+08:00",
+      "fetchedAt": "2026-12-15T11:16:22.790+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T11:06:10.573+08:00",
+      "fetchedAt": "2026-12-15T11:16:22.797+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T11:06:10.574+08:00",
+      "fetchedAt": "2026-12-15T11:16:22.797+08:00",
       "error": "未启用",
       "disabled": true
     }
