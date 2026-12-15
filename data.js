@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T12:37:53.934+08:00",
+  "updatedAt": "2026-12-15T12:48:04.528+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.5,
-    "feelsLikeC": 4.8,
+    "feelsLikeC": 4.9,
     "humidity": 76,
-    "windKph": 8,
+    "windKph": 7.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-15T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T12:37:53.934+08:00",
+    "observedAt": "2026-12-15T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T12:48:04.528+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海南自贸港中欧班列首发",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748888.shtml",
+        "publishedAt": "2026-12-15T12:39:01.000+08:00"
+      },
+      {
+        "title": "11月中国天然气生产增速加快 电力生产由降转增",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748886.shtml",
+        "publishedAt": "2026-12-15T12:37:05.000+08:00"
+      },
+      {
+        "title": "（经济观察）封关一年，海南以侨为桥链世界",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748885.shtml",
+        "publishedAt": "2026-12-15T12:32:54.000+08:00"
+      },
       {
         "title": "湖北遭遇雨雪冰冻天气 大部分地区大雪到暴雪",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748881.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "东西问丨唐克：一份华盛顿州参议院决议文背后的中美百年航空交流往事",
         "url": "https://www.chinanews.com.cn/dxw/2026/12-15/10748882.shtml",
         "publishedAt": "2026-12-15T12:22:50.000+08:00"
-      },
-      {
-        "title": "从软件开发到AI研发 银行科技岗迭代",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748879.shtml",
-        "publishedAt": "2026-12-15T12:11:53.000+08:00"
-      },
-      {
-        "title": "双子座流星雨划破天际 闪耀夜空",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214021.shtml",
-        "publishedAt": "2026-12-15T11:53:09.000+08:00"
-      },
-      {
-        "title": "山西洪洞：一个县级安委办的实体化运行观察",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748875.shtml",
-        "publishedAt": "2026-12-15T11:52:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T12:37:51.714+08:00",
+    "fetchedAt": "2026-12-15T12:48:02.194+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T12:37:52.447+08:00",
+      "fetchedAt": "2026-12-15T12:48:02.956+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 38,
+          "usedPct": 39,
           "resetAt": "2026-12-15T13:04:16.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T12:37:52.450+08:00",
+      "fetchedAt": "2026-12-15T12:48:02.959+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T12:37:52.459+08:00",
+      "fetchedAt": "2026-12-15T12:48:02.968+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T12:37:52.459+08:00",
+      "fetchedAt": "2026-12-15T12:48:02.968+08:00",
       "error": "未启用",
       "disabled": true
     }
