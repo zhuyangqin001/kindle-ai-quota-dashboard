@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T03:53:30.519+08:00",
+  "updatedAt": "2026-12-16T05:35:05.266+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.4,
-    "feelsLikeC": 1.1,
-    "humidity": 96,
-    "windKph": 12,
-    "windDir": "西北风",
+    "tempC": 4,
+    "feelsLikeC": 0.7,
+    "humidity": 95,
+    "windKph": 11.5,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T03:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T03:53:30.520+08:00",
+    "observedAt": "2026-12-16T05:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T05:35:05.266+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "WCBA：山西女篮主场再胜山东队 完成赛季“双杀”稳居榜首",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749388.shtml",
-        "publishedAt": "2026-12-16T00:24:02.000+08:00"
+        "title": "英国接棒成为二十国集团新一任轮值主席国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749395.shtml",
+        "publishedAt": "2026-12-16T05:14:17.000+08:00"
       },
       {
-        "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
-        "publishedAt": "2026-12-16T00:04:50.000+08:00"
+        "title": "纽约时报广场跨年活动进入最后筹备阶段",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214100.shtml",
+        "publishedAt": "2026-12-16T05:09:58.000+08:00"
       },
       {
-        "title": "泰国加快推进汽车减排 应对PM2.5污染",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
-        "publishedAt": "2026-12-15T23:42:37.000+08:00"
+        "title": "WCBA：陕西队击败浙江队 新赛季迎三连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749391.shtml",
+        "publishedAt": "2026-12-16T04:46:04.000+08:00"
       },
       {
-        "title": "我国将深入实施“三北”工程集中攻坚行动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
-        "publishedAt": "2026-12-15T23:38:21.000+08:00"
+        "title": "巴西前11个月农牧业产品出口达1646亿美元",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml",
+        "publishedAt": "2026-12-16T04:45:32.000+08:00"
       },
       {
-        "title": "女子与两任丈夫、未成年儿子组团制毒，香港捣破罕见家庭式制毒工场",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749384.shtml",
-        "publishedAt": "2026-12-15T23:25:56.000+08:00"
+        "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml",
+        "publishedAt": "2026-12-16T04:44:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T03:53:16.074+08:00",
+    "fetchedAt": "2026-12-16T05:34:51.040+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T03:53:16.796+08:00",
+      "fetchedAt": "2026-12-16T05:34:51.790+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T08:53:29.000+08:00"
+          "resetAt": "2026-12-16T10:35:03.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T03:53:16.800+08:00",
+      "fetchedAt": "2026-12-16T05:34:51.792+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T03:53:16.809+08:00",
+      "fetchedAt": "2026-12-16T05:34:51.800+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T03:53:16.810+08:00",
+      "fetchedAt": "2026-12-16T05:34:51.800+08:00",
       "error": "未启用",
       "disabled": true
     }
