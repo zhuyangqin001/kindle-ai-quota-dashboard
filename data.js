@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T09:04:00.420+08:00",
+  "updatedAt": "2026-12-15T09:24:16.666+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.4,
-    "feelsLikeC": 3.7,
+    "tempC": 7.6,
+    "feelsLikeC": 3.8,
     "humidity": 65,
-    "windKph": 12.1,
+    "windKph": 12.2,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-15T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T09:04:00.421+08:00",
+    "observedAt": "2026-12-15T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T09:24:16.666+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "民企最关心的三件事，中央经济工作会议回应了",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-15/10748739.shtml",
-        "publishedAt": "2026-12-15T08:53:04.000+08:00"
+        "title": "无人机施肥、兴修水利，各地多举措保障粮油作物安全越冬",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748743.shtml",
+        "publishedAt": "2026-12-15T09:07:55.000+08:00"
       },
       {
-        "title": "习近平会见英国首相伯纳姆",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748738.shtml",
-        "publishedAt": "2026-12-15T08:47:26.000+08:00"
+        "title": "习言道｜保护主义保护不出竞争力",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748733.shtml",
+        "publishedAt": "2026-12-15T09:05:01.000+08:00"
       },
       {
-        "title": "今天江汉江淮有大暴雪多地寒意加深 后天迎新一轮雨雪冰冻过程",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748734.shtml",
-        "publishedAt": "2026-12-15T08:22:43.000+08:00"
+        "title": "孩子的疫苗能推迟吗？之前的针是不是白打了？权威解答",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748742.shtml",
+        "publishedAt": "2026-12-15T09:02:39.000+08:00"
       },
       {
-        "title": "巴黎公共交通纸质车票走入历史",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748732.shtml",
-        "publishedAt": "2026-12-15T08:22:29.000+08:00"
+        "title": "习近平会见法国总统马克龙",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748741.shtml",
+        "publishedAt": "2026-12-15T09:01:01.000+08:00"
       },
       {
-        "title": "菲律宾北部发生火灾致6死4伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748707.shtml",
-        "publishedAt": "2026-12-15T08:21:55.000+08:00"
+        "title": "新华图讯丨习近平会见英国首相伯纳姆",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748735.shtml",
+        "publishedAt": "2026-12-15T08:58:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T09:03:58.067+08:00",
+    "fetchedAt": "2026-12-15T09:24:14.044+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T09:03:58.790+08:00",
+      "fetchedAt": "2026-12-15T09:24:14.762+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T09:03:58.793+08:00",
+      "fetchedAt": "2026-12-15T09:24:14.766+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T09:03:58.802+08:00",
+      "fetchedAt": "2026-12-15T09:24:14.775+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T09:03:58.802+08:00",
+      "fetchedAt": "2026-12-15T09:24:14.775+08:00",
       "error": "未启用",
       "disabled": true
     }
