@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T13:38:56.872+08:00",
+  "updatedAt": "2026-12-15T13:49:06.791+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.7,
-    "feelsLikeC": 5.2,
+    "tempC": 7.8,
+    "feelsLikeC": 5.3,
     "humidity": 77,
-    "windKph": 7.2,
+    "windKph": 7.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-15T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T13:38:56.872+08:00",
+    "observedAt": "2026-12-15T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T13:49:06.791+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新建重庆至万州高速铁路进入运行试验阶段",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748907.shtml",
+        "publishedAt": "2026-12-15T13:40:06.000+08:00"
+      },
+      {
+        "title": "（文化新纪行）山东“微短剧+文旅”风起 “剧游联动”带火县域小城",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748903.shtml",
+        "publishedAt": "2026-12-15T13:38:50.000+08:00"
+      },
       {
         "title": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
         "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "午后，三大指数全部翻红，科创50指数拉升涨近1%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748905.shtml",
         "publishedAt": "2026-12-15T13:19:13.000+08:00"
-      },
-      {
-        "title": "演员刘奕君遭冒名购票，隐私风控不能留缺口",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748895.shtml",
-        "publishedAt": "2026-12-15T13:17:15.000+08:00"
-      },
-      {
-        "title": "北京公共交通控股（集团）有限公司原副总经理高明一审获刑十一年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748897.shtml",
-        "publishedAt": "2026-12-15T13:13:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T13:38:54.648+08:00",
+    "fetchedAt": "2026-12-15T13:49:04.395+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-15T13:38:55.392+08:00",
+      "fetchedAt": "2026-12-15T13:49:05.128+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T13:38:55.395+08:00",
+      "fetchedAt": "2026-12-15T13:49:05.135+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T13:38:55.404+08:00",
+      "fetchedAt": "2026-12-15T13:49:05.144+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-15T13:38:55.405+08:00",
+      "fetchedAt": "2026-12-15T13:49:05.144+08:00",
       "error": "未启用",
       "disabled": true
     }
