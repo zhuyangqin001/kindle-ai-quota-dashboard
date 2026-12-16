@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T19:40:55.898+08:00",
+  "updatedAt": "2026-12-16T19:51:06.484+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.4,
-    "feelsLikeC": 2,
-    "humidity": 94,
-    "windKph": 6.1,
+    "tempC": 4.5,
+    "feelsLikeC": 2.2,
+    "humidity": 93,
+    "windKph": 5.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T19:40:55.898+08:00",
+    "observedAt": "2026-12-16T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T19:51:06.484+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "西藏首家普惠托育综合服务中心开园",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749882.shtml",
-        "publishedAt": "2026-12-16T19:31:42.000+08:00"
+        "title": "浙江省医疗人才“组团式”援疆助力受援地医院高质量发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749953.shtml",
+        "publishedAt": "2026-12-16T19:48:01.000+08:00"
       },
       {
-        "title": "时政微纪录丨2026年中美元首四次会晤的精彩瞬间",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749910.shtml",
-        "publishedAt": "2026-12-16T19:29:32.000+08:00"
+        "title": "文昌航天发射的两个延伸业态：屋里超算、露台观看",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749951.shtml",
+        "publishedAt": "2026-12-16T19:46:55.000+08:00"
       },
       {
-        "title": "天天学习｜千万里，牵挂如一",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749912.shtml",
-        "publishedAt": "2026-12-16T19:28:44.000+08:00"
+        "title": "四川：2026年前11月新能源汽车产量同比增长72.5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749950.shtml",
+        "publishedAt": "2026-12-16T19:46:23.000+08:00"
       },
       {
-        "title": "服务消费热起来 就业空间大起来",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749936.shtml",
-        "publishedAt": "2026-12-16T19:28:22.000+08:00"
+        "title": "2026年全国乒乓球锦标赛（团体和单打）在福州开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749924.shtml",
+        "publishedAt": "2026-12-16T19:46:00.000+08:00"
       },
       {
-        "title": "东西问丨黄植良：中国英汉词典“第一人”为中西文化交流作了哪些贡献？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749911.shtml",
-        "publishedAt": "2026-12-16T19:27:28.000+08:00"
+        "title": "多元体验激发街区活力 北京西城加速培育消费新场景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749949.shtml",
+        "publishedAt": "2026-12-16T19:45:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T19:40:53.601+08:00",
+    "fetchedAt": "2026-12-16T19:51:04.196+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T19:40:53.981+08:00",
+      "fetchedAt": "2026-12-16T19:51:04.943+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T00:40:55.000+08:00"
+          "resetAt": "2026-12-17T00:51:06.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T19:40:53.982+08:00",
+      "fetchedAt": "2026-12-16T19:51:04.946+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T19:40:53.987+08:00",
+      "fetchedAt": "2026-12-16T19:51:04.956+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T19:40:53.987+08:00",
+      "fetchedAt": "2026-12-16T19:51:04.956+08:00",
       "error": "未启用",
       "disabled": true
     }
