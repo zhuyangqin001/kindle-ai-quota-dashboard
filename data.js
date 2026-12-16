@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T13:23:42.744+08:00",
+  "updatedAt": "2026-12-16T13:33:54.043+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.2,
-    "feelsLikeC": 2.2,
+    "tempC": 5,
+    "feelsLikeC": 2,
     "humidity": 91,
-    "windKph": 10.1,
+    "windKph": 10.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T13:23:42.744+08:00",
+    "observedAt": "2026-12-16T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T13:33:54.043+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "辽宁抚顺市召开各民主党派市委会、无党派人士民主监督工作座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749616.shtml",
+        "publishedAt": "2026-12-16T13:25:54.000+08:00"
+      },
       {
         "title": "国台办推荐台胞来大陆体验冰雪活动",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749611.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749602.shtml",
         "publishedAt": "2026-12-16T13:12:15.000+08:00"
-      },
-      {
-        "title": "我国设置国家高原病医学中心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749594.shtml",
-        "publishedAt": "2026-12-16T13:05:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T13:23:40.375+08:00",
+    "fetchedAt": "2026-12-16T13:33:51.677+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T13:23:41.111+08:00",
+      "fetchedAt": "2026-12-16T13:33:52.415+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T18:23:42.000+08:00"
+          "resetAt": "2026-12-16T18:33:53.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T13:23:41.115+08:00",
+      "fetchedAt": "2026-12-16T13:33:52.419+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T13:23:41.124+08:00",
+      "fetchedAt": "2026-12-16T13:33:52.429+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T13:23:41.124+08:00",
+      "fetchedAt": "2026-12-16T13:33:52.429+08:00",
       "error": "未启用",
       "disabled": true
     }
