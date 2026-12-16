@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T18:39:50.509+08:00",
+  "updatedAt": "2026-12-16T18:50:00.750+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 4.4,
-    "feelsLikeC": 1.7,
+    "feelsLikeC": 1.6,
     "humidity": 95,
-    "windKph": 8.4,
+    "windKph": 8.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T18:39:50.509+08:00",
+    "observedAt": "2026-12-16T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T18:50:00.751+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "−20℃欢乐多，内蒙古草原萌娃的冬季那达慕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749879.shtml",
+        "publishedAt": "2026-12-16T18:37:43.000+08:00"
+      },
       {
         "title": "四川乐山机场正式通航",
         "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749869.shtml",
@@ -35,17 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-16T18:20:18.000+08:00"
       },
       {
-        "title": "工信部公布涉诈情况突出APP名单，10款取消备案、15款被约谈、26款被通报",
+        "title": "15款被约谈、26款被通报，这些APP涉诈情况突出",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml",
         "publishedAt": "2026-12-16T18:12:25.000+08:00"
-      },
-      {
-        "title": "中国生物制造产业总规模突破1.25万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749877.shtml",
-        "publishedAt": "2026-12-16T18:09:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T18:39:47.981+08:00",
+    "fetchedAt": "2026-12-16T18:49:58.567+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T18:39:48.609+08:00",
+      "fetchedAt": "2026-12-16T18:49:59.180+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T23:39:50.000+08:00"
+          "resetAt": "2026-12-16T23:50:00.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T18:39:48.611+08:00",
+      "fetchedAt": "2026-12-16T18:49:59.183+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T18:39:48.621+08:00",
+      "fetchedAt": "2026-12-16T18:49:59.191+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T18:39:48.622+08:00",
+      "fetchedAt": "2026-12-16T18:49:59.191+08:00",
       "error": "未启用",
       "disabled": true
     }
