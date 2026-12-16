@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T15:36:26.445+08:00",
+  "updatedAt": "2026-12-16T15:46:37.366+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5.1,
     "feelsLikeC": 2.1,
     "humidity": 92,
-    "windKph": 10.2,
+    "windKph": 10.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T15:36:26.445+08:00",
+    "observedAt": "2026-12-16T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T15:46:37.366+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "印度东部矿难已造成18人死亡 约40人仍被困",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749696.shtml",
-        "publishedAt": "2026-12-16T15:23:44.000+08:00"
+        "title": "外交部：中方关于中日关系的立场是明确的",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749728.shtml",
+        "publishedAt": "2026-12-16T15:37:13.000+08:00"
       },
       {
-        "title": "云南腾冲：村民练太极健身",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749720.shtml",
-        "publishedAt": "2026-12-16T15:20:50.000+08:00"
+        "title": "国台办回应“双城论坛”筹办波折：克服困难 造福市民",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749714.shtml",
+        "publishedAt": "2026-12-16T15:35:11.000+08:00"
       },
       {
-        "title": "旅韩大熊猫“睿宝”“辉宝”平安回国",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749692.shtml",
-        "publishedAt": "2026-12-16T15:19:08.000+08:00"
+        "title": "前11个月北京服务机器人产量同比增长两倍",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749712.shtml",
+        "publishedAt": "2026-12-16T15:33:05.000+08:00"
       },
       {
-        "title": "长光卫星9星出征：新型“吉星”具备AI算法在轨更新能力",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749689.shtml",
-        "publishedAt": "2026-12-16T15:17:08.000+08:00"
+        "title": "中国、澳大利亚执法部门联合打击烟草走私犯罪取得重大战果",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749724.shtml",
+        "publishedAt": "2026-12-16T15:32:39.000+08:00"
       },
       {
-        "title": "加强民生保障，促进共同富裕——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-16/10749699.shtml",
-        "publishedAt": "2026-12-16T15:16:06.000+08:00"
+        "title": "吉林省欧美同学会开展“智汇英雄城 聚力助振兴”学长行活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749705.shtml",
+        "publishedAt": "2026-12-16T15:32:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T15:36:23.723+08:00",
+    "fetchedAt": "2026-12-16T15:46:34.486+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T15:36:24.461+08:00",
+      "fetchedAt": "2026-12-16T15:46:35.229+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T15:36:24.465+08:00",
+      "fetchedAt": "2026-12-16T15:46:35.232+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T15:36:24.474+08:00",
+      "fetchedAt": "2026-12-16T15:46:35.242+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T15:36:24.474+08:00",
+      "fetchedAt": "2026-12-16T15:46:35.242+08:00",
       "error": "未启用",
       "disabled": true
     }
