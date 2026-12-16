@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T19:00:11.020+08:00",
+  "updatedAt": "2026-12-16T19:10:22.137+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-16T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T19:00:11.020+08:00",
+    "fetchedAt": "2026-12-16T19:10:22.137+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多部门向甘肃调拨1000套救灾板房",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749914.shtml",
+        "publishedAt": "2026-12-16T19:04:02.000+08:00"
+      },
+      {
+        "title": "河南新乡：大棚西红柿喜丰收 特色产业助振兴",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749872.shtml",
+        "publishedAt": "2026-12-16T18:58:22.000+08:00"
+      },
+      {
+        "title": "华中货运枢纽融雪除冰保物资转运通畅",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749871.shtml",
+        "publishedAt": "2026-12-16T18:54:16.000+08:00"
+      },
       {
         "title": "上海多家民营企业驰援甘肃会宁抗震救灾",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749886.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2025年至2030年 贵州每年3亿元支持搬迁社区维修维护",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749888.shtml",
         "publishedAt": "2026-12-16T18:50:44.000+08:00"
-      },
-      {
-        "title": "北京延庆将加快推进八达岭长城大景区建设",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749889.shtml",
-        "publishedAt": "2026-12-16T18:50:42.000+08:00"
-      },
-      {
-        "title": "北京延庆加快拓展入境游市场 将培育一批国际化文旅体验新场景",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749890.shtml",
-        "publishedAt": "2026-12-16T18:50:40.000+08:00"
-      },
-      {
-        "title": "直播：人文清华讲坛 | 五代十国：中华文明的一次大考",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-16/10749907.shtml",
-        "publishedAt": "2026-12-16T18:49:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T19:00:08.740+08:00",
+    "fetchedAt": "2026-12-16T19:10:19.714+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T19:00:09.462+08:00",
+      "fetchedAt": "2026-12-16T19:10:20.449+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T00:00:10.000+08:00"
+          "resetAt": "2026-12-17T00:10:21.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T19:00:09.465+08:00",
+      "fetchedAt": "2026-12-16T19:10:20.452+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T19:00:09.474+08:00",
+      "fetchedAt": "2026-12-16T19:10:20.461+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T19:00:09.474+08:00",
+      "fetchedAt": "2026-12-16T19:10:20.462+08:00",
       "error": "未启用",
       "disabled": true
     }
