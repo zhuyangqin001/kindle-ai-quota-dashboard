@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T17:18:21.276+08:00",
+  "updatedAt": "2026-12-16T17:28:34.450+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-16T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T17:18:21.276+08:00",
+    "fetchedAt": "2026-12-16T17:28:34.450+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "西藏山南：千年雅砻 向新而行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749827.shtml",
+        "publishedAt": "2026-12-16T17:20:37.000+08:00"
+      },
+      {
+        "title": "澳门，究竟是一扇什么“门”？",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749828.shtml",
+        "publishedAt": "2026-12-16T17:19:43.000+08:00"
+      },
+      {
         "title": "全面零关税带来新机遇 中国经验助力非洲现代化",
         "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml",
+        "publishedAt": "2026-12-16T17:13:48.000+08:00"
+      },
+      {
+        "title": "《大道之行：我们的“十五五”》第五集｜一件小商品，如何撑起“世界超市”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749722.shtml",
         "publishedAt": "2026-12-16T17:13:48.000+08:00"
       },
       {
         "title": "多地探索老旧小区自主更新、原拆原建 告别“老破小” 原地住新房",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749815.shtml",
         "publishedAt": "2026-12-16T17:12:18.000+08:00"
-      },
-      {
-        "title": "冰天雪地救援不停！专业抢险队伍、民间救援力量陆续参与救灾工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749814.shtml",
-        "publishedAt": "2026-12-16T17:09:14.000+08:00"
-      },
-      {
-        "title": "沈阳市召开各民主党派市委会、市工商联和无党派人士2026年度重点调研和优化营商环境专项民主监督协商座谈会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749763.shtml",
-        "publishedAt": "2026-12-16T17:06:42.000+08:00"
-      },
-      {
-        "title": "抢抓农时防霜冻 湖南祁阳200亩槟榔芋加紧抢收",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749812.shtml",
-        "publishedAt": "2026-12-16T17:05:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T17:18:18.750+08:00",
+    "fetchedAt": "2026-12-16T17:28:32.201+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T17:18:19.500+08:00",
+      "fetchedAt": "2026-12-16T17:28:32.954+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T17:18:19.504+08:00",
+      "fetchedAt": "2026-12-16T17:28:32.957+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T17:18:19.513+08:00",
+      "fetchedAt": "2026-12-16T17:28:32.966+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T17:18:19.513+08:00",
+      "fetchedAt": "2026-12-16T17:28:32.967+08:00",
       "error": "未启用",
       "disabled": true
     }
