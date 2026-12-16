@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T12:02:10.901+08:00",
+  "updatedAt": "2026-12-16T12:12:21.495+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-16T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T12:02:10.901+08:00",
+    "fetchedAt": "2026-12-16T12:12:21.496+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749564.shtml",
+        "publishedAt": "2026-12-16T12:02:27.000+08:00"
+      },
       {
         "title": "从中华优秀传统文化中汲取养分涵养党性",
         "url": "https://www.chinanews.com.cn/ll/2026/12-16/10749551.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "江西发布首批“产业+国别”法律风险防范指南",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749561.shtml",
         "publishedAt": "2026-12-16T11:46:47.000+08:00"
-      },
-      {
-        "title": "哈尔滨机场开通两条哈尔滨—泰国曼谷航线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749559.shtml",
-        "publishedAt": "2026-12-16T11:46:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T12:02:08.271+08:00",
+    "fetchedAt": "2026-12-16T12:12:18.785+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T12:02:08.942+08:00",
+      "fetchedAt": "2026-12-16T12:12:19.491+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T12:02:08.945+08:00",
+      "fetchedAt": "2026-12-16T12:12:19.494+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T12:02:08.955+08:00",
+      "fetchedAt": "2026-12-16T12:12:19.504+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T12:02:08.955+08:00",
+      "fetchedAt": "2026-12-16T12:12:19.504+08:00",
       "error": "未启用",
       "disabled": true
     }
