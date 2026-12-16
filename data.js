@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T08:19:07.268+08:00",
+  "updatedAt": "2026-12-16T11:31:42.775+08:00",
   "weather": {
     "ok": true,
-    "description": "阵雨",
+    "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.2,
-    "feelsLikeC": 1.4,
-    "humidity": 96,
-    "windKph": 8.8,
+    "tempC": 5.4,
+    "feelsLikeC": 2.5,
+    "humidity": 91,
+    "windKph": 10,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T08:19:07.268+08:00",
+    "observedAt": "2026-12-16T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T11:31:42.776+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "车企第二增长曲线如何顺利达成？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749430.shtml",
-        "publishedAt": "2026-12-16T08:05:35.000+08:00"
+        "title": "跨越山海续写“熊猫情缘”——一位美国兽医与大熊猫的二十五年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749555.shtml",
+        "publishedAt": "2026-12-16T11:27:15.000+08:00"
       },
       {
-        "title": "这门生意，让中国城市集体“上头”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749429.shtml",
-        "publishedAt": "2026-12-16T08:02:38.000+08:00"
+        "title": "对“雪中表演”要关心更要尊重",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749504.shtml",
+        "publishedAt": "2026-12-16T11:26:53.000+08:00"
       },
       {
-        "title": "南非11月通胀率升至5.4% 创近三年新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749405.shtml",
-        "publishedAt": "2026-12-16T08:00:16.000+08:00"
+        "title": "我国生物制造产业总规模突破1.25万亿元",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749554.shtml",
+        "publishedAt": "2026-12-16T11:25:57.000+08:00"
       },
       {
-        "title": "欧盟在西非萨赫勒地区发起安全与防务倡议",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749402.shtml",
-        "publishedAt": "2026-12-16T07:59:26.000+08:00"
+        "title": "黄河以南大范围雨雪冰冻来袭 文化和旅游部紧急提示",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749553.shtml",
+        "publishedAt": "2026-12-16T11:25:07.000+08:00"
       },
       {
-        "title": "习近平会见巴西总统卢拉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749427.shtml",
-        "publishedAt": "2026-12-16T07:51:28.000+08:00"
+        "title": "不认同“九二共识”也能开展两岸正常交流？国台办：纯属混淆视听",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749541.shtml",
+        "publishedAt": "2026-12-16T11:24:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T08:19:01.446+08:00",
+    "fetchedAt": "2026-12-16T11:31:36.512+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T08:19:02.195+08:00",
+      "fetchedAt": "2026-12-16T11:31:37.243+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-16T08:19:02.199+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-16T11:31:37.247+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T08:19:02.209+08:00",
+      "fetchedAt": "2026-12-16T11:31:37.256+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T08:19:02.209+08:00",
+      "fetchedAt": "2026-12-16T11:31:37.256+08:00",
       "error": "未启用",
       "disabled": true
     }
