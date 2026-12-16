@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T18:29:39.455+08:00",
+  "updatedAt": "2026-12-16T18:39:50.509+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.5,
+    "tempC": 4.4,
     "feelsLikeC": 1.7,
     "humidity": 95,
     "windKph": 8.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T18:29:39.456+08:00",
+    "observedAt": "2026-12-16T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T18:39:50.509+08:00",
     "error": null
   },
   "news": {
@@ -35,7 +35,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-16T18:20:18.000+08:00"
       },
       {
-        "title": "10款取消备案、15款被约谈、26款被通报，这些APP涉诈情况突出！",
+        "title": "工信部公布涉诈情况突出APP名单，10款取消备案、15款被约谈、26款被通报",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml",
         "publishedAt": "2026-12-16T18:12:25.000+08:00"
       },
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-16T18:09:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T18:29:37.260+08:00",
+    "fetchedAt": "2026-12-16T18:39:47.981+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T18:29:38.013+08:00",
+      "fetchedAt": "2026-12-16T18:39:48.609+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 67,
-          "resetAt": "2026-12-16T18:38:58.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-16T23:39:50.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T18:29:38.016+08:00",
+      "fetchedAt": "2026-12-16T18:39:48.611+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T18:29:38.026+08:00",
+      "fetchedAt": "2026-12-16T18:39:48.621+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T18:29:38.026+08:00",
+      "fetchedAt": "2026-12-16T18:39:48.622+08:00",
       "error": "未启用",
       "disabled": true
     }
