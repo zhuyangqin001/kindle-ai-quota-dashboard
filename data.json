@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T18:50:00.750+08:00",
+  "updatedAt": "2026-12-16T19:00:11.020+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 4.4,
-    "feelsLikeC": 1.6,
-    "humidity": 95,
-    "windKph": 8.3,
-    "windDir": "西北风",
+    "feelsLikeC": 1.7,
+    "humidity": 94,
+    "windKph": 7.9,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T18:50:00.751+08:00",
+    "observedAt": "2026-12-16T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T19:00:11.020+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "−20℃欢乐多，内蒙古草原萌娃的冬季那达慕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749879.shtml",
-        "publishedAt": "2026-12-16T18:37:43.000+08:00"
+        "title": "上海多家民营企业驰援甘肃会宁抗震救灾",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749886.shtml",
+        "publishedAt": "2026-12-16T18:50:48.000+08:00"
       },
       {
-        "title": "四川乐山机场正式通航",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749869.shtml",
-        "publishedAt": "2026-12-16T18:25:56.000+08:00"
+        "title": "2025年至2030年 贵州每年3亿元支持搬迁社区维修维护",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749888.shtml",
+        "publishedAt": "2026-12-16T18:50:44.000+08:00"
       },
       {
-        "title": "四川持续筑牢长江黄河上游生态屏障 美丽河湖建设将超100个",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749881.shtml",
-        "publishedAt": "2026-12-16T18:22:02.000+08:00"
+        "title": "北京延庆将加快推进八达岭长城大景区建设",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749889.shtml",
+        "publishedAt": "2026-12-16T18:50:42.000+08:00"
       },
       {
-        "title": "习近平对高校思想政治工作作出重要指示",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749876.shtml",
-        "publishedAt": "2026-12-16T18:20:18.000+08:00"
+        "title": "北京延庆加快拓展入境游市场 将培育一批国际化文旅体验新场景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749890.shtml",
+        "publishedAt": "2026-12-16T18:50:40.000+08:00"
       },
       {
-        "title": "15款被约谈、26款被通报，这些APP涉诈情况突出",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml",
-        "publishedAt": "2026-12-16T18:12:25.000+08:00"
+        "title": "直播：人文清华讲坛 | 五代十国：中华文明的一次大考",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-16/10749907.shtml",
+        "publishedAt": "2026-12-16T18:49:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T18:49:58.567+08:00",
+    "fetchedAt": "2026-12-16T19:00:08.740+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T18:49:59.180+08:00",
+      "fetchedAt": "2026-12-16T19:00:09.462+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T23:50:00.000+08:00"
+          "resetAt": "2026-12-17T00:00:10.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T18:49:59.183+08:00",
+      "fetchedAt": "2026-12-16T19:00:09.465+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T18:49:59.191+08:00",
+      "fetchedAt": "2026-12-16T19:00:09.474+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T18:49:59.191+08:00",
+      "fetchedAt": "2026-12-16T19:00:09.474+08:00",
       "error": "未启用",
       "disabled": true
     }
