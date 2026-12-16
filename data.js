@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T14:24:56.614+08:00",
+  "updatedAt": "2026-12-16T14:45:19.353+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 4.7,
-    "feelsLikeC": 1.7,
-    "humidity": 93,
-    "windKph": 10.5,
+    "feelsLikeC": 1.6,
+    "humidity": 92,
+    "windKph": 10.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T14:24:56.614+08:00",
+    "observedAt": "2026-12-16T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T14:45:19.353+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "雪天路面易打滑 医生提醒：这三类人群非必要不外出",
-        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749645.shtml",
-        "publishedAt": "2026-12-16T14:19:15.000+08:00"
+        "title": "（经济观察）封关一年，越来越多外国人深度游海南",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749652.shtml",
+        "publishedAt": "2026-12-16T14:37:40.000+08:00"
       },
       {
-        "title": "很多人偏爱的这一口，严重可致颅内病变！别大意→",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749647.shtml",
-        "publishedAt": "2026-12-16T14:15:31.000+08:00"
+        "title": "雪落南京扮靓古城",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749659.shtml",
+        "publishedAt": "2026-12-16T14:35:58.000+08:00"
       },
       {
-        "title": "近镜头｜习近平主席把脉全球经济“肌体”健康",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749606.shtml",
-        "publishedAt": "2026-12-16T14:13:54.000+08:00"
+        "title": "台陆委会称没有“台独”问题 国台办：误导国际社会的伎俩",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749651.shtml",
+        "publishedAt": "2026-12-16T14:33:32.000+08:00"
       },
       {
-        "title": "骑电动车切勿心存侥幸！闯红灯、逆行等出事故可能担全责",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749642.shtml",
-        "publishedAt": "2026-12-16T14:13:30.000+08:00"
+        "title": "直播海报：走进《冰雪奇缘》、打卡中外地标……冰雪大世界给你“整”个世界",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749667.shtml",
+        "publishedAt": "2026-12-16T14:32:30.000+08:00"
       },
       {
-        "title": "带娃玩雪前，先看看这份健康提示",
-        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749640.shtml",
-        "publishedAt": "2026-12-16T14:13:28.000+08:00"
+        "title": "今年1-11月中国职工医保费收入同比增长6.9%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749650.shtml",
+        "publishedAt": "2026-12-16T14:31:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T14:24:54.309+08:00",
+    "fetchedAt": "2026-12-16T14:45:16.901+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T14:24:55.089+08:00",
+      "fetchedAt": "2026-12-16T14:45:17.653+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T14:24:55.092+08:00",
+      "fetchedAt": "2026-12-16T14:45:17.656+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T14:24:55.102+08:00",
+      "fetchedAt": "2026-12-16T14:45:17.665+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T14:24:55.102+08:00",
+      "fetchedAt": "2026-12-16T14:45:17.666+08:00",
       "error": "未启用",
       "disabled": true
     }
