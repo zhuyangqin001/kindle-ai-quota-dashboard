@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T21:53:46.314+08:00",
+  "updatedAt": "2026-12-16T22:03:59.835+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.3,
-    "feelsLikeC": 2,
-    "humidity": 93,
-    "windKph": 4.8,
+    "tempC": 4.2,
+    "feelsLikeC": 1.9,
+    "humidity": 94,
+    "windKph": 5.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-16T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T21:53:46.314+08:00",
+    "observedAt": "2026-12-16T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T22:03:59.835+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "严春芳新诗集《内心的声音》发布暨诵读分享会在京举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750040.shtml",
-        "publishedAt": "2026-12-16T21:47:27.000+08:00"
+        "title": "海南洋浦国际集装箱枢纽港扩建工程一阶段交工",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750020.shtml",
+        "publishedAt": "2026-12-16T21:56:26.000+08:00"
       },
       {
-        "title": "国际组织加速集聚北京朝阳 第四使馆区建设高标准推进",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750041.shtml",
-        "publishedAt": "2026-12-16T21:47:23.000+08:00"
+        "title": "青海湟源：赶制丹噶尔皮绣羊元素作品迎羊年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750016.shtml",
+        "publishedAt": "2026-12-16T21:54:21.000+08:00"
       },
       {
-        "title": "北京丰台锚定万亿级现代化产业集群 加快建设“宇航科技城”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750042.shtml",
-        "publishedAt": "2026-12-16T21:47:21.000+08:00"
+        "title": "胡塞武装称也门一营地遭袭致13人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750048.shtml",
+        "publishedAt": "2026-12-16T21:54:05.000+08:00"
       },
       {
-        "title": "从林下物产到咖啡特调 丰林探索特产新卖法",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750035.shtml",
-        "publishedAt": "2026-12-16T21:46:49.000+08:00"
+        "title": "外籍人士在浙江邂逅东方文化 感受中国非遗之美",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750050.shtml",
+        "publishedAt": "2026-12-16T21:53:59.000+08:00"
       },
       {
-        "title": "胃癌早期难察觉 专家：早筛为先 分子分型助力精准施治",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750036.shtml",
-        "publishedAt": "2026-12-16T21:46:45.000+08:00"
+        "title": "呼和浩特市迎降雪 寒潮、道路结冰预警齐发",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750014.shtml",
+        "publishedAt": "2026-12-16T21:53:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T21:53:43.149+08:00",
+    "fetchedAt": "2026-12-16T22:03:56.398+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T21:53:43.897+08:00",
+      "fetchedAt": "2026-12-16T22:03:57.139+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T02:53:45.000+08:00"
+          "resetAt": "2026-12-17T03:03:59.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:34:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T21:53:43.900+08:00",
+      "fetchedAt": "2026-12-16T22:03:57.142+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T21:53:43.909+08:00",
+      "fetchedAt": "2026-12-16T22:03:57.151+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T21:53:43.910+08:00",
+      "fetchedAt": "2026-12-16T22:03:57.152+08:00",
       "error": "未启用",
       "disabled": true
     }
