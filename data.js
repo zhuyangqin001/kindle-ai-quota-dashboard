@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T14:04:29.041+08:00",
+  "updatedAt": "2026-12-16T14:14:46.215+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-16T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T14:04:29.041+08:00",
+    "fetchedAt": "2026-12-16T14:14:46.216+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "欧盟移单释放积极信号 美欧制裁清单应当继续动态调整",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749637.shtml",
-        "publishedAt": "2026-12-16T13:57:52.000+08:00"
+        "title": "骑电动车切勿心存侥幸！闯红灯、逆行等出事故可能担全责",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749642.shtml",
+        "publishedAt": "2026-12-16T14:13:30.000+08:00"
       },
       {
-        "title": "中美专家沪上共探神经医学前沿",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749636.shtml",
-        "publishedAt": "2026-12-16T13:54:29.000+08:00"
+        "title": "带娃玩雪前，先看看这份健康提示",
+        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749640.shtml",
+        "publishedAt": "2026-12-16T14:13:28.000+08:00"
       },
       {
-        "title": "海上一箭双星 力箭一号运载火箭首次实施低倾角轨道发射",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749634.shtml",
-        "publishedAt": "2026-12-16T13:53:19.000+08:00"
+        "title": "用蓝色碗吃饭，真能减肥吗？专家：不靠谱",
+        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749638.shtml",
+        "publishedAt": "2026-12-16T14:12:58.000+08:00"
       },
       {
-        "title": "京剧《江州行》首演在即 “湖广填四川”迁徙史诗被搬上舞台",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749632.shtml",
-        "publishedAt": "2026-12-16T13:52:13.000+08:00"
+        "title": "这种蓝血生物曾经救人无数，现在却濒临灭绝",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749646.shtml",
+        "publishedAt": "2026-12-16T14:12:34.000+08:00"
       },
       {
-        "title": "无声世界面点飘香 江苏宿迁以技能帮扶促听障群体高质量就业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749630.shtml",
-        "publishedAt": "2026-12-16T13:51:03.000+08:00"
+        "title": "雨雪天气导致列车临时停运 已经买好的车票怎么办",
+        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749635.shtml",
+        "publishedAt": "2026-12-16T14:12:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T14:04:24.853+08:00",
+    "fetchedAt": "2026-12-16T14:14:39.792+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-16T14:04:25.598+08:00",
+      "fetchedAt": "2026-12-16T14:14:40.691+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-16T14:04:25.602+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-16T14:14:40.694+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T14:04:25.611+08:00",
+      "fetchedAt": "2026-12-16T14:14:40.704+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T14:04:25.611+08:00",
+      "fetchedAt": "2026-12-16T14:14:40.704+08:00",
       "error": "未启用",
       "disabled": true
     }
