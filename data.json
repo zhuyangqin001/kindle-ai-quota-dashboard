@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T20:29:17.489+08:00",
+  "updatedAt": "2026-12-17T20:39:29.781+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.9,
-    "humidity": 80,
-    "windKph": 5.5,
+    "tempC": 7,
+    "feelsLikeC": 4.7,
+    "humidity": 81,
+    "windKph": 5.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T20:29:17.489+08:00",
+    "observedAt": "2026-12-17T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T20:39:29.781+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750565.shtml",
-        "publishedAt": "2026-12-17T20:04:00.000+08:00"
+        "title": "粉雪燃冬 吉林市全面擦亮“滑雪天堂”金字招牌",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750575.shtml",
+        "publishedAt": "2026-12-17T20:34:34.000+08:00"
       },
       {
-        "title": "“甲亢哥”二刷重庆，这次他弓下腰、肩扛纤绳、喊起川江号子……",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750564.shtml",
-        "publishedAt": "2026-12-17T19:44:05.000+08:00"
+        "title": "西藏林周：黑颈鹤在卡孜水库越冬",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750609.shtml",
+        "publishedAt": "2026-12-17T20:34:00.000+08:00"
       },
       {
-        "title": "山东荣成：巧手“钩”出羊年新商机",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750554.shtml",
-        "publishedAt": "2026-12-17T19:36:03.000+08:00"
+        "title": "《甘肃会宁5.8级地震烈度图》发布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750574.shtml",
+        "publishedAt": "2026-12-17T20:33:40.000+08:00"
       },
       {
-        "title": "120件农牧民摄影作品亮相青海美术馆",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750545.shtml",
-        "publishedAt": "2026-12-17T19:35:23.000+08:00"
+        "title": "世界自然遗产地重庆金佛山现冰瀑美景",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750616.shtml",
+        "publishedAt": "2026-12-17T20:32:54.000+08:00"
       },
       {
-        "title": "湖南张家界：冰雪雾凇云海绘就冬日美景",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750540.shtml",
-        "publishedAt": "2026-12-17T19:35:07.000+08:00"
+        "title": "从受助者到助人者——湖南省自强模范的26年助残答卷",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750572.shtml",
+        "publishedAt": "2026-12-17T20:32:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T20:29:14.625+08:00",
+    "fetchedAt": "2026-12-17T20:39:26.900+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T20:29:15.367+08:00",
+      "fetchedAt": "2026-12-17T20:39:27.646+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T20:29:15.370+08:00",
+      "fetchedAt": "2026-12-17T20:39:27.649+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T20:29:15.379+08:00",
+      "fetchedAt": "2026-12-17T20:39:27.659+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T20:29:15.380+08:00",
+      "fetchedAt": "2026-12-17T20:39:27.659+08:00",
       "error": "未启用",
       "disabled": true
     }
