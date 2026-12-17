@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T18:47:23.132+08:00",
+  "updatedAt": "2026-12-17T18:57:33.896+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T18:47:23.132+08:00",
+    "fetchedAt": "2026-12-17T18:57:33.896+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京警方通报：荣某某被刑事拘留",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750524.shtml",
-        "publishedAt": "2026-12-17T18:41:14.000+08:00"
+        "title": "石泰峰在深化习近平党建思想体系化学理化研究工作座谈会上强调 以高度政治责任感深化研究阐释 不断把学习贯彻",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750530.shtml",
+        "publishedAt": "2026-12-17T18:52:14.000+08:00"
       },
       {
-        "title": "网传“甘肃定西发生5.8级地震”不实（2026·12·17）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750523.shtml",
-        "publishedAt": "2026-12-17T18:28:07.000+08:00"
+        "title": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750531.shtml",
+        "publishedAt": "2026-12-17T18:51:42.000+08:00"
       },
       {
-        "title": "美、祥、善！总台羊年春晚吉祥物发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750454.shtml",
-        "publishedAt": "2026-12-17T18:22:47.000+08:00"
+        "title": "中国学者赴马达加斯加开展“中国式现代化”主题宣讲",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750528.shtml",
+        "publishedAt": "2026-12-17T18:47:58.000+08:00"
       },
       {
-        "title": "王沪宁会见中国宋庆龄基金会第九届理事大会全体代表",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214285.shtml",
-        "publishedAt": "2026-12-17T18:22:18.000+08:00"
+        "title": "报告指“十四五”期间江西白鹤、蓝冠噪鹛等物种实现种群复苏",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750527.shtml",
+        "publishedAt": "2026-12-17T18:47:58.000+08:00"
       },
       {
-        "title": "寒潮来袭 长沙“菜篮子”量足价稳",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750509.shtml",
-        "publishedAt": "2026-12-17T18:18:10.000+08:00"
+        "title": "第七届广东省森林文化周收官 生态红利持续释放",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750529.shtml",
+        "publishedAt": "2026-12-17T18:47:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T18:47:19.789+08:00",
+    "fetchedAt": "2026-12-17T18:57:31.497+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T18:47:20.381+08:00",
+      "fetchedAt": "2026-12-17T18:57:32.243+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T18:47:20.383+08:00",
+      "fetchedAt": "2026-12-17T18:57:32.247+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:47:20.391+08:00",
+      "fetchedAt": "2026-12-17T18:57:32.256+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:47:20.391+08:00",
+      "fetchedAt": "2026-12-17T18:57:32.257+08:00",
       "error": "未启用",
       "disabled": true
     }
