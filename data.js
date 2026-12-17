@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T13:21:10.150+08:00",
+  "updatedAt": "2026-12-17T13:31:20.901+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.2,
+    "tempC": 7.1,
     "feelsLikeC": 4.8,
-    "humidity": 69,
+    "humidity": 71,
     "windKph": 3.4,
-    "windDir": "北风",
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T13:21:10.150+08:00",
+    "observedAt": "2026-12-17T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T13:31:20.901+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "延安设立“港澳青少年爱国主义教育基地”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750235.shtml",
+        "publishedAt": "2026-12-17T13:17:20.000+08:00"
+      },
+      {
+        "title": "（近观中国）支持创新，习近平强调避免马太效应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750228.shtml",
+        "publishedAt": "2026-12-17T13:11:12.000+08:00"
+      },
       {
         "title": "中国国家太空领域“两个中心”挂牌运行",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750213.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "（年终特稿）一份招股书，打开香港千亿募资新局",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750220.shtml",
         "publishedAt": "2026-12-17T12:42:28.000+08:00"
-      },
-      {
-        "title": "中国最高检发布未成年人保护公益诉讼案例 涉督促整治违规医美",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750218.shtml",
-        "publishedAt": "2026-12-17T12:39:48.000+08:00"
-      },
-      {
-        "title": "全国耕地灌溉面积已超11亿亩",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750224.shtml",
-        "publishedAt": "2026-12-17T12:27:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T13:21:04.161+08:00",
+    "fetchedAt": "2026-12-17T13:31:18.692+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T13:21:04.904+08:00",
+      "fetchedAt": "2026-12-17T13:31:19.424+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T18:10:51.000+08:00"
+          "resetAt": "2026-12-17T18:31:20.000+08:00"
         },
         {
           "name": "周",
@@ -72,10 +72,8 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T13:10:49.841+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-17T13:21:04.907+08:00"
+      "fetchedAt": "2026-12-17T13:31:19.427+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T13:21:04.916+08:00",
+      "fetchedAt": "2026-12-17T13:31:19.436+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T13:21:04.916+08:00",
+      "fetchedAt": "2026-12-17T13:31:19.436+08:00",
       "error": "未启用",
       "disabled": true
     }
