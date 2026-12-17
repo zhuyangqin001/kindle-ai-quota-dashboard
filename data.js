@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T18:06:36.877+08:00",
+  "updatedAt": "2026-12-17T18:16:47.162+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.1,
-    "feelsLikeC": 4.9,
-    "humidity": 76,
-    "windKph": 4.3,
+    "feelsLikeC": 4.8,
+    "humidity": 77,
+    "windKph": 4.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T18:06:36.877+08:00",
+    "observedAt": "2026-12-17T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-17T18:16:47.162+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "香云纱舞鲲鹏翼 广东佛山东服务区化身“丝路之舟”迎客",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750508.shtml",
+        "publishedAt": "2026-12-17T18:07:14.000+08:00"
+      },
+      {
+        "title": "新疆图木舒克：盐碱荒滩养虾蟹拓宽增收路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750505.shtml",
+        "publishedAt": "2026-12-17T18:05:58.000+08:00"
+      },
       {
         "title": "生成式人工智能时代宗教专业语料建设的思考",
         "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750502.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "铜鼓县召开法院工作和检察院工作协商会",
         "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750501.shtml",
         "publishedAt": "2026-12-17T17:59:11.000+08:00"
-      },
-      {
-        "title": "“我在福建有亲人了！”——跨越50年，新加坡籍华人回到东山",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750499.shtml",
-        "publishedAt": "2026-12-17T17:58:51.000+08:00"
-      },
-      {
-        "title": "凝“新”聚力助发展 ——吉林省新阶联会员为通化医药企业开展税务合规专题授课",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750495.shtml",
-        "publishedAt": "2026-12-17T17:57:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T18:06:34.732+08:00",
+    "fetchedAt": "2026-12-17T18:16:44.859+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T18:06:35.488+08:00",
+      "fetchedAt": "2026-12-17T18:16:45.609+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T18:06:35.492+08:00",
+      "fetchedAt": "2026-12-17T18:16:45.612+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:06:35.501+08:00",
+      "fetchedAt": "2026-12-17T18:16:45.622+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:06:35.501+08:00",
+      "fetchedAt": "2026-12-17T18:16:45.622+08:00",
       "error": "未启用",
       "disabled": true
     }
