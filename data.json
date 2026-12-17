@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T18:37:11.537+08:00",
+  "updatedAt": "2026-12-17T18:47:23.132+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.8,
-    "humidity": 77,
-    "windKph": 5.1,
+    "tempC": 7,
+    "feelsLikeC": 4.6,
+    "humidity": 78,
+    "windKph": 5.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T18:37:11.537+08:00",
+    "observedAt": "2026-12-17T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T18:47:23.132+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京警方通报：荣某某被刑事拘留",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750524.shtml",
+        "publishedAt": "2026-12-17T18:41:14.000+08:00"
+      },
       {
         "title": "网传“甘肃定西发生5.8级地震”不实（2026·12·17）",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750523.shtml",
@@ -38,14 +43,9 @@
         "title": "寒潮来袭 长沙“菜篮子”量足价稳",
         "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750509.shtml",
         "publishedAt": "2026-12-17T18:18:10.000+08:00"
-      },
-      {
-        "title": "聚焦学科建设、人才培养与社会服务 第二届高校书法教育论坛举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750518.shtml",
-        "publishedAt": "2026-12-17T18:18:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T18:37:09.192+08:00",
+    "fetchedAt": "2026-12-17T18:47:19.789+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T18:37:09.941+08:00",
+      "fetchedAt": "2026-12-17T18:47:20.381+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T18:37:09.944+08:00",
+      "fetchedAt": "2026-12-17T18:47:20.383+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:37:09.953+08:00",
+      "fetchedAt": "2026-12-17T18:47:20.391+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:37:09.954+08:00",
+      "fetchedAt": "2026-12-17T18:47:20.391+08:00",
       "error": "未启用",
       "disabled": true
     }
