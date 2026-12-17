@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T09:57:13.233+08:00",
+  "updatedAt": "2026-12-17T10:07:23.546+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.1,
-    "feelsLikeC": 1.2,
-    "humidity": 79,
-    "windKph": 6.2,
+    "tempC": 4.5,
+    "feelsLikeC": 1.5,
+    "humidity": 77,
+    "windKph": 6.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T09:57:13.233+08:00",
+    "observedAt": "2026-12-17T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T10:07:23.546+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "11月国民经济成绩单公布 “新”在哪里？“优”在何处？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750124.shtml",
+        "publishedAt": "2026-12-17T10:02:12.000+08:00"
+      },
+      {
+        "title": "内蒙古巴林左旗：数万只赤麻鸭越冬 湿地现“留鸟”风光",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214238.shtml",
+        "publishedAt": "2026-12-17T09:58:56.000+08:00"
+      },
+      {
+        "title": "中央气象台发布低温蓝色预警 今起将迎新一轮雨雪冰冻天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750130.shtml",
+        "publishedAt": "2026-12-17T09:57:41.000+08:00"
+      },
+      {
+        "title": "四川省委统战部召开学习贯彻党的二十届五中全会暨省委十二届十次全会精神宣讲报告会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750128.shtml",
+        "publishedAt": "2026-12-17T09:53:07.000+08:00"
+      },
+      {
         "title": "中央网信办今年累计受理网络谣言类举报超77万件",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750127.shtml",
         "publishedAt": "2026-12-17T09:49:43.000+08:00"
-      },
-      {
-        "title": "辽宁丹东市“新联同心行 法律惠边城”系列普法活动启动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750126.shtml",
-        "publishedAt": "2026-12-17T09:48:17.000+08:00"
-      },
-      {
-        "title": "俄乌大换俘，3404人创纪录，特朗普女婿也来了",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750120.shtml",
-        "publishedAt": "2026-12-17T09:37:00.000+08:00"
-      },
-      {
-        "title": "12月17日人民币对美元中间价报6.7087 下调26个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750106.shtml",
-        "publishedAt": "2026-12-17T09:30:50.000+08:00"
-      },
-      {
-        "title": "A股开盘：超3300只个股飘红，三大指数集体高开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750115.shtml",
-        "publishedAt": "2026-12-17T09:29:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T09:57:09.038+08:00",
+    "fetchedAt": "2026-12-17T10:07:21.242+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T09:57:09.787+08:00",
+      "fetchedAt": "2026-12-17T10:07:21.959+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T09:57:09.790+08:00",
+      "fetchedAt": "2026-12-17T10:07:21.961+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T09:57:09.800+08:00",
+      "fetchedAt": "2026-12-17T10:07:21.971+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T09:57:09.800+08:00",
+      "fetchedAt": "2026-12-17T10:07:21.972+08:00",
       "error": "未启用",
       "disabled": true
     }
