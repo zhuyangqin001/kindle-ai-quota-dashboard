@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T08:15:22.679+08:00",
+  "updatedAt": "2026-12-17T08:25:35.026+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T08:15:22.679+08:00",
+    "fetchedAt": "2026-12-17T08:25:35.026+08:00",
     "error": null
   },
   "news": {
@@ -20,7 +20,12 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "真相来了丨“甲醛焦虑”催生的高价检测治理服务靠谱吗？",
+        "title": "生态环境部：“十四五”我国移动源污染物排放总量下降22%",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750095.shtml",
+        "publishedAt": "2026-12-17T08:10:15.000+08:00"
+      },
+      {
+        "title": "“甲醛焦虑”催生的高价检测治理服务靠谱吗？",
         "url": "https://www.chinanews.com.cn/life/2026/12-17/10750092.shtml",
         "publishedAt": "2026-12-17T08:00:03.000+08:00"
       },
@@ -30,7 +35,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-17T07:56:39.000+08:00"
       },
       {
-        "title": "“赠品”变成“租”着用？ 智能驾驶商业化走到分岔口",
+        "title": "“赠品”变成“租”着用？智能驾驶商业化走到分岔口",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750088.shtml",
         "publishedAt": "2026-12-17T07:53:19.000+08:00"
       },
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中国海上风电，规模技术“双领跑”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750087.shtml",
         "publishedAt": "2026-12-17T07:51:22.000+08:00"
-      },
-      {
-        "title": "这届年轻人，为何爱上“手搓”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750083.shtml",
-        "publishedAt": "2026-12-17T07:48:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T08:15:19.591+08:00",
+    "fetchedAt": "2026-12-17T08:25:32.785+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T08:15:20.335+08:00",
+      "fetchedAt": "2026-12-17T08:25:33.533+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T08:15:20.338+08:00",
+      "fetchedAt": "2026-12-17T08:25:33.537+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T08:15:20.347+08:00",
+      "fetchedAt": "2026-12-17T08:25:33.546+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T08:15:20.348+08:00",
+      "fetchedAt": "2026-12-17T08:25:33.546+08:00",
       "error": "未启用",
       "disabled": true
     }
