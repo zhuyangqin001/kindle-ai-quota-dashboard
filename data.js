@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T14:52:49.403+08:00",
+  "updatedAt": "2026-12-17T15:02:59.680+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 7,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 7.4,
     "feelsLikeC": 4.6,
-    "humidity": 75,
-    "windKph": 5,
+    "humidity": 69,
+    "windKph": 6.7,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T14:52:49.403+08:00",
+    "observedAt": "2026-12-17T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T15:02:59.681+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中外科研团队研发出新一代蛋白质动态结构预测大模型",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750325.shtml",
+        "publishedAt": "2026-12-17T14:57:51.000+08:00"
+      },
+      {
+        "title": "举重多哈奥运资格赛：李雯雯夺冠 中国举重队获11金17银7铜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750326.shtml",
+        "publishedAt": "2026-12-17T14:56:59.000+08:00"
+      },
+      {
+        "title": "中国最高法发布依法惩处洗钱犯罪案例 涉利用虚假贸易跨境洗钱等",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750312.shtml",
+        "publishedAt": "2026-12-17T14:51:51.000+08:00"
+      },
+      {
+        "title": "会宁震区昼夜抢建 预计今日24时前完成2112套活动板房搭建",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750324.shtml",
+        "publishedAt": "2026-12-17T14:50:59.000+08:00"
+      },
+      {
         "title": "中国官方发布新国标赋予机器人数字身份",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750293.shtml",
         "publishedAt": "2026-12-17T14:50:45.000+08:00"
-      },
-      {
-        "title": "封关一年，海南自贸港开放活力持续涌动",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750315.shtml",
-        "publishedAt": "2026-12-17T14:48:47.000+08:00"
-      },
-      {
-        "title": "国家原子能机构等十三部门公布核技术应用产业发展目标",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750285.shtml",
-        "publishedAt": "2026-12-17T14:48:33.000+08:00"
-      },
-      {
-        "title": "（经济观察）G20峰会突出能源“关键作用” 中国主张引关注",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750311.shtml",
-        "publishedAt": "2026-12-17T14:48:29.000+08:00"
-      },
-      {
-        "title": "看着新鲜却难有惊艳产品，AI硬件何时才能“真香”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750321.shtml",
-        "publishedAt": "2026-12-17T14:46:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T14:52:46.101+08:00",
+    "fetchedAt": "2026-12-17T15:02:57.368+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T14:52:46.703+08:00",
+      "fetchedAt": "2026-12-17T15:02:57.944+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T14:52:46.706+08:00",
+      "fetchedAt": "2026-12-17T15:02:57.947+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T14:52:46.714+08:00",
+      "fetchedAt": "2026-12-17T15:02:57.956+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T14:52:46.714+08:00",
+      "fetchedAt": "2026-12-17T15:02:57.956+08:00",
       "error": "未启用",
       "disabled": true
     }
