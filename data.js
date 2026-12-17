@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T19:38:18.622+08:00",
+  "updatedAt": "2026-12-17T19:48:29.009+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.8,
-    "humidity": 79,
-    "windKph": 5.6,
+    "tempC": 7.2,
+    "feelsLikeC": 4.9,
+    "humidity": 80,
+    "windKph": 5.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T19:38:18.622+08:00",
+    "observedAt": "2026-12-17T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T19:48:29.009+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "山东荣成：巧手“钩”出羊年新商机",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750554.shtml",
+        "publishedAt": "2026-12-17T19:36:03.000+08:00"
+      },
+      {
+        "title": "120件农牧民摄影作品亮相青海美术馆",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750545.shtml",
+        "publishedAt": "2026-12-17T19:35:23.000+08:00"
+      },
+      {
+        "title": "湖南张家界：冰雪雾凇云海绘就冬日美景",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750540.shtml",
+        "publishedAt": "2026-12-17T19:35:07.000+08:00"
+      },
+      {
+        "title": "霍启刚接替霍震霆出任港协暨奥委会会长",
+        "url": "http://www.chinanews.com.cn/ga/shipin/2026/12-17/news1078261.shtml",
+        "publishedAt": "2026-12-17T19:34:27.000+08:00"
+      },
+      {
         "title": "全国铁路今年发送旅游旅客14.4亿人次",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750558.shtml",
         "publishedAt": "2026-12-17T19:27:46.000+08:00"
-      },
-      {
-        "title": "天津2027年推进城市更新“六大工程” 计划改造300余个老旧小区",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750542.shtml",
-        "publishedAt": "2026-12-17T19:18:38.000+08:00"
-      },
-      {
-        "title": "从四川大巴山到浙江东海边：达州青年的“出海记”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750543.shtml",
-        "publishedAt": "2026-12-17T19:17:50.000+08:00"
-      },
-      {
-        "title": "新建郑州南站工程建设取得关键进展 钢桁梁精准跨越繁忙干线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750544.shtml",
-        "publishedAt": "2026-12-17T19:17:42.000+08:00"
-      },
-      {
-        "title": "（乡村行·看振兴）废弃粮站获新生 浙江庆元技能团“点亮”山乡治理",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750546.shtml",
-        "publishedAt": "2026-12-17T19:17:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T19:38:16.381+08:00",
+    "fetchedAt": "2026-12-17T19:48:26.849+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T19:38:17.141+08:00",
+      "fetchedAt": "2026-12-17T19:48:27.532+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T00:38:18.000+08:00"
+          "resetAt": "2026-12-18T00:48:28.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T19:38:17.144+08:00",
+      "fetchedAt": "2026-12-17T19:48:27.534+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T19:38:17.153+08:00",
+      "fetchedAt": "2026-12-17T19:48:27.542+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T19:38:17.154+08:00",
+      "fetchedAt": "2026-12-17T19:48:27.542+08:00",
       "error": "未启用",
       "disabled": true
     }
