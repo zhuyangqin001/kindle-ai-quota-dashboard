@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T19:48:29.009+08:00",
+  "updatedAt": "2026-12-17T19:58:40.183+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T19:48:29.009+08:00",
+    "fetchedAt": "2026-12-17T19:58:40.184+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“甲亢哥”二刷重庆，这次他弓下腰、肩扛纤绳、喊起川江号子……",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750564.shtml",
+        "publishedAt": "2026-12-17T19:44:05.000+08:00"
+      },
       {
         "title": "山东荣成：巧手“钩”出羊年新商机",
         "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750554.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "霍启刚接替霍震霆出任港协暨奥委会会长",
         "url": "http://www.chinanews.com.cn/ga/shipin/2026/12-17/news1078261.shtml",
         "publishedAt": "2026-12-17T19:34:27.000+08:00"
-      },
-      {
-        "title": "全国铁路今年发送旅游旅客14.4亿人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750558.shtml",
-        "publishedAt": "2026-12-17T19:27:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T19:48:26.849+08:00",
+    "fetchedAt": "2026-12-17T19:58:37.953+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T19:48:27.532+08:00",
+      "fetchedAt": "2026-12-17T19:58:38.679+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T00:48:28.000+08:00"
+          "resetAt": "2026-12-18T00:58:40.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T19:48:27.534+08:00",
+      "fetchedAt": "2026-12-17T19:58:38.682+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T19:48:27.542+08:00",
+      "fetchedAt": "2026-12-17T19:58:38.692+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T19:48:27.542+08:00",
+      "fetchedAt": "2026-12-17T19:58:38.692+08:00",
       "error": "未启用",
       "disabled": true
     }
