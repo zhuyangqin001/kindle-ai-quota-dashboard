@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T14:32:24.737+08:00",
+  "updatedAt": "2026-12-17T14:42:36.619+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T14:32:24.737+08:00",
+    "fetchedAt": "2026-12-17T14:42:36.620+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国两部门合力规范大宗商品贸易秩序",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750292.shtml",
-        "publishedAt": "2026-12-17T14:29:48.000+08:00"
+        "title": "一则《建议》连“两山” 吉林牵手新疆建冰雪“试验田”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750303.shtml",
+        "publishedAt": "2026-12-17T14:34:24.000+08:00"
       },
       {
-        "title": "封关一年，海南加速构建现代产业体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750302.shtml",
-        "publishedAt": "2026-12-17T14:28:30.000+08:00"
+        "title": "“洋老板”扎堆中国搞创新",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750297.shtml",
+        "publishedAt": "2026-12-17T14:34:12.000+08:00"
       },
       {
-        "title": "台舆论关注特朗普最新表态：反“独”意味更深",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750291.shtml",
-        "publishedAt": "2026-12-17T14:26:40.000+08:00"
+        "title": "2027年中央广播电视总台春晚主题、主标识发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750301.shtml",
+        "publishedAt": "2026-12-17T14:33:46.000+08:00"
       },
       {
-        "title": "2026中国青少年冠军锦标赛即将开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750296.shtml",
-        "publishedAt": "2026-12-17T14:26:12.000+08:00"
+        "title": "杨丽萍谈舞蹈与AI：AI替代不了一棵树的生长",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750299.shtml",
+        "publishedAt": "2026-12-17T14:33:36.000+08:00"
       },
       {
-        "title": "向海问天 山东商业航天加速成势",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750289.shtml",
-        "publishedAt": "2026-12-17T14:25:08.000+08:00"
+        "title": "封关一年，海南自贸港开放型经济跑出加速度",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750298.shtml",
+        "publishedAt": "2026-12-17T14:33:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T14:32:21.183+08:00",
+    "fetchedAt": "2026-12-17T14:42:33.693+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T14:32:21.928+08:00",
+      "fetchedAt": "2026-12-17T14:42:34.429+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T14:32:21.931+08:00",
+      "fetchedAt": "2026-12-17T14:42:34.432+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T14:32:21.940+08:00",
+      "fetchedAt": "2026-12-17T14:42:34.441+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T14:32:21.941+08:00",
+      "fetchedAt": "2026-12-17T14:42:34.441+08:00",
       "error": "未启用",
       "disabled": true
     }
