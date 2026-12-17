@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T19:17:55.589+08:00",
+  "updatedAt": "2026-12-17T19:28:07.977+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T19:17:55.589+08:00",
+    "fetchedAt": "2026-12-17T19:28:07.977+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "石泰峰在深化习近平党建思想体系化学理化研究工作座谈会上强调 以高度政治责任感深化研究阐释 不断把学习贯彻",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750530.shtml",
-        "publishedAt": "2026-12-17T18:52:14.000+08:00"
+        "title": "天津2027年推进城市更新“六大工程” 计划改造300余个老旧小区",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750542.shtml",
+        "publishedAt": "2026-12-17T19:18:38.000+08:00"
       },
       {
-        "title": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750531.shtml",
-        "publishedAt": "2026-12-17T18:51:42.000+08:00"
+        "title": "从四川大巴山到浙江东海边：达州青年的“出海记”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750543.shtml",
+        "publishedAt": "2026-12-17T19:17:50.000+08:00"
       },
       {
-        "title": "中国学者赴马达加斯加开展“中国式现代化”主题宣讲",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750528.shtml",
-        "publishedAt": "2026-12-17T18:47:58.000+08:00"
+        "title": "新建郑州南站工程建设取得关键进展 钢桁梁精准跨越繁忙干线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750544.shtml",
+        "publishedAt": "2026-12-17T19:17:42.000+08:00"
       },
       {
-        "title": "报告指“十四五”期间江西白鹤、蓝冠噪鹛等物种实现种群复苏",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750527.shtml",
-        "publishedAt": "2026-12-17T18:47:58.000+08:00"
+        "title": "（乡村行·看振兴）废弃粮站获新生 浙江庆元技能团“点亮”山乡治理",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750546.shtml",
+        "publishedAt": "2026-12-17T19:17:40.000+08:00"
       },
       {
-        "title": "第七届广东省森林文化周收官 生态红利持续释放",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750529.shtml",
-        "publishedAt": "2026-12-17T18:47:50.000+08:00"
+        "title": "山东华侨下南洋历史陈列展开展",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-17/10750549.shtml",
+        "publishedAt": "2026-12-17T19:17:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T19:17:53.015+08:00",
+    "fetchedAt": "2026-12-17T19:28:05.771+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T19:17:53.763+08:00",
+      "fetchedAt": "2026-12-17T19:28:06.505+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T00:17:55.000+08:00"
+          "resetAt": "2026-12-18T00:28:07.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T19:17:53.766+08:00",
+      "fetchedAt": "2026-12-17T19:28:06.508+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T19:17:53.775+08:00",
+      "fetchedAt": "2026-12-17T19:28:06.517+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T19:17:53.775+08:00",
+      "fetchedAt": "2026-12-17T19:28:06.518+08:00",
       "error": "未启用",
       "disabled": true
     }
