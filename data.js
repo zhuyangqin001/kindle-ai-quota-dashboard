@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T10:58:27.231+08:00",
+  "updatedAt": "2026-12-17T11:08:38.025+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6,
-    "feelsLikeC": 3.1,
-    "humidity": 70,
-    "windKph": 6.6,
+    "tempC": 6.4,
+    "feelsLikeC": 3.5,
+    "humidity": 68,
+    "windKph": 6.3,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T10:58:27.231+08:00",
+    "observedAt": "2026-12-17T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T11:08:38.025+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "十四世达赖，该卸妆了",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750178.shtml",
+        "publishedAt": "2026-12-17T10:58:11.000+08:00"
+      },
+      {
+        "title": "日本执政联盟就“无核三原则”磋商仍存分歧",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750165.shtml",
+        "publishedAt": "2026-12-17T10:55:38.000+08:00"
+      },
+      {
+        "title": "早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml",
+        "publishedAt": "2026-12-17T10:55:10.000+08:00"
+      },
+      {
         "title": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
         "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml",
         "publishedAt": "2026-12-17T10:52:34.000+08:00"
       },
       {
-        "title": "封关一年，海南热度持续攀升",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750167.shtml",
-        "publishedAt": "2026-12-17T10:49:42.000+08:00"
-      },
-      {
-        "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750152.shtml",
-        "publishedAt": "2026-12-17T10:49:08.000+08:00"
-      },
-      {
-        "title": "展览场馆服务两项新国标发布 明年3月起实施",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750171.shtml",
-        "publishedAt": "2026-12-17T10:46:02.000+08:00"
-      },
-      {
-        "title": "南方多地冻雨来袭：如何形成、危害多大？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750151.shtml",
-        "publishedAt": "2026-12-17T10:42:42.000+08:00"
+        "title": "新思想引领新征程·南疆新貌 |“五环”聚力织就南疆发展新格局",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750163.shtml",
+        "publishedAt": "2026-12-17T10:52:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T10:58:25.029+08:00",
+    "fetchedAt": "2026-12-17T11:08:35.720+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T10:58:25.702+08:00",
+      "fetchedAt": "2026-12-17T11:08:36.411+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T10:58:25.706+08:00",
+      "fetchedAt": "2026-12-17T11:08:36.413+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T10:58:25.715+08:00",
+      "fetchedAt": "2026-12-17T11:08:36.423+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T10:58:25.715+08:00",
+      "fetchedAt": "2026-12-17T11:08:36.424+08:00",
       "error": "未启用",
       "disabled": true
     }
