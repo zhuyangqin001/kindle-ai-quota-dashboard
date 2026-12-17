@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T20:39:29.781+08:00",
+  "updatedAt": "2026-12-17T20:49:42.542+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7,
-    "feelsLikeC": 4.7,
+    "feelsLikeC": 4.6,
     "humidity": 81,
-    "windKph": 5.7,
+    "windKph": 6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T20:39:29.781+08:00",
+    "observedAt": "2026-12-17T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T20:49:42.542+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粉雪燃冬 吉林市全面擦亮“滑雪天堂”金字招牌",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750575.shtml",
-        "publishedAt": "2026-12-17T20:34:34.000+08:00"
+        "title": "平潭“一线”“二线”联动释放开放红利 企业踊跃增资扩产",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750622.shtml",
+        "publishedAt": "2026-12-17T20:43:50.000+08:00"
       },
       {
-        "title": "西藏林周：黑颈鹤在卡孜水库越冬",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750609.shtml",
-        "publishedAt": "2026-12-17T20:34:00.000+08:00"
+        "title": "“中国主题乐园第一县”河南中牟冀把“一日游”变“过夜游”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750635.shtml",
+        "publishedAt": "2026-12-17T20:43:20.000+08:00"
       },
       {
-        "title": "《甘肃会宁5.8级地震烈度图》发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750574.shtml",
-        "publishedAt": "2026-12-17T20:33:40.000+08:00"
+        "title": "香港共享基金会在东帝汶的公益项目取得良好成效",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750636.shtml",
+        "publishedAt": "2026-12-17T20:42:48.000+08:00"
       },
       {
-        "title": "世界自然遗产地重庆金佛山现冰瀑美景",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750616.shtml",
-        "publishedAt": "2026-12-17T20:32:54.000+08:00"
+        "title": "免签入境海南的外国人可经广州白云机场中转入出境",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750637.shtml",
+        "publishedAt": "2026-12-17T20:42:42.000+08:00"
       },
       {
-        "title": "从受助者到助人者——湖南省自强模范的26年助残答卷",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750572.shtml",
-        "publishedAt": "2026-12-17T20:32:14.000+08:00"
+        "title": "16国25位艺术家笔绘庐山文脉感知当代中国",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750639.shtml",
+        "publishedAt": "2026-12-17T20:42:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T20:39:26.900+08:00",
+    "fetchedAt": "2026-12-17T20:49:39.359+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T20:39:27.646+08:00",
+      "fetchedAt": "2026-12-17T20:49:40.059+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T20:39:27.649+08:00",
+      "fetchedAt": "2026-12-17T20:49:40.062+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T20:39:27.659+08:00",
+      "fetchedAt": "2026-12-17T20:49:40.072+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T20:39:27.659+08:00",
+      "fetchedAt": "2026-12-17T20:49:40.073+08:00",
       "error": "未启用",
       "disabled": true
     }
