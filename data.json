@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T11:29:01.066+08:00",
+  "updatedAt": "2026-12-17T11:39:12.615+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 6.6,
-    "feelsLikeC": 3.8,
+    "feelsLikeC": 3.9,
     "humidity": 68,
-    "windKph": 5.7,
+    "windKph": 5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T11:29:01.066+08:00",
+    "observedAt": "2026-12-17T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T11:39:12.615+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新一轮雨雪冰冻过程来袭 中东部大部气温持续偏低",
-        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750203.shtml",
-        "publishedAt": "2026-12-17T11:22:40.000+08:00"
+        "title": "商务部公布36个绿色消费试点单位名单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750197.shtml",
+        "publishedAt": "2026-12-17T11:28:56.000+08:00"
       },
       {
-        "title": "丽江兴起冬日观星热潮",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750192.shtml",
-        "publishedAt": "2026-12-17T11:19:22.000+08:00"
+        "title": "巴西坎皮纳斯举行多项活动庆祝与中国福州缔结友城30周年",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214256.shtml",
+        "publishedAt": "2026-12-17T11:27:53.000+08:00"
       },
       {
-        "title": "日本学者：日政府企图修订“无核三原则”错误且危险",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750159.shtml",
-        "publishedAt": "2026-12-17T11:18:50.000+08:00"
+        "title": "乌蒙山城的“医”路跨越",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750202.shtml",
+        "publishedAt": "2026-12-17T11:27:46.000+08:00"
       },
       {
-        "title": "菲律宾首都地区部署逾1.2万警力 应对副总统莎拉弹劾案裁决",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750194.shtml",
-        "publishedAt": "2026-12-17T11:15:29.000+08:00"
+        "title": "今年以来十余款海外新准入农食新品在上海口岸首次入境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750195.shtml",
+        "publishedAt": "2026-12-17T11:26:34.000+08:00"
       },
       {
-        "title": "国家太空领域“两个中心”挂牌运行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750200.shtml",
-        "publishedAt": "2026-12-17T11:14:53.000+08:00"
+        "title": "黑客盯上AI，网络安全防线须前移",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750199.shtml",
+        "publishedAt": "2026-12-17T11:26:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T11:28:58.860+08:00",
+    "fetchedAt": "2026-12-17T11:39:10.401+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T11:28:59.589+08:00",
+      "fetchedAt": "2026-12-17T11:39:11.144+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T11:28:59.593+08:00",
+      "fetchedAt": "2026-12-17T11:39:11.147+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T11:28:59.602+08:00",
+      "fetchedAt": "2026-12-17T11:39:11.157+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T11:28:59.602+08:00",
+      "fetchedAt": "2026-12-17T11:39:11.157+08:00",
       "error": "未启用",
       "disabled": true
     }
