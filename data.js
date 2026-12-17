@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T14:42:36.619+08:00",
+  "updatedAt": "2026-12-17T14:52:49.403+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7,
-    "feelsLikeC": 4.7,
-    "humidity": 74,
-    "windKph": 4.6,
+    "feelsLikeC": 4.6,
+    "humidity": 75,
+    "windKph": 5,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T14:42:36.620+08:00",
+    "observedAt": "2026-12-17T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T14:52:49.403+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一则《建议》连“两山” 吉林牵手新疆建冰雪“试验田”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750303.shtml",
-        "publishedAt": "2026-12-17T14:34:24.000+08:00"
+        "title": "中国官方发布新国标赋予机器人数字身份",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750293.shtml",
+        "publishedAt": "2026-12-17T14:50:45.000+08:00"
       },
       {
-        "title": "“洋老板”扎堆中国搞创新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750297.shtml",
-        "publishedAt": "2026-12-17T14:34:12.000+08:00"
+        "title": "封关一年，海南自贸港开放活力持续涌动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750315.shtml",
+        "publishedAt": "2026-12-17T14:48:47.000+08:00"
       },
       {
-        "title": "2027年中央广播电视总台春晚主题、主标识发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750301.shtml",
-        "publishedAt": "2026-12-17T14:33:46.000+08:00"
+        "title": "国家原子能机构等十三部门公布核技术应用产业发展目标",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750285.shtml",
+        "publishedAt": "2026-12-17T14:48:33.000+08:00"
       },
       {
-        "title": "杨丽萍谈舞蹈与AI：AI替代不了一棵树的生长",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750299.shtml",
-        "publishedAt": "2026-12-17T14:33:36.000+08:00"
+        "title": "（经济观察）G20峰会突出能源“关键作用” 中国主张引关注",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750311.shtml",
+        "publishedAt": "2026-12-17T14:48:29.000+08:00"
       },
       {
-        "title": "封关一年，海南自贸港开放型经济跑出加速度",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750298.shtml",
-        "publishedAt": "2026-12-17T14:33:06.000+08:00"
+        "title": "看着新鲜却难有惊艳产品，AI硬件何时才能“真香”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750321.shtml",
+        "publishedAt": "2026-12-17T14:46:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T14:42:33.693+08:00",
+    "fetchedAt": "2026-12-17T14:52:46.101+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T14:42:34.429+08:00",
+      "fetchedAt": "2026-12-17T14:52:46.703+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T14:42:34.432+08:00",
+      "fetchedAt": "2026-12-17T14:52:46.706+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T14:42:34.441+08:00",
+      "fetchedAt": "2026-12-17T14:52:46.714+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T14:42:34.441+08:00",
+      "fetchedAt": "2026-12-17T14:52:46.714+08:00",
       "error": "未启用",
       "disabled": true
     }
