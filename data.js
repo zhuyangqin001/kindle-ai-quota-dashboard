@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T16:14:30.307+08:00",
+  "updatedAt": "2026-12-17T16:24:44.337+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
-    "feelsLikeC": 5.2,
-    "humidity": 68,
+    "tempC": 7.7,
+    "feelsLikeC": 5.1,
+    "humidity": 69,
     "windKph": 5.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T16:14:30.307+08:00",
+    "observedAt": "2026-12-17T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-17T16:24:44.338+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "商务部：希望欧方提供公平、透明、开放、可预期的营商环境",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750382.shtml",
-        "publishedAt": "2026-12-17T16:10:43.000+08:00"
+        "title": "会宁震区再遇持续性降雪 公路沿线最低气温将降至零下19℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750374.shtml",
+        "publishedAt": "2026-12-17T16:21:42.000+08:00"
       },
       {
-        "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750366.shtml",
-        "publishedAt": "2026-12-17T16:08:09.000+08:00"
+        "title": "WCBA常规赛：广东队胜武汉队 迎来三连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750372.shtml",
+        "publishedAt": "2026-12-17T16:20:28.000+08:00"
       },
       {
-        "title": "陶冶Vlog：一锅新疆抓饭 盛满四面八方的爱",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750383.shtml",
-        "publishedAt": "2026-12-17T16:07:07.000+08:00"
+        "title": "2026游戏公益盛典在上海举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750370.shtml",
+        "publishedAt": "2026-12-17T16:19:16.000+08:00"
       },
       {
-        "title": "天津企业家学访取经：在研修中“蓄能”，在握手中“成势”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750345.shtml",
-        "publishedAt": "2026-12-17T16:05:29.000+08:00"
+        "title": "130位香港学生赴北京、西安体验历史文化与艺术科技",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750368.shtml",
+        "publishedAt": "2026-12-17T16:17:22.000+08:00"
       },
       {
-        "title": "全澳门都成了追“星”族！",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750362.shtml",
-        "publishedAt": "2026-12-17T16:05:01.000+08:00"
+        "title": "欧缔兰CEO：中国“十五五”规划为可持续与循环型企业指明方向",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750385.shtml",
+        "publishedAt": "2026-12-17T16:16:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T16:14:27.671+08:00",
+    "fetchedAt": "2026-12-17T16:24:41.639+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T16:14:28.401+08:00",
+      "fetchedAt": "2026-12-17T16:24:42.390+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T16:14:28.404+08:00",
+      "fetchedAt": "2026-12-17T16:24:42.393+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T16:14:28.413+08:00",
+      "fetchedAt": "2026-12-17T16:24:42.403+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T16:14:28.414+08:00",
+      "fetchedAt": "2026-12-17T16:24:42.404+08:00",
       "error": "未启用",
       "disabled": true
     }
