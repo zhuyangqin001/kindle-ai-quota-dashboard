@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T09:46:59.481+08:00",
+  "updatedAt": "2026-12-17T09:57:13.233+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T09:46:59.481+08:00",
+    "fetchedAt": "2026-12-17T09:57:13.233+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中央网信办今年累计受理网络谣言类举报超77万件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750127.shtml",
+        "publishedAt": "2026-12-17T09:49:43.000+08:00"
+      },
+      {
+        "title": "辽宁丹东市“新联同心行 法律惠边城”系列普法活动启动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750126.shtml",
+        "publishedAt": "2026-12-17T09:48:17.000+08:00"
+      },
       {
         "title": "俄乌大换俘，3404人创纪录，特朗普女婿也来了",
         "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750120.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "A股开盘：超3300只个股飘红，三大指数集体高开",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750115.shtml",
         "publishedAt": "2026-12-17T09:29:40.000+08:00"
-      },
-      {
-        "title": "林青霞获颁港中大荣誉博士学位",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750107.shtml",
-        "publishedAt": "2026-12-17T09:28:20.000+08:00"
-      },
-      {
-        "title": "【诗画中国】古代文学史上那些著名的雪",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214215.shtml",
-        "publishedAt": "2026-12-17T09:26:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T09:46:55.887+08:00",
+    "fetchedAt": "2026-12-17T09:57:09.038+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T09:46:56.629+08:00",
+      "fetchedAt": "2026-12-17T09:57:09.787+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T09:46:56.632+08:00",
+      "fetchedAt": "2026-12-17T09:57:09.790+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T09:46:56.641+08:00",
+      "fetchedAt": "2026-12-17T09:57:09.800+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T09:46:56.641+08:00",
+      "fetchedAt": "2026-12-17T09:57:09.800+08:00",
       "error": "未启用",
       "disabled": true
     }
