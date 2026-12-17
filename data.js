@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T08:05:10.561+08:00",
+  "updatedAt": "2026-12-17T08:15:22.679+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.4,
-    "feelsLikeC": -0.6,
-    "humidity": 89,
+    "tempC": 2.5,
+    "feelsLikeC": -0.4,
+    "humidity": 88,
     "windKph": 6.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-17T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T08:05:10.561+08:00",
+    "observedAt": "2026-12-17T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-17T08:15:22.679+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "真相来了丨“甲醛焦虑”催生的高价检测治理服务靠谱吗？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750092.shtml",
+        "publishedAt": "2026-12-17T08:00:03.000+08:00"
+      },
+      {
+        "title": "借5000元3天后要还8000元，这样的贷款合法吗？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-17/10750090.shtml",
+        "publishedAt": "2026-12-17T07:56:39.000+08:00"
+      },
       {
         "title": "“赠品”变成“租”着用？ 智能驾驶商业化走到分岔口",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750088.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "这届年轻人，为何爱上“手搓”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750083.shtml",
         "publishedAt": "2026-12-17T07:48:52.000+08:00"
-      },
-      {
-        "title": "陪诊代办发生纠纷，侵权责任如何承担？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750082.shtml",
-        "publishedAt": "2026-12-17T07:46:38.000+08:00"
-      },
-      {
-        "title": "2026年，超八成受访者尝试过“零基础大胆开局”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750081.shtml",
-        "publishedAt": "2026-12-17T07:44:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T08:05:08.036+08:00",
+    "fetchedAt": "2026-12-17T08:15:19.591+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T08:05:08.766+08:00",
+      "fetchedAt": "2026-12-17T08:15:20.335+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T13:05:10.000+08:00"
+          "resetAt": "2026-12-17T13:10:02.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-24T08:05:10.000+08:00"
+          "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T08:05:08.769+08:00",
+      "fetchedAt": "2026-12-17T08:15:20.338+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T08:05:08.778+08:00",
+      "fetchedAt": "2026-12-17T08:15:20.347+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T08:05:08.779+08:00",
+      "fetchedAt": "2026-12-17T08:15:20.348+08:00",
       "error": "未启用",
       "disabled": true
     }
