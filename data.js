@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T18:16:47.162+08:00",
+  "updatedAt": "2026-12-17T18:26:59.107+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T18:16:47.162+08:00",
+    "fetchedAt": "2026-12-17T18:26:59.107+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "香云纱舞鲲鹏翼 广东佛山东服务区化身“丝路之舟”迎客",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750508.shtml",
-        "publishedAt": "2026-12-17T18:07:14.000+08:00"
+        "title": "美、祥、善！总台羊年春晚吉祥物发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750454.shtml",
+        "publishedAt": "2026-12-17T18:22:47.000+08:00"
       },
       {
-        "title": "新疆图木舒克：盐碱荒滩养虾蟹拓宽增收路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750505.shtml",
-        "publishedAt": "2026-12-17T18:05:58.000+08:00"
+        "title": "王沪宁会见中国宋庆龄基金会第九届理事大会全体代表",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214285.shtml",
+        "publishedAt": "2026-12-17T18:22:18.000+08:00"
       },
       {
-        "title": "生成式人工智能时代宗教专业语料建设的思考",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750502.shtml",
-        "publishedAt": "2026-12-17T18:02:26.000+08:00"
+        "title": "寒潮来袭 长沙“菜篮子”量足价稳",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750509.shtml",
+        "publishedAt": "2026-12-17T18:18:10.000+08:00"
       },
       {
-        "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750504.shtml",
-        "publishedAt": "2026-12-17T18:01:09.000+08:00"
+        "title": "聚焦学科建设、人才培养与社会服务 第二届高校书法教育论坛举办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750518.shtml",
+        "publishedAt": "2026-12-17T18:18:00.000+08:00"
       },
       {
-        "title": "铜鼓县召开法院工作和检察院工作协商会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750501.shtml",
-        "publishedAt": "2026-12-17T17:59:11.000+08:00"
+        "title": "鄂尔多斯东胜羊绒在北京举行推介活动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750520.shtml",
+        "publishedAt": "2026-12-17T18:17:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T18:16:44.859+08:00",
+    "fetchedAt": "2026-12-17T18:26:56.607+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T18:16:45.609+08:00",
+      "fetchedAt": "2026-12-17T18:26:57.348+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T18:16:45.612+08:00",
+      "fetchedAt": "2026-12-17T18:26:57.352+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:16:45.622+08:00",
+      "fetchedAt": "2026-12-17T18:26:57.361+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:16:45.622+08:00",
+      "fetchedAt": "2026-12-17T18:26:57.361+08:00",
       "error": "未启用",
       "disabled": true
     }
