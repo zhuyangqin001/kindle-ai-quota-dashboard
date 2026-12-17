@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T15:02:59.680+08:00",
+  "updatedAt": "2026-12-17T15:13:12.451+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T15:02:59.681+08:00",
+    "fetchedAt": "2026-12-17T15:13:12.451+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家移民管理局关于实施支持高标准建设海南自由贸易港6项政策措施的公告",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750331.shtml",
+        "publishedAt": "2026-12-17T15:03:48.000+08:00"
+      },
+      {
+        "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750310.shtml",
+        "publishedAt": "2026-12-17T15:02:02.000+08:00"
+      },
+      {
+        "title": "美国外教夫妇：小城烟火是读懂真实中国的最好桥梁丨新闻会客厅",
+        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-17/news1078209.shtml",
+        "publishedAt": "2026-12-17T14:58:11.000+08:00"
+      },
       {
         "title": "中外科研团队研发出新一代蛋白质动态结构预测大模型",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750325.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "举重多哈奥运资格赛：李雯雯夺冠 中国举重队获11金17银7铜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750326.shtml",
         "publishedAt": "2026-12-17T14:56:59.000+08:00"
-      },
-      {
-        "title": "中国最高法发布依法惩处洗钱犯罪案例 涉利用虚假贸易跨境洗钱等",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750312.shtml",
-        "publishedAt": "2026-12-17T14:51:51.000+08:00"
-      },
-      {
-        "title": "会宁震区昼夜抢建 预计今日24时前完成2112套活动板房搭建",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750324.shtml",
-        "publishedAt": "2026-12-17T14:50:59.000+08:00"
-      },
-      {
-        "title": "中国官方发布新国标赋予机器人数字身份",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750293.shtml",
-        "publishedAt": "2026-12-17T14:50:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T15:02:57.368+08:00",
+    "fetchedAt": "2026-12-17T15:13:09.599+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T15:02:57.944+08:00",
+      "fetchedAt": "2026-12-17T15:13:10.335+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T15:02:57.947+08:00",
+      "fetchedAt": "2026-12-17T15:13:10.339+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T15:02:57.956+08:00",
+      "fetchedAt": "2026-12-17T15:13:10.348+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T15:02:57.956+08:00",
+      "fetchedAt": "2026-12-17T15:13:10.348+08:00",
       "error": "未启用",
       "disabled": true
     }
