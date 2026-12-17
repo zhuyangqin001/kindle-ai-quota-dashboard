@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T09:16:24.570+08:00",
+  "updatedAt": "2026-12-17T09:26:34.869+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.6,
+    "tempC": 3.5,
     "feelsLikeC": 0.6,
-    "humidity": 80,
-    "windKph": 6.6,
+    "humidity": 82,
+    "windKph": 6.3,
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-17T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T09:16:24.570+08:00",
+    "fetchedAt": "2026-12-17T09:26:34.869+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "医保钱包2.0跨省就医购药功能上线18天 惠及17.71万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750104.shtml",
+        "publishedAt": "2026-12-17T09:14:45.000+08:00"
+      },
+      {
+        "title": "低温预警继续生效 17日夜间起黄河以南雨雪再度增强",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750100.shtml",
+        "publishedAt": "2026-12-17T09:11:55.000+08:00"
+      },
+      {
+        "title": "牙没刷好，竟然会助推癌细胞转移？看完立马想去刷牙！",
+        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750102.shtml",
+        "publishedAt": "2026-12-17T09:09:31.000+08:00"
+      },
       {
         "title": "猪肝没熟透，竟然可能让人得肝炎？很多人不知道",
         "url": "https://www.chinanews.com.cn/jk/2026/12-17/10750098.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国—埃塞俄比亚经贸论坛在亚的斯亚贝巴举办",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750086.shtml",
         "publishedAt": "2026-12-17T08:54:14.000+08:00"
-      },
-      {
-        "title": "法国总统马克龙与乌克兰总统泽连斯基举行会谈",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214204.shtml",
-        "publishedAt": "2026-12-17T08:38:38.000+08:00"
-      },
-      {
-        "title": "中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750094.shtml",
-        "publishedAt": "2026-12-17T08:19:48.000+08:00"
-      },
-      {
-        "title": "人这一辈子，一定要赴一场暖暖北海的冬日之约！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750097.shtml",
-        "publishedAt": "2026-12-17T08:18:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T09:16:22.054+08:00",
+    "fetchedAt": "2026-12-17T09:26:32.523+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-17T09:16:22.810+08:00",
+      "fetchedAt": "2026-12-17T09:26:33.269+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T09:16:22.813+08:00",
+      "fetchedAt": "2026-12-17T09:26:33.272+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T09:16:22.822+08:00",
+      "fetchedAt": "2026-12-17T09:26:33.281+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T09:16:22.823+08:00",
+      "fetchedAt": "2026-12-17T09:26:33.282+08:00",
       "error": "未启用",
       "disabled": true
     }
