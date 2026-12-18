@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T11:29:16.869+08:00",
+  "updatedAt": "2026-12-18T11:39:28.676+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.5,
-    "feelsLikeC": 5.4,
-    "humidity": 89,
-    "windKph": 7.2,
+    "tempC": 7.7,
+    "feelsLikeC": 5.5,
+    "humidity": 88,
+    "windKph": 7.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-18T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:29:16.869+08:00",
+    "observedAt": "2026-12-18T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T11:39:28.676+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "甘肃金塔：冬雪落戈壁 鸳鸯池绘就边塞冬韵",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214311.shtml",
-        "publishedAt": "2026-12-18T11:19:04.000+08:00"
+        "title": "德国近期报告流感病例数大幅增加",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750879.shtml",
+        "publishedAt": "2026-12-18T11:29:53.000+08:00"
       },
       {
-        "title": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750868.shtml",
-        "publishedAt": "2026-12-18T11:15:50.000+08:00"
+        "title": "安徽滁州警方侦破特大跨境销售伪劣卷烟案",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750887.shtml",
+        "publishedAt": "2026-12-18T11:29:05.000+08:00"
       },
       {
-        "title": "两岸学子武汉体验中华传统文化 共话同根同源情谊",
-        "url": "http://www.chinanews.com.cn/tw/shipin/cns-d/2026/12-18/news1078323.shtml",
-        "publishedAt": "2026-12-18T11:11:45.000+08:00"
+        "title": "（年终特稿）一座口岸，联通大湾区 “一小时生活圈”烟火",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10750872.shtml",
+        "publishedAt": "2026-12-18T11:28:53.000+08:00"
       },
       {
-        "title": "10家网店竟是同一出餐点 起底超4亿元罚单背后的幽灵外卖乱象",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750874.shtml",
-        "publishedAt": "2026-12-18T11:06:50.000+08:00"
+        "title": "以开放创新促进共同繁荣",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750836.shtml",
+        "publishedAt": "2026-12-18T11:28:17.000+08:00"
       },
       {
-        "title": "把严明的规矩立起来（大家谈·身边的全面从严治党③）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750829.shtml",
-        "publishedAt": "2026-12-18T11:05:11.000+08:00"
+        "title": "伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml",
+        "publishedAt": "2026-12-18T11:27:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:29:14.409+08:00",
+    "fetchedAt": "2026-12-18T11:39:26.092+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-18T11:29:15.204+08:00",
+      "fetchedAt": "2026-12-18T11:39:26.864+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:29:15.207+08:00",
+      "fetchedAt": "2026-12-18T11:39:26.867+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T11:29:15.218+08:00",
+      "fetchedAt": "2026-12-18T11:39:26.878+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T11:29:15.218+08:00",
+      "fetchedAt": "2026-12-18T11:39:26.879+08:00",
       "error": "未启用",
       "disabled": true
     }
