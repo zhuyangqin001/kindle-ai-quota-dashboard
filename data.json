@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T11:39:28.676+08:00",
+  "updatedAt": "2026-12-18T11:49:39.029+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.7,
-    "feelsLikeC": 5.5,
-    "humidity": 88,
-    "windKph": 7.4,
+    "tempC": 7.8,
+    "feelsLikeC": 5.7,
+    "humidity": 87,
+    "windKph": 7.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-18T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:39:28.676+08:00",
+    "observedAt": "2026-12-18T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T11:49:39.030+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "德国近期报告流感病例数大幅增加",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750879.shtml",
-        "publishedAt": "2026-12-18T11:29:53.000+08:00"
+        "title": "日本有识之士：高市政府试图将国家引向错误发展方向",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750864.shtml",
+        "publishedAt": "2026-12-18T11:39:35.000+08:00"
       },
       {
-        "title": "安徽滁州警方侦破特大跨境销售伪劣卷烟案",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750887.shtml",
-        "publishedAt": "2026-12-18T11:29:05.000+08:00"
+        "title": "“安保三文件”再松绑，日本“和平假面”难掩扩张野心",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750860.shtml",
+        "publishedAt": "2026-12-18T11:38:11.000+08:00"
       },
       {
-        "title": "（年终特稿）一座口岸，联通大湾区 “一小时生活圈”烟火",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10750872.shtml",
-        "publishedAt": "2026-12-18T11:28:53.000+08:00"
+        "title": "泽连斯基与以色列新任总理通话，邀请其访问乌克兰",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750900.shtml",
+        "publishedAt": "2026-12-18T11:38:01.000+08:00"
       },
       {
-        "title": "以开放创新促进共同繁荣",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750836.shtml",
-        "publishedAt": "2026-12-18T11:28:17.000+08:00"
+        "title": "公然挑战二战后国际秩序 日本拟今日通过新版“安保三文件”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750846.shtml",
+        "publishedAt": "2026-12-18T11:36:19.000+08:00"
       },
       {
-        "title": "伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml",
-        "publishedAt": "2026-12-18T11:27:35.000+08:00"
+        "title": "民警温情帮扶变惊人反转 独居窑洞老人竟是潜逃43年的嫌犯",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750884.shtml",
+        "publishedAt": "2026-12-18T11:33:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:39:26.092+08:00",
+    "fetchedAt": "2026-12-18T11:49:36.763+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-18T11:39:26.864+08:00",
+      "fetchedAt": "2026-12-18T11:49:37.466+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:39:26.867+08:00",
+      "fetchedAt": "2026-12-18T11:49:37.468+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T11:39:26.878+08:00",
+      "fetchedAt": "2026-12-18T11:49:37.476+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T11:39:26.879+08:00",
+      "fetchedAt": "2026-12-18T11:49:37.476+08:00",
       "error": "未启用",
       "disabled": true
     }
