@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T10:28:10.840+08:00",
+  "updatedAt": "2026-12-18T10:38:21.906+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.7,
-    "feelsLikeC": 4.6,
-    "humidity": 94,
-    "windKph": 7.4,
+    "tempC": 6.9,
+    "feelsLikeC": 4.8,
+    "humidity": 93,
+    "windKph": 7.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-18T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:28:10.841+08:00",
+    "observedAt": "2026-12-18T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T10:38:21.906+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "深耕架构与工艺 中国空调制造书写出新“美的”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750843.shtml",
+        "publishedAt": "2026-12-18T10:35:02.000+08:00"
+      },
+      {
+        "title": "加油后在“交易即开票”模式下能否汇总开票？国家税务总局回应",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750838.shtml",
+        "publishedAt": "2026-12-18T10:26:13.000+08:00"
+      },
+      {
+        "title": "2026抚仙湖高原国际帆船精英赛开赛 39支中外队伍扬帆竞逐",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750833.shtml",
+        "publishedAt": "2026-12-18T10:23:13.000+08:00"
+      },
       {
         "title": "【光明论坛】同心协力推动经济持续向新向优向好",
         "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750826.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "做好投资工作的“加减乘除”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750822.shtml",
         "publishedAt": "2026-12-18T10:20:13.000+08:00"
-      },
-      {
-        "title": "2026中国怒江皮划艇野水国际公开赛在泸水市开桨",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750825.shtml",
-        "publishedAt": "2026-12-18T10:14:51.000+08:00"
-      },
-      {
-        "title": "习言道｜G20峰会期间唯一一场双边晚宴意味深远",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750803.shtml",
-        "publishedAt": "2026-12-18T10:07:24.000+08:00"
-      },
-      {
-        "title": "【新思想引领新征程】我国不断提升农业综合产能和质量效益",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750782.shtml",
-        "publishedAt": "2026-12-18T10:06:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:28:08.502+08:00",
+    "fetchedAt": "2026-12-18T10:38:19.325+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-18T10:28:09.135+08:00",
+      "fetchedAt": "2026-12-18T10:38:20.049+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:28:09.138+08:00",
+      "fetchedAt": "2026-12-18T10:38:20.051+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T10:28:09.147+08:00",
+      "fetchedAt": "2026-12-18T10:38:20.056+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T10:28:09.147+08:00",
+      "fetchedAt": "2026-12-18T10:38:20.057+08:00",
       "error": "未启用",
       "disabled": true
     }
