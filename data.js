@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T11:19:06.082+08:00",
+  "updatedAt": "2026-12-18T11:29:16.869+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-18T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:19:06.082+08:00",
+    "fetchedAt": "2026-12-18T11:29:16.869+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃金塔：冬雪落戈壁 鸳鸯池绘就边塞冬韵",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214311.shtml",
+        "publishedAt": "2026-12-18T11:19:04.000+08:00"
+      },
+      {
+        "title": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750868.shtml",
+        "publishedAt": "2026-12-18T11:15:50.000+08:00"
+      },
+      {
+        "title": "两岸学子武汉体验中华传统文化 共话同根同源情谊",
+        "url": "http://www.chinanews.com.cn/tw/shipin/cns-d/2026/12-18/news1078323.shtml",
+        "publishedAt": "2026-12-18T11:11:45.000+08:00"
+      },
       {
         "title": "10家网店竟是同一出餐点 起底超4亿元罚单背后的幽灵外卖乱象",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750874.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "把严明的规矩立起来（大家谈·身边的全面从严治党③）",
         "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750829.shtml",
         "publishedAt": "2026-12-18T11:05:11.000+08:00"
-      },
-      {
-        "title": "持续防范化解重点领域风险——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750823.shtml",
-        "publishedAt": "2026-12-18T11:05:01.000+08:00"
-      },
-      {
-        "title": "海南自贸港封关一年见成效 “零关税”综合享惠货值同比增34.2%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750866.shtml",
-        "publishedAt": "2026-12-18T11:04:49.000+08:00"
-      },
-      {
-        "title": "用电负荷首创冬季新高 各地电力供应平稳有序",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750862.shtml",
-        "publishedAt": "2026-12-18T11:04:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:19:03.577+08:00",
+    "fetchedAt": "2026-12-18T11:29:14.409+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-18T11:19:04.248+08:00",
+      "fetchedAt": "2026-12-18T11:29:15.204+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:19:04.252+08:00",
+      "fetchedAt": "2026-12-18T11:29:15.207+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T11:19:04.262+08:00",
+      "fetchedAt": "2026-12-18T11:29:15.218+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T11:19:04.262+08:00",
+      "fetchedAt": "2026-12-18T11:29:15.218+08:00",
       "error": "未启用",
       "disabled": true
     }
