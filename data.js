@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T10:58:43.003+08:00",
+  "updatedAt": "2026-12-18T11:08:55.200+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.1,
-    "feelsLikeC": 5,
-    "humidity": 92,
-    "windKph": 7,
+    "tempC": 7.3,
+    "feelsLikeC": 5.2,
+    "humidity": 91,
+    "windKph": 7.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-18T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:58:43.003+08:00",
+    "observedAt": "2026-12-18T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T11:08:55.200+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一线城市房价同比转涨，楼市释放回暖信号",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750857.shtml",
+        "publishedAt": "2026-12-18T11:00:07.000+08:00"
+      },
+      {
+        "title": "三亚再添2家跨境资金集中运营中心",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750863.shtml",
+        "publishedAt": "2026-12-18T10:54:43.000+08:00"
+      },
+      {
+        "title": "湖北黄石市召开专题座谈会 就政府工作报告征求党外人士及相关代表意见建议",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750865.shtml",
+        "publishedAt": "2026-12-18T10:54:01.000+08:00"
+      },
       {
         "title": "港澳台琼志愿者相聚海南 共筑志愿连心桥",
         "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750858.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "安徽庐江：雪霁天晴 山野如画",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214306.shtml",
         "publishedAt": "2026-12-18T10:43:16.000+08:00"
-      },
-      {
-        "title": "中央气象台发布暴雪橙色预警 多地有大到暴雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750839.shtml",
-        "publishedAt": "2026-12-18T10:42:30.000+08:00"
-      },
-      {
-        "title": "一颗珍珠、一粒种子与一张机票：封关一年三亚的“开放注脚”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750850.shtml",
-        "publishedAt": "2026-12-18T10:41:52.000+08:00"
-      },
-      {
-        "title": "不间断清理路面积雪、排查农业灾情 甘肃会宁震区最新情况",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750854.shtml",
-        "publishedAt": "2026-12-18T10:41:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:58:40.904+08:00",
+    "fetchedAt": "2026-12-18T11:08:51.574+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-18T10:58:41.470+08:00",
+      "fetchedAt": "2026-12-18T11:08:52.283+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:58:41.472+08:00",
+      "fetchedAt": "2026-12-18T11:08:52.287+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T10:58:41.478+08:00",
+      "fetchedAt": "2026-12-18T11:08:52.296+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T10:58:41.479+08:00",
+      "fetchedAt": "2026-12-18T11:08:52.297+08:00",
       "error": "未启用",
       "disabled": true
     }
