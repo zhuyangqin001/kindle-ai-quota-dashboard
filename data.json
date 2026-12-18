@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:48:32.636+08:00",
+  "updatedAt": "2026-12-18T10:58:43.003+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-18T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:48:32.636+08:00",
+    "fetchedAt": "2026-12-18T10:58:43.003+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“韧”字当选2026年法兰西年度汉字",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10750849.shtml",
-        "publishedAt": "2026-12-18T10:40:12.000+08:00"
+        "title": "港澳台琼志愿者相聚海南 共筑志愿连心桥",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750858.shtml",
+        "publishedAt": "2026-12-18T10:45:46.000+08:00"
       },
       {
-        "title": "金饰价格集体上涨，克价涨至1119元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750855.shtml",
-        "publishedAt": "2026-12-18T10:38:50.000+08:00"
+        "title": "安徽庐江：雪霁天晴 山野如画",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214306.shtml",
+        "publishedAt": "2026-12-18T10:43:16.000+08:00"
       },
       {
-        "title": "强势上涨，现货黄金重返3700美元关口",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750853.shtml",
-        "publishedAt": "2026-12-18T10:38:24.000+08:00"
+        "title": "中央气象台发布暴雪橙色预警 多地有大到暴雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750839.shtml",
+        "publishedAt": "2026-12-18T10:42:30.000+08:00"
       },
       {
-        "title": "河南省委统战部举办学习贯彻党的二十届五中全会精神宣讲报告会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750851.shtml",
-        "publishedAt": "2026-12-18T10:36:26.000+08:00"
+        "title": "一颗珍珠、一粒种子与一张机票：封关一年三亚的“开放注脚”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750850.shtml",
+        "publishedAt": "2026-12-18T10:41:52.000+08:00"
       },
       {
-        "title": "王沪宁将访问越南、柬埔寨",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750852.shtml",
-        "publishedAt": "2026-12-18T10:35:52.000+08:00"
+        "title": "不间断清理路面积雪、排查农业灾情 甘肃会宁震区最新情况",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750854.shtml",
+        "publishedAt": "2026-12-18T10:41:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:48:30.401+08:00",
+    "fetchedAt": "2026-12-18T10:58:40.904+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-18T10:48:30.988+08:00",
+      "fetchedAt": "2026-12-18T10:58:41.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:48:30.991+08:00",
+      "fetchedAt": "2026-12-18T10:58:41.472+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T10:48:31.000+08:00",
+      "fetchedAt": "2026-12-18T10:58:41.478+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T10:48:31.000+08:00",
+      "fetchedAt": "2026-12-18T10:58:41.479+08:00",
       "error": "未启用",
       "disabled": true
     }
