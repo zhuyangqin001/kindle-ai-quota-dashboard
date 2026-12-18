@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T05:03:46.903+08:00",
+  "updatedAt": "2026-12-19T05:24:11.654+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 5.1,
-    "feelsLikeC": 1.6,
-    "humidity": 87,
-    "windKph": 13,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 5,
+    "feelsLikeC": 1.5,
+    "humidity": 88,
+    "windKph": 13.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T05:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T05:03:46.903+08:00",
+    "observedAt": "2026-12-19T05:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T05:24:11.654+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-18T23:50:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T05:03:42.915+08:00",
+    "fetchedAt": "2026-12-19T05:24:07.092+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T05:03:43.643+08:00",
+      "fetchedAt": "2026-12-19T05:24:07.827+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T05:03:43.645+08:00",
+      "fetchedAt": "2026-12-19T05:24:07.831+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T05:03:43.650+08:00",
+      "fetchedAt": "2026-12-19T05:24:07.840+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T05:03:43.650+08:00",
+      "fetchedAt": "2026-12-19T05:24:07.840+08:00",
       "error": "未启用",
       "disabled": true
     }
