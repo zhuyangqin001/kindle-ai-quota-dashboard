@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:31:44.152+08:00",
+  "updatedAt": "2026-12-19T20:42:11.585+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-19T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T20:31:44.152+08:00",
+    "fetchedAt": "2026-12-19T20:42:11.585+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "雨雪冰冻天气持续 南铁启动二级应急处置积极应对",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751756.shtml",
-        "publishedAt": "2026-12-19T20:27:53.000+08:00"
+        "title": "西班牙媒体从海外“中国热”看中国软实力提升",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751763.shtml",
+        "publishedAt": "2026-12-19T20:36:07.000+08:00"
       },
       {
-        "title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml",
-        "publishedAt": "2026-12-19T20:27:19.000+08:00"
+        "title": "上海浦东持续构建人才创新生态 助力青年创新创业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751762.shtml",
+        "publishedAt": "2026-12-19T20:35:41.000+08:00"
       },
       {
-        "title": "意大利博主瑞丽：想带着海外网友的好奇再访西藏",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751744.shtml",
-        "publishedAt": "2026-12-19T20:26:31.000+08:00"
+        "title": "草原上的“明星狗”：蒙古獒也有了自己的T台",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751761.shtml",
+        "publishedAt": "2026-12-19T20:35:27.000+08:00"
       },
       {
-        "title": "第二届辽宁“九九消费季”启动 活动覆盖数九寒天全周期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751740.shtml",
-        "publishedAt": "2026-12-19T20:25:49.000+08:00"
+        "title": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751760.shtml",
+        "publishedAt": "2026-12-19T20:34:43.000+08:00"
       },
       {
-        "title": "围炉煮茶、关窗烧炭 消防提示：当心急性一氧化碳中毒",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751742.shtml",
-        "publishedAt": "2026-12-19T20:25:39.000+08:00"
+        "title": "湖北十堰水源地绿色农产品在北京展销",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751758.shtml",
+        "publishedAt": "2026-12-19T20:34:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T20:31:41.088+08:00",
+    "fetchedAt": "2026-12-19T20:42:07.583+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T20:31:41.737+08:00",
+      "fetchedAt": "2026-12-19T20:42:08.305+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T20:31:41.738+08:00",
+      "fetchedAt": "2026-12-19T20:42:08.308+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T20:31:41.745+08:00",
+      "fetchedAt": "2026-12-19T20:42:08.317+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T20:31:41.745+08:00",
+      "fetchedAt": "2026-12-19T20:42:08.318+08:00",
       "error": "未启用",
       "disabled": true
     }
