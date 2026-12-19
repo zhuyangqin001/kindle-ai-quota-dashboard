@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T18:09:02.884+08:00",
+  "updatedAt": "2026-12-19T18:19:18.499+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 2.9,
     "feelsLikeC": -0.6,
     "humidity": 97,
-    "windKph": 12.2,
-    "windDir": "北风",
+    "windKph": 11.8,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T18:09:02.884+08:00",
+    "observedAt": "2026-12-19T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T18:19:18.499+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "冰雪之约倒计时 青春盛会待君来——长春大冬会筹备进入冲刺阶段",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751680.shtml",
-        "publishedAt": "2026-12-19T18:04:10.000+08:00"
+        "title": "福建漳州：花入古城",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751669.shtml",
+        "publishedAt": "2026-12-19T18:14:52.000+08:00"
       },
       {
-        "title": "受强冷空气影响 两条“小三通”客运航线将持续停航",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751672.shtml",
-        "publishedAt": "2026-12-19T18:03:12.000+08:00"
+        "title": "云南通海兴蒙乡：南方高原上的蒙古族那达慕启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751675.shtml",
+        "publishedAt": "2026-12-19T18:09:26.000+08:00"
       },
       {
-        "title": "教“卡嫂”手艺 解顾家难题（新就业群体的巾帼风采）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751676.shtml",
-        "publishedAt": "2026-12-19T18:01:46.000+08:00"
+        "title": "外籍友人在苏州体验“冬至小团圆”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751678.shtml",
+        "publishedAt": "2026-12-19T18:08:54.000+08:00"
       },
       {
-        "title": "湖北电力立体巡检守护高铁供电生命线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751660.shtml",
-        "publishedAt": "2026-12-19T17:51:07.000+08:00"
+        "title": "2026—2027世界机器人大赛重庆市选拔赛开幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751679.shtml",
+        "publishedAt": "2026-12-19T18:08:44.000+08:00"
       },
       {
-        "title": "海南将以“免签+中转”拓展入境客源",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751656.shtml",
-        "publishedAt": "2026-12-19T17:50:27.000+08:00"
+        "title": "第二届“我是厨神”苏味十二“食”辰“午时雅宴”赛常州启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751674.shtml",
+        "publishedAt": "2026-12-19T18:08:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T18:08:59.630+08:00",
+    "fetchedAt": "2026-12-19T18:19:15.933+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T18:09:00.351+08:00",
+      "fetchedAt": "2026-12-19T18:19:16.670+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T18:09:00.354+08:00",
+      "fetchedAt": "2026-12-19T18:19:16.674+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T18:09:00.364+08:00",
+      "fetchedAt": "2026-12-19T18:19:16.683+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T18:09:00.364+08:00",
+      "fetchedAt": "2026-12-19T18:19:16.683+08:00",
       "error": "未启用",
       "disabled": true
     }
