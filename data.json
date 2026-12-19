@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T14:44:53.026+08:00",
+  "updatedAt": "2026-12-19T15:05:15.026+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.2,
-    "feelsLikeC": 0.4,
-    "humidity": 95,
-    "windKph": 14.9,
-    "windDir": "西北风",
+    "tempC": 3.8,
+    "feelsLikeC": 0.3,
+    "humidity": 96,
+    "windKph": 12.8,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T14:44:53.026+08:00",
+    "observedAt": "2026-12-19T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T15:05:15.027+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-19T14:06:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T14:44:49.201+08:00",
+    "fetchedAt": "2026-12-19T15:05:12.043+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T14:44:49.917+08:00",
+      "fetchedAt": "2026-12-19T15:05:12.783+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T14:44:49.921+08:00",
+      "fetchedAt": "2026-12-19T15:05:12.786+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T14:44:49.930+08:00",
+      "fetchedAt": "2026-12-19T15:05:12.796+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T14:44:49.930+08:00",
+      "fetchedAt": "2026-12-19T15:05:12.796+08:00",
       "error": "未启用",
       "disabled": true
     }
