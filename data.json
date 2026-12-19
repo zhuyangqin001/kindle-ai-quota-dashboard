@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:19:18.499+08:00",
+  "updatedAt": "2026-12-19T18:39:43.449+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@
     "tempC": 2.9,
     "feelsLikeC": -0.6,
     "humidity": 97,
-    "windKph": 11.8,
+    "windKph": 11.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T18:19:18.499+08:00",
+    "observedAt": "2026-12-19T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T18:39:43.450+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "福建漳州：花入古城",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751669.shtml",
-        "publishedAt": "2026-12-19T18:14:52.000+08:00"
+        "title": "送公益体育课进校园 湖南社会体育指导员助力青少年健身",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751694.shtml",
+        "publishedAt": "2026-12-19T18:31:38.000+08:00"
       },
       {
-        "title": "云南通海兴蒙乡：南方高原上的蒙古族那达慕启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751675.shtml",
-        "publishedAt": "2026-12-19T18:09:26.000+08:00"
+        "title": "云南康养大学联盟在大理大学成立",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751692.shtml",
+        "publishedAt": "2026-12-19T18:31:02.000+08:00"
       },
       {
-        "title": "外籍友人在苏州体验“冬至小团圆”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751678.shtml",
-        "publishedAt": "2026-12-19T18:08:54.000+08:00"
+        "title": "大幅修改“安保三文件”，推动引进核动力潜艇，东京再轰“历史倒车”油门",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751696.shtml",
+        "publishedAt": "2026-12-19T18:30:01.000+08:00"
       },
       {
-        "title": "2026—2027世界机器人大赛重庆市选拔赛开幕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751679.shtml",
-        "publishedAt": "2026-12-19T18:08:44.000+08:00"
+        "title": "日本通过新版“安保三文件” 专家称将影响亚洲安全格局",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751689.shtml",
+        "publishedAt": "2026-12-19T18:25:51.000+08:00"
       },
       {
-        "title": "第二届“我是厨神”苏味十二“食”辰“午时雅宴”赛常州启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751674.shtml",
-        "publishedAt": "2026-12-19T18:08:12.000+08:00"
+        "title": "“欢乐冰雪季·秘境火山行” 启幕 乌兰哈达火山解锁冬日年味",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751686.shtml",
+        "publishedAt": "2026-12-19T18:23:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T18:19:15.933+08:00",
+    "fetchedAt": "2026-12-19T18:39:37.791+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T18:19:16.670+08:00",
+      "fetchedAt": "2026-12-19T18:39:38.511+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T18:19:16.674+08:00",
+      "fetchedAt": "2026-12-19T18:39:38.514+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T18:19:16.683+08:00",
+      "fetchedAt": "2026-12-19T18:39:38.524+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T18:19:16.683+08:00",
+      "fetchedAt": "2026-12-19T18:39:38.524+08:00",
       "error": "未启用",
       "disabled": true
     }
