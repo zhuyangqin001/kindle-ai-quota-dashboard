@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T17:38:34.365+08:00",
+  "updatedAt": "2026-12-19T18:09:02.884+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3,
-    "feelsLikeC": -0.5,
+    "tempC": 2.9,
+    "feelsLikeC": -0.6,
     "humidity": 97,
     "windKph": 12.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T17:38:34.365+08:00",
+    "observedAt": "2026-12-19T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T18:09:02.884+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "长沙城区迎2026年冬季首场降雪",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751607.shtml",
-        "publishedAt": "2026-12-19T17:17:03.000+08:00"
+        "title": "冰雪之约倒计时 青春盛会待君来——长春大冬会筹备进入冲刺阶段",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751680.shtml",
+        "publishedAt": "2026-12-19T18:04:10.000+08:00"
       },
       {
-        "title": "世界人工智能合作组织进入实体化运行新阶段",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751645.shtml",
-        "publishedAt": "2026-12-19T17:12:01.000+08:00"
+        "title": "受强冷空气影响 两条“小三通”客运航线将持续停航",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751672.shtml",
+        "publishedAt": "2026-12-19T18:03:12.000+08:00"
       },
       {
-        "title": "雪假连秋假，错峰游带动消费热",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751644.shtml",
-        "publishedAt": "2026-12-19T17:11:22.000+08:00"
+        "title": "教“卡嫂”手艺 解顾家难题（新就业群体的巾帼风采）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751676.shtml",
+        "publishedAt": "2026-12-19T18:01:46.000+08:00"
       },
       {
-        "title": "首艘、首次、首台！本周多领域硬核成果上新",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751630.shtml",
-        "publishedAt": "2026-12-19T17:03:48.000+08:00"
+        "title": "湖北电力立体巡检守护高铁供电生命线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751660.shtml",
+        "publishedAt": "2026-12-19T17:51:07.000+08:00"
       },
       {
-        "title": "中华龙狮在印尼迎来新发展",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751531.shtml",
-        "publishedAt": "2026-12-19T16:56:30.000+08:00"
+        "title": "海南将以“免签+中转”拓展入境客源",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751656.shtml",
+        "publishedAt": "2026-12-19T17:50:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T17:38:31.245+08:00",
+    "fetchedAt": "2026-12-19T18:08:59.630+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T17:38:31.977+08:00",
+      "fetchedAt": "2026-12-19T18:09:00.351+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-19T19:10:02.000+08:00"
+          "usedPct": 11,
+          "resetAt": "2026-12-19T19:10:01.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 51,
+          "usedPct": 53,
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T17:38:31.980+08:00",
+      "fetchedAt": "2026-12-19T18:09:00.354+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T17:38:31.987+08:00",
+      "fetchedAt": "2026-12-19T18:09:00.364+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T17:38:31.988+08:00",
+      "fetchedAt": "2026-12-19T18:09:00.364+08:00",
       "error": "未启用",
       "disabled": true
     }
