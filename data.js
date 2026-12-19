@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T20:52:35.456+08:00",
+  "updatedAt": "2026-12-19T21:02:58.117+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 2.8,
     "feelsLikeC": -0.6,
     "humidity": 98,
-    "windKph": 11.4,
+    "windKph": 11.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T20:52:35.456+08:00",
+    "observedAt": "2026-12-19T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T21:02:58.117+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "榆林全国摄影大集系列活动启幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214422.shtml",
-        "publishedAt": "2026-12-19T20:40:56.000+08:00"
+        "title": "大量日本民众举行集会反对通过新版“安保三文件”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml",
+        "publishedAt": "2026-12-19T20:56:49.000+08:00"
       },
       {
-        "title": "皑皑雪原之上，览蒙古族冬日服饰之美",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751730.shtml",
-        "publishedAt": "2026-12-19T20:40:42.000+08:00"
+        "title": "湖南张家界赴中南大学揽才 吸引青年人才扎根发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751770.shtml",
+        "publishedAt": "2026-12-19T20:56:43.000+08:00"
       },
       {
-        "title": "西班牙媒体从海外“中国热”看中国软实力提升",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751763.shtml",
-        "publishedAt": "2026-12-19T20:36:07.000+08:00"
+        "title": "日本推动在菲律宾建“神风特攻队”纪念设施 以“和平”之名美化侵略",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751779.shtml",
+        "publishedAt": "2026-12-19T20:55:19.000+08:00"
       },
       {
-        "title": "上海浦东持续构建人才创新生态 助力青年创新创业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751762.shtml",
-        "publishedAt": "2026-12-19T20:35:41.000+08:00"
+        "title": "高市政府公关预算暴增引发日本舆论批评",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751776.shtml",
+        "publishedAt": "2026-12-19T20:52:18.000+08:00"
       },
       {
-        "title": "草原上的“明星狗”：蒙古獒也有了自己的T台",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751761.shtml",
-        "publishedAt": "2026-12-19T20:35:27.000+08:00"
+        "title": "第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751765.shtml",
+        "publishedAt": "2026-12-19T20:51:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T20:52:29.448+08:00",
+    "fetchedAt": "2026-12-19T21:02:54.161+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T20:52:30.157+08:00",
+      "fetchedAt": "2026-12-19T21:02:54.897+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T20:52:30.160+08:00",
+      "fetchedAt": "2026-12-19T21:02:54.900+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T20:52:30.170+08:00",
+      "fetchedAt": "2026-12-19T21:02:54.910+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T20:52:30.171+08:00",
+      "fetchedAt": "2026-12-19T21:02:54.910+08:00",
       "error": "未启用",
       "disabled": true
     }
