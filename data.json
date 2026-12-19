@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T13:33:48.730+08:00",
+  "updatedAt": "2026-12-19T14:04:21.248+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5,
-    "feelsLikeC": 1.2,
+    "tempC": 4.7,
+    "feelsLikeC": 1,
     "humidity": 96,
-    "windKph": 16.5,
+    "windKph": 15.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T13:33:48.731+08:00",
+    "observedAt": "2026-12-19T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T14:04:21.248+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751546.shtml",
-        "publishedAt": "2026-12-19T13:07:07.000+08:00"
+        "title": "基层宣讲形式多样 推动全会精神深入人心",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751547.shtml",
+        "publishedAt": "2026-12-19T13:58:02.000+08:00"
       },
       {
-        "title": "开局之年“三农”探新丨川西深山里的“黑色黄金”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751539.shtml",
-        "publishedAt": "2026-12-19T12:47:24.000+08:00"
+        "title": "八大山人迄今规模最大艺术展亮相上海",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751562.shtml",
+        "publishedAt": "2026-12-19T13:57:00.000+08:00"
       },
       {
-        "title": "中央经济工作会议为何强调“统筹近中远期问题”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751513.shtml",
-        "publishedAt": "2026-12-19T12:46:40.000+08:00"
+        "title": "专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751561.shtml",
+        "publishedAt": "2026-12-19T13:56:32.000+08:00"
       },
       {
-        "title": "海南自贸港封关运作一周年观察",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751512.shtml",
-        "publishedAt": "2026-12-19T12:46:10.000+08:00"
+        "title": "广西促消费提质扩容嘉年华激发冬春市场新活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751555.shtml",
+        "publishedAt": "2026-12-19T13:48:40.000+08:00"
       },
       {
-        "title": "扎实办好民生实事——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751544.shtml",
-        "publishedAt": "2026-12-19T12:33:35.000+08:00"
+        "title": "四川一批存在重大事故隐患的“带病”矿山依法关闭退出",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751556.shtml",
+        "publishedAt": "2026-12-19T13:48:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T13:33:42.833+08:00",
+    "fetchedAt": "2026-12-19T14:04:15.448+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T13:33:43.527+08:00",
+      "fetchedAt": "2026-12-19T14:04:16.168+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T18:33:47.000+08:00"
+          "resetAt": "2026-12-19T19:04:18.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T13:33:43.532+08:00",
+      "fetchedAt": "2026-12-19T14:04:16.171+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T13:33:43.541+08:00",
+      "fetchedAt": "2026-12-19T14:04:16.180+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T13:33:43.541+08:00",
+      "fetchedAt": "2026-12-19T14:04:16.181+08:00",
       "error": "未启用",
       "disabled": true
     }
