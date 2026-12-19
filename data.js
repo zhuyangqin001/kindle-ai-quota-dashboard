@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T06:23:32.092+08:00",
+  "updatedAt": "2026-12-20T06:33:47.189+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.8,
-    "feelsLikeC": -2.1,
-    "humidity": 91,
-    "windKph": 12.1,
+    "tempC": 1.7,
+    "feelsLikeC": -2.2,
+    "humidity": 90,
+    "windKph": 12.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T06:23:32.092+08:00",
+    "observedAt": "2026-12-20T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T06:33:47.189+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美军在东太平洋打击一艘所谓“贩毒船”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
+        "publishedAt": "2026-12-20T06:28:25.000+08:00"
+      },
+      {
+        "title": "中国男子冰球职业联赛（沈阳站）开幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
+        "publishedAt": "2026-12-20T06:24:37.000+08:00"
+      },
       {
         "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
         "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "澳门特区政府公布2026年度授勋名单",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
         "publishedAt": "2026-12-19T22:56:58.000+08:00"
-      },
-      {
-        "title": "今天，我们为什么需要社区景点？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
-        "publishedAt": "2026-12-19T22:54:22.000+08:00"
-      },
-      {
-        "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
-        "publishedAt": "2026-12-19T22:48:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T06:23:23.334+08:00",
+    "fetchedAt": "2026-12-20T06:33:44.313+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T06:23:24.074+08:00",
+      "fetchedAt": "2026-12-20T06:33:45.052+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,15 +64,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T11:23:31.000+08:00"
+          "resetAt": "2026-12-20T11:33:46.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T06:23:31.000+08:00"
+          "resetAt": "2026-12-27T06:33:46.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T06:23:24.077+08:00",
+      "fetchedAt": "2026-12-20T06:33:45.055+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T06:23:24.086+08:00",
+      "fetchedAt": "2026-12-20T06:33:45.065+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T06:23:24.087+08:00",
+      "fetchedAt": "2026-12-20T06:33:45.065+08:00",
       "error": "未启用",
       "disabled": true
     }
