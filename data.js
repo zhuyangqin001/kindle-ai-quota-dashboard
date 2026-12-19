@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T21:54:15.744+08:00",
+  "updatedAt": "2026-12-19T22:24:59.863+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 2.7,
-    "feelsLikeC": -1,
-    "humidity": 97,
-    "windKph": 13.1,
+    "tempC": 2.4,
+    "feelsLikeC": -1.4,
+    "humidity": 98,
+    "windKph": 13.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T21:54:15.744+08:00",
+    "observedAt": "2026-12-19T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T22:24:59.863+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
-        "publishedAt": "2026-12-19T21:47:38.000+08:00"
+        "title": "中外专家共议具身智能落地“最后一公里”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+        "publishedAt": "2026-12-19T22:21:06.000+08:00"
       },
       {
-        "title": "战略引领，2026年中美元首互动的重要时刻",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
-        "publishedAt": "2026-12-19T21:34:11.000+08:00"
+        "title": "中国建成世界最大规模强流质子超导直线加速器",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
+        "publishedAt": "2026-12-19T22:21:02.000+08:00"
       },
       {
-        "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
-        "publishedAt": "2026-12-19T21:34:01.000+08:00"
+        "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
+        "publishedAt": "2026-12-19T22:12:29.000+08:00"
       },
       {
-        "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
-        "publishedAt": "2026-12-19T21:33:39.000+08:00"
+        "title": "持续筑牢农业农村发展基础",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+        "publishedAt": "2026-12-19T22:12:11.000+08:00"
       },
       {
-        "title": "探访智慧煤矿-陕西陕煤曹家滩矿",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml",
-        "publishedAt": "2026-12-19T21:33:31.000+08:00"
+        "title": "风雪山路间，救灾物资接力向前",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
+        "publishedAt": "2026-12-19T21:49:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T21:54:09.683+08:00",
+    "fetchedAt": "2026-12-19T22:24:55.258+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T21:54:10.414+08:00",
+      "fetchedAt": "2026-12-19T22:24:55.983+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T21:54:10.416+08:00",
+      "fetchedAt": "2026-12-19T22:24:55.986+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T21:54:10.427+08:00",
+      "fetchedAt": "2026-12-19T22:24:55.996+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T21:54:10.427+08:00",
+      "fetchedAt": "2026-12-19T22:24:55.996+08:00",
       "error": "未启用",
       "disabled": true
     }
