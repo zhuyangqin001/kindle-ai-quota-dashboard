@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T19:51:09.012+08:00",
+  "updatedAt": "2026-12-19T20:31:44.152+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.2,
-    "feelsLikeC": -0.2,
-    "humidity": 97,
-    "windKph": 11.2,
+    "tempC": 2.8,
+    "feelsLikeC": -0.5,
+    "humidity": 98,
+    "windKph": 10.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T19:51:09.012+08:00",
+    "observedAt": "2026-12-19T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T20:31:44.152+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第三届中俄中小企业投资发展论坛在莫斯科举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751734.shtml",
-        "publishedAt": "2026-12-19T19:47:10.000+08:00"
+        "title": "雨雪冰冻天气持续 南铁启动二级应急处置积极应对",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751756.shtml",
+        "publishedAt": "2026-12-19T20:27:53.000+08:00"
       },
       {
-        "title": "浙江宁海统战力量助农添“新果”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-19/10751719.shtml",
-        "publishedAt": "2026-12-19T19:45:40.000+08:00"
+        "title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml",
+        "publishedAt": "2026-12-19T20:27:19.000+08:00"
       },
       {
-        "title": "第十三届海峡两岸老少书画交流活动在厦门举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751727.shtml",
-        "publishedAt": "2026-12-19T19:42:12.000+08:00"
+        "title": "意大利博主瑞丽：想带着海外网友的好奇再访西藏",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751744.shtml",
+        "publishedAt": "2026-12-19T20:26:31.000+08:00"
       },
       {
-        "title": "“第十三届大江论坛·2026两岸文化出版对话交流活动”在北京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751723.shtml",
-        "publishedAt": "2026-12-19T19:41:32.000+08:00"
+        "title": "第二届辽宁“九九消费季”启动 活动覆盖数九寒天全周期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751740.shtml",
+        "publishedAt": "2026-12-19T20:25:49.000+08:00"
       },
       {
-        "title": "蝴蝶“飞过”二十年：一座江南古镇的文脉保护实践",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751725.shtml",
-        "publishedAt": "2026-12-19T19:41:26.000+08:00"
+        "title": "围炉煮茶、关窗烧炭 消防提示：当心急性一氧化碳中毒",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751742.shtml",
+        "publishedAt": "2026-12-19T20:25:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T19:51:00.907+08:00",
+    "fetchedAt": "2026-12-19T20:31:41.088+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T19:51:01.659+08:00",
+      "fetchedAt": "2026-12-19T20:31:41.737+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T00:51:08.000+08:00"
+          "resetAt": "2026-12-20T01:10:12.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T19:51:01.663+08:00",
+      "fetchedAt": "2026-12-19T20:31:41.738+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T19:51:01.673+08:00",
+      "fetchedAt": "2026-12-19T20:31:41.745+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T19:51:01.673+08:00",
+      "fetchedAt": "2026-12-19T20:31:41.745+08:00",
       "error": "未启用",
       "disabled": true
     }
