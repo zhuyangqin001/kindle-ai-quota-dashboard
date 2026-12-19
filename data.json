@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T21:13:14.104+08:00",
+  "updatedAt": "2026-12-19T21:43:54.702+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 2.8,
-    "feelsLikeC": -0.6,
+    "tempC": 2.7,
+    "feelsLikeC": -0.9,
     "humidity": 98,
-    "windKph": 11.9,
+    "windKph": 12.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T21:13:14.105+08:00",
+    "observedAt": "2026-12-19T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T21:43:54.702+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "青海西宁：百余名选手角逐花样滑冰赛场",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
-        "publishedAt": "2026-12-19T21:02:41.000+08:00"
+        "title": "战略引领，2026年中美元首互动的重要时刻",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+        "publishedAt": "2026-12-19T21:34:11.000+08:00"
       },
       {
-        "title": "乌鲁木齐天山国际机场年旅客吞吐量突破3000万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
-        "publishedAt": "2026-12-19T21:02:19.000+08:00"
+        "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+        "publishedAt": "2026-12-19T21:34:01.000+08:00"
       },
       {
-        "title": "一纸法案焊死了美国汽车产业创新的门",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
-        "publishedAt": "2026-12-19T21:01:07.000+08:00"
+        "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
+        "publishedAt": "2026-12-19T21:33:39.000+08:00"
       },
       {
-        "title": "一边喊缺钱 一边扩舰队：日本打的什么算盘？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751787.shtml",
-        "publishedAt": "2026-12-19T20:59:15.000+08:00"
+        "title": "探访智慧煤矿-陕西陕煤曹家滩矿",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml",
+        "publishedAt": "2026-12-19T21:33:31.000+08:00"
       },
       {
-        "title": "大量日本民众举行集会反对通过新版“安保三文件”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml",
-        "publishedAt": "2026-12-19T20:56:49.000+08:00"
+        "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
+        "publishedAt": "2026-12-19T21:33:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T21:13:10.638+08:00",
+    "fetchedAt": "2026-12-19T21:43:47.187+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T21:13:11.309+08:00",
+      "fetchedAt": "2026-12-19T21:43:47.911+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T21:13:11.312+08:00",
+      "fetchedAt": "2026-12-19T21:43:47.914+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T21:13:11.322+08:00",
+      "fetchedAt": "2026-12-19T21:43:47.924+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T21:13:11.322+08:00",
+      "fetchedAt": "2026-12-19T21:43:47.924+08:00",
       "error": "未启用",
       "disabled": true
     }
