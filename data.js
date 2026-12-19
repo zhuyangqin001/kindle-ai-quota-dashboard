@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T22:24:59.863+08:00",
+  "updatedAt": "2026-12-19T23:05:41.269+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 2.4,
-    "feelsLikeC": -1.4,
-    "humidity": 98,
-    "windKph": 13.8,
+    "tempC": 2,
+    "feelsLikeC": -2,
+    "humidity": 99,
+    "windKph": 14.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T22:24:59.863+08:00",
+    "observedAt": "2026-12-19T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T23:05:41.269+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中外专家共议具身智能落地“最后一公里”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
-        "publishedAt": "2026-12-19T22:21:06.000+08:00"
+        "title": "澳门特区政府公布2026年度授勋名单",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
+        "publishedAt": "2026-12-19T22:56:58.000+08:00"
       },
       {
-        "title": "中国建成世界最大规模强流质子超导直线加速器",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
-        "publishedAt": "2026-12-19T22:21:02.000+08:00"
+        "title": "今天，我们为什么需要社区景点？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
+        "publishedAt": "2026-12-19T22:54:22.000+08:00"
       },
       {
-        "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
-        "publishedAt": "2026-12-19T22:12:29.000+08:00"
+        "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
+        "publishedAt": "2026-12-19T22:48:04.000+08:00"
       },
       {
-        "title": "持续筑牢农业农村发展基础",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
-        "publishedAt": "2026-12-19T22:12:11.000+08:00"
+        "title": "借力冰雪盛会 走好赛旅融合绿色发展之路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml",
+        "publishedAt": "2026-12-19T22:47:26.000+08:00"
       },
       {
-        "title": "风雪山路间，救灾物资接力向前",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
-        "publishedAt": "2026-12-19T21:49:56.000+08:00"
+        "title": "7名军人在俄军方医院火灾中死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
+        "publishedAt": "2026-12-19T22:35:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T22:24:55.258+08:00",
+    "fetchedAt": "2026-12-19T23:05:36.977+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T22:24:55.983+08:00",
+      "fetchedAt": "2026-12-19T23:05:37.711+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T22:24:55.986+08:00",
+      "fetchedAt": "2026-12-19T23:05:37.714+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T22:24:55.996+08:00",
+      "fetchedAt": "2026-12-19T23:05:37.723+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T22:24:55.996+08:00",
+      "fetchedAt": "2026-12-19T23:05:37.723+08:00",
       "error": "未启用",
       "disabled": true
     }
