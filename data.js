@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T12:12:06.973+08:00",
+  "updatedAt": "2026-12-19T12:22:20.915+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.7,
-    "feelsLikeC": 2.3,
+    "feelsLikeC": 2.2,
     "humidity": 96,
-    "windKph": 14.7,
+    "windKph": 15.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T12:12:06.973+08:00",
+    "observedAt": "2026-12-19T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T12:22:20.915+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广东紧急调拨防寒保暖物资支援各地防御强冷空气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751528.shtml",
-        "publishedAt": "2026-12-19T12:06:11.000+08:00"
+        "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751536.shtml",
+        "publishedAt": "2026-12-19T12:16:10.000+08:00"
       },
       {
-        "title": "第十届粤港澳温州人大会聚温商之力 促大湾区发展",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751526.shtml",
-        "publishedAt": "2026-12-19T12:04:13.000+08:00"
+        "title": "清花高速通过交工验收 计划12月27日开通",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751534.shtml",
+        "publishedAt": "2026-12-19T12:16:08.000+08:00"
       },
       {
-        "title": "2026“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛楚雄站开幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751527.shtml",
-        "publishedAt": "2026-12-19T12:03:07.000+08:00"
+        "title": "成都院在藏七十年建成200余个重大工程 创100余项纪录",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751533.shtml",
+        "publishedAt": "2026-12-19T12:15:12.000+08:00"
       },
       {
-        "title": "新编赣剧《黄庭坚》在江西南昌首演",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751524.shtml",
-        "publishedAt": "2026-12-19T12:03:05.000+08:00"
+        "title": "湖北崇阳：冰雪封山，“马帮”踏冰送物资",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751532.shtml",
+        "publishedAt": "2026-12-19T12:13:58.000+08:00"
       },
       {
-        "title": "2026黄埔马拉松12月27日鸣枪开跑",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751525.shtml",
-        "publishedAt": "2026-12-19T12:01:57.000+08:00"
+        "title": "巴西将再赴华发行人民币债券",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml",
+        "publishedAt": "2026-12-19T12:10:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T12:12:00.967+08:00",
+    "fetchedAt": "2026-12-19T12:22:17.843+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T12:12:01.711+08:00",
+      "fetchedAt": "2026-12-19T12:22:18.570+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 41,
-          "resetAt": "2026-12-19T13:10:05.000+08:00"
+          "resetAt": "2026-12-19T13:10:04.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T12:12:01.714+08:00",
+      "fetchedAt": "2026-12-19T12:22:18.573+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T12:12:01.723+08:00",
+      "fetchedAt": "2026-12-19T12:22:18.583+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T12:12:01.723+08:00",
+      "fetchedAt": "2026-12-19T12:22:18.583+08:00",
       "error": "未启用",
       "disabled": true
     }
