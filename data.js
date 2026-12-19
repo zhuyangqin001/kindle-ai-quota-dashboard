@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T16:17:18.522+08:00",
+  "updatedAt": "2026-12-19T17:18:11.029+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.4,
+    "tempC": 3.1,
     "feelsLikeC": -0.4,
-    "humidity": 95,
-    "windKph": 14.1,
+    "humidity": 97,
+    "windKph": 12.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T16:17:18.522+08:00",
+    "observedAt": "2026-12-19T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T17:18:11.029+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "居家检测结果到底准不准？如何读懂检测报告正确用药？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-19/10751612.shtml",
-        "publishedAt": "2026-12-19T16:09:47.000+08:00"
+        "title": "首艘、首次、首台！本周多领域硬核成果上新",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751630.shtml",
+        "publishedAt": "2026-12-19T17:03:48.000+08:00"
       },
       {
-        "title": "突发故障、烟雾弥漫！地铁火灾怎样逃生？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751611.shtml",
-        "publishedAt": "2026-12-19T16:07:28.000+08:00"
+        "title": "中华龙狮在印尼迎来新发展",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751531.shtml",
+        "publishedAt": "2026-12-19T16:56:30.000+08:00"
       },
       {
-        "title": "深圳设计博物馆正式挂牌 五展齐开呈现多元设计视野",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml",
-        "publishedAt": "2026-12-19T15:49:21.000+08:00"
+        "title": "述评：和机器狗赛跑的孩子，跑出了什么？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751626.shtml",
+        "publishedAt": "2026-12-19T16:55:39.000+08:00"
       },
       {
-        "title": "海南织密国际医疗配套服务网 为外国人来琼就医体检提供便利",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751601.shtml",
-        "publishedAt": "2026-12-19T15:48:19.000+08:00"
+        "title": "海南放大政策叠加效应 畅通外籍旅客出入境通道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751621.shtml",
+        "publishedAt": "2026-12-19T16:54:39.000+08:00"
       },
       {
-        "title": "亮相APEC会议周的岭南非遗展面向公众开放",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751596.shtml",
-        "publishedAt": "2026-12-19T15:46:29.000+08:00"
+        "title": "东西问丨吴志良：为何唯有中华文明五千多年不断流？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751618.shtml",
+        "publishedAt": "2026-12-19T16:49:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T16:17:12.584+08:00",
+    "fetchedAt": "2026-12-19T17:18:06.383+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T16:17:13.271+08:00",
+      "fetchedAt": "2026-12-19T17:18:07.078+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T16:17:13.274+08:00",
+      "fetchedAt": "2026-12-19T17:18:07.081+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T16:17:13.284+08:00",
+      "fetchedAt": "2026-12-19T17:18:07.091+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T16:17:13.284+08:00",
+      "fetchedAt": "2026-12-19T17:18:07.091+08:00",
       "error": "未启用",
       "disabled": true
     }
