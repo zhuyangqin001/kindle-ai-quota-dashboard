@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T21:02:58.117+08:00",
+  "updatedAt": "2026-12-19T21:13:14.104+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-19T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T21:02:58.117+08:00",
+    "fetchedAt": "2026-12-19T21:13:14.105+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "青海西宁：百余名选手角逐花样滑冰赛场",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
+        "publishedAt": "2026-12-19T21:02:41.000+08:00"
+      },
+      {
+        "title": "乌鲁木齐天山国际机场年旅客吞吐量突破3000万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
+        "publishedAt": "2026-12-19T21:02:19.000+08:00"
+      },
+      {
+        "title": "一纸法案焊死了美国汽车产业创新的门",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+        "publishedAt": "2026-12-19T21:01:07.000+08:00"
+      },
+      {
+        "title": "一边喊缺钱 一边扩舰队：日本打的什么算盘？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751787.shtml",
+        "publishedAt": "2026-12-19T20:59:15.000+08:00"
+      },
+      {
         "title": "大量日本民众举行集会反对通过新版“安保三文件”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml",
         "publishedAt": "2026-12-19T20:56:49.000+08:00"
-      },
-      {
-        "title": "湖南张家界赴中南大学揽才 吸引青年人才扎根发展",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751770.shtml",
-        "publishedAt": "2026-12-19T20:56:43.000+08:00"
-      },
-      {
-        "title": "日本推动在菲律宾建“神风特攻队”纪念设施 以“和平”之名美化侵略",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751779.shtml",
-        "publishedAt": "2026-12-19T20:55:19.000+08:00"
-      },
-      {
-        "title": "高市政府公关预算暴增引发日本舆论批评",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751776.shtml",
-        "publishedAt": "2026-12-19T20:52:18.000+08:00"
-      },
-      {
-        "title": "第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751765.shtml",
-        "publishedAt": "2026-12-19T20:51:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T21:02:54.161+08:00",
+    "fetchedAt": "2026-12-19T21:13:10.638+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T21:02:54.897+08:00",
+      "fetchedAt": "2026-12-19T21:13:11.309+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-24T08:10:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T21:02:54.900+08:00",
+      "fetchedAt": "2026-12-19T21:13:11.312+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T21:02:54.910+08:00",
+      "fetchedAt": "2026-12-19T21:13:11.322+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T21:02:54.910+08:00",
+      "fetchedAt": "2026-12-19T21:13:11.322+08:00",
       "error": "未启用",
       "disabled": true
     }
