@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T09:08:06.064+08:00",
+  "updatedAt": "2026-12-19T10:09:06.167+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.5,
-    "feelsLikeC": 3.1,
-    "humidity": 96,
-    "windKph": 8.2,
+    "tempC": 6,
+    "feelsLikeC": 3,
+    "humidity": 94,
+    "windKph": 11.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-19T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T09:08:06.064+08:00",
+    "observedAt": "2026-12-19T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T10:09:06.167+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
-        "publishedAt": "2026-12-19T09:00:42.000+08:00"
+        "title": "视频画报｜习近平主席的G20峰会时间",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751465.shtml",
+        "publishedAt": "2026-12-19T10:03:32.000+08:00"
       },
       {
-        "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml",
-        "publishedAt": "2026-12-19T08:58:32.000+08:00"
+        "title": "强化重农意识 厚植爱农情怀 提高强农本领",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751475.shtml",
+        "publishedAt": "2026-12-19T10:02:52.000+08:00"
       },
       {
-        "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
-        "publishedAt": "2026-12-19T08:54:51.000+08:00"
+        "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751466.shtml",
+        "publishedAt": "2026-12-19T10:02:04.000+08:00"
       },
       {
-        "title": "2026年全国县域足球冠军赛在广西贵港启幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751462.shtml",
-        "publishedAt": "2026-12-19T08:50:53.000+08:00"
+        "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751484.shtml",
+        "publishedAt": "2026-12-19T10:00:50.000+08:00"
       },
       {
-        "title": "封关一年，中外学者建言海南自贸港提速开放",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
-        "publishedAt": "2026-12-19T08:49:31.000+08:00"
+        "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751464.shtml",
+        "publishedAt": "2026-12-19T09:57:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T09:07:59.139+08:00",
+    "fetchedAt": "2026-12-19T10:09:03.106+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-19T09:07:59.878+08:00",
+      "fetchedAt": "2026-12-19T10:09:03.704+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 6,
-          "resetAt": "2026-12-19T13:10:04.000+08:00"
+          "usedPct": 12,
+          "resetAt": "2026-12-19T13:10:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 45,
-          "resetAt": "2026-12-24T08:10:02.000+08:00"
+          "usedPct": 46,
+          "resetAt": "2026-12-24T08:10:03.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T09:07:59.882+08:00",
+      "fetchedAt": "2026-12-19T10:09:03.706+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T09:07:59.891+08:00",
+      "fetchedAt": "2026-12-19T10:09:03.715+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T09:07:59.891+08:00",
+      "fetchedAt": "2026-12-19T10:09:03.715+08:00",
       "error": "未启用",
       "disabled": true
     }
