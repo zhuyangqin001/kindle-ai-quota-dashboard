@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T18:36:36.976+08:00",
+  "updatedAt": "2026-12-20T18:46:46.435+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.4,
-    "feelsLikeC": -1,
-    "humidity": 57,
-    "windKph": 11.4,
+    "tempC": 3.2,
+    "feelsLikeC": -1.2,
+    "humidity": 58,
+    "windKph": 11.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T18:36:36.976+08:00",
+    "observedAt": "2026-12-20T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T18:46:46.435+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（粤港澳大湾区）中山东部外环高速一期通车 湾区纵向大动脉衔接深中通道",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752045.shtml",
+        "publishedAt": "2026-12-20T18:37:37.000+08:00"
+      },
       {
         "title": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml",
@@ -38,14 +43,9 @@
         "title": "网“罗”过往风华 吴罗织造技艺精品展在苏州开幕",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752031.shtml",
         "publishedAt": "2026-12-20T18:08:47.000+08:00"
-      },
-      {
-        "title": "让科技之光照亮残疾人家庭 江苏南通探索科技助残新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752029.shtml",
-        "publishedAt": "2026-12-20T18:08:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T18:36:34.602+08:00",
+    "fetchedAt": "2026-12-20T18:46:44.164+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T18:36:35.655+08:00",
+      "fetchedAt": "2026-12-20T18:46:44.931+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T18:36:35.657+08:00",
+      "fetchedAt": "2026-12-20T18:46:44.935+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T18:36:35.666+08:00",
+      "fetchedAt": "2026-12-20T18:46:44.944+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T18:36:35.666+08:00",
+      "fetchedAt": "2026-12-20T18:46:44.944+08:00",
       "error": "未启用",
       "disabled": true
     }
