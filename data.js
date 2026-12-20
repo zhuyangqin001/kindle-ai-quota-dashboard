@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T21:39:28.928+08:00",
+  "updatedAt": "2026-12-20T21:59:48.889+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.1,
-    "feelsLikeC": -2.6,
-    "humidity": 71,
-    "windKph": 7,
+    "tempC": 0.8,
+    "feelsLikeC": -2.7,
+    "humidity": 73,
+    "windKph": 5.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T21:39:28.928+08:00",
+    "observedAt": "2026-12-20T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T21:59:48.889+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+        "publishedAt": "2026-12-20T21:37:54.000+08:00"
+      },
+      {
+        "title": "“霾”字当选2026年马来西亚年度汉字",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+        "publishedAt": "2026-12-20T21:35:50.000+08:00"
+      },
+      {
+        "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+        "publishedAt": "2026-12-20T21:35:34.000+08:00"
+      },
       {
         "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
         "publishedAt": "2026-12-20T21:18:29.000+08:00"
-      },
-      {
-        "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
-        "publishedAt": "2026-12-20T21:17:57.000+08:00"
-      },
-      {
-        "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
-        "publishedAt": "2026-12-20T21:14:21.000+08:00"
-      },
-      {
-        "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
-        "publishedAt": "2026-12-20T21:12:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T21:39:26.695+08:00",
+    "fetchedAt": "2026-12-20T21:59:47.210+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T21:39:27.443+08:00",
+      "fetchedAt": "2026-12-20T21:59:47.745+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T21:39:27.447+08:00",
+      "fetchedAt": "2026-12-20T21:59:47.747+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T21:39:27.456+08:00",
+      "fetchedAt": "2026-12-20T21:59:47.753+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T21:39:27.456+08:00",
+      "fetchedAt": "2026-12-20T21:59:47.753+08:00",
       "error": "未启用",
       "disabled": true
     }
