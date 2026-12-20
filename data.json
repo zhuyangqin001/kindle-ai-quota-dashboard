@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:19:09.818+08:00",
+  "updatedAt": "2026-12-20T21:29:19.231+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-20T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T21:19:09.818+08:00",
+    "fetchedAt": "2026-12-20T21:29:19.231+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+        "publishedAt": "2026-12-20T21:23:39.000+08:00"
+      },
+      {
+        "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
+        "publishedAt": "2026-12-20T21:18:29.000+08:00"
+      },
+      {
+        "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
+        "publishedAt": "2026-12-20T21:17:57.000+08:00"
+      },
       {
         "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
         "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
@@ -28,24 +43,9 @@
         "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
         "publishedAt": "2026-12-20T21:12:33.000+08:00"
-      },
-      {
-        "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
-        "publishedAt": "2026-12-20T21:12:01.000+08:00"
-      },
-      {
-        "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
-        "publishedAt": "2026-12-20T21:10:18.000+08:00"
-      },
-      {
-        "title": "广西三江：雪后初霁风光美",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752111.shtml",
-        "publishedAt": "2026-12-20T21:10:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T21:19:07.971+08:00",
+    "fetchedAt": "2026-12-20T21:29:17.040+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T21:19:08.716+08:00",
+      "fetchedAt": "2026-12-20T21:29:17.658+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T21:19:08.719+08:00",
+      "fetchedAt": "2026-12-20T21:29:17.660+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T21:19:08.729+08:00",
+      "fetchedAt": "2026-12-20T21:29:17.664+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T21:19:08.729+08:00",
+      "fetchedAt": "2026-12-20T21:29:17.665+08:00",
       "error": "未启用",
       "disabled": true
     }
