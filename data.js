@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T16:34:37.230+08:00",
+  "updatedAt": "2026-12-20T16:55:00.471+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 6.6,
-    "feelsLikeC": 2.9,
-    "humidity": 53,
-    "windKph": 8.5,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 6.3,
+    "feelsLikeC": 2.8,
+    "humidity": 55,
+    "windKph": 7.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T16:34:37.230+08:00",
+    "observedAt": "2026-12-20T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T16:55:00.471+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "连续10年超1300亿斤，解“中原粮仓”丰收密码",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751997.shtml",
-        "publishedAt": "2026-12-20T16:28:35.000+08:00"
+        "title": "越南广宁—中国广西艺术家同台献艺 促两地文化交流互鉴",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752005.shtml",
+        "publishedAt": "2026-12-20T16:44:24.000+08:00"
       },
       {
-        "title": "澳门举行招待酒会庆祝回归祖国27周年",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10751994.shtml",
-        "publishedAt": "2026-12-20T16:22:50.000+08:00"
+        "title": "生命面前不坐等 上海民警跨前联动抢救回一突发疾病司机",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752004.shtml",
+        "publishedAt": "2026-12-20T16:43:34.000+08:00"
       },
       {
-        "title": "充电宝新规征求意见 你的充电宝还能带上飞机吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751993.shtml",
-        "publishedAt": "2026-12-20T16:20:26.000+08:00"
+        "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751999.shtml",
+        "publishedAt": "2026-12-20T16:43:20.000+08:00"
       },
       {
-        "title": "动物过冬有方 沈阳森林动物园呈现冬日限定景观",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751992.shtml",
-        "publishedAt": "2026-12-20T16:18:14.000+08:00"
+        "title": "海南自贸港封关红利释放 三亚站涉外客流增长明显",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752000.shtml",
+        "publishedAt": "2026-12-20T16:42:48.000+08:00"
       },
       {
-        "title": "意大利电影人马可·穆勒：“年轻人镜头下有中国新景”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751990.shtml",
-        "publishedAt": "2026-12-20T16:17:30.000+08:00"
+        "title": "（经济观察）上海高端商圈悄然生变 中国品牌崭露头角",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751998.shtml",
+        "publishedAt": "2026-12-20T16:41:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T16:34:31.103+08:00",
+    "fetchedAt": "2026-12-20T16:54:56.981+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T16:34:31.853+08:00",
+      "fetchedAt": "2026-12-20T16:54:57.722+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T16:34:31.856+08:00",
+      "fetchedAt": "2026-12-20T16:54:57.725+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T16:34:31.866+08:00",
+      "fetchedAt": "2026-12-20T16:54:57.735+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T16:34:31.866+08:00",
+      "fetchedAt": "2026-12-20T16:54:57.735+08:00",
       "error": "未启用",
       "disabled": true
     }
