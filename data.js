@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T18:56:55.193+08:00",
+  "updatedAt": "2026-12-20T19:07:04.707+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.2,
-    "feelsLikeC": -1.2,
-    "humidity": 58,
-    "windKph": 11.5,
+    "tempC": 3,
+    "feelsLikeC": -1.4,
+    "humidity": 59,
+    "windKph": 11.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T18:56:55.193+08:00",
+    "observedAt": "2026-12-20T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T19:07:04.708+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "韩文秀：我国GDP规模和人均水平将迈上新台阶 实现新突破",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752052.shtml",
-        "publishedAt": "2026-12-20T18:44:23.000+08:00"
+        "title": "冷到超级加“被”！0℃线直抵南岭，好在之后气温回升",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752060.shtml",
+        "publishedAt": "2026-12-20T19:02:14.000+08:00"
       },
       {
-        "title": "（粤港澳大湾区）中山东部外环高速一期通车 湾区纵向大动脉衔接深中通道",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752045.shtml",
-        "publishedAt": "2026-12-20T18:37:37.000+08:00"
+        "title": "世界技能大赛深港澳选手在“职教新深代”开讲成才故事",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752051.shtml",
+        "publishedAt": "2026-12-20T18:57:52.000+08:00"
       },
       {
-        "title": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml",
-        "publishedAt": "2026-12-20T18:29:44.000+08:00"
+        "title": "3.6万人竞逐南宁马拉松赛 非洲选手包揽冠军",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752056.shtml",
+        "publishedAt": "2026-12-20T18:57:02.000+08:00"
       },
       {
-        "title": "强冷空气持续袭粤 将有大范围5℃以下低温",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752034.shtml",
-        "publishedAt": "2026-12-20T18:28:20.000+08:00"
+        "title": "6G工业场景技术试验在湖北武汉启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
+        "publishedAt": "2026-12-20T18:56:28.000+08:00"
       },
       {
-        "title": "3万跑者低温天气中竞逐2026广州马拉松",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752033.shtml",
-        "publishedAt": "2026-12-20T18:28:10.000+08:00"
+        "title": "竹内亮将“再会黄河”：把真实中国“分享”给日本观众",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752055.shtml",
+        "publishedAt": "2026-12-20T18:53:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T18:56:53.328+08:00",
+    "fetchedAt": "2026-12-20T19:07:02.592+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T18:56:54.078+08:00",
+      "fetchedAt": "2026-12-20T19:07:03.348+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T18:56:54.082+08:00",
+      "fetchedAt": "2026-12-20T19:07:03.351+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T18:56:54.091+08:00",
+      "fetchedAt": "2026-12-20T19:07:03.361+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T18:56:54.091+08:00",
+      "fetchedAt": "2026-12-20T19:07:03.362+08:00",
       "error": "未启用",
       "disabled": true
     }
