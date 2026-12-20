@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T18:06:08.557+08:00",
+  "updatedAt": "2026-12-20T18:16:17.720+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.1,
-    "feelsLikeC": -0.2,
-    "humidity": 56,
-    "windKph": 10.9,
+    "tempC": 3.7,
+    "feelsLikeC": -0.6,
+    "humidity": 57,
+    "windKph": 11.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T18:06:08.558+08:00",
+    "observedAt": "2026-12-20T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T18:16:17.720+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年度“夜班媒体人援助项目”名单公布 68人获援助",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752030.shtml",
-        "publishedAt": "2026-12-20T18:00:44.000+08:00"
+        "title": "网“罗”过往风华 吴罗织造技艺精品展在苏州开幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752031.shtml",
+        "publishedAt": "2026-12-20T18:08:47.000+08:00"
       },
       {
-        "title": "两岸名家迎新水墨画联展在台北开幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752025.shtml",
-        "publishedAt": "2026-12-20T17:50:52.000+08:00"
+        "title": "让科技之光照亮残疾人家庭 江苏南通探索科技助残新路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752029.shtml",
+        "publishedAt": "2026-12-20T18:08:33.000+08:00"
       },
       {
-        "title": "天津：2030年人均体育场地面积达3.5平方米以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752024.shtml",
-        "publishedAt": "2026-12-20T17:49:12.000+08:00"
+        "title": "700项重要国家标准发布！涉高新、安全、民生",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
+        "publishedAt": "2026-12-20T18:07:19.000+08:00"
       },
       {
-        "title": "甘肃会宁震区：昼夜清障拓路 板房进村到位",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752020.shtml",
-        "publishedAt": "2026-12-20T17:41:45.000+08:00"
+        "title": "引才聚智赢未来 2026盐城沿海人才发展大会举行",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-20/10752028.shtml",
+        "publishedAt": "2026-12-20T18:07:11.000+08:00"
       },
       {
-        "title": "吉林国际高山/单板滑雪挑战赛长春庙香山站举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752019.shtml",
-        "publishedAt": "2026-12-20T17:41:29.000+08:00"
+        "title": "咏春拳在河南郑州圈粉“洋弟子”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752026.shtml",
+        "publishedAt": "2026-12-20T18:07:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T18:06:06.416+08:00",
+    "fetchedAt": "2026-12-20T18:16:15.665+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T18:06:07.155+08:00",
+      "fetchedAt": "2026-12-20T18:16:16.400+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T18:06:07.158+08:00",
+      "fetchedAt": "2026-12-20T18:16:16.404+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T18:06:07.167+08:00",
+      "fetchedAt": "2026-12-20T18:16:16.414+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T18:06:07.167+08:00",
+      "fetchedAt": "2026-12-20T18:16:16.414+08:00",
       "error": "未启用",
       "disabled": true
     }
