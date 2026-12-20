@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T10:28:20.145+08:00",
+  "updatedAt": "2026-12-20T10:38:36.059+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.7,
-    "feelsLikeC": 0.7,
-    "humidity": 68,
-    "windKph": 12.4,
+    "tempC": 5.3,
+    "feelsLikeC": 1.3,
+    "humidity": 65,
+    "windKph": 12,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T10:28:20.145+08:00",
+    "observedAt": "2026-12-20T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T10:38:36.059+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "俄罗斯一处军方医院发生火灾 已致7名军人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751854.shtml",
-        "publishedAt": "2026-12-20T10:19:21.000+08:00"
+        "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751862.shtml",
+        "publishedAt": "2026-12-20T10:36:54.000+08:00"
       },
       {
-        "title": "上中国新闻网@国务院！为政府工作报告建言献策",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751853.shtml",
-        "publishedAt": "2026-12-20T10:17:29.000+08:00"
+        "title": "（国际观察）中国游客激增八成 巴西抢抓文旅红利",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751860.shtml",
+        "publishedAt": "2026-12-20T10:36:04.000+08:00"
       },
       {
-        "title": "2026电影贺岁档票房超13亿元 各地迎来观影热潮",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751851.shtml",
-        "publishedAt": "2026-12-20T09:57:46.000+08:00"
+        "title": "应对低温 南水北调中线一期工程优化调度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751861.shtml",
+        "publishedAt": "2026-12-20T10:36:00.000+08:00"
       },
       {
-        "title": "这种病冬季高发 比心梗还凶险 4类人群要警惕",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10751849.shtml",
-        "publishedAt": "2026-12-20T09:53:50.000+08:00"
+        "title": "法国内政部称7.3万人参与节日假期前的示威游行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751836.shtml",
+        "publishedAt": "2026-12-20T10:35:32.000+08:00"
       },
       {
-        "title": "习言道｜习近平拓展全球伙伴关系：促共识、谋共赢",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751848.shtml",
-        "publishedAt": "2026-12-20T09:52:54.000+08:00"
+        "title": "2026年中国街舞联赛总决赛武汉开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751856.shtml",
+        "publishedAt": "2026-12-20T10:33:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T10:28:14.149+08:00",
+    "fetchedAt": "2026-12-20T10:38:32.863+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T10:28:14.859+08:00",
+      "fetchedAt": "2026-12-20T10:38:33.597+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,10 +72,8 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T10:07:48.862+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-20T10:28:14.862+08:00"
+      "fetchedAt": "2026-12-20T10:38:33.601+08:00",
+      "error": null
     },
     "mimo": {
       "ok": false,
@@ -83,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T10:28:14.871+08:00",
+      "fetchedAt": "2026-12-20T10:38:33.610+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T10:28:14.872+08:00",
+      "fetchedAt": "2026-12-20T10:38:33.610+08:00",
       "error": "未启用",
       "disabled": true
     }
