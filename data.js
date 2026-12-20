@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T17:25:32.934+08:00",
+  "updatedAt": "2026-12-20T17:35:42.264+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.6,
-    "feelsLikeC": 2,
+    "tempC": 5.1,
+    "feelsLikeC": 1.3,
     "humidity": 56,
-    "windKph": 7.1,
+    "windKph": 8.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T17:25:32.934+08:00",
+    "observedAt": "2026-12-20T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T17:35:42.264+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“柬埔寨制造”出海谋求新身价",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml",
+        "publishedAt": "2026-12-20T17:27:58.000+08:00"
+      },
+      {
+        "title": "中新健康｜别再靠“多穿”御寒！羽绒服这么穿才真的暖",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10752015.shtml",
+        "publishedAt": "2026-12-20T17:24:46.000+08:00"
+      },
       {
         "title": "守好百姓粮袋子，鼓足农民钱袋子",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752014.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "江西婺源：古村长桌宴 民俗迎新年",
         "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751991.shtml",
         "publishedAt": "2026-12-20T17:05:09.000+08:00"
-      },
-      {
-        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752012.shtml",
-        "publishedAt": "2026-12-20T17:04:05.000+08:00"
-      },
-      {
-        "title": "30余场跨年演唱会同步开唱 看演出成为今年跨年消费大热点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752010.shtml",
-        "publishedAt": "2026-12-20T17:02:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T17:25:30.882+08:00",
+    "fetchedAt": "2026-12-20T17:35:40.267+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T17:25:31.639+08:00",
+      "fetchedAt": "2026-12-20T17:35:40.858+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
+          "usedPct": 4,
           "resetAt": "2026-12-20T19:10:02.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 3,
+          "usedPct": 4,
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T17:25:31.643+08:00",
+      "fetchedAt": "2026-12-20T17:35:40.860+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T17:25:31.653+08:00",
+      "fetchedAt": "2026-12-20T17:35:40.869+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T17:25:31.653+08:00",
+      "fetchedAt": "2026-12-20T17:35:40.869+08:00",
       "error": "未启用",
       "disabled": true
     }
