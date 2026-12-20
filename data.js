@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T12:10:26.216+08:00",
+  "updatedAt": "2026-12-20T12:51:04.831+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
+    "tempC": 7,
     "feelsLikeC": 3.1,
     "humidity": 57,
-    "windKph": 12.3,
+    "windKph": 11.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T12:10:26.216+08:00",
+    "observedAt": "2026-12-20T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T12:51:04.831+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中通快递全面自查自纠 暂停涉事网店国际业务",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
-        "publishedAt": "2026-12-20T12:08:26.000+08:00"
+        "title": "董煜：优化民营经济发展环境法治要先行",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-20/10751915.shtml",
+        "publishedAt": "2026-12-20T12:48:57.000+08:00"
       },
       {
-        "title": "朱杨柱连续在轨突破200天 神二十四乘组在轨工作顺利",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751905.shtml",
-        "publishedAt": "2026-12-20T12:06:30.000+08:00"
+        "title": "冰雪为桥、青春做伴，两岸青年在辽宁感受冰雪魅力",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751913.shtml",
+        "publishedAt": "2026-12-20T12:48:41.000+08:00"
       },
       {
-        "title": "也门胡塞武装称将袭击沙特所有红海港口",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml",
-        "publishedAt": "2026-12-20T12:05:42.000+08:00"
+        "title": "中国网络视听扬帆出海，赢得全球观众喜爱",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751912.shtml",
+        "publishedAt": "2026-12-20T12:48:03.000+08:00"
       },
       {
-        "title": "2026广州马拉松赛鸣枪开跑",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214461.shtml",
-        "publishedAt": "2026-12-20T12:04:33.000+08:00"
+        "title": "宗良：四方面发力激活民营经济活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751909.shtml",
+        "publishedAt": "2026-12-20T12:46:17.000+08:00"
       },
       {
-        "title": "进入冬季 我们的情绪更容易波动吗？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10751902.shtml",
-        "publishedAt": "2026-12-20T12:04:24.000+08:00"
+        "title": "入境游客实现“双破百” 重庆武隆打造世界知名旅游目的地",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751910.shtml",
+        "publishedAt": "2026-12-20T12:46:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T12:10:22.981+08:00",
+    "fetchedAt": "2026-12-20T12:51:01.274+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T12:10:23.735+08:00",
+      "fetchedAt": "2026-12-20T12:51:02.015+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T12:10:23.739+08:00",
+      "fetchedAt": "2026-12-20T12:51:02.018+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T12:10:23.748+08:00",
+      "fetchedAt": "2026-12-20T12:51:02.027+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T12:10:23.749+08:00",
+      "fetchedAt": "2026-12-20T12:51:02.028+08:00",
       "error": "未启用",
       "disabled": true
     }
