@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T11:50:03.455+08:00",
+  "updatedAt": "2026-12-20T12:10:26.216+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7,
-    "feelsLikeC": 3,
-    "humidity": 58,
-    "windKph": 12.2,
+    "tempC": 7.2,
+    "feelsLikeC": 3.1,
+    "humidity": 57,
+    "windKph": 12.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T11:50:03.455+08:00",
+    "observedAt": "2026-12-20T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T12:10:26.216+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
-        "publishedAt": "2026-12-20T11:30:58.000+08:00"
+        "title": "中通快递全面自查自纠 暂停涉事网店国际业务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
+        "publishedAt": "2026-12-20T12:08:26.000+08:00"
       },
       {
-        "title": "莫斯科市中心餐厅突发火灾：138人在场，包括66名儿童，9人被送医",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751888.shtml",
-        "publishedAt": "2026-12-20T11:30:24.000+08:00"
+        "title": "朱杨柱连续在轨突破200天 神二十四乘组在轨工作顺利",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751905.shtml",
+        "publishedAt": "2026-12-20T12:06:30.000+08:00"
       },
       {
-        "title": "专家团队赴会宁震区开展次生地质灾害应急调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml",
-        "publishedAt": "2026-12-20T11:30:14.000+08:00"
+        "title": "也门胡塞武装称将袭击沙特所有红海港口",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml",
+        "publishedAt": "2026-12-20T12:05:42.000+08:00"
       },
       {
-        "title": "海南多地发布寒冷黄色预警 民众出行穿厚衣御寒",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214437.shtml",
-        "publishedAt": "2026-12-20T11:13:35.000+08:00"
+        "title": "2026广州马拉松赛鸣枪开跑",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214461.shtml",
+        "publishedAt": "2026-12-20T12:04:33.000+08:00"
       },
       {
-        "title": "第二届“川超”B组第四轮：成都队7比0胜眉山队",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214444.shtml",
-        "publishedAt": "2026-12-20T11:13:22.000+08:00"
+        "title": "进入冬季 我们的情绪更容易波动吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10751902.shtml",
+        "publishedAt": "2026-12-20T12:04:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T11:50:00.318+08:00",
+    "fetchedAt": "2026-12-20T12:10:22.981+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T11:50:01.071+08:00",
+      "fetchedAt": "2026-12-20T12:10:23.735+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T11:50:01.075+08:00",
+      "fetchedAt": "2026-12-20T12:10:23.739+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T11:50:01.084+08:00",
+      "fetchedAt": "2026-12-20T12:10:23.748+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T11:50:01.085+08:00",
+      "fetchedAt": "2026-12-20T12:10:23.749+08:00",
       "error": "未启用",
       "disabled": true
     }
