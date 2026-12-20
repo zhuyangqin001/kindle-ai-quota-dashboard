@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T10:07:50.693+08:00",
+  "updatedAt": "2026-12-20T10:28:20.145+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.3,
-    "feelsLikeC": 0.2,
-    "humidity": 70,
-    "windKph": 12.6,
+    "tempC": 4.7,
+    "feelsLikeC": 0.7,
+    "humidity": 68,
+    "windKph": 12.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T10:07:50.693+08:00",
+    "observedAt": "2026-12-20T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T10:28:20.145+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "俄罗斯一处军方医院发生火灾 已致7名军人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751854.shtml",
+        "publishedAt": "2026-12-20T10:19:21.000+08:00"
+      },
+      {
+        "title": "上中国新闻网@国务院！为政府工作报告建言献策",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751853.shtml",
+        "publishedAt": "2026-12-20T10:17:29.000+08:00"
+      },
       {
         "title": "2026电影贺岁档票房超13亿元 各地迎来观影热潮",
         "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751851.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "习言道｜习近平拓展全球伙伴关系：促共识、谋共赢",
         "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751848.shtml",
         "publishedAt": "2026-12-20T09:52:54.000+08:00"
-      },
-      {
-        "title": "奕境注册资本增至55亿元 战略加码落地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
-        "publishedAt": "2026-12-20T09:11:21.000+08:00"
-      },
-      {
-        "title": "家长注意！冬季儿童哮喘高发 这些防治重点要上心",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10751847.shtml",
-        "publishedAt": "2026-12-20T09:08:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T10:07:48.107+08:00",
+    "fetchedAt": "2026-12-20T10:28:14.149+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T10:07:48.859+08:00",
+      "fetchedAt": "2026-12-20T10:28:14.859+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-20T10:07:48.862+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-20T10:28:14.862+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T10:07:48.872+08:00",
+      "fetchedAt": "2026-12-20T10:28:14.871+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T10:07:48.872+08:00",
+      "fetchedAt": "2026-12-20T10:28:14.872+08:00",
       "error": "未启用",
       "disabled": true
     }
