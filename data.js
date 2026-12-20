@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T16:04:06.430+08:00",
+  "updatedAt": "2026-12-20T16:34:37.230+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
+    "tempC": 6.6,
     "feelsLikeC": 2.9,
-    "humidity": 47,
-    "windKph": 11.9,
+    "humidity": 53,
+    "windKph": 8.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T16:04:06.430+08:00",
+    "observedAt": "2026-12-20T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T16:34:37.230+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家文物局原党组成员、副局长胡冰接受中央纪委国家监委纪律审查和监察调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml",
-        "publishedAt": "2026-12-20T16:01:05.000+08:00"
+        "title": "连续10年超1300亿斤，解“中原粮仓”丰收密码",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751997.shtml",
+        "publishedAt": "2026-12-20T16:28:35.000+08:00"
       },
       {
-        "title": "风雪保电煤 湖南铁路全力抢运电煤守护民生用电",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751974.shtml",
-        "publishedAt": "2026-12-20T15:58:49.000+08:00"
+        "title": "澳门举行招待酒会庆祝回归祖国27周年",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10751994.shtml",
+        "publishedAt": "2026-12-20T16:22:50.000+08:00"
       },
       {
-        "title": "《西塘宣言》二十年：传统村落保护如何守住活的灵魂？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751975.shtml",
-        "publishedAt": "2026-12-20T15:58:29.000+08:00"
+        "title": "充电宝新规征求意见 你的充电宝还能带上飞机吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751993.shtml",
+        "publishedAt": "2026-12-20T16:20:26.000+08:00"
       },
       {
-        "title": "冬日“暖经济”升温 安徽造“过冬神器”走俏海内外",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751973.shtml",
-        "publishedAt": "2026-12-20T15:57:15.000+08:00"
+        "title": "动物过冬有方 沈阳森林动物园呈现冬日限定景观",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751992.shtml",
+        "publishedAt": "2026-12-20T16:18:14.000+08:00"
       },
       {
-        "title": "（经济观察）多方合力助中国民营经济发展环境“向优而进”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751972.shtml",
-        "publishedAt": "2026-12-20T15:56:49.000+08:00"
+        "title": "意大利电影人马可·穆勒：“年轻人镜头下有中国新景”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751990.shtml",
+        "publishedAt": "2026-12-20T16:17:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T16:04:02.934+08:00",
+    "fetchedAt": "2026-12-20T16:34:31.103+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T16:04:03.503+08:00",
+      "fetchedAt": "2026-12-20T16:34:31.853+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T19:10:02.000+08:00"
+          "resetAt": "2026-12-20T19:10:03.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T16:04:03.506+08:00",
+      "fetchedAt": "2026-12-20T16:34:31.856+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T16:04:03.515+08:00",
+      "fetchedAt": "2026-12-20T16:34:31.866+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T16:04:03.515+08:00",
+      "fetchedAt": "2026-12-20T16:34:31.866+08:00",
       "error": "未启用",
       "disabled": true
     }
