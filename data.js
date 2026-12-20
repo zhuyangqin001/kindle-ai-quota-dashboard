@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T20:38:28.928+08:00",
+  "updatedAt": "2026-12-20T20:48:39.837+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2,
-    "feelsLikeC": -2.2,
-    "humidity": 67,
-    "windKph": 11,
+    "tempC": 1.8,
+    "feelsLikeC": -2.3,
+    "humidity": 68,
+    "windKph": 10.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T20:38:28.928+08:00",
+    "observedAt": "2026-12-20T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T20:48:39.837+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（经济观察）向新而行 中国民营经济打开增长新空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
-        "publishedAt": "2026-12-20T20:18:17.000+08:00"
+        "title": "“95后”扎堆奔赴深圳背后：年轻人算清了三笔账",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
+        "publishedAt": "2026-12-20T20:42:07.000+08:00"
       },
       {
-        "title": "四川成都：“溪山行旅——吴绪经艺术文献展”吸引参观者",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752088.shtml",
-        "publishedAt": "2026-12-20T20:06:48.000+08:00"
+        "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
+        "publishedAt": "2026-12-20T20:39:52.000+08:00"
       },
       {
-        "title": "武汉雪后天晴 市民享受冬日时光",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752084.shtml",
-        "publishedAt": "2026-12-20T20:06:30.000+08:00"
+        "title": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
+        "publishedAt": "2026-12-20T20:38:40.000+08:00"
       },
       {
-        "title": "青海西宁：赶制冰雪雕迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752082.shtml",
-        "publishedAt": "2026-12-20T20:04:54.000+08:00"
+        "title": "2026年第三届江布拉克冰原雪地徒步大赛举办",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml",
+        "publishedAt": "2026-12-20T20:38:14.000+08:00"
       },
       {
-        "title": "“2026年中国小剧场戏曲展演”在沪启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752079.shtml",
-        "publishedAt": "2026-12-20T19:59:56.000+08:00"
+        "title": "香港师生走读西安 沉浸式感受秦文明魅力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
+        "publishedAt": "2026-12-20T20:38:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T20:38:26.823+08:00",
+    "fetchedAt": "2026-12-20T20:48:36.797+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T20:38:27.570+08:00",
+      "fetchedAt": "2026-12-20T20:48:37.539+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T20:38:27.573+08:00",
+      "fetchedAt": "2026-12-20T20:48:37.543+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T20:38:27.582+08:00",
+      "fetchedAt": "2026-12-20T20:48:37.552+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T20:38:27.583+08:00",
+      "fetchedAt": "2026-12-20T20:48:37.552+08:00",
       "error": "未启用",
       "disabled": true
     }
