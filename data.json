@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T17:35:42.264+08:00",
+  "updatedAt": "2026-12-20T17:45:51.777+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.1,
-    "feelsLikeC": 1.3,
+    "tempC": 4.5,
+    "feelsLikeC": 0.5,
     "humidity": 56,
-    "windKph": 8.4,
+    "windKph": 9.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T17:35:42.264+08:00",
+    "observedAt": "2026-12-20T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T17:45:51.777+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "甘肃会宁震区：昼夜清障拓路 板房进村到位",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752020.shtml",
+        "publishedAt": "2026-12-20T17:41:45.000+08:00"
+      },
+      {
+        "title": "吉林国际高山/单板滑雪挑战赛长春庙香山站举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752019.shtml",
+        "publishedAt": "2026-12-20T17:41:29.000+08:00"
+      },
+      {
+        "title": "2026南宁马拉松鸣枪开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752018.shtml",
+        "publishedAt": "2026-12-20T17:41:09.000+08:00"
+      },
+      {
+        "title": "中央气象台：近期中东部地区低温雨雪冰冻过程为近两年最强",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752017.shtml",
+        "publishedAt": "2026-12-20T17:35:29.000+08:00"
+      },
+      {
         "title": "“柬埔寨制造”出海谋求新身价",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml",
         "publishedAt": "2026-12-20T17:27:58.000+08:00"
-      },
-      {
-        "title": "中新健康｜别再靠“多穿”御寒！羽绒服这么穿才真的暖",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10752015.shtml",
-        "publishedAt": "2026-12-20T17:24:46.000+08:00"
-      },
-      {
-        "title": "守好百姓粮袋子，鼓足农民钱袋子",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752014.shtml",
-        "publishedAt": "2026-12-20T17:15:24.000+08:00"
-      },
-      {
-        "title": "北京二环边“地下航站楼”主体完工，以后24分钟直达大兴机场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752016.shtml",
-        "publishedAt": "2026-12-20T17:14:22.000+08:00"
-      },
-      {
-        "title": "江西婺源：古村长桌宴 民俗迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751991.shtml",
-        "publishedAt": "2026-12-20T17:05:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T17:35:40.267+08:00",
+    "fetchedAt": "2026-12-20T17:45:49.655+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T17:35:40.858+08:00",
+      "fetchedAt": "2026-12-20T17:45:50.291+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
+          "usedPct": 6,
           "resetAt": "2026-12-20T19:10:02.000+08:00"
         },
         {
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T17:35:40.860+08:00",
+      "fetchedAt": "2026-12-20T17:45:50.295+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T17:35:40.869+08:00",
+      "fetchedAt": "2026-12-20T17:45:50.305+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T17:35:40.869+08:00",
+      "fetchedAt": "2026-12-20T17:45:50.306+08:00",
       "error": "未启用",
       "disabled": true
     }
