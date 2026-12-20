@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T07:49:09.158+08:00",
+  "updatedAt": "2026-12-21T07:59:18.029+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T07:49:09.158+08:00",
+    "fetchedAt": "2026-12-21T07:59:18.029+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "6G工业场景技术试验启动 全国6G“一盘棋”发展加快推进",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752156.shtml",
+        "publishedAt": "2026-12-21T07:46:46.000+08:00"
+      },
       {
         "title": "“80后死亡人数”刷屏 背后谁是推手？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752155.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "低温蓝色预警：浙江广东等12省区部分地区最低气温偏低7℃以上",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752152.shtml",
         "publishedAt": "2026-12-21T07:27:59.000+08:00"
-      },
-      {
-        "title": "北京未来三天晴到多云为主气温回升 后天最高气温可达6℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752151.shtml",
-        "publishedAt": "2026-12-21T07:25:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T07:49:07.087+08:00",
+    "fetchedAt": "2026-12-21T07:59:16.189+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T07:49:07.826+08:00",
+      "fetchedAt": "2026-12-21T07:59:16.932+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T12:49:08.000+08:00"
+          "resetAt": "2026-12-21T12:59:17.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T07:49:07.830+08:00",
+      "fetchedAt": "2026-12-21T07:59:16.935+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T07:49:07.840+08:00",
+      "fetchedAt": "2026-12-21T07:59:16.945+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T07:49:07.840+08:00",
+      "fetchedAt": "2026-12-21T07:59:16.945+08:00",
       "error": "未启用",
       "disabled": true
     }
