@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T16:55:00.471+08:00",
+  "updatedAt": "2026-12-20T17:15:23.671+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.3,
-    "feelsLikeC": 2.8,
-    "humidity": 55,
+    "tempC": 5.6,
+    "feelsLikeC": 2,
+    "humidity": 56,
     "windKph": 7.1,
-    "windDir": "北风",
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T16:55:00.471+08:00",
+    "observedAt": "2026-12-20T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T17:15:23.671+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "越南广宁—中国广西艺术家同台献艺 促两地文化交流互鉴",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752005.shtml",
-        "publishedAt": "2026-12-20T16:44:24.000+08:00"
+        "title": "江西婺源：古村长桌宴 民俗迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751991.shtml",
+        "publishedAt": "2026-12-20T17:05:09.000+08:00"
       },
       {
-        "title": "生命面前不坐等 上海民警跨前联动抢救回一突发疾病司机",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752004.shtml",
-        "publishedAt": "2026-12-20T16:43:34.000+08:00"
+        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752012.shtml",
+        "publishedAt": "2026-12-20T17:04:05.000+08:00"
       },
       {
-        "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751999.shtml",
-        "publishedAt": "2026-12-20T16:43:20.000+08:00"
+        "title": "30余场跨年演唱会同步开唱 看演出成为今年跨年消费大热点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752010.shtml",
+        "publishedAt": "2026-12-20T17:02:15.000+08:00"
       },
       {
-        "title": "海南自贸港封关红利释放 三亚站涉外客流增长明显",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752000.shtml",
-        "publishedAt": "2026-12-20T16:42:48.000+08:00"
+        "title": "中国首列锂电池通用集装箱专列开行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752008.shtml",
+        "publishedAt": "2026-12-20T16:54:00.000+08:00"
       },
       {
-        "title": "（经济观察）上海高端商圈悄然生变 中国品牌崭露头角",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751998.shtml",
-        "publishedAt": "2026-12-20T16:41:53.000+08:00"
+        "title": "中国国家文物局原副局长胡冰被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752007.shtml",
+        "publishedAt": "2026-12-20T16:53:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T16:54:56.981+08:00",
+    "fetchedAt": "2026-12-20T17:15:21.036+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T16:54:57.722+08:00",
+      "fetchedAt": "2026-12-20T17:15:21.782+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T19:10:03.000+08:00"
+          "resetAt": "2026-12-20T19:10:02.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T16:54:57.725+08:00",
+      "fetchedAt": "2026-12-20T17:15:21.785+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T16:54:57.735+08:00",
+      "fetchedAt": "2026-12-20T17:15:21.795+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T16:54:57.735+08:00",
+      "fetchedAt": "2026-12-20T17:15:21.796+08:00",
       "error": "未启用",
       "disabled": true
     }
