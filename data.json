@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:57:30.605+08:00",
+  "updatedAt": "2026-12-21T06:07:40.445+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -8,10 +8,10 @@
     "feelsLikeC": -5.5,
     "humidity": 90,
     "windKph": 1.5,
-    "windDir": "北风",
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T05:57:30.605+08:00",
+    "observedAt": "2026-12-21T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T06:07:40.445+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752140.shtml",
+        "publishedAt": "2026-12-21T06:03:22.000+08:00"
+      },
+      {
+        "title": "CBA一周综述：宁波队迎首胜 第一集团竞争激烈",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752139.shtml",
+        "publishedAt": "2026-12-21T05:58:50.000+08:00"
+      },
       {
         "title": "甘肃会宁震区搭建完成2200套板房",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
@@ -33,19 +43,9 @@
         "title": "王毅会见乌兹别克斯坦外长赛义多夫",
         "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
         "publishedAt": "2026-12-20T22:58:57.000+08:00"
-      },
-      {
-        "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
-        "publishedAt": "2026-12-20T22:58:33.000+08:00"
-      },
-      {
-        "title": "内地对澳门送电量突破870亿千瓦时",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
-        "publishedAt": "2026-12-20T22:55:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T05:57:28.717+08:00",
+    "fetchedAt": "2026-12-21T06:07:37.958+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T05:57:29.435+08:00",
+      "fetchedAt": "2026-12-21T06:07:38.645+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@
         }
       ],
       "fetchedAt": "2026-12-21T05:57:29.438+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-21T06:07:38.648+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T05:57:29.448+08:00",
+      "fetchedAt": "2026-12-21T06:07:38.658+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T05:57:29.448+08:00",
+      "fetchedAt": "2026-12-21T06:07:38.658+08:00",
       "error": "未启用",
       "disabled": true
     }
