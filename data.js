@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T20:58:49.772+08:00",
+  "updatedAt": "2026-12-20T21:09:00.019+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.8,
-    "feelsLikeC": -2.3,
-    "humidity": 68,
-    "windKph": 10.3,
+    "tempC": 1.6,
+    "feelsLikeC": -2.4,
+    "humidity": 69,
+    "windKph": 9.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T20:58:49.772+08:00",
+    "observedAt": "2026-12-20T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T21:09:00.019+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
+        "publishedAt": "2026-12-20T21:04:54.000+08:00"
+      },
+      {
+        "title": "南海救助局救起8名遇险渔民",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
+        "publishedAt": "2026-12-20T21:00:34.000+08:00"
+      },
+      {
+        "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+        "publishedAt": "2026-12-20T21:00:30.000+08:00"
+      },
+      {
+        "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+        "publishedAt": "2026-12-20T20:58:44.000+08:00"
+      },
+      {
         "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
         "publishedAt": "2026-12-20T20:45:37.000+08:00"
-      },
-      {
-        "title": "“95后”扎堆奔赴深圳背后：年轻人算清了三笔账",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
-        "publishedAt": "2026-12-20T20:42:07.000+08:00"
-      },
-      {
-        "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
-        "publishedAt": "2026-12-20T20:39:52.000+08:00"
-      },
-      {
-        "title": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
-        "publishedAt": "2026-12-20T20:38:40.000+08:00"
-      },
-      {
-        "title": "2026年第三届江布拉克冰原雪地徒步大赛举办",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml",
-        "publishedAt": "2026-12-20T20:38:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T20:58:47.525+08:00",
+    "fetchedAt": "2026-12-20T21:08:57.355+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T20:58:48.277+08:00",
+      "fetchedAt": "2026-12-20T21:08:58.091+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T20:58:48.280+08:00",
+      "fetchedAt": "2026-12-20T21:08:58.094+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T20:58:48.289+08:00",
+      "fetchedAt": "2026-12-20T21:08:58.104+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T20:58:48.289+08:00",
+      "fetchedAt": "2026-12-20T21:08:58.105+08:00",
       "error": "未启用",
       "disabled": true
     }
