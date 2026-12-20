@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T19:47:41.547+08:00",
+  "updatedAt": "2026-12-20T19:57:50.727+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-20T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T19:47:41.547+08:00",
+    "fetchedAt": "2026-12-20T19:57:50.727+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026广州马拉松落幕 冠军选手点赞广州",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752076.shtml",
+        "publishedAt": "2026-12-20T19:44:51.000+08:00"
+      },
+      {
+        "title": "新疆铁路年内货运发送量超2.5亿吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752078.shtml",
+        "publishedAt": "2026-12-20T19:44:49.000+08:00"
+      },
       {
         "title": "香港赛马会嘉奖中国香港队亚运获佳绩 111名奖牌得主获奖金3750万港元",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752075.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "西宁市民感受“巴桑曼玛”藏医药文化",
         "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752073.shtml",
         "publishedAt": "2026-12-20T19:42:19.000+08:00"
-      },
-      {
-        "title": "我国首列锂电池通用集装箱专列开行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752077.shtml",
-        "publishedAt": "2026-12-20T19:41:49.000+08:00"
-      },
-      {
-        "title": "广西大明山高海拔区域形成冰凌雾凇景观",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752068.shtml",
-        "publishedAt": "2026-12-20T19:41:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T19:47:39.574+08:00",
+    "fetchedAt": "2026-12-20T19:57:48.496+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T19:47:40.310+08:00",
+      "fetchedAt": "2026-12-20T19:57:49.233+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T00:47:41.000+08:00"
+          "resetAt": "2026-12-21T00:57:50.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:40.313+08:00",
+      "fetchedAt": "2026-12-20T19:57:49.236+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T19:47:40.322+08:00",
+      "fetchedAt": "2026-12-20T19:57:49.246+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T19:47:40.323+08:00",
+      "fetchedAt": "2026-12-20T19:57:49.246+08:00",
       "error": "未启用",
       "disabled": true
     }
