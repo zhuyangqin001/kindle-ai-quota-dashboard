@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T07:08:33.644+08:00",
+  "updatedAt": "2026-12-21T07:18:42.578+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -2.7,
-    "feelsLikeC": -5.5,
+    "tempC": -2.5,
+    "feelsLikeC": -5.4,
     "humidity": 91,
-    "windKph": 1.2,
+    "windKph": 1.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T07:08:33.644+08:00",
+    "observedAt": "2026-12-21T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T07:18:42.578+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本多处住宅发生火灾 已致5人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
+        "publishedAt": "2026-12-21T07:06:24.000+08:00"
+      },
       {
         "title": "87版《红楼梦》晴雯扮演者安雯因乳腺癌扩散去世，年仅58岁",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752149.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "第18届中国经济年会举办 看2027中国经济如何蓄势跃升",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752146.shtml",
         "publishedAt": "2026-12-21T06:38:20.000+08:00"
-      },
-      {
-        "title": "从“法拉利大叔”到“闪身步” 舞蹈“名场面”掀起新大众文艺浪潮",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752145.shtml",
-        "publishedAt": "2026-12-21T06:29:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T07:08:31.576+08:00",
+    "fetchedAt": "2026-12-21T07:18:40.613+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T07:08:32.345+08:00",
+      "fetchedAt": "2026-12-21T07:18:41.358+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T12:08:33.000+08:00"
+          "resetAt": "2026-12-21T12:18:42.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T07:08:32.348+08:00",
+      "fetchedAt": "2026-12-21T07:18:41.361+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T07:08:32.358+08:00",
+      "fetchedAt": "2026-12-21T07:18:41.366+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T07:08:32.358+08:00",
+      "fetchedAt": "2026-12-21T07:18:41.367+08:00",
       "error": "未启用",
       "disabled": true
     }
