@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T12:51:04.831+08:00",
+  "updatedAt": "2026-12-20T13:41:43.923+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7,
-    "feelsLikeC": 3.1,
-    "humidity": 57,
-    "windKph": 11.4,
+    "tempC": 7.1,
+    "feelsLikeC": 3.2,
+    "humidity": 56,
+    "windKph": 11,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-20T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T12:51:04.831+08:00",
+    "observedAt": "2026-12-20T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T13:41:43.923+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "董煜：优化民营经济发展环境法治要先行",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-20/10751915.shtml",
-        "publishedAt": "2026-12-20T12:48:57.000+08:00"
+        "title": "今年前11个月泉州对中亚五国进出口值同比增长27.3%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751928.shtml",
+        "publishedAt": "2026-12-20T13:26:39.000+08:00"
       },
       {
-        "title": "冰雪为桥、青春做伴，两岸青年在辽宁感受冰雪魅力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751913.shtml",
-        "publishedAt": "2026-12-20T12:48:41.000+08:00"
+        "title": "搭载全链条自主研发空地互联系统 中国大型客机C919实现空中上网",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751933.shtml",
+        "publishedAt": "2026-12-20T13:25:49.000+08:00"
       },
       {
-        "title": "中国网络视听扬帆出海，赢得全球观众喜爱",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751912.shtml",
-        "publishedAt": "2026-12-20T12:48:03.000+08:00"
+        "title": "可屏蔽安检？多家电商平台销售“藏手机神器”",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-20/10751936.shtml",
+        "publishedAt": "2026-12-20T13:24:57.000+08:00"
       },
       {
-        "title": "宗良：四方面发力激活民营经济活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751909.shtml",
-        "publishedAt": "2026-12-20T12:46:17.000+08:00"
+        "title": "2026年北京TOP游泳国际公开赛开幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751926.shtml",
+        "publishedAt": "2026-12-20T13:23:47.000+08:00"
       },
       {
-        "title": "入境游客实现“双破百” 重庆武隆打造世界知名旅游目的地",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751910.shtml",
-        "publishedAt": "2026-12-20T12:46:07.000+08:00"
+        "title": "陈耀：民营经济发展环境“向优而进”需政府企业双向发力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751922.shtml",
+        "publishedAt": "2026-12-20T13:21:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T12:51:01.274+08:00",
+    "fetchedAt": "2026-12-20T13:41:40.894+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T12:51:02.015+08:00",
+      "fetchedAt": "2026-12-20T13:41:41.560+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 20,
-          "resetAt": "2026-12-20T13:10:04.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-20T18:41:43.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T12:51:02.018+08:00",
+      "fetchedAt": "2026-12-20T13:41:41.563+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T12:51:02.027+08:00",
+      "fetchedAt": "2026-12-20T13:41:41.574+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T12:51:02.028+08:00",
+      "fetchedAt": "2026-12-20T13:41:41.574+08:00",
       "error": "未启用",
       "disabled": true
     }
