@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T23:00:55.956+08:00",
+  "updatedAt": "2026-12-20T23:11:07.088+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-20T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T23:00:55.956+08:00",
+    "fetchedAt": "2026-12-20T23:11:07.089+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+        "publishedAt": "2026-12-20T22:59:15.000+08:00"
+      },
+      {
+        "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+        "publishedAt": "2026-12-20T22:58:57.000+08:00"
+      },
+      {
+        "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+        "publishedAt": "2026-12-20T22:58:33.000+08:00"
+      },
       {
         "title": "内地对澳门送电量突破870亿千瓦时",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "澳门青年范定的甬城“球事”",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
         "publishedAt": "2026-12-20T22:54:19.000+08:00"
-      },
-      {
-        "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
-        "publishedAt": "2026-12-20T21:37:54.000+08:00"
-      },
-      {
-        "title": "“霾”字当选2026年马来西亚年度汉字",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
-        "publishedAt": "2026-12-20T21:35:50.000+08:00"
-      },
-      {
-        "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
-        "publishedAt": "2026-12-20T21:35:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T23:00:53.587+08:00",
+    "fetchedAt": "2026-12-20T23:11:04.755+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-20T23:00:54.329+08:00",
+      "fetchedAt": "2026-12-20T23:11:05.439+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 10,
+          "usedPct": 14,
           "resetAt": "2026-12-21T01:10:03.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 7,
+          "usedPct": 8,
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T23:00:54.332+08:00",
+      "fetchedAt": "2026-12-20T23:11:05.442+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T23:00:54.342+08:00",
+      "fetchedAt": "2026-12-20T23:11:05.453+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T23:00:54.342+08:00",
+      "fetchedAt": "2026-12-20T23:11:05.454+08:00",
       "error": "未启用",
       "disabled": true
     }
