@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T08:50:01.140+08:00",
+  "updatedAt": "2026-12-21T09:00:09.815+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.1,
-    "feelsLikeC": -2.8,
-    "humidity": 75,
-    "windKph": 1.7,
+    "tempC": 0.7,
+    "feelsLikeC": -2.2,
+    "humidity": 72,
+    "windKph": 1.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T08:50:01.140+08:00",
+    "observedAt": "2026-12-21T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T09:00:09.815+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "从创作生产到海外市场 一张小纸片“搓”出一条产业链",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752176.shtml",
+        "publishedAt": "2026-12-21T08:54:33.000+08:00"
+      },
+      {
+        "title": "电子公交站牌为何总“失灵”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752175.shtml",
+        "publishedAt": "2026-12-21T08:51:32.000+08:00"
+      },
+      {
+        "title": "今晨全国多地气温创下半年新低 气温何时回升？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
+        "publishedAt": "2026-12-21T08:51:08.000+08:00"
+      },
+      {
+        "title": "我国大部未来三天以升温为主 中东部降水较少",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
+        "publishedAt": "2026-12-21T08:46:44.000+08:00"
+      },
+      {
         "title": "内蒙古银行股份有限公司原党委书记洪少平被“双开”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752162.shtml",
         "publishedAt": "2026-12-21T08:33:33.000+08:00"
-      },
-      {
-        "title": "西南证券公司原二级专务彭世斌被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752161.shtml",
-        "publishedAt": "2026-12-21T08:32:03.000+08:00"
-      },
-      {
-        "title": "今年累计清理废止地方标准2.2万项——统一大市场建设纵深推进",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752172.shtml",
-        "publishedAt": "2026-12-21T08:31:37.000+08:00"
-      },
-      {
-        "title": "安徽省委巡视组原副厅级巡视专员刘云接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752160.shtml",
-        "publishedAt": "2026-12-21T08:31:25.000+08:00"
-      },
-      {
-        "title": "青岛邮政管理部门依法对虚假“海外直邮”涉事快递企业立案调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752171.shtml",
-        "publishedAt": "2026-12-21T08:26:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T08:49:59.099+08:00",
+    "fetchedAt": "2026-12-21T09:00:08.033+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T08:49:59.857+08:00",
+      "fetchedAt": "2026-12-21T09:00:08.692+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T08:49:59.860+08:00",
+      "fetchedAt": "2026-12-21T09:00:08.694+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T08:49:59.869+08:00",
+      "fetchedAt": "2026-12-21T09:00:08.703+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T08:49:59.870+08:00",
+      "fetchedAt": "2026-12-21T09:00:08.703+08:00",
       "error": "未启用",
       "disabled": true
     }
