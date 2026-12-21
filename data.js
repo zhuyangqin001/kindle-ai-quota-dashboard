@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T07:31:24.191+08:00",
+  "updatedAt": "2026-12-22T07:41:33.959+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T07:31:24.191+08:00",
+    "fetchedAt": "2026-12-22T07:41:33.960+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752669.shtml",
+        "publishedAt": "2026-12-22T07:32:38.000+08:00"
+      },
+      {
+        "title": "严查人车不符、拒载议价！上海出租车网约车新规来了",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752668.shtml",
+        "publishedAt": "2026-12-22T07:29:20.000+08:00"
+      },
+      {
+        "title": "北京冬至日以晴为主最高温4℃ 明后天云量渐增气温先升后降",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752667.shtml",
+        "publishedAt": "2026-12-22T07:26:36.000+08:00"
+      },
+      {
+        "title": "节气物候图鉴：隆冬已至 全国白昼分布地图看冬至日何处夜最长",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752666.shtml",
+        "publishedAt": "2026-12-22T07:24:12.000+08:00"
+      },
+      {
         "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml",
         "publishedAt": "2026-12-22T07:03:18.000+08:00"
-      },
-      {
-        "title": "12月22日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10752664.shtml",
-        "publishedAt": "2026-12-22T06:52:52.000+08:00"
-      },
-      {
-        "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
-        "publishedAt": "2026-12-22T06:42:49.000+08:00"
-      },
-      {
-        "title": "赴一座城学一门艺 非遗手作体验游成为新风尚",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752662.shtml",
-        "publishedAt": "2026-12-22T06:37:35.000+08:00"
-      },
-      {
-        "title": "从“一个人”到“一群人” OPC创业者迎接新考题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752661.shtml",
-        "publishedAt": "2026-12-22T06:33:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T07:31:21.961+08:00",
+    "fetchedAt": "2026-12-22T07:41:31.838+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T07:31:22.675+08:00",
+      "fetchedAt": "2026-12-22T07:41:32.578+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T12:31:23.000+08:00"
+          "resetAt": "2026-12-22T12:41:33.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T07:31:22.678+08:00",
+      "fetchedAt": "2026-12-22T07:41:32.582+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T07:31:22.688+08:00",
+      "fetchedAt": "2026-12-22T07:41:32.591+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T07:31:22.688+08:00",
+      "fetchedAt": "2026-12-22T07:41:32.591+08:00",
       "error": "未启用",
       "disabled": true
     }
