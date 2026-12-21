@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T21:01:10.621+08:00",
+  "updatedAt": "2026-12-21T21:11:18.787+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T21:01:10.621+08:00",
+    "fetchedAt": "2026-12-21T21:11:18.787+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "何立峰会见日本关西经济界访华团",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752518.shtml",
-        "publishedAt": "2026-12-21T20:30:02.000+08:00"
+        "title": "香港与印尼宣布落实印尼盾和离岸人民币双边货币交易框架",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-21/10752524.shtml",
+        "publishedAt": "2026-12-21T21:03:09.000+08:00"
       },
       {
-        "title": "我国商业航天海上发射协同能力不断增强",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752516.shtml",
-        "publishedAt": "2026-12-21T20:11:11.000+08:00"
+        "title": "广东现0℃以下低温天气 广州等地出现冰挂雾凇",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752522.shtml",
+        "publishedAt": "2026-12-21T21:01:50.000+08:00"
       },
       {
-        "title": "中金公司成功举办“固本·拓新”2027年度投资策略会",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752513.shtml",
-        "publishedAt": "2026-12-21T20:09:31.000+08:00"
+        "title": "阿联酋发生卡车与客车相撞事故致12人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752528.shtml",
+        "publishedAt": "2026-12-21T21:00:42.000+08:00"
       },
       {
-        "title": "厦金大桥（厦门段）项目本月底具备通车条件",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214574.shtml",
-        "publishedAt": "2026-12-21T20:01:55.000+08:00"
+        "title": "浙江义乌“羊商品”走俏海内外",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752526.shtml",
+        "publishedAt": "2026-12-21T20:59:32.000+08:00"
       },
       {
-        "title": "法国外长巴罗进入加沙地带",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752514.shtml",
-        "publishedAt": "2026-12-21T19:57:44.000+08:00"
+        "title": "（经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752523.shtml",
+        "publishedAt": "2026-12-21T20:58:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T21:01:08.658+08:00",
+    "fetchedAt": "2026-12-21T21:11:17.391+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T21:01:09.412+08:00",
+      "fetchedAt": "2026-12-21T21:11:17.733+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T21:01:09.415+08:00",
+      "fetchedAt": "2026-12-21T21:11:17.735+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T21:01:09.424+08:00",
+      "fetchedAt": "2026-12-21T21:11:17.739+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T21:01:09.425+08:00",
+      "fetchedAt": "2026-12-21T21:11:17.739+08:00",
       "error": "未启用",
       "disabled": true
     }
