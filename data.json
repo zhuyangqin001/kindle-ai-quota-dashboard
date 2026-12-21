@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-21T21:11:18.787+08:00",
+  "updatedAt": "2026-12-21T21:21:27.130+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 2.6,
     "feelsLikeC": -0.7,
-    "humidity": 81,
-    "windKph": 7.3,
+    "humidity": 80,
+    "windKph": 7.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T21:11:18.787+08:00",
+    "observedAt": "2026-12-21T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T21:21:27.131+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "香港与印尼宣布落实印尼盾和离岸人民币双边货币交易框架",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-21/10752524.shtml",
-        "publishedAt": "2026-12-21T21:03:09.000+08:00"
+        "title": "山东泰安：幼儿园小朋友包饺子迎冬至",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752544.shtml",
+        "publishedAt": "2026-12-21T21:13:57.000+08:00"
       },
       {
-        "title": "广东现0℃以下低温天气 广州等地出现冰挂雾凇",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752522.shtml",
-        "publishedAt": "2026-12-21T21:01:50.000+08:00"
+        "title": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752525.shtml",
+        "publishedAt": "2026-12-21T21:13:07.000+08:00"
       },
       {
-        "title": "阿联酋发生卡车与客车相撞事故致12人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752528.shtml",
-        "publishedAt": "2026-12-21T21:00:42.000+08:00"
+        "title": "张家界雪后初霁：霞光漫峰峦 水墨入山河",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752543.shtml",
+        "publishedAt": "2026-12-21T21:12:57.000+08:00"
       },
       {
-        "title": "浙江义乌“羊商品”走俏海内外",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752526.shtml",
-        "publishedAt": "2026-12-21T20:59:32.000+08:00"
+        "title": "兰州韭黄开镰上市 市民奔赴田间抢冬日“鲜”味",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752538.shtml",
+        "publishedAt": "2026-12-21T21:11:45.000+08:00"
       },
       {
-        "title": "（经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752523.shtml",
-        "publishedAt": "2026-12-21T20:58:00.000+08:00"
+        "title": "中新健康｜股价近期创新高 百济神州总裁拟套现1.7亿",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-21/10752517.shtml",
+        "publishedAt": "2026-12-21T21:09:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T21:11:17.391+08:00",
+    "fetchedAt": "2026-12-21T21:21:24.832+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T21:11:17.733+08:00",
+      "fetchedAt": "2026-12-21T21:21:25.569+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T21:11:17.735+08:00",
+      "fetchedAt": "2026-12-21T21:21:25.572+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T21:11:17.739+08:00",
+      "fetchedAt": "2026-12-21T21:21:25.581+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T21:11:17.739+08:00",
+      "fetchedAt": "2026-12-21T21:21:25.581+08:00",
       "error": "未启用",
       "disabled": true
     }
