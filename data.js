@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T14:45:10.565+08:00",
+  "updatedAt": "2026-12-21T14:55:20.514+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T14:45:10.565+08:00",
+    "fetchedAt": "2026-12-21T14:55:20.514+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "云岭动态第六十六期",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752345.shtml",
-        "publishedAt": "2026-12-21T14:41:03.000+08:00"
+        "title": "12月21日“农产品批发价格200指数”比上周五上升1.26个点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752350.shtml",
+        "publishedAt": "2026-12-21T14:47:15.000+08:00"
       },
       {
-        "title": "以“导师带赚”等为幌子诱导下载 一批高风险App被曝光",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752346.shtml",
-        "publishedAt": "2026-12-21T14:33:28.000+08:00"
+        "title": "9000亿元！重庆外贸进出口创新高",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752351.shtml",
+        "publishedAt": "2026-12-21T14:46:13.000+08:00"
       },
       {
-        "title": "雨林入镜山海越疆 云南两部纪录短片摘亚洲国际电影节金鹮奖",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752342.shtml",
-        "publishedAt": "2026-12-21T14:31:08.000+08:00"
+        "title": "民革宜春市委会举办新党员培训班",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752349.shtml",
+        "publishedAt": "2026-12-21T14:43:13.000+08:00"
       },
       {
-        "title": "银川启动重污染天气黄色Ⅲ级预警 多举措应对污染过程",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752343.shtml",
-        "publishedAt": "2026-12-21T14:30:20.000+08:00"
+        "title": "一杯下午茶，满满科创味",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752348.shtml",
+        "publishedAt": "2026-12-21T14:42:51.000+08:00"
       },
       {
-        "title": "东海之滨七十载，垦荒精神如何滋养一座城？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752335.shtml",
-        "publishedAt": "2026-12-21T14:30:08.000+08:00"
+        "title": "通化市召开全市党外干部座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752347.shtml",
+        "publishedAt": "2026-12-21T14:41:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T14:45:08.613+08:00",
+    "fetchedAt": "2026-12-21T14:55:18.317+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T14:45:09.355+08:00",
+      "fetchedAt": "2026-12-21T14:55:19.010+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T14:45:09.358+08:00",
+      "fetchedAt": "2026-12-21T14:55:19.013+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T14:45:09.367+08:00",
+      "fetchedAt": "2026-12-21T14:55:19.022+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T14:45:09.367+08:00",
+      "fetchedAt": "2026-12-21T14:55:19.023+08:00",
       "error": "未启用",
       "disabled": true
     }
