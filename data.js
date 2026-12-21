@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T19:39:57.777+08:00",
+  "updatedAt": "2026-12-21T19:50:07.337+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.6,
-    "feelsLikeC": 0.6,
-    "humidity": 74,
-    "windKph": 5.5,
+    "tempC": 3.5,
+    "feelsLikeC": 0.4,
+    "humidity": 75,
+    "windKph": 5.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:39:57.777+08:00",
+    "observedAt": "2026-12-21T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T19:50:07.337+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "西藏拉萨：公益沃土育新人 唐卡薪火传高原",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752487.shtml",
-        "publishedAt": "2026-12-21T19:35:07.000+08:00"
+        "title": "香港成立量子金融专家小组 推动量子运算应用于金融业",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-21/10752472.shtml",
+        "publishedAt": "2026-12-21T19:44:54.000+08:00"
       },
       {
-        "title": "中外运动员北京“雪游龙”竞技雪橇世界杯延庆站",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752464.shtml",
-        "publishedAt": "2026-12-21T19:33:09.000+08:00"
+        "title": "首届西北地区科技创新协同发展联席会议在银川举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752496.shtml",
+        "publishedAt": "2026-12-21T19:43:52.000+08:00"
       },
       {
-        "title": "樟树市委统战部（市民宗局）举办宗教领域消防安全知识培训暨应急演练活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752457.shtml",
-        "publishedAt": "2026-12-21T19:33:01.000+08:00"
+        "title": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752500.shtml",
+        "publishedAt": "2026-12-21T19:43:20.000+08:00"
       },
       {
-        "title": "国家大剧院与中央戏剧学院联合制作原创舞剧《徐霞客》首演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752486.shtml",
-        "publishedAt": "2026-12-21T19:31:23.000+08:00"
+        "title": "从“守海疆”到“守人气” 一座浙南小镇的千年转身",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752469.shtml",
+        "publishedAt": "2026-12-21T19:43:10.000+08:00"
       },
       {
-        "title": "西藏技能人才总量达54.35万人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752484.shtml",
-        "publishedAt": "2026-12-21T19:31:13.000+08:00"
+        "title": "《中华考工记》讲述从偃师木偶到机器人智造的千年传奇",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752474.shtml",
+        "publishedAt": "2026-12-21T19:42:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:39:55.695+08:00",
+    "fetchedAt": "2026-12-21T19:50:05.027+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T19:39:56.435+08:00",
+      "fetchedAt": "2026-12-21T19:50:05.738+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T00:39:57.000+08:00"
+          "resetAt": "2026-12-22T00:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:39:56.438+08:00",
+      "fetchedAt": "2026-12-21T19:50:05.741+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T19:39:56.448+08:00",
+      "fetchedAt": "2026-12-21T19:50:05.750+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T19:39:56.448+08:00",
+      "fetchedAt": "2026-12-21T19:50:05.750+08:00",
       "error": "未启用",
       "disabled": true
     }
