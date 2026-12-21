@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:30:26.012+08:00",
+  "updatedAt": "2026-12-22T06:40:35.737+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T06:30:26.012+08:00",
+    "fetchedAt": "2026-12-22T06:40:35.737+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "赴一座城学一门艺 非遗手作体验游成为新风尚",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752662.shtml",
+        "publishedAt": "2026-12-22T06:37:35.000+08:00"
+      },
+      {
+        "title": "从“一个人”到“一群人” OPC创业者迎接新考题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752661.shtml",
+        "publishedAt": "2026-12-22T06:33:42.000+08:00"
+      },
+      {
+        "title": "“一老一小”新方案落地——幼儿园来了两岁娃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752660.shtml",
+        "publishedAt": "2026-12-22T06:28:42.000+08:00"
+      },
+      {
+        "title": "花5000元刷恶意差评 就能逼一家店关门！黑灰产链条如何掐断",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752659.shtml",
+        "publishedAt": "2026-12-22T06:24:38.000+08:00"
+      },
+      {
         "title": "今日冬至 南方实用保暖指南请收好",
         "url": "https://www.chinanews.com.cn/life/2026/12-22/10752658.shtml",
         "publishedAt": "2026-12-22T06:17:55.000+08:00"
-      },
-      {
-        "title": "法国外长巴罗进入加沙地带",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752657.shtml",
-        "publishedAt": "2026-12-22T06:09:59.000+08:00"
-      },
-      {
-        "title": "冰雪微笑曲线丨林海踏雪行 多元体验擦亮冰雪名片",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752653.shtml",
-        "publishedAt": "2026-12-21T23:25:55.000+08:00"
-      },
-      {
-        "title": "何以中国·长城脊梁丨嘉峪关的守护与新生",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752652.shtml",
-        "publishedAt": "2026-12-21T23:19:45.000+08:00"
-      },
-      {
-        "title": "各地用多彩民俗、熟悉味道迎接冬至 祈愿冬日安康、岁岁平安",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752651.shtml",
-        "publishedAt": "2026-12-21T23:14:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T06:30:23.845+08:00",
+    "fetchedAt": "2026-12-22T06:40:33.665+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T06:30:24.571+08:00",
+      "fetchedAt": "2026-12-22T06:40:34.397+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T11:30:25.000+08:00"
+          "resetAt": "2026-12-22T11:40:35.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T06:30:24.574+08:00",
+      "fetchedAt": "2026-12-22T06:40:34.400+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T06:30:24.584+08:00",
+      "fetchedAt": "2026-12-22T06:40:34.410+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T06:30:24.584+08:00",
+      "fetchedAt": "2026-12-22T06:40:34.410+08:00",
       "error": "未启用",
       "disabled": true
     }
