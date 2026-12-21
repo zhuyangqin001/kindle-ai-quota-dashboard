@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T19:29:48.770+08:00",
+  "updatedAt": "2026-12-21T19:39:57.777+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.8,
-    "feelsLikeC": 0.7,
-    "humidity": 73,
-    "windKph": 5.3,
+    "tempC": 3.6,
+    "feelsLikeC": 0.6,
+    "humidity": 74,
+    "windKph": 5.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:29:48.770+08:00",
+    "observedAt": "2026-12-21T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T19:39:57.777+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "安徽省海外综合服务平台上线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752504.shtml",
-        "publishedAt": "2026-12-21T19:24:14.000+08:00"
+        "title": "西藏拉萨：公益沃土育新人 唐卡薪火传高原",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752487.shtml",
+        "publishedAt": "2026-12-21T19:35:07.000+08:00"
       },
       {
-        "title": "浙江能源建设者侧记：一纸师徒约 千里援疆情",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752491.shtml",
-        "publishedAt": "2026-12-21T19:22:28.000+08:00"
+        "title": "中外运动员北京“雪游龙”竞技雪橇世界杯延庆站",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752464.shtml",
+        "publishedAt": "2026-12-21T19:33:09.000+08:00"
       },
       {
-        "title": "中国－中亚外长第七次会晤联合声明",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752445.shtml",
-        "publishedAt": "2026-12-21T19:19:36.000+08:00"
+        "title": "樟树市委统战部（市民宗局）举办宗教领域消防安全知识培训暨应急演练活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752457.shtml",
+        "publishedAt": "2026-12-21T19:33:01.000+08:00"
       },
       {
-        "title": "福建仙游：萌娃搓汤圆迎冬节",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752479.shtml",
-        "publishedAt": "2026-12-21T19:19:16.000+08:00"
+        "title": "国家大剧院与中央戏剧学院联合制作原创舞剧《徐霞客》首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752486.shtml",
+        "publishedAt": "2026-12-21T19:31:23.000+08:00"
       },
       {
-        "title": "8352吨！再度刷新全球单次绿醇加注量纪录，上海电气洮南项目已实现长周期连续稳定运行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752508.shtml",
-        "publishedAt": "2026-12-21T19:18:44.000+08:00"
+        "title": "西藏技能人才总量达54.35万人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752484.shtml",
+        "publishedAt": "2026-12-21T19:31:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:29:46.792+08:00",
+    "fetchedAt": "2026-12-21T19:39:55.695+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T19:29:47.537+08:00",
+      "fetchedAt": "2026-12-21T19:39:56.435+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T00:29:48.000+08:00"
+          "resetAt": "2026-12-22T00:39:57.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:29:47.540+08:00",
+      "fetchedAt": "2026-12-21T19:39:56.438+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T19:29:47.550+08:00",
+      "fetchedAt": "2026-12-21T19:39:56.448+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T19:29:47.550+08:00",
+      "fetchedAt": "2026-12-21T19:39:56.448+08:00",
       "error": "未启用",
       "disabled": true
     }
