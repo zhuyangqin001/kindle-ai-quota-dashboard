@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-21T23:23:25.640+08:00",
+  "updatedAt": "2026-12-21T23:33:39.884+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 2,
-    "feelsLikeC": -1.5,
+    "feelsLikeC": -1.6,
     "humidity": 78,
-    "windKph": 7.8,
+    "windKph": 8.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T23:23:25.640+08:00",
+    "observedAt": "2026-12-21T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T23:33:39.884+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冰雪微笑曲线丨林海踏雪行 多元体验擦亮冰雪名片",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752653.shtml",
+        "publishedAt": "2026-12-21T23:25:55.000+08:00"
+      },
       {
         "title": "何以中国·长城脊梁丨嘉峪关的守护与新生",
         "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752652.shtml",
@@ -38,14 +43,9 @@
         "title": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
         "publishedAt": "2026-12-21T23:08:08.000+08:00"
-      },
-      {
-        "title": "日本长崎市民团体举行集会 反对安保政策转向",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752648.shtml",
-        "publishedAt": "2026-12-21T23:03:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T23:23:22.844+08:00",
+    "fetchedAt": "2026-12-21T23:33:35.205+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T23:23:23.567+08:00",
+      "fetchedAt": "2026-12-21T23:33:35.940+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T23:23:23.570+08:00",
+      "fetchedAt": "2026-12-21T23:33:35.943+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T23:23:23.578+08:00",
+      "fetchedAt": "2026-12-21T23:33:35.952+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T23:23:23.578+08:00",
+      "fetchedAt": "2026-12-21T23:33:35.953+08:00",
       "error": "未启用",
       "disabled": true
     }
