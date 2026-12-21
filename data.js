@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T18:49:13.059+08:00",
+  "updatedAt": "2026-12-21T18:59:21.841+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T18:49:13.059+08:00",
+    "fetchedAt": "2026-12-21T18:59:21.842+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "新年临近 哈萨克斯坦多措并举稳定食品价格",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752499.shtml",
+        "publishedAt": "2026-12-21T18:52:08.000+08:00"
+      },
+      {
+        "title": "韩国国防部：韩美双方从未讨论驻韩美军撤离或裁员",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752488.shtml",
+        "publishedAt": "2026-12-21T18:48:50.000+08:00"
+      },
+      {
+        "title": "各地“硬核”除冰雪刷屏 科技创新为城市治理提速",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752437.shtml",
+        "publishedAt": "2026-12-21T18:44:20.000+08:00"
+      },
+      {
+        "title": "从安置点到展销会：一车农畜产品，载着板房里的年味",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752412.shtml",
+        "publishedAt": "2026-12-21T18:41:02.000+08:00"
+      },
+      {
         "title": "稳菜价、保供给 多方合力守护百姓“菜篮子”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752395.shtml",
         "publishedAt": "2026-12-21T18:38:39.000+08:00"
-      },
-      {
-        "title": "近悦远来 同心新乡侨",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752447.shtml",
-        "publishedAt": "2026-12-21T18:37:47.000+08:00"
-      },
-      {
-        "title": "江苏省党外知识分子联谊会五届一次会员代表大会在宁召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752446.shtml",
-        "publishedAt": "2026-12-21T18:34:49.000+08:00"
-      },
-      {
-        "title": "习近平听取岑浩辉述职报告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752471.shtml",
-        "publishedAt": "2026-12-21T18:30:57.000+08:00"
-      },
-      {
-        "title": "安博会给江苏徐州带来了什么？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752441.shtml",
-        "publishedAt": "2026-12-21T18:30:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T18:49:11.215+08:00",
+    "fetchedAt": "2026-12-21T18:59:19.722+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T18:49:11.964+08:00",
+      "fetchedAt": "2026-12-21T18:59:20.450+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T23:49:12.000+08:00"
+          "resetAt": "2026-12-21T23:59:21.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T18:49:11.967+08:00",
+      "fetchedAt": "2026-12-21T18:59:20.453+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T18:49:11.976+08:00",
+      "fetchedAt": "2026-12-21T18:59:20.462+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T18:49:11.977+08:00",
+      "fetchedAt": "2026-12-21T18:59:20.463+08:00",
       "error": "未启用",
       "disabled": true
     }
