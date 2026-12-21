@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T09:00:09.815+08:00",
+  "updatedAt": "2026-12-21T09:10:18.739+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T09:00:09.815+08:00",
+    "fetchedAt": "2026-12-21T09:10:18.739+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "南方多地气温仍显著偏低 新疆北部有明显降雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752178.shtml",
+        "publishedAt": "2026-12-21T09:02:35.000+08:00"
+      },
+      {
+        "title": "财政加力，民生这个底兜得更牢",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752179.shtml",
+        "publishedAt": "2026-12-21T08:59:51.000+08:00"
+      },
+      {
+        "title": "涵养克制使用AI的能力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752177.shtml",
+        "publishedAt": "2026-12-21T08:54:39.000+08:00"
+      },
       {
         "title": "从创作生产到海外市场 一张小纸片“搓”出一条产业链",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752176.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "电子公交站牌为何总“失灵”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752175.shtml",
         "publishedAt": "2026-12-21T08:51:32.000+08:00"
-      },
-      {
-        "title": "今晨全国多地气温创下半年新低 气温何时回升？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
-        "publishedAt": "2026-12-21T08:51:08.000+08:00"
-      },
-      {
-        "title": "我国大部未来三天以升温为主 中东部降水较少",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
-        "publishedAt": "2026-12-21T08:46:44.000+08:00"
-      },
-      {
-        "title": "内蒙古银行股份有限公司原党委书记洪少平被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752162.shtml",
-        "publishedAt": "2026-12-21T08:33:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T09:00:08.033+08:00",
+    "fetchedAt": "2026-12-21T09:10:16.844+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T09:00:08.692+08:00",
+      "fetchedAt": "2026-12-21T09:10:17.589+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T09:00:08.694+08:00",
+      "fetchedAt": "2026-12-21T09:10:17.592+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T09:00:08.703+08:00",
+      "fetchedAt": "2026-12-21T09:10:17.602+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T09:00:08.703+08:00",
+      "fetchedAt": "2026-12-21T09:10:17.602+08:00",
       "error": "未启用",
       "disabled": true
     }
