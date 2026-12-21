@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T14:14:43.331+08:00",
+  "updatedAt": "2026-12-21T14:24:52.392+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.5,
-    "feelsLikeC": 4.7,
+    "tempC": 8.6,
+    "feelsLikeC": 4.9,
     "humidity": 45,
-    "windKph": 8.3,
+    "windKph": 8.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T14:14:43.331+08:00",
+    "observedAt": "2026-12-21T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T14:24:52.392+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国成功发射卫星互联网低轨32组卫星",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214542.shtml",
+        "publishedAt": "2026-12-21T14:12:56.000+08:00"
+      },
       {
         "title": "记者暗访揭开免费AI训练营套路：“一边上课，一边是缴不完的费用”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752336.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "《江西红色基因传承先行区建设发展报告（2026）》发布 系统总结成效",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752325.shtml",
         "publishedAt": "2026-12-21T13:50:23.000+08:00"
-      },
-      {
-        "title": "广州北部滨水夜游新篇启幕 大湾区增一处滨水夜游新地标",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-21/10752323.shtml",
-        "publishedAt": "2026-12-21T13:49:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T14:14:41.329+08:00",
+    "fetchedAt": "2026-12-21T14:24:50.374+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T14:14:42.067+08:00",
+      "fetchedAt": "2026-12-21T14:24:51.116+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T14:14:42.070+08:00",
+      "fetchedAt": "2026-12-21T14:24:51.120+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T14:14:42.079+08:00",
+      "fetchedAt": "2026-12-21T14:24:51.129+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T14:14:42.080+08:00",
+      "fetchedAt": "2026-12-21T14:24:51.130+08:00",
       "error": "未启用",
       "disabled": true
     }
