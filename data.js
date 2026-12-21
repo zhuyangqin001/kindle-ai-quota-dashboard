@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T11:22:12.700+08:00",
+  "updatedAt": "2026-12-21T11:32:21.106+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.6,
-    "feelsLikeC": 2.8,
-    "humidity": 52,
-    "windKph": 3.1,
+    "tempC": 6,
+    "feelsLikeC": 3.2,
+    "humidity": 51,
+    "windKph": 3.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T11:22:12.700+08:00",
+    "observedAt": "2026-12-21T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T11:32:21.106+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新华述评丨中国大市场 潜力如何变势能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752266.shtml",
-        "publishedAt": "2026-12-21T11:04:19.000+08:00"
+        "title": "中国怒江皮划艇野水国际公开赛在泸水举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752271.shtml",
+        "publishedAt": "2026-12-21T11:26:18.000+08:00"
       },
       {
-        "title": "世界银行上调2026年中国经济增速预期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752269.shtml",
-        "publishedAt": "2026-12-21T11:03:03.000+08:00"
+        "title": "银川新装备制造产业连续5年两位数增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752272.shtml",
+        "publishedAt": "2026-12-21T11:26:10.000+08:00"
       },
       {
-        "title": "11月中国绿证价格指数环比上涨21.8%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752263.shtml",
-        "publishedAt": "2026-12-21T10:59:18.000+08:00"
+        "title": "比利时历史文化名城布鲁日流光溢彩迎接圣诞节",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214522.shtml",
+        "publishedAt": "2026-12-21T11:24:31.000+08:00"
       },
       {
-        "title": "上海嘉定推出“五位一体”为侨服务体系 护航海归人才扎根创业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752257.shtml",
-        "publishedAt": "2026-12-21T10:55:30.000+08:00"
+        "title": "在冰天雪地中书写共同富裕新篇章",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752256.shtml",
+        "publishedAt": "2026-12-21T11:24:26.000+08:00"
       },
       {
-        "title": "美食文旅节目《三餐四季》带观众赴一场有滋有味的江南之约",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752261.shtml",
-        "publishedAt": "2026-12-21T10:54:38.000+08:00"
+        "title": "一人公司，不等于一个人的成功",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752281.shtml",
+        "publishedAt": "2026-12-21T11:23:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T11:22:10.700+08:00",
+    "fetchedAt": "2026-12-21T11:32:19.155+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T11:22:11.433+08:00",
+      "fetchedAt": "2026-12-21T11:32:19.876+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T11:22:11.436+08:00",
+      "fetchedAt": "2026-12-21T11:32:19.878+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T11:22:11.445+08:00",
+      "fetchedAt": "2026-12-21T11:32:19.884+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T11:22:11.446+08:00",
+      "fetchedAt": "2026-12-21T11:32:19.884+08:00",
       "error": "未启用",
       "disabled": true
     }
