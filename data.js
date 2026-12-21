@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T11:01:55.071+08:00",
+  "updatedAt": "2026-12-21T11:12:03.756+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T11:01:55.071+08:00",
+    "fetchedAt": "2026-12-21T11:12:03.756+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "世界银行上调2026年中国经济增速预期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752269.shtml",
+        "publishedAt": "2026-12-21T11:03:03.000+08:00"
+      },
+      {
+        "title": "11月中国绿证价格指数环比上涨21.8%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752263.shtml",
+        "publishedAt": "2026-12-21T10:59:18.000+08:00"
+      },
       {
         "title": "上海嘉定推出“五位一体”为侨服务体系 护航海归人才扎根创业",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752257.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "日本正抛弃和平国家理念，滑向军事扩张路线”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752252.shtml",
         "publishedAt": "2026-12-21T10:54:36.000+08:00"
-      },
-      {
-        "title": "经济日报编辑部：深刻理解“把准经济工作正确政治方向”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752226.shtml",
-        "publishedAt": "2026-12-21T10:52:56.000+08:00"
-      },
-      {
-        "title": "中国以自身高质量发展为世界提供稳定性",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752242.shtml",
-        "publishedAt": "2026-12-21T10:49:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T11:01:53.039+08:00",
+    "fetchedAt": "2026-12-21T11:12:01.913+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T11:01:53.770+08:00",
+      "fetchedAt": "2026-12-21T11:12:02.613+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 15,
-          "resetAt": "2026-12-21T13:34:43.000+08:00"
+          "resetAt": "2026-12-21T13:34:42.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:53.773+08:00",
+      "fetchedAt": "2026-12-21T11:12:02.615+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T11:01:53.782+08:00",
+      "fetchedAt": "2026-12-21T11:12:02.625+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T11:01:53.783+08:00",
+      "fetchedAt": "2026-12-21T11:12:02.626+08:00",
       "error": "未启用",
       "disabled": true
     }
