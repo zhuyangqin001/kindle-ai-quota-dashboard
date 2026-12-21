@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T18:18:42.380+08:00",
+  "updatedAt": "2026-12-21T18:28:55.245+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T18:18:42.380+08:00",
+    "fetchedAt": "2026-12-21T18:28:55.245+08:00",
     "error": null
   },
   "news": {
@@ -30,7 +30,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-21T18:05:47.000+08:00"
       },
       {
-        "title": "十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职",
+        "title": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752448.shtml",
         "publishedAt": "2026-12-21T18:01:39.000+08:00"
       },
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-21T17:51:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T18:18:40.244+08:00",
+    "fetchedAt": "2026-12-21T18:28:49.265+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T18:18:40.979+08:00",
+      "fetchedAt": "2026-12-21T18:28:50.009+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T18:18:40.982+08:00",
+      "fetchedAt": "2026-12-21T18:28:50.012+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T18:18:40.993+08:00",
+      "fetchedAt": "2026-12-21T18:28:50.022+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T18:18:40.993+08:00",
+      "fetchedAt": "2026-12-21T18:28:50.022+08:00",
       "error": "未启用",
       "disabled": true
     }
