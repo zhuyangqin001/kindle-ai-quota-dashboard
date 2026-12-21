@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T21:21:27.130+08:00",
+  "updatedAt": "2026-12-21T21:31:36.182+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 2.6,
-    "feelsLikeC": -0.7,
-    "humidity": 80,
-    "windKph": 7.6,
+    "feelsLikeC": -0.8,
+    "humidity": 79,
+    "windKph": 7.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T21:21:27.131+08:00",
+    "observedAt": "2026-12-21T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T21:31:36.182+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "山东泰安：幼儿园小朋友包饺子迎冬至",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752544.shtml",
-        "publishedAt": "2026-12-21T21:13:57.000+08:00"
+        "title": "何立峰会见日本关西经济界访华团",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752591.shtml",
+        "publishedAt": "2026-12-21T21:29:46.000+08:00"
       },
       {
-        "title": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752525.shtml",
-        "publishedAt": "2026-12-21T21:13:07.000+08:00"
+        "title": "直播海报：解锁冬至南北“食差” 美味又“消寒”！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752597.shtml",
+        "publishedAt": "2026-12-21T21:29:34.000+08:00"
       },
       {
-        "title": "张家界雪后初霁：霞光漫峰峦 水墨入山河",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752543.shtml",
-        "publishedAt": "2026-12-21T21:12:57.000+08:00"
+        "title": "习近平听取李家超述职报告",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214577.shtml",
+        "publishedAt": "2026-12-21T21:29:08.000+08:00"
       },
       {
-        "title": "兰州韭黄开镰上市 市民奔赴田间抢冬日“鲜”味",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752538.shtml",
-        "publishedAt": "2026-12-21T21:11:45.000+08:00"
+        "title": "王毅：中国中亚合作成色越来越足",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752584.shtml",
+        "publishedAt": "2026-12-21T21:28:16.000+08:00"
       },
       {
-        "title": "中新健康｜股价近期创新高 百济神州总裁拟套现1.7亿",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-21/10752517.shtml",
-        "publishedAt": "2026-12-21T21:09:55.000+08:00"
+        "title": "王毅：开创中国—中亚命运共同体更加美好的明天",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752583.shtml",
+        "publishedAt": "2026-12-21T21:27:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T21:21:24.832+08:00",
+    "fetchedAt": "2026-12-21T21:31:34.023+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T21:21:25.569+08:00",
+      "fetchedAt": "2026-12-21T21:31:34.750+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T21:21:25.572+08:00",
+      "fetchedAt": "2026-12-21T21:31:34.753+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T21:21:25.581+08:00",
+      "fetchedAt": "2026-12-21T21:31:34.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T21:21:25.581+08:00",
+      "fetchedAt": "2026-12-21T21:31:34.763+08:00",
       "error": "未启用",
       "disabled": true
     }
