@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T10:01:01.697+08:00",
+  "updatedAt": "2026-12-21T10:11:10.388+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.1,
-    "feelsLikeC": 0.4,
-    "humidity": 61,
-    "windKph": 0.3,
-    "windDir": "西北风",
+    "tempC": 3.2,
+    "feelsLikeC": 0.5,
+    "humidity": 63,
+    "windKph": 1.3,
+    "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T10:01:01.698+08:00",
+    "fetchedAt": "2026-12-21T10:11:10.388+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山西省人大常委会原副主任岳普煜被提起公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752220.shtml",
+        "publishedAt": "2026-12-21T10:01:31.000+08:00"
+      },
       {
         "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "数据要素如何成为企业发展新资源？专家浙江绍兴对话",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752212.shtml",
         "publishedAt": "2026-12-21T09:52:22.000+08:00"
-      },
-      {
-        "title": "福建莆仙戏沿袭千年 田间地头出“好戏”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752216.shtml",
-        "publishedAt": "2026-12-21T09:51:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T10:00:59.819+08:00",
+    "fetchedAt": "2026-12-21T10:11:08.633+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T10:01:00.547+08:00",
+      "fetchedAt": "2026-12-21T10:11:09.280+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:00.550+08:00",
+      "fetchedAt": "2026-12-21T10:11:09.281+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T10:01:00.559+08:00",
+      "fetchedAt": "2026-12-21T10:11:09.286+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T10:01:00.560+08:00",
+      "fetchedAt": "2026-12-21T10:11:09.286+08:00",
       "error": "未启用",
       "disabled": true
     }
