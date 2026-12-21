@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T23:13:14.407+08:00",
+  "updatedAt": "2026-12-21T23:23:25.640+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.1,
-    "feelsLikeC": -1.3,
+    "tempC": 2,
+    "feelsLikeC": -1.5,
     "humidity": 78,
-    "windKph": 7.4,
+    "windKph": 7.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T23:13:14.407+08:00",
+    "observedAt": "2026-12-21T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T23:23:25.640+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "何以中国·长城脊梁丨嘉峪关的守护与新生",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752652.shtml",
+        "publishedAt": "2026-12-21T23:19:45.000+08:00"
+      },
+      {
+        "title": "各地用多彩民俗、熟悉味道迎接冬至 祈愿冬日安康、岁岁平安",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752651.shtml",
+        "publishedAt": "2026-12-21T23:14:43.000+08:00"
+      },
+      {
+        "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml",
+        "publishedAt": "2026-12-21T23:11:29.000+08:00"
+      },
+      {
+        "title": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
+        "publishedAt": "2026-12-21T23:08:08.000+08:00"
+      },
+      {
         "title": "日本长崎市民团体举行集会 反对安保政策转向",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752648.shtml",
         "publishedAt": "2026-12-21T23:03:00.000+08:00"
-      },
-      {
-        "title": "【世界说】日本军事扩张与历史修正暗流交织 专家警告：其动向正侵蚀亚洲互信",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752647.shtml",
-        "publishedAt": "2026-12-21T23:00:04.000+08:00"
-      },
-      {
-        "title": "意大利学者：海南自贸港封关首年跑出加速度",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml",
-        "publishedAt": "2026-12-21T22:58:00.000+08:00"
-      },
-      {
-        "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml",
-        "publishedAt": "2026-12-21T22:56:06.000+08:00"
-      },
-      {
-        "title": "中安时评 | “数”说丰收·2026新成就：百姓餐桌从“吃得饱”到“吃得好”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752644.shtml",
-        "publishedAt": "2026-12-21T22:51:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T23:13:11.718+08:00",
+    "fetchedAt": "2026-12-21T23:23:22.844+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T23:13:12.408+08:00",
+      "fetchedAt": "2026-12-21T23:23:23.567+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 88,
-          "resetAt": "2026-12-22T01:26:00.000+08:00"
+          "resetAt": "2026-12-22T01:25:59.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T23:13:12.411+08:00",
+      "fetchedAt": "2026-12-21T23:23:23.570+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T23:13:12.419+08:00",
+      "fetchedAt": "2026-12-21T23:23:23.578+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T23:13:12.420+08:00",
+      "fetchedAt": "2026-12-21T23:23:23.578+08:00",
       "error": "未启用",
       "disabled": true
     }
