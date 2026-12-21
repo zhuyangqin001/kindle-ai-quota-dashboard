@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T06:20:16.062+08:00",
+  "updatedAt": "2026-12-22T06:30:26.012+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0,
-    "feelsLikeC": -3.4,
-    "humidity": 85,
-    "windKph": 6.5,
+    "tempC": -0.2,
+    "feelsLikeC": -3.5,
+    "humidity": 86,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T06:20:16.063+08:00",
+    "observedAt": "2026-12-22T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T06:30:26.012+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "今日冬至 南方实用保暖指南请收好",
+        "url": "https://www.chinanews.com.cn/life/2026/12-22/10752658.shtml",
+        "publishedAt": "2026-12-22T06:17:55.000+08:00"
+      },
       {
         "title": "法国外长巴罗进入加沙地带",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752657.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "各地用多彩民俗、熟悉味道迎接冬至 祈愿冬日安康、岁岁平安",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752651.shtml",
         "publishedAt": "2026-12-21T23:14:43.000+08:00"
-      },
-      {
-        "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml",
-        "publishedAt": "2026-12-21T23:11:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T06:20:13.837+08:00",
+    "fetchedAt": "2026-12-22T06:30:23.845+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T06:20:14.567+08:00",
+      "fetchedAt": "2026-12-22T06:30:24.571+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T11:20:15.000+08:00"
+          "resetAt": "2026-12-22T11:30:25.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T06:20:14.571+08:00",
+      "fetchedAt": "2026-12-22T06:30:24.574+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T06:20:14.580+08:00",
+      "fetchedAt": "2026-12-22T06:30:24.584+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T06:20:14.581+08:00",
+      "fetchedAt": "2026-12-22T06:30:24.584+08:00",
       "error": "未启用",
       "disabled": true
     }
