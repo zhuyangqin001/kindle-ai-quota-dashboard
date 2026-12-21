@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T14:24:52.392+08:00",
+  "updatedAt": "2026-12-21T14:35:01.501+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.6,
+    "tempC": 8.7,
     "feelsLikeC": 4.9,
-    "humidity": 45,
-    "windKph": 8.4,
+    "humidity": 44,
+    "windKph": 8.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T14:24:52.392+08:00",
+    "observedAt": "2026-12-21T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T14:35:01.501+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国成功发射卫星互联网低轨32组卫星",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214542.shtml",
-        "publishedAt": "2026-12-21T14:12:56.000+08:00"
+        "title": "雨林入镜山海越疆 云南两部纪录短片摘亚洲国际电影节金鹮奖",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752342.shtml",
+        "publishedAt": "2026-12-21T14:31:08.000+08:00"
       },
       {
-        "title": "记者暗访揭开免费AI训练营套路：“一边上课，一边是缴不完的费用”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752336.shtml",
-        "publishedAt": "2026-12-21T14:10:05.000+08:00"
+        "title": "银川启动重污染天气黄色Ⅲ级预警 多举措应对污染过程",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752343.shtml",
+        "publishedAt": "2026-12-21T14:30:20.000+08:00"
       },
       {
-        "title": "贵州：雾凇裹群山 景美如画卷",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752313.shtml",
-        "publishedAt": "2026-12-21T14:03:44.000+08:00"
+        "title": "东海之滨七十载，垦荒精神如何滋养一座城？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752335.shtml",
+        "publishedAt": "2026-12-21T14:30:08.000+08:00"
       },
       {
-        "title": "街巷变“画册”，村庄成“会客厅” 一个多民族村庄如何被旅游改写",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752330.shtml",
-        "publishedAt": "2026-12-21T13:51:57.000+08:00"
+        "title": "从扎根乡土到走出国门，河南这个“城”如何成就甜蜜事业？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752334.shtml",
+        "publishedAt": "2026-12-21T14:28:34.000+08:00"
       },
       {
-        "title": "《江西红色基因传承先行区建设发展报告（2026）》发布 系统总结成效",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752325.shtml",
-        "publishedAt": "2026-12-21T13:50:23.000+08:00"
+        "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752333.shtml",
+        "publishedAt": "2026-12-21T14:27:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T14:24:50.374+08:00",
+    "fetchedAt": "2026-12-21T14:34:59.592+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T14:24:51.116+08:00",
+      "fetchedAt": "2026-12-21T14:35:00.316+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T14:24:51.120+08:00",
+      "fetchedAt": "2026-12-21T14:35:00.320+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T14:24:51.129+08:00",
+      "fetchedAt": "2026-12-21T14:35:00.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T14:24:51.130+08:00",
+      "fetchedAt": "2026-12-21T14:35:00.329+08:00",
       "error": "未启用",
       "disabled": true
     }
