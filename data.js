@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T12:12:56.650+08:00",
+  "updatedAt": "2026-12-21T12:23:06.095+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.6,
-    "feelsLikeC": 3.8,
-    "humidity": 50,
-    "windKph": 5,
+    "tempC": 6.9,
+    "feelsLikeC": 4.1,
+    "humidity": 49,
+    "windKph": 5.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T12:12:56.650+08:00",
+    "observedAt": "2026-12-21T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T12:23:06.095+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "第四届印尼—中国青年论坛在雅加达举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752265.shtml",
+        "publishedAt": "2026-12-21T12:16:33.000+08:00"
+      },
       {
         "title": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752298.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "我国多地度过今冬来最冷清晨 本周中后期还将有寒潮来袭",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752294.shtml",
         "publishedAt": "2026-12-21T11:48:20.000+08:00"
-      },
-      {
-        "title": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752276.shtml",
-        "publishedAt": "2026-12-21T11:40:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T12:12:54.744+08:00",
+    "fetchedAt": "2026-12-21T12:23:04.227+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T12:12:55.475+08:00",
+      "fetchedAt": "2026-12-21T12:23:04.960+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T12:12:55.478+08:00",
+      "fetchedAt": "2026-12-21T12:23:04.964+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T12:12:55.486+08:00",
+      "fetchedAt": "2026-12-21T12:23:04.973+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T12:12:55.487+08:00",
+      "fetchedAt": "2026-12-21T12:23:04.973+08:00",
       "error": "未启用",
       "disabled": true
     }
