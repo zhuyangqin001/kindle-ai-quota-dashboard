@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T06:10:05.758+08:00",
+  "updatedAt": "2026-12-22T06:20:16.062+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.1,
+    "tempC": 0,
     "feelsLikeC": -3.4,
     "humidity": 85,
-    "windKph": 7.1,
+    "windKph": 6.5,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T06:10:05.758+08:00",
+    "observedAt": "2026-12-22T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T06:20:16.063+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "法国外长巴罗进入加沙地带",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752657.shtml",
+        "publishedAt": "2026-12-22T06:09:59.000+08:00"
+      },
       {
         "title": "冰雪微笑曲线丨林海踏雪行 多元体验擦亮冰雪名片",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752653.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml",
         "publishedAt": "2026-12-21T23:11:29.000+08:00"
-      },
-      {
-        "title": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
-        "publishedAt": "2026-12-21T23:08:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T06:10:03.650+08:00",
+    "fetchedAt": "2026-12-22T06:20:13.837+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T06:10:04.371+08:00",
+      "fetchedAt": "2026-12-22T06:20:14.567+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T11:10:05.000+08:00"
+          "resetAt": "2026-12-22T11:20:15.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T06:10:04.375+08:00",
+      "fetchedAt": "2026-12-22T06:20:14.571+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T06:10:04.384+08:00",
+      "fetchedAt": "2026-12-22T06:20:14.580+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T06:10:04.384+08:00",
+      "fetchedAt": "2026-12-22T06:20:14.581+08:00",
       "error": "未启用",
       "disabled": true
     }
