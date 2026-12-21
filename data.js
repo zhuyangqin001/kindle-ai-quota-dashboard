@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T17:38:02.741+08:00",
+  "updatedAt": "2026-12-21T17:48:12.178+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.7,
-    "feelsLikeC": 2.7,
-    "humidity": 63,
-    "windKph": 5,
-    "windDir": "东北风",
+    "tempC": 5.3,
+    "feelsLikeC": 2.1,
+    "humidity": 64,
+    "windKph": 5.6,
+    "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T17:38:02.741+08:00",
+    "observedAt": "2026-12-21T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T17:48:12.178+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "辽宁省沈阳市人力资源和社会保障局原二级巡视员张剑光被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752440.shtml",
+        "publishedAt": "2026-12-21T17:36:42.000+08:00"
+      },
       {
         "title": "北京发布专项指引推动京津冀共建协同创新联合体",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752434.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "我国消费品品种总量超2.6亿 2026年新增2465.3万款",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752436.shtml",
         "publishedAt": "2026-12-21T17:22:57.000+08:00"
-      },
-      {
-        "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
-        "publishedAt": "2026-12-21T17:14:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T17:38:00.556+08:00",
+    "fetchedAt": "2026-12-21T17:48:09.781+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T17:38:01.303+08:00",
+      "fetchedAt": "2026-12-21T17:48:10.511+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T17:38:01.306+08:00",
+      "fetchedAt": "2026-12-21T17:48:10.514+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T17:38:01.316+08:00",
+      "fetchedAt": "2026-12-21T17:48:10.523+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T17:38:01.316+08:00",
+      "fetchedAt": "2026-12-21T17:48:10.524+08:00",
       "error": "未启用",
       "disabled": true
     }
