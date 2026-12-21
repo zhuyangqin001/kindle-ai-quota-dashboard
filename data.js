@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T12:53:32.898+08:00",
+  "updatedAt": "2026-12-21T13:03:41.598+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.4,
-    "feelsLikeC": 4.4,
-    "humidity": 49,
-    "windKph": 6.4,
+    "tempC": 7.6,
+    "feelsLikeC": 4.5,
+    "humidity": 48,
+    "windKph": 6.9,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T12:53:32.898+08:00",
+    "observedAt": "2026-12-21T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T13:03:41.598+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多个跨省定制大巴“重启” 持续探索转型",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752307.shtml",
+        "publishedAt": "2026-12-21T12:49:07.000+08:00"
+      },
       {
         "title": "冬至进补 你补对了吗？",
         "url": "https://www.chinanews.com.cn/jk/2026/12-21/10752306.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "严打医保诈骗 上海警方查获万余盒“回流药”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml",
         "publishedAt": "2026-12-21T12:22:06.000+08:00"
-      },
-      {
-        "title": "A股午评：三大指数集体收涨，近4700只个股飘红",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752302.shtml",
-        "publishedAt": "2026-12-21T12:18:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T12:53:31.003+08:00",
+    "fetchedAt": "2026-12-21T13:03:39.707+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T12:53:31.754+08:00",
+      "fetchedAt": "2026-12-21T13:03:40.446+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 26,
-          "resetAt": "2026-12-21T13:34:43.000+08:00"
+          "resetAt": "2026-12-21T13:34:42.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T12:53:31.757+08:00",
+      "fetchedAt": "2026-12-21T13:03:40.449+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T12:53:31.766+08:00",
+      "fetchedAt": "2026-12-21T13:03:40.459+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T12:53:31.766+08:00",
+      "fetchedAt": "2026-12-21T13:03:40.459+08:00",
       "error": "未启用",
       "disabled": true
     }
