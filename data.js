@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T10:11:10.388+08:00",
+  "updatedAt": "2026-12-21T10:21:19.286+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.2,
-    "feelsLikeC": 0.5,
-    "humidity": 63,
-    "windKph": 1.3,
+    "tempC": 3.8,
+    "feelsLikeC": 1,
+    "humidity": 60,
+    "windKph": 1.1,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T10:11:10.388+08:00",
+    "observedAt": "2026-12-21T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T10:21:19.286+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "为规范携宠消费服务 中消协等联合发出倡议",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752224.shtml",
+        "publishedAt": "2026-12-21T10:14:20.000+08:00"
+      },
+      {
+        "title": "我国中东部现近两年来最强低温雨雪冰冻过程 多地降水量破极值",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752227.shtml",
+        "publishedAt": "2026-12-21T10:12:56.000+08:00"
+      },
       {
         "title": "山西省人大常委会原副主任岳普煜被提起公诉",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752220.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "利明光：以诚信共建行业生态，打造客户信赖寿险服务",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752208.shtml",
         "publishedAt": "2026-12-21T09:54:08.000+08:00"
-      },
-      {
-        "title": "浙江一座“有矿”的城市，正在低调爆发｜这座城市有点东西",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-21/10752218.shtml",
-        "publishedAt": "2026-12-21T09:53:44.000+08:00"
-      },
-      {
-        "title": "数据要素如何成为企业发展新资源？专家浙江绍兴对话",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752212.shtml",
-        "publishedAt": "2026-12-21T09:52:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T10:11:08.633+08:00",
+    "fetchedAt": "2026-12-21T10:21:17.119+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T10:11:09.280+08:00",
+      "fetchedAt": "2026-12-21T10:21:17.855+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T10:11:09.281+08:00",
+      "fetchedAt": "2026-12-21T10:21:17.858+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T10:11:09.286+08:00",
+      "fetchedAt": "2026-12-21T10:21:17.868+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T10:11:09.286+08:00",
+      "fetchedAt": "2026-12-21T10:21:17.868+08:00",
       "error": "未启用",
       "disabled": true
     }
