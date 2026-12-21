@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T17:27:53.634+08:00",
+  "updatedAt": "2026-12-21T17:38:02.741+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.2,
-    "feelsLikeC": 3.2,
-    "humidity": 61,
-    "windKph": 4.7,
+    "tempC": 5.7,
+    "feelsLikeC": 2.7,
+    "humidity": 63,
+    "windKph": 5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T17:27:53.634+08:00",
+    "observedAt": "2026-12-21T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T17:38:02.741+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "北京发布专项指引推动京津冀共建协同创新联合体",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752434.shtml",
+        "publishedAt": "2026-12-21T17:27:11.000+08:00"
+      },
+      {
+        "title": "甘肃会宁地震次生地质灾害排查完成",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752438.shtml",
+        "publishedAt": "2026-12-21T17:26:15.000+08:00"
+      },
+      {
+        "title": "群众的满意度感受度是一把尺子",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752409.shtml",
+        "publishedAt": "2026-12-21T17:24:17.000+08:00"
+      },
+      {
+        "title": "我国消费品品种总量超2.6亿 2026年新增2465.3万款",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752436.shtml",
+        "publishedAt": "2026-12-21T17:22:57.000+08:00"
+      },
+      {
         "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
         "publishedAt": "2026-12-21T17:14:34.000+08:00"
-      },
-      {
-        "title": "记者手记丨从“中国游”到“中国购”——韩国人的消费新选项",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752396.shtml",
-        "publishedAt": "2026-12-21T17:10:52.000+08:00"
-      },
-      {
-        "title": "英媒：AI赋能中国污水处理技术快速发展",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752394.shtml",
-        "publishedAt": "2026-12-21T17:05:56.000+08:00"
-      },
-      {
-        "title": "几滴血“测出”情绪问题 重庆团队攻关儿童青少年心理健康难题",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-21/10752424.shtml",
-        "publishedAt": "2026-12-21T17:03:38.000+08:00"
-      },
-      {
-        "title": "五中全会精神在基层丨党建做实了就是生产力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752392.shtml",
-        "publishedAt": "2026-12-21T17:03:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T17:27:51.577+08:00",
+    "fetchedAt": "2026-12-21T17:38:00.556+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T17:27:52.317+08:00",
+      "fetchedAt": "2026-12-21T17:38:01.303+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T17:27:52.320+08:00",
+      "fetchedAt": "2026-12-21T17:38:01.306+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T17:27:52.329+08:00",
+      "fetchedAt": "2026-12-21T17:38:01.316+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T17:27:52.330+08:00",
+      "fetchedAt": "2026-12-21T17:38:01.316+08:00",
       "error": "未启用",
       "disabled": true
     }
