@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T18:59:21.841+08:00",
+  "updatedAt": "2026-12-21T19:09:30.811+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.2,
-    "feelsLikeC": 1.1,
-    "humidity": 70,
+    "tempC": 4,
+    "feelsLikeC": 0.9,
+    "humidity": 71,
     "windKph": 5.3,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T18:59:21.842+08:00",
+    "observedAt": "2026-12-21T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T19:09:30.811+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国建立新药首发价格形成机制 新规将于明年1月1日起实施",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752512.shtml",
+        "publishedAt": "2026-12-21T19:04:27.000+08:00"
+      },
+      {
+        "title": "海南自贸港封关一年：政策落地 红利生长",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752414.shtml",
+        "publishedAt": "2026-12-21T18:57:13.000+08:00"
+      },
       {
         "title": "新年临近 哈萨克斯坦多措并举稳定食品价格",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752499.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "各地“硬核”除冰雪刷屏 科技创新为城市治理提速",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752437.shtml",
         "publishedAt": "2026-12-21T18:44:20.000+08:00"
-      },
-      {
-        "title": "从安置点到展销会：一车农畜产品，载着板房里的年味",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752412.shtml",
-        "publishedAt": "2026-12-21T18:41:02.000+08:00"
-      },
-      {
-        "title": "稳菜价、保供给 多方合力守护百姓“菜篮子”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752395.shtml",
-        "publishedAt": "2026-12-21T18:38:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T18:59:19.722+08:00",
+    "fetchedAt": "2026-12-21T19:09:28.855+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T18:59:20.450+08:00",
+      "fetchedAt": "2026-12-21T19:09:29.586+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T23:59:21.000+08:00"
+          "resetAt": "2026-12-22T00:09:30.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T18:59:20.453+08:00",
+      "fetchedAt": "2026-12-21T19:09:29.589+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T18:59:20.462+08:00",
+      "fetchedAt": "2026-12-21T19:09:29.599+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T18:59:20.463+08:00",
+      "fetchedAt": "2026-12-21T19:09:29.600+08:00",
       "error": "未启用",
       "disabled": true
     }
