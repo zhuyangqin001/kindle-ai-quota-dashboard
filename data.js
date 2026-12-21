@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T19:19:39.882+08:00",
+  "updatedAt": "2026-12-21T19:29:48.770+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:19:39.882+08:00",
+    "fetchedAt": "2026-12-21T19:29:48.770+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河北省政协原副主席姜德果一审被判无期徒刑",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752461.shtml",
-        "publishedAt": "2026-12-21T19:10:45.000+08:00"
+        "title": "安徽省海外综合服务平台上线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752504.shtml",
+        "publishedAt": "2026-12-21T19:24:14.000+08:00"
       },
       {
-        "title": "A股周一放量上涨 数据安全板块走强",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752460.shtml",
-        "publishedAt": "2026-12-21T19:08:39.000+08:00"
+        "title": "浙江能源建设者侧记：一纸师徒约 千里援疆情",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752491.shtml",
+        "publishedAt": "2026-12-21T19:22:28.000+08:00"
       },
       {
-        "title": "中国LPR年内未调整 专家称货币政策支持力度并未减弱",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752459.shtml",
-        "publishedAt": "2026-12-21T19:07:09.000+08:00"
+        "title": "中国－中亚外长第七次会晤联合声明",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752445.shtml",
+        "publishedAt": "2026-12-21T19:19:36.000+08:00"
       },
       {
-        "title": "我国建立新药首发价格形成机制 新规将于明年1月1日起实施",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752512.shtml",
-        "publishedAt": "2026-12-21T19:04:27.000+08:00"
+        "title": "福建仙游：萌娃搓汤圆迎冬节",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752479.shtml",
+        "publishedAt": "2026-12-21T19:19:16.000+08:00"
       },
       {
-        "title": "海南自贸港封关一年：政策落地 红利生长",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752414.shtml",
-        "publishedAt": "2026-12-21T18:57:13.000+08:00"
+        "title": "8352吨！再度刷新全球单次绿醇加注量纪录，上海电气洮南项目已实现长周期连续稳定运行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752508.shtml",
+        "publishedAt": "2026-12-21T19:18:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:19:37.954+08:00",
+    "fetchedAt": "2026-12-21T19:29:46.792+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T19:19:38.687+08:00",
+      "fetchedAt": "2026-12-21T19:29:47.537+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T00:19:39.000+08:00"
+          "resetAt": "2026-12-22T00:29:48.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:19:38.690+08:00",
+      "fetchedAt": "2026-12-21T19:29:47.540+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T19:19:38.700+08:00",
+      "fetchedAt": "2026-12-21T19:29:47.550+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T19:19:38.701+08:00",
+      "fetchedAt": "2026-12-21T19:29:47.550+08:00",
       "error": "未启用",
       "disabled": true
     }
