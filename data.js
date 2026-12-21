@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T16:16:44.518+08:00",
+  "updatedAt": "2026-12-21T16:26:55.745+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T16:16:44.518+08:00",
+    "fetchedAt": "2026-12-21T16:26:55.745+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "筑牢健康根基 彰显界别担当——“十五五”开局之年农工党中央助推健康中国建设工作纪实",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752372.shtml",
-        "publishedAt": "2026-12-21T16:12:18.000+08:00"
+        "title": "以色列新总理艾森科特将赴美会晤特朗普 寻求美国支持",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752397.shtml",
+        "publishedAt": "2026-12-21T16:15:56.000+08:00"
       },
       {
-        "title": "第五届广东省马术周暨第九届广东省马术联赛总决赛落幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752388.shtml",
-        "publishedAt": "2026-12-21T16:10:24.000+08:00"
+        "title": "致公党中央助力健康社区建设工作推进会在广州召开",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752375.shtml",
+        "publishedAt": "2026-12-21T16:14:00.000+08:00"
       },
       {
-        "title": "第11届中国残疾人冰雪运动季全国主会场在内蒙古牙克石启幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752387.shtml",
-        "publishedAt": "2026-12-21T16:09:22.000+08:00"
+        "title": "河南新县：红薯粉条加工忙 特色产业促增收",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752369.shtml",
+        "publishedAt": "2026-12-21T16:13:40.000+08:00"
       },
       {
-        "title": "中国海军辽宁舰编队完成远海实战化训练 拓展长周期部署纪录",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752386.shtml",
-        "publishedAt": "2026-12-21T16:08:20.000+08:00"
+        "title": "百余艺人齐聚海口 星光大赏璀璨上演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752389.shtml",
+        "publishedAt": "2026-12-21T16:13:28.000+08:00"
       },
       {
-        "title": "中国最高法发布涉外司法解释 涉“海淘”消费者维权等",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752383.shtml",
-        "publishedAt": "2026-12-21T16:06:40.000+08:00"
+        "title": "当好项目遇见好平台——欧美同学会第五届“双创”大赛全国总决赛观察",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752373.shtml",
+        "publishedAt": "2026-12-21T16:12:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T16:16:42.340+08:00",
+    "fetchedAt": "2026-12-21T16:26:51.741+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T16:16:43.071+08:00",
+      "fetchedAt": "2026-12-21T16:26:52.391+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T16:16:43.075+08:00",
+      "fetchedAt": "2026-12-21T16:26:52.394+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T16:16:43.084+08:00",
+      "fetchedAt": "2026-12-21T16:26:52.404+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T16:16:43.085+08:00",
+      "fetchedAt": "2026-12-21T16:26:52.404+08:00",
       "error": "未启用",
       "disabled": true
     }
