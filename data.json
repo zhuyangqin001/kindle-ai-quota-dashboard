@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:29:35.883+08:00",
+  "updatedAt": "2026-12-22T05:39:44.800+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@
     "tempC": 0.2,
     "feelsLikeC": -3.4,
     "humidity": 85,
-    "windKph": 7.9,
+    "windKph": 7.7,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T05:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T05:29:35.883+08:00",
+    "observedAt": "2026-12-22T05:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T05:39:44.800+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-21T23:08:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T05:29:33.561+08:00",
+    "fetchedAt": "2026-12-22T05:39:43.165+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T05:29:34.287+08:00",
+      "fetchedAt": "2026-12-22T05:39:43.521+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T10:29:35.000+08:00"
+          "resetAt": "2026-12-22T10:39:44.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T05:29:34.290+08:00",
+      "fetchedAt": "2026-12-22T05:39:43.523+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T05:29:34.299+08:00",
+      "fetchedAt": "2026-12-22T05:39:43.529+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T05:29:34.299+08:00",
+      "fetchedAt": "2026-12-22T05:39:43.529+08:00",
       "error": "未启用",
       "disabled": true
     }
