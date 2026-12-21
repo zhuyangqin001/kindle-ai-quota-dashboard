@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T22:12:20.299+08:00",
+  "updatedAt": "2026-12-21T22:22:30.104+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.6,
-    "feelsLikeC": -0.9,
+    "tempC": 2.5,
+    "feelsLikeC": -1,
     "humidity": 77,
-    "windKph": 7.9,
+    "windKph": 7.8,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-21T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T22:12:20.299+08:00",
+    "observedAt": "2026-12-21T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T22:22:30.104+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "澜湄地区传统医药文化交流推介大会在柬埔寨举行",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752609.shtml",
-        "publishedAt": "2026-12-21T22:11:19.000+08:00"
+        "title": "前11月浙江余姚民企进出口破千亿元 电动汽车出口大增",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752585.shtml",
+        "publishedAt": "2026-12-21T22:15:13.000+08:00"
       },
       {
-        "title": "中银香港雅加达分行获ACCD资格并完成首批交易",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752602.shtml",
-        "publishedAt": "2026-12-21T22:11:05.000+08:00"
+        "title": "柴达木盆地水资源配置一期工程总干段通水",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752541.shtml",
+        "publishedAt": "2026-12-21T22:15:05.000+08:00"
       },
       {
-        "title": "中老缅泰湄公河联巡15周年系列活动启动",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752608.shtml",
-        "publishedAt": "2026-12-21T22:10:27.000+08:00"
+        "title": "专家解析中国建立新上市药品首发价格形成机制：鼓励真创新",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752628.shtml",
+        "publishedAt": "2026-12-21T22:14:57.000+08:00"
       },
       {
-        "title": "中华武侠IP碰撞羊城烟火 数字电竞赋能广州文商旅体融合",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752603.shtml",
-        "publishedAt": "2026-12-21T22:09:43.000+08:00"
+        "title": "杭州接连查处涉烟花爆竹违法案件 查获1000余箱、总重超12吨",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752586.shtml",
+        "publishedAt": "2026-12-21T22:14:51.000+08:00"
       },
       {
-        "title": "特写：浙江孤独症少年，在灶台间“学习”生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752610.shtml",
-        "publishedAt": "2026-12-21T22:08:59.000+08:00"
+        "title": "昆明长水国际机场南亚客货通航点达11个 居全国之首",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752587.shtml",
+        "publishedAt": "2026-12-21T22:13:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T22:12:18.210+08:00",
+    "fetchedAt": "2026-12-21T22:22:28.081+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T22:12:19.012+08:00",
+      "fetchedAt": "2026-12-21T22:22:28.812+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T22:12:19.015+08:00",
+      "fetchedAt": "2026-12-21T22:22:28.815+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T22:12:19.026+08:00",
+      "fetchedAt": "2026-12-21T22:22:28.824+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T22:12:19.027+08:00",
+      "fetchedAt": "2026-12-21T22:22:28.824+08:00",
       "error": "未启用",
       "disabled": true
     }
