@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T09:30:36.173+08:00",
+  "updatedAt": "2026-12-21T09:40:44.769+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T09:30:36.173+08:00",
+    "fetchedAt": "2026-12-21T09:40:44.769+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "10所高校留学生齐聚广西汽车城比拼新能源技术",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752183.shtml",
+        "publishedAt": "2026-12-21T09:31:15.000+08:00"
+      },
+      {
+        "title": "香港师生“邂逅”陕西非遗 沉浸式感受民俗魅力",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752207.shtml",
+        "publishedAt": "2026-12-21T09:30:49.000+08:00"
+      },
+      {
+        "title": "当AI接手基础工作，年轻人如何成长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml",
+        "publishedAt": "2026-12-21T09:28:21.000+08:00"
+      },
       {
         "title": "12月21日央行开展3960亿元隔夜逆回购操作",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "12月21日人民币对美元中间价报6.7083 下调23个基点",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
         "publishedAt": "2026-12-21T09:18:22.000+08:00"
-      },
-      {
-        "title": "困在“48小时”里的工伤认定",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-21/10752200.shtml",
-        "publishedAt": "2026-12-21T09:16:52.000+08:00"
-      },
-      {
-        "title": "AI来了，电影靠什么打动人",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752182.shtml",
-        "publishedAt": "2026-12-21T09:10:16.000+08:00"
-      },
-      {
-        "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
-        "publishedAt": "2026-12-21T09:07:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T09:30:34.325+08:00",
+    "fetchedAt": "2026-12-21T09:40:42.913+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T09:30:35.064+08:00",
+      "fetchedAt": "2026-12-21T09:40:43.657+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 15,
-          "resetAt": "2026-12-21T13:34:43.000+08:00"
+          "resetAt": "2026-12-21T13:34:42.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T09:30:35.067+08:00",
+      "fetchedAt": "2026-12-21T09:40:43.660+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T09:30:35.076+08:00",
+      "fetchedAt": "2026-12-21T09:40:43.669+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T09:30:35.076+08:00",
+      "fetchedAt": "2026-12-21T09:40:43.669+08:00",
       "error": "未启用",
       "disabled": true
     }
