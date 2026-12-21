@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:30:43.274+08:00",
+  "updatedAt": "2026-12-21T20:40:52.816+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-21T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T20:30:43.274+08:00",
+    "fetchedAt": "2026-12-21T20:40:52.817+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "何立峰会见日本关西经济界访华团",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752518.shtml",
+        "publishedAt": "2026-12-21T20:30:02.000+08:00"
+      },
       {
         "title": "我国商业航天海上发射协同能力不断增强",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752516.shtml",
@@ -38,14 +43,9 @@
         "title": "法国外长巴罗进入加沙地带",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752514.shtml",
         "publishedAt": "2026-12-21T19:57:44.000+08:00"
-      },
-      {
-        "title": "2026青葱青年影展（庐山）开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752494.shtml",
-        "publishedAt": "2026-12-21T19:49:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T20:30:41.519+08:00",
+    "fetchedAt": "2026-12-21T20:40:50.503+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-21T20:30:42.129+08:00",
+      "fetchedAt": "2026-12-21T20:40:51.259+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 17,
+          "usedPct": 40,
           "resetAt": "2026-12-22T01:25:59.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 27,
+          "usedPct": 31,
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T20:30:42.132+08:00",
+      "fetchedAt": "2026-12-21T20:40:51.263+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T20:30:42.138+08:00",
+      "fetchedAt": "2026-12-21T20:40:51.272+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T20:30:42.139+08:00",
+      "fetchedAt": "2026-12-21T20:40:51.273+08:00",
       "error": "未启用",
       "disabled": true
     }
