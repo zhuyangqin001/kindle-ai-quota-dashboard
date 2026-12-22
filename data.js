@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T20:34:26.135+08:00",
+  "updatedAt": "2026-12-22T20:44:37.302+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T20:34:26.135+08:00",
+    "fetchedAt": "2026-12-22T20:44:37.303+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“2026韩国华商之夜”活动在韩国首尔举办",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10753033.shtml",
-        "publishedAt": "2026-12-22T20:30:17.000+08:00"
+        "title": "陕西礼泉鲜苹果首次出口澳大利亚",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753052.shtml",
+        "publishedAt": "2026-12-22T20:40:06.000+08:00"
       },
       {
-        "title": "锡林郭勒草原连办4年“马超” 为蒙古马找未来",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753032.shtml",
-        "publishedAt": "2026-12-22T20:30:03.000+08:00"
+        "title": "长春中医药大学“1分钱早餐”温暖学子清晨",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753050.shtml",
+        "publishedAt": "2026-12-22T20:37:47.000+08:00"
       },
       {
-        "title": "场景更多元、业态更丰富 北京将室内室外联动办庙会",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753031.shtml",
-        "publishedAt": "2026-12-22T20:24:01.000+08:00"
+        "title": "山西省委统战部举办全省侨务工作专题培训班",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10753046.shtml",
+        "publishedAt": "2026-12-22T20:36:57.000+08:00"
       },
       {
-        "title": "12月28日起全国铁路调图 银巴铁路计划开行动车组列车3对",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753030.shtml",
-        "publishedAt": "2026-12-22T20:23:49.000+08:00"
+        "title": "“十五五”甘肃法治护航民族团结进步三向发力",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10753034.shtml",
+        "publishedAt": "2026-12-22T20:33:01.000+08:00"
       },
       {
-        "title": "甘肃临夏：牛羊产业“链”出多重价值",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753029.shtml",
-        "publishedAt": "2026-12-22T20:21:34.000+08:00"
+        "title": "浙江诸暨：一江清水串起城乡新景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753065.shtml",
+        "publishedAt": "2026-12-22T20:32:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T20:34:23.909+08:00",
+    "fetchedAt": "2026-12-22T20:44:34.219+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T20:34:24.655+08:00",
+      "fetchedAt": "2026-12-22T20:44:34.960+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T20:34:24.658+08:00",
+      "fetchedAt": "2026-12-22T20:44:34.963+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T20:34:24.667+08:00",
+      "fetchedAt": "2026-12-22T20:44:34.972+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T20:34:24.668+08:00",
+      "fetchedAt": "2026-12-22T20:44:34.973+08:00",
       "error": "未启用",
       "disabled": true
     }
