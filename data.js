@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T21:25:17.484+08:00",
+  "updatedAt": "2026-12-22T21:35:28.548+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 8.6,
-    "feelsLikeC": 6.6,
-    "humidity": 71,
-    "windKph": 3.5,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 8,
+    "feelsLikeC": 6,
+    "humidity": 73,
+    "windKph": 3.2,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T21:25:17.484+08:00",
+    "observedAt": "2026-12-22T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T21:35:28.548+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“大文学观”回应时代之问 “21世纪文学之星”助力青年作家成长",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753094.shtml",
-        "publishedAt": "2026-12-22T21:21:30.000+08:00"
+        "title": "青海德令哈：12处补饲点助野生动物越冬",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753098.shtml",
+        "publishedAt": "2026-12-22T21:31:27.000+08:00"
       },
       {
-        "title": "年底通车！京冀首条跨省地铁22号线为何备受关注？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753166.shtml",
-        "publishedAt": "2026-12-22T21:21:20.000+08:00"
+        "title": "鲁渝农业科技联盟在重庆成立",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753096.shtml",
+        "publishedAt": "2026-12-22T21:31:21.000+08:00"
       },
       {
-        "title": "信用培育精准发力 成都海关助力新茶饮出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753093.shtml",
-        "publishedAt": "2026-12-22T21:21:18.000+08:00"
+        "title": "广西崇左：港区装卸忙 内河货物“抄近路”出海",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753164.shtml",
+        "publishedAt": "2026-12-22T21:27:41.000+08:00"
       },
       {
-        "title": "中国信通院：预计2029年形成首版6G国际标准",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753091.shtml",
-        "publishedAt": "2026-12-22T21:20:14.000+08:00"
+        "title": "跨越山海护“心”：江苏医疗援疆“润心计划”守护各族民众健康",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10753095.shtml",
+        "publishedAt": "2026-12-22T21:27:25.000+08:00"
       },
       {
-        "title": "广西罗城冬至农忙 特色产业助增收",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753135.shtml",
-        "publishedAt": "2026-12-22T21:19:52.000+08:00"
+        "title": "青奥会女子100米栏冠军张可依：目标突破13秒大关",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-22/10753105.shtml",
+        "publishedAt": "2026-12-22T21:25:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T21:25:14.843+08:00",
+    "fetchedAt": "2026-12-22T21:35:26.022+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T21:25:15.584+08:00",
+      "fetchedAt": "2026-12-22T21:35:26.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 30,
-          "resetAt": "2026-12-22T22:07:36.000+08:00"
+          "resetAt": "2026-12-22T22:07:37.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:15.588+08:00",
+      "fetchedAt": "2026-12-22T21:35:26.767+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T21:25:15.597+08:00",
+      "fetchedAt": "2026-12-22T21:35:26.776+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T21:25:15.598+08:00",
+      "fetchedAt": "2026-12-22T21:35:26.776+08:00",
       "error": "未启用",
       "disabled": true
     }
