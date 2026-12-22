@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T05:53:35.203+08:00",
+  "updatedAt": "2026-12-23T06:03:44.513+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.6,
     "feelsLikeC": 6.5,
     "humidity": 96,
-    "windKph": 1.8,
-    "windDir": "东北风",
+    "windKph": 1.9,
+    "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T05:53:35.203+08:00",
+    "observedAt": "2026-12-23T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T06:03:44.513+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "巴西年末狂欢将至 多举措严防猴痘疫情",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753222.shtml",
+        "publishedAt": "2026-12-23T05:53:36.000+08:00"
+      },
+      {
+        "title": "美国12月消费者信心指数环比降至92.2",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753223.shtml",
+        "publishedAt": "2026-12-23T05:52:24.000+08:00"
+      },
+      {
+        "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753221.shtml",
+        "publishedAt": "2026-12-23T05:50:34.000+08:00"
+      },
       {
         "title": "韩国忠清南道发生3.6级地震",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753220.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "治沟兴城补短板 强县富民增后劲——延安市城乡建设展现新面貌",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753219.shtml",
         "publishedAt": "2026-12-23T00:06:35.000+08:00"
-      },
-      {
-        "title": "我是家乡代言人丨李秋玩：花甲“拍客”日更古城故事",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753218.shtml",
-        "publishedAt": "2026-12-22T23:58:32.000+08:00"
-      },
-      {
-        "title": "一颗苹果的4600公里",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753217.shtml",
-        "publishedAt": "2026-12-22T23:51:28.000+08:00"
-      },
-      {
-        "title": "雪线南压 12月中旬两轮雨雪冰冻天气有何特点",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753216.shtml",
-        "publishedAt": "2026-12-22T23:48:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T05:53:33.182+08:00",
+    "fetchedAt": "2026-12-23T06:03:42.468+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T05:53:33.901+08:00",
+      "fetchedAt": "2026-12-23T06:03:43.188+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T10:53:35.000+08:00"
+          "resetAt": "2026-12-23T11:03:44.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T05:53:33.904+08:00",
+      "fetchedAt": "2026-12-23T06:03:43.191+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T05:53:33.913+08:00",
+      "fetchedAt": "2026-12-23T06:03:43.200+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T05:53:33.913+08:00",
+      "fetchedAt": "2026-12-23T06:03:43.200+08:00",
       "error": "未启用",
       "disabled": true
     }
