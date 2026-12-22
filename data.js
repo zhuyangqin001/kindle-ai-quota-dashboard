@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T20:24:16.083+08:00",
+  "updatedAt": "2026-12-22T20:34:26.135+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.4,
-    "feelsLikeC": 7.3,
-    "humidity": 68,
-    "windKph": 4.3,
-    "windDir": "北风",
+    "tempC": 9.3,
+    "feelsLikeC": 7.4,
+    "humidity": 69,
+    "windKph": 3,
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T20:24:16.083+08:00",
+    "observedAt": "2026-12-22T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T20:34:26.135+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从产业发展到文明乡风：浙西南多民族社区的共富新路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753047.shtml",
-        "publishedAt": "2026-12-22T20:20:28.000+08:00"
+        "title": "“2026韩国华商之夜”活动在韩国首尔举办",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10753033.shtml",
+        "publishedAt": "2026-12-22T20:30:17.000+08:00"
       },
       {
-        "title": "2026年广州市穗港澳足球嘉年华在穗举行",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10753045.shtml",
-        "publishedAt": "2026-12-22T20:17:36.000+08:00"
+        "title": "锡林郭勒草原连办4年“马超” 为蒙古马找未来",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753032.shtml",
+        "publishedAt": "2026-12-22T20:30:03.000+08:00"
       },
       {
-        "title": "高层次医学人才如何培养？专家学者在重庆展开讨论",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10753044.shtml",
-        "publishedAt": "2026-12-22T20:16:28.000+08:00"
+        "title": "场景更多元、业态更丰富 北京将室内室外联动办庙会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753031.shtml",
+        "publishedAt": "2026-12-22T20:24:01.000+08:00"
       },
       {
-        "title": "广东环境保护工程职业学院与乌兹别克斯坦高校签署合作协议",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10753042.shtml",
-        "publishedAt": "2026-12-22T20:15:48.000+08:00"
+        "title": "12月28日起全国铁路调图 银巴铁路计划开行动车组列车3对",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753030.shtml",
+        "publishedAt": "2026-12-22T20:23:49.000+08:00"
       },
       {
-        "title": "山西和顺加快建设太行康养避暑目的地 让和美之城可游可居可体验",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753041.shtml",
-        "publishedAt": "2026-12-22T20:15:10.000+08:00"
+        "title": "甘肃临夏：牛羊产业“链”出多重价值",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753029.shtml",
+        "publishedAt": "2026-12-22T20:21:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T20:24:13.406+08:00",
+    "fetchedAt": "2026-12-22T20:34:23.909+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T20:24:14.138+08:00",
+      "fetchedAt": "2026-12-22T20:34:24.655+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 30,
-          "resetAt": "2026-12-22T22:07:37.000+08:00"
+          "resetAt": "2026-12-22T22:07:36.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T20:24:14.141+08:00",
+      "fetchedAt": "2026-12-22T20:34:24.658+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T20:24:14.151+08:00",
+      "fetchedAt": "2026-12-22T20:34:24.667+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T20:24:14.151+08:00",
+      "fetchedAt": "2026-12-22T20:34:24.668+08:00",
       "error": "未启用",
       "disabled": true
     }
