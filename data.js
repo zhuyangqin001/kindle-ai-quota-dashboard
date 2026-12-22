@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T12:05:51.867+08:00",
+  "updatedAt": "2026-12-22T12:16:01.766+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.1,
-    "feelsLikeC": 8,
-    "humidity": 53,
-    "windKph": 3.3,
+    "tempC": 10.6,
+    "feelsLikeC": 8.5,
+    "humidity": 52,
+    "windKph": 3.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T12:05:51.867+08:00",
+    "observedAt": "2026-12-22T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T12:16:01.766+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家医保局优化创新药价格形成机制 好药更快惠及患者",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml",
+        "publishedAt": "2026-12-22T12:10:34.000+08:00"
+      },
+      {
+        "title": "我国加快完善生育支持政策体系 全面保障群众生育需求",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752758.shtml",
+        "publishedAt": "2026-12-22T12:07:13.000+08:00"
+      },
       {
         "title": "新疆生产建设兵团原副司令员李旭被公诉",
         "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752827.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "主播说联播丨日本“再军事化”狂飙突进，必须遏止！",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
         "publishedAt": "2026-12-22T11:44:52.000+08:00"
-      },
-      {
-        "title": "A股午评：超4200只个股下跌，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
-        "publishedAt": "2026-12-22T11:43:08.000+08:00"
-      },
-      {
-        "title": "云岭动态第六十七期",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752817.shtml",
-        "publishedAt": "2026-12-22T11:41:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T12:05:49.374+08:00",
+    "fetchedAt": "2026-12-22T12:15:59.743+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T12:05:50.111+08:00",
+      "fetchedAt": "2026-12-22T12:16:00.388+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 32,
-          "resetAt": "2026-12-22T13:35:03.000+08:00"
+          "resetAt": "2026-12-22T13:35:02.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T12:05:50.115+08:00",
+      "fetchedAt": "2026-12-22T12:16:00.390+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T12:05:50.125+08:00",
+      "fetchedAt": "2026-12-22T12:16:00.395+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T12:05:50.125+08:00",
+      "fetchedAt": "2026-12-22T12:16:00.396+08:00",
       "error": "未启用",
       "disabled": true
     }
