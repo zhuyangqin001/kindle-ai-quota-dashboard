@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T21:35:28.548+08:00",
+  "updatedAt": "2026-12-22T21:45:39.214+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
-    "feelsLikeC": 6,
-    "humidity": 73,
-    "windKph": 3.2,
+    "tempC": 7.4,
+    "feelsLikeC": 5.4,
+    "humidity": 75,
+    "windKph": 2.9,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T21:35:28.548+08:00",
+    "observedAt": "2026-12-22T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-22T21:45:39.215+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月22日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10753172.shtml",
+        "publishedAt": "2026-12-22T21:35:35.000+08:00"
+      },
       {
         "title": "青海德令哈：12处补饲点助野生动物越冬",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753098.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "跨越山海护“心”：江苏医疗援疆“润心计划”守护各族民众健康",
         "url": "https://www.chinanews.com.cn/txy/2026/12-22/10753095.shtml",
         "publishedAt": "2026-12-22T21:27:25.000+08:00"
-      },
-      {
-        "title": "青奥会女子100米栏冠军张可依：目标突破13秒大关",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-22/10753105.shtml",
-        "publishedAt": "2026-12-22T21:25:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T21:35:26.022+08:00",
+    "fetchedAt": "2026-12-22T21:45:36.921+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T21:35:26.763+08:00",
+      "fetchedAt": "2026-12-22T21:45:37.667+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 30,
-          "resetAt": "2026-12-22T22:07:37.000+08:00"
+          "resetAt": "2026-12-22T22:07:36.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T21:35:26.767+08:00",
+      "fetchedAt": "2026-12-22T21:45:37.670+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T21:35:26.776+08:00",
+      "fetchedAt": "2026-12-22T21:45:37.680+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T21:35:26.776+08:00",
+      "fetchedAt": "2026-12-22T21:45:37.680+08:00",
       "error": "未启用",
       "disabled": true
     }
