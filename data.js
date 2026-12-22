@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T06:34:10.364+08:00",
+  "updatedAt": "2026-12-23T06:44:19.509+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T06:34:10.364+08:00",
+    "fetchedAt": "2026-12-23T06:44:19.509+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月23日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-23/10753229.shtml",
+        "publishedAt": "2026-12-23T06:37:37.000+08:00"
+      },
+      {
+        "title": "AI客服难转人工 消费者的诉求如何解决？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753228.shtml",
+        "publishedAt": "2026-12-23T06:31:25.000+08:00"
+      },
       {
         "title": "探寻中国好物的“出海密码”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753227.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2000亿件，中国快递跑量又提质",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753225.shtml",
         "publishedAt": "2026-12-23T06:08:17.000+08:00"
-      },
-      {
-        "title": "真相来了丨代缴社保成生意 起底“社保挂靠代缴”黑灰链条",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753224.shtml",
-        "publishedAt": "2026-12-23T06:03:11.000+08:00"
-      },
-      {
-        "title": "巴西年末狂欢将至 多举措严防猴痘疫情",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753222.shtml",
-        "publishedAt": "2026-12-23T05:53:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T06:34:08.202+08:00",
+    "fetchedAt": "2026-12-23T06:44:17.540+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T06:34:08.927+08:00",
+      "fetchedAt": "2026-12-23T06:44:18.145+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T11:34:10.000+08:00"
+          "resetAt": "2026-12-23T11:44:19.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T06:34:08.930+08:00",
+      "fetchedAt": "2026-12-23T06:44:18.148+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T06:34:08.939+08:00",
+      "fetchedAt": "2026-12-23T06:44:18.154+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T06:34:08.940+08:00",
+      "fetchedAt": "2026-12-23T06:44:18.155+08:00",
       "error": "未启用",
       "disabled": true
     }
