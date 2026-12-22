@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T23:07:01.414+08:00",
+  "updatedAt": "2026-12-22T23:17:12.482+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.3,
-    "feelsLikeC": 6.9,
+    "tempC": 8.4,
+    "feelsLikeC": 7,
     "humidity": 77,
-    "windKph": 0.5,
+    "windKph": 0.4,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T23:07:01.415+08:00",
+    "observedAt": "2026-12-22T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T23:17:12.483+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753204.shtml",
+        "publishedAt": "2026-12-22T23:06:37.000+08:00"
+      },
       {
         "title": "【理响中国】党性修养贵在“常省”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753203.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应",
         "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml",
         "publishedAt": "2026-12-22T22:34:43.000+08:00"
-      },
-      {
-        "title": "只把童星当摇钱树，还会长出更多“荣某某”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753198.shtml",
-        "publishedAt": "2026-12-22T22:33:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T23:06:59.114+08:00",
+    "fetchedAt": "2026-12-22T23:17:10.162+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T23:06:59.846+08:00",
+      "fetchedAt": "2026-12-22T23:17:10.903+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T23:06:59.849+08:00",
+      "fetchedAt": "2026-12-22T23:17:10.906+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T23:06:59.858+08:00",
+      "fetchedAt": "2026-12-22T23:17:10.915+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T23:06:59.858+08:00",
+      "fetchedAt": "2026-12-22T23:17:10.916+08:00",
       "error": "未启用",
       "disabled": true
     }
