@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T21:15:08.048+08:00",
+  "updatedAt": "2026-12-22T21:25:17.484+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T21:15:08.048+08:00",
+    "fetchedAt": "2026-12-22T21:25:17.484+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "汕梅高速改扩建项目通过交工验收",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753077.shtml",
-        "publishedAt": "2026-12-22T21:11:16.000+08:00"
+        "title": "“大文学观”回应时代之问 “21世纪文学之星”助力青年作家成长",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753094.shtml",
+        "publishedAt": "2026-12-22T21:21:30.000+08:00"
       },
       {
-        "title": "日媒：日本2027财年防卫预算将创新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753131.shtml",
-        "publishedAt": "2026-12-22T21:08:15.000+08:00"
+        "title": "年底通车！京冀首条跨省地铁22号线为何备受关注？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753166.shtml",
+        "publishedAt": "2026-12-22T21:21:20.000+08:00"
       },
       {
-        "title": "话剧《最后一间报刊亭》带观众回到纸墨留香的年代",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753086.shtml",
-        "publishedAt": "2026-12-22T21:08:07.000+08:00"
+        "title": "信用培育精准发力 成都海关助力新茶饮出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753093.shtml",
+        "publishedAt": "2026-12-22T21:21:18.000+08:00"
       },
       {
-        "title": "发票数据显示海南沉浸式乡土体验游升温",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753082.shtml",
-        "publishedAt": "2026-12-22T21:07:09.000+08:00"
+        "title": "中国信通院：预计2029年形成首版6G国际标准",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753091.shtml",
+        "publishedAt": "2026-12-22T21:20:14.000+08:00"
       },
       {
-        "title": "水色归乡：无锡籍水彩大家程及 以彩墨架起中西审美之桥",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753079.shtml",
-        "publishedAt": "2026-12-22T21:06:29.000+08:00"
+        "title": "广西罗城冬至农忙 特色产业助增收",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753135.shtml",
+        "publishedAt": "2026-12-22T21:19:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T21:15:05.675+08:00",
+    "fetchedAt": "2026-12-22T21:25:14.843+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T21:15:06.361+08:00",
+      "fetchedAt": "2026-12-22T21:25:15.584+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T21:15:06.363+08:00",
+      "fetchedAt": "2026-12-22T21:25:15.588+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T21:15:06.374+08:00",
+      "fetchedAt": "2026-12-22T21:25:15.597+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T21:15:06.374+08:00",
+      "fetchedAt": "2026-12-22T21:25:15.598+08:00",
       "error": "未启用",
       "disabled": true
     }
