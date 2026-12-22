@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T11:15:01.675+08:00",
+  "updatedAt": "2026-12-22T11:25:11.381+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.1,
-    "feelsLikeC": 5.8,
-    "humidity": 59,
-    "windKph": 1.8,
+    "tempC": 8.6,
+    "feelsLikeC": 6.4,
+    "humidity": 57,
+    "windKph": 2.3,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T11:15:01.675+08:00",
+    "observedAt": "2026-12-22T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T11:25:11.381+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "冰雪微笑曲线丨长白山：山上有风景，山下有烟火",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752781.shtml",
-        "publishedAt": "2026-12-22T10:59:41.000+08:00"
+        "title": "云南怒江：易地搬迁安置社区里的幸福新生活",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10752801.shtml",
+        "publishedAt": "2026-12-22T11:21:01.000+08:00"
       },
       {
-        "title": "16国华裔青少年冰城开启“诗词寻根之旅”",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10752783.shtml",
-        "publishedAt": "2026-12-22T10:52:21.000+08:00"
+        "title": "（走进中国乡村）江西庐山百年避暑小镇迎来“追雪客”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752797.shtml",
+        "publishedAt": "2026-12-22T11:17:12.000+08:00"
       },
       {
-        "title": "从旗舰类群看雨林健康 海南发布野生兰科植物图鉴",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752769.shtml",
-        "publishedAt": "2026-12-22T10:51:43.000+08:00"
+        "title": "中国快递年业务量首次突破2000亿件",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml",
+        "publishedAt": "2026-12-22T11:15:24.000+08:00"
       },
       {
-        "title": "高雅艺术进校园交流活动暨二十周年成果展演举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752778.shtml",
-        "publishedAt": "2026-12-22T10:50:55.000+08:00"
+        "title": "攻坚，向着高原病！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752795.shtml",
+        "publishedAt": "2026-12-22T11:14:58.000+08:00"
       },
       {
-        "title": "兰州韭黄开镰季启幕：传承百年古法 畅通冷链销路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752777.shtml",
-        "publishedAt": "2026-12-22T10:49:55.000+08:00"
+        "title": "一个雪季挣两三万，雪场来了群“候鸟”教练",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml",
+        "publishedAt": "2026-12-22T11:14:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T11:14:59.424+08:00",
+    "fetchedAt": "2026-12-22T11:25:09.254+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T11:15:00.156+08:00",
+      "fetchedAt": "2026-12-22T11:25:09.999+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T11:15:00.159+08:00",
+      "fetchedAt": "2026-12-22T11:25:10.002+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T11:15:00.168+08:00",
+      "fetchedAt": "2026-12-22T11:25:10.010+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T11:15:00.169+08:00",
+      "fetchedAt": "2026-12-22T11:25:10.010+08:00",
       "error": "未启用",
       "disabled": true
     }
