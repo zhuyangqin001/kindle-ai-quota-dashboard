@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T18:12:02.581+08:00",
+  "updatedAt": "2026-12-22T18:22:12.325+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10,
-    "feelsLikeC": 7.5,
-    "humidity": 63,
-    "windKph": 5.9,
+    "tempC": 9.9,
+    "feelsLikeC": 7.6,
+    "humidity": 64,
+    "windKph": 5.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T18:12:02.581+08:00",
+    "observedAt": "2026-12-22T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T18:22:12.325+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“太原—海口—金边”国际航线开通 太原机场东盟通航城市达8个",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-22/10752989.shtml",
+        "publishedAt": "2026-12-22T18:14:37.000+08:00"
+      },
+      {
+        "title": "中国海拔最高超超临界火电项目实现全容量投产发电",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752988.shtml",
+        "publishedAt": "2026-12-22T18:10:52.000+08:00"
+      },
       {
         "title": "从子弹库帛书到圆明园石柱，近400件（套）回归文物讲述“回家”之路",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753004.shtml",
@@ -33,19 +43,9 @@
         "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关",
         "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
         "publishedAt": "2026-12-22T17:49:31.000+08:00"
-      },
-      {
-        "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
-        "publishedAt": "2026-12-22T17:25:11.000+08:00"
-      },
-      {
-        "title": "中国人民银行定于12月25日发行2027年贺岁金银纪念币一套",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752975.shtml",
-        "publishedAt": "2026-12-22T17:16:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T18:12:00.323+08:00",
+    "fetchedAt": "2026-12-22T18:22:10.060+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T18:12:01.079+08:00",
+      "fetchedAt": "2026-12-22T18:22:10.847+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T18:12:01.082+08:00",
+      "fetchedAt": "2026-12-22T18:22:10.850+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T18:12:01.092+08:00",
+      "fetchedAt": "2026-12-22T18:22:10.860+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T18:12:01.092+08:00",
+      "fetchedAt": "2026-12-22T18:22:10.860+08:00",
       "error": "未启用",
       "disabled": true
     }
