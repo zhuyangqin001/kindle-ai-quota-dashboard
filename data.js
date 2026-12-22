@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T10:44:31.470+08:00",
+  "updatedAt": "2026-12-22T10:54:41.573+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7,
-    "feelsLikeC": 4.7,
-    "humidity": 61,
-    "windKph": 0.9,
+    "tempC": 7.5,
+    "feelsLikeC": 5.2,
+    "humidity": 60,
+    "windKph": 1.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T10:44:31.470+08:00",
+    "observedAt": "2026-12-22T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-22T10:54:41.573+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日政府规划新增自卫队部队及基地 系列动作危害地区安全",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml",
+        "publishedAt": "2026-12-22T10:44:52.000+08:00"
+      },
+      {
+        "title": "中国河南国际合作集团有限公司国际协作中心原主任郭志坚被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752757.shtml",
+        "publishedAt": "2026-12-22T10:44:02.000+08:00"
+      },
       {
         "title": "看到了中国保障人权的具体实践",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752762.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "宏观政策保持力度更重效能",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml",
         "publishedAt": "2026-12-22T10:37:42.000+08:00"
-      },
-      {
-        "title": "黑龙江年度天气盘点出炉：塔河居年度“雪窝”之城榜首",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752772.shtml",
-        "publishedAt": "2026-12-22T10:37:34.000+08:00"
-      },
-      {
-        "title": "【光明论坛】培育壮大新动能 推动经济转型发展",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10752751.shtml",
-        "publishedAt": "2026-12-22T10:32:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T10:44:29.367+08:00",
+    "fetchedAt": "2026-12-22T10:54:39.130+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T10:44:30.113+08:00",
+      "fetchedAt": "2026-12-22T10:54:39.855+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T10:44:30.116+08:00",
+      "fetchedAt": "2026-12-22T10:54:39.858+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T10:44:30.126+08:00",
+      "fetchedAt": "2026-12-22T10:54:39.867+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T10:44:30.126+08:00",
+      "fetchedAt": "2026-12-22T10:54:39.868+08:00",
       "error": "未启用",
       "disabled": true
     }
