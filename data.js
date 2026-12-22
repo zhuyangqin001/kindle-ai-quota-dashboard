@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T19:02:50.138+08:00",
+  "updatedAt": "2026-12-22T19:13:00.267+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T19:02:50.138+08:00",
+    "fetchedAt": "2026-12-22T19:13:00.268+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本民众正为所谓“良性循环”买单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753017.shtml",
+        "publishedAt": "2026-12-22T19:03:26.000+08:00"
+      },
       {
         "title": "东西问丨李伟华：阔时节何以见证傈僳族“一步跨千年”？",
         "url": "https://www.chinanews.com.cn/dxw/2026/12-22/10753011.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "冷上加冷！年末寒潮即将登场 全国降温进程图看你家何时降温最猛",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753013.shtml",
         "publishedAt": "2026-12-22T18:41:08.000+08:00"
-      },
-      {
-        "title": "《特种设备安全与节能事业发展“十五五”规划》发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753012.shtml",
-        "publishedAt": "2026-12-22T18:35:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T19:02:47.943+08:00",
+    "fetchedAt": "2026-12-22T19:12:57.990+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T19:02:48.707+08:00",
+      "fetchedAt": "2026-12-22T19:12:58.743+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T19:02:48.710+08:00",
+      "fetchedAt": "2026-12-22T19:12:58.746+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T19:02:48.720+08:00",
+      "fetchedAt": "2026-12-22T19:12:58.756+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T19:02:48.720+08:00",
+      "fetchedAt": "2026-12-22T19:12:58.756+08:00",
       "error": "未启用",
       "disabled": true
     }
