@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T07:24:56.586+08:00",
+  "updatedAt": "2026-12-23T07:35:06.392+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.6,
-    "feelsLikeC": 6.3,
+    "tempC": 7.7,
+    "feelsLikeC": 6.1,
     "humidity": 96,
-    "windKph": 3.5,
+    "windKph": 5.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T07:24:56.587+08:00",
+    "observedAt": "2026-12-23T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T07:35:06.393+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "厄尔尼诺现象预计于明年1月达到峰值",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753232.shtml",
+        "publishedAt": "2026-12-23T07:24:08.000+08:00"
+      },
+      {
+        "title": "高精尖草莓价格腰斩 你安排上了吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753231.shtml",
+        "publishedAt": "2026-12-23T07:22:10.000+08:00"
+      },
       {
         "title": "12月23日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-23/10753229.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "探寻中国好物的“出海密码”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753227.shtml",
         "publishedAt": "2026-12-23T06:20:20.000+08:00"
-      },
-      {
-        "title": "纷纷上调中国经济增速预期 国际机构缘何看好中国经济？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753226.shtml",
-        "publishedAt": "2026-12-23T06:15:10.000+08:00"
-      },
-      {
-        "title": "2000亿件，中国快递跑量又提质",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753225.shtml",
-        "publishedAt": "2026-12-23T06:08:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T07:24:54.537+08:00",
+    "fetchedAt": "2026-12-23T07:35:04.304+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T07:24:55.242+08:00",
+      "fetchedAt": "2026-12-23T07:35:05.025+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T12:24:56.000+08:00"
+          "resetAt": "2026-12-23T12:35:06.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T07:24:55.245+08:00",
+      "fetchedAt": "2026-12-23T07:35:05.029+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T07:24:55.254+08:00",
+      "fetchedAt": "2026-12-23T07:35:05.038+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T07:24:55.254+08:00",
+      "fetchedAt": "2026-12-23T07:35:05.039+08:00",
       "error": "未启用",
       "disabled": true
     }
