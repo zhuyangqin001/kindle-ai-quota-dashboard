@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:46:41.015+08:00",
+  "updatedAt": "2026-12-22T22:56:51.231+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T22:46:41.015+08:00",
+    "fetchedAt": "2026-12-22T22:56:51.231+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大战略牵引新开局丨从单点突破到全域联动 文商旅“融”出城市新活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753202.shtml",
+        "publishedAt": "2026-12-22T22:49:14.000+08:00"
+      },
+      {
+        "title": "留学生雪天网购青菜，花了15.6元！",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753201.shtml",
+        "publishedAt": "2026-12-22T22:41:03.000+08:00"
+      },
       {
         "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应",
         "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml",
@@ -33,19 +43,9 @@
         "title": "流感高发期 同时检出多种病原体怎么办",
         "url": "https://www.chinanews.com.cn/jk/2026/12-22/10753200.shtml",
         "publishedAt": "2026-12-22T22:33:21.000+08:00"
-      },
-      {
-        "title": "中新网评：脆皮捏捏变解压神器，情绪消费还需理性“捏一捏”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753197.shtml",
-        "publishedAt": "2026-12-22T22:32:49.000+08:00"
-      },
-      {
-        "title": "经济日报评论员：下好融合转型这盘棋",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753196.shtml",
-        "publishedAt": "2026-12-22T22:27:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T22:46:39.157+08:00",
+    "fetchedAt": "2026-12-22T22:56:49.123+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T22:46:39.510+08:00",
+      "fetchedAt": "2026-12-22T22:56:49.847+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T22:46:39.512+08:00",
+      "fetchedAt": "2026-12-22T22:56:49.850+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T22:46:39.517+08:00",
+      "fetchedAt": "2026-12-22T22:56:49.859+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T22:46:39.517+08:00",
+      "fetchedAt": "2026-12-22T22:56:49.859+08:00",
       "error": "未启用",
       "disabled": true
     }
