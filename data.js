@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T13:27:11.972+08:00",
+  "updatedAt": "2026-12-22T13:37:24.164+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12,
-    "feelsLikeC": 9.7,
+    "tempC": 12.2,
+    "feelsLikeC": 9.8,
     "humidity": 48,
-    "windKph": 4,
+    "windKph": 4.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T13:27:11.972+08:00",
+    "observedAt": "2026-12-22T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T13:37:24.164+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（年终特稿）中国微短剧不“微” 千亿产业启新篇",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752834.shtml",
-        "publishedAt": "2026-12-22T13:14:44.000+08:00"
+        "title": "山西孝义推出38项活动解锁冬春文旅新体验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752840.shtml",
+        "publishedAt": "2026-12-22T13:31:45.000+08:00"
       },
       {
-        "title": "“万里同归——新时代文物追索返还成果展”在中国国家博物馆开幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214608.shtml",
-        "publishedAt": "2026-12-22T13:03:48.000+08:00"
+        "title": "江西上高：小小油茶果 串起“同心链”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752836.shtml",
+        "publishedAt": "2026-12-22T13:30:45.000+08:00"
       },
       {
-        "title": "雪茄味还在，文件全没了！以媒曝内塔尼亚胡卸任后办公室被清空",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752715.shtml",
-        "publishedAt": "2026-12-22T13:01:17.000+08:00"
+        "title": "靖安县召开党外人士大调研协商座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752835.shtml",
+        "publishedAt": "2026-12-22T13:29:41.000+08:00"
       },
       {
-        "title": "（年终特稿）一纸邀约，敞开全球人才赴港新大门",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10752831.shtml",
-        "publishedAt": "2026-12-22T12:52:24.000+08:00"
+        "title": "（年终特稿）全球加息潮起 中国保持定力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752837.shtml",
+        "publishedAt": "2026-12-22T13:28:41.000+08:00"
       },
       {
-        "title": "纪录片｜柯柯牙账本",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752828.shtml",
-        "publishedAt": "2026-12-22T12:26:13.000+08:00"
+        "title": "商务部就美国会审议通过《2026年出口管制现代化法案》答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752843.shtml",
+        "publishedAt": "2026-12-22T13:25:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T13:27:09.810+08:00",
+    "fetchedAt": "2026-12-22T13:37:21.671+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T13:27:10.559+08:00",
+      "fetchedAt": "2026-12-22T13:37:22.405+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 100,
-          "resetAt": "2026-12-22T13:35:02.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-22T18:37:23.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T13:27:10.562+08:00",
+      "fetchedAt": "2026-12-22T13:37:22.408+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T13:27:10.571+08:00",
+      "fetchedAt": "2026-12-22T13:37:22.418+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T13:27:10.571+08:00",
+      "fetchedAt": "2026-12-22T13:37:22.418+08:00",
       "error": "未启用",
       "disabled": true
     }
