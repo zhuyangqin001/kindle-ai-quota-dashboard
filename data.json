@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:58:49.388+08:00",
+  "updatedAt": "2026-12-22T15:08:59.798+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@
     "tempC": 12.9,
     "feelsLikeC": 10.5,
     "humidity": 50,
-    "windKph": 4.3,
+    "windKph": 4.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T14:58:49.388+08:00",
+    "observedAt": "2026-12-22T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T15:08:59.798+08:00",
     "error": null
   },
   "news": {
@@ -35,17 +35,17 @@
         "publishedAt": "2026-12-22T14:45:23.000+08:00"
       },
       {
+        "title": "云南省腾冲市清水镇三家村中寨司莫拉佤族村：木鼓声声传幸福",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752879.shtml",
+        "publishedAt": "2026-12-22T14:43:23.000+08:00"
+      },
+      {
         "title": "赴一座城 学一门艺：走，来一场非遗手作体验游",
         "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752885.shtml",
         "publishedAt": "2026-12-22T14:42:41.000+08:00"
-      },
-      {
-        "title": "厄瓜多尔马纳维省泥石流灾害死亡人数升至20人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752858.shtml",
-        "publishedAt": "2026-12-22T14:36:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T14:58:47.282+08:00",
+    "fetchedAt": "2026-12-22T15:08:57.515+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T14:58:47.990+08:00",
+      "fetchedAt": "2026-12-22T15:08:58.218+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T19:58:49.000+08:00"
+          "resetAt": "2026-12-22T20:08:59.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T14:58:47.992+08:00",
+      "fetchedAt": "2026-12-22T15:08:58.221+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T14:58:47.998+08:00",
+      "fetchedAt": "2026-12-22T15:08:58.230+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T14:58:47.998+08:00",
+      "fetchedAt": "2026-12-22T15:08:58.230+08:00",
       "error": "未启用",
       "disabled": true
     }
