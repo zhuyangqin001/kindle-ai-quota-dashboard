@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T18:52:40.159+08:00",
+  "updatedAt": "2026-12-22T19:02:50.138+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.8,
-    "feelsLikeC": 7.7,
-    "humidity": 65,
-    "windKph": 4,
+    "feelsLikeC": 7.8,
+    "humidity": 66,
+    "windKph": 3.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T18:52:40.160+08:00",
+    "observedAt": "2026-12-22T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T19:02:50.138+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东西问丨李伟华：阔时节何以见证傈僳族“一步跨千年”？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-22/10753011.shtml",
+        "publishedAt": "2026-12-22T18:56:25.000+08:00"
+      },
+      {
+        "title": "中柬联合公益义诊与传统医药文化科普活动在柬埔寨举行",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214640.shtml",
+        "publishedAt": "2026-12-22T18:53:29.000+08:00"
+      },
       {
         "title": "年底了，敬自己一杯",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753014.shtml",
@@ -33,19 +43,9 @@
         "title": "《特种设备安全与节能事业发展“十五五”规划》发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753012.shtml",
         "publishedAt": "2026-12-22T18:35:40.000+08:00"
-      },
-      {
-        "title": "国家体育总局部署四方面工作推动2027年体育事业高质量发展",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-22/10753006.shtml",
-        "publishedAt": "2026-12-22T18:34:04.000+08:00"
-      },
-      {
-        "title": "国家发展改革委有关负责同志就《关于完善民营企业参与国家重大项目建设长效机制的实施方案》答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753005.shtml",
-        "publishedAt": "2026-12-22T18:29:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T18:52:38.084+08:00",
+    "fetchedAt": "2026-12-22T19:02:47.943+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T18:52:38.826+08:00",
+      "fetchedAt": "2026-12-22T19:02:48.707+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T18:52:38.829+08:00",
+      "fetchedAt": "2026-12-22T19:02:48.710+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T18:52:38.838+08:00",
+      "fetchedAt": "2026-12-22T19:02:48.720+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T18:52:38.839+08:00",
+      "fetchedAt": "2026-12-22T19:02:48.720+08:00",
       "error": "未启用",
       "disabled": true
     }
