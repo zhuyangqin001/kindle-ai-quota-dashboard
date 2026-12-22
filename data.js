@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T23:17:12.482+08:00",
+  "updatedAt": "2026-12-22T23:27:22.740+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T23:17:12.483+08:00",
+    "fetchedAt": "2026-12-22T23:27:22.740+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "新版“安保三文件”遭日本国内各界强烈批评与反对",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml",
+        "publishedAt": "2026-12-22T23:21:18.000+08:00"
+      },
+      {
+        "title": "【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753209.shtml",
+        "publishedAt": "2026-12-22T23:17:49.000+08:00"
+      },
+      {
+        "title": "日本民众集会 反对政府加速推进军事扩张",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml",
+        "publishedAt": "2026-12-22T23:15:15.000+08:00"
+      },
+      {
+        "title": "美国“数字游民”为何把中国排第一？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753207.shtml",
+        "publishedAt": "2026-12-22T23:12:23.000+08:00"
+      },
+      {
         "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753204.shtml",
         "publishedAt": "2026-12-22T23:06:37.000+08:00"
-      },
-      {
-        "title": "【理响中国】党性修养贵在“常省”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753203.shtml",
-        "publishedAt": "2026-12-22T22:55:50.000+08:00"
-      },
-      {
-        "title": "大战略牵引新开局丨从单点突破到全域联动 文商旅“融”出城市新活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753202.shtml",
-        "publishedAt": "2026-12-22T22:49:14.000+08:00"
-      },
-      {
-        "title": "留学生雪天网购青菜，花了15.6元！",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753201.shtml",
-        "publishedAt": "2026-12-22T22:41:03.000+08:00"
-      },
-      {
-        "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml",
-        "publishedAt": "2026-12-22T22:34:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T23:17:10.162+08:00",
+    "fetchedAt": "2026-12-22T23:27:20.372+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T23:17:10.903+08:00",
+      "fetchedAt": "2026-12-22T23:27:21.110+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T23:17:10.906+08:00",
+      "fetchedAt": "2026-12-22T23:27:21.113+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T23:17:10.915+08:00",
+      "fetchedAt": "2026-12-22T23:27:21.122+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T23:17:10.916+08:00",
+      "fetchedAt": "2026-12-22T23:27:21.123+08:00",
       "error": "未启用",
       "disabled": true
     }
