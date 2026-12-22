@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T11:35:21.197+08:00",
+  "updatedAt": "2026-12-22T11:45:31.491+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.1,
-    "feelsLikeC": 6.9,
-    "humidity": 55,
-    "windKph": 2.7,
+    "tempC": 9.7,
+    "feelsLikeC": 7.5,
+    "humidity": 54,
+    "windKph": 3.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T11:35:21.197+08:00",
+    "observedAt": "2026-12-22T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-22T11:45:31.491+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "世界看雄安·看见未来",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752768.shtml",
-        "publishedAt": "2026-12-22T11:32:57.000+08:00"
+        "title": "云岭动态第六十七期",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752817.shtml",
+        "publishedAt": "2026-12-22T11:41:36.000+08:00"
       },
       {
-        "title": "筑牢基本盘！中央农村工作会议释放多重信号",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752808.shtml",
-        "publishedAt": "2026-12-22T11:31:29.000+08:00"
+        "title": "截至11月底我国电动汽车充电基础设施（枪）总数达2606.6万个",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752799.shtml",
+        "publishedAt": "2026-12-22T11:41:28.000+08:00"
       },
       {
-        "title": "【学习贯彻党的二十届五中全会精神】面向基层宣讲 推动全会精神见行见效",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752791.shtml",
-        "publishedAt": "2026-12-22T11:29:51.000+08:00"
+        "title": "把交融做进日常 让团结落在身边——延边州推动各民族交往交流交融融入群众身边",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752818.shtml",
+        "publishedAt": "2026-12-22T11:40:52.000+08:00"
       },
       {
-        "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml",
-        "publishedAt": "2026-12-22T11:28:49.000+08:00"
+        "title": "今年一九冷空气活跃 明起寒潮来袭29日前后还有冷空气影响",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752823.shtml",
+        "publishedAt": "2026-12-22T11:39:04.000+08:00"
       },
       {
-        "title": "绥芬河发布全新跨境冰雪游线路 经典“哈亚雪”链条向东延伸至俄罗斯",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752804.shtml",
-        "publishedAt": "2026-12-22T11:26:17.000+08:00"
+        "title": "（乡村行·看振兴）广东车前村：油茶果结出“黄金果”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752821.shtml",
+        "publishedAt": "2026-12-22T11:38:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T11:35:19.050+08:00",
+    "fetchedAt": "2026-12-22T11:45:29.112+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T11:35:19.704+08:00",
+      "fetchedAt": "2026-12-22T11:45:29.852+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T11:35:19.708+08:00",
+      "fetchedAt": "2026-12-22T11:45:29.856+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T11:35:19.717+08:00",
+      "fetchedAt": "2026-12-22T11:45:29.866+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T11:35:19.718+08:00",
+      "fetchedAt": "2026-12-22T11:45:29.866+08:00",
       "error": "未启用",
       "disabled": true
     }
