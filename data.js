@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T00:08:06.784+08:00",
+  "updatedAt": "2026-12-23T00:18:16.586+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "雨",
+    "iconKey": "rain",
     "tempC": 8.2,
-    "feelsLikeC": 6.8,
-    "humidity": 77,
-    "windKph": 0.6,
-    "windDir": "北风",
+    "feelsLikeC": 6.6,
+    "humidity": 78,
+    "windKph": 1.4,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T00:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T00:08:06.784+08:00",
+    "observedAt": "2026-12-23T00:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T00:18:16.586+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "治沟兴城补短板 强县富民增后劲——延安市城乡建设展现新面貌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753219.shtml",
+        "publishedAt": "2026-12-23T00:06:35.000+08:00"
+      },
       {
         "title": "我是家乡代言人丨李秋玩：花甲“拍客”日更古城故事",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753218.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "各地“特色活动+多彩民俗”喜迎冬至 古老节气更有“烟火气”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753215.shtml",
         "publishedAt": "2026-12-22T23:39:27.000+08:00"
-      },
-      {
-        "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
-        "publishedAt": "2026-12-22T23:36:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T00:08:03.890+08:00",
+    "fetchedAt": "2026-12-23T00:18:14.506+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T00:08:04.615+08:00",
+      "fetchedAt": "2026-12-23T00:18:15.237+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T00:08:04.618+08:00",
+      "fetchedAt": "2026-12-23T00:18:15.240+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T00:08:04.627+08:00",
+      "fetchedAt": "2026-12-23T00:18:15.249+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T00:08:04.627+08:00",
+      "fetchedAt": "2026-12-23T00:18:15.250+08:00",
       "error": "未启用",
       "disabled": true
     }
