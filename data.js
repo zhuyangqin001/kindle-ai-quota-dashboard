@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T17:51:42.654+08:00",
+  "updatedAt": "2026-12-22T18:01:52.739+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.1,
-    "feelsLikeC": 7.6,
-    "humidity": 62,
-    "windKph": 6.2,
+    "tempC": 10,
+    "feelsLikeC": 7.5,
+    "humidity": 63,
+    "windKph": 5.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T17:51:42.655+08:00",
+    "observedAt": "2026-12-22T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T18:01:52.739+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
+        "publishedAt": "2026-12-22T17:49:31.000+08:00"
+      },
       {
         "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
         "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告公布",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752984.shtml",
         "publishedAt": "2026-12-22T17:07:06.000+08:00"
-      },
-      {
-        "title": "军营观察丨一场巡回报告的“磁场效应”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752983.shtml",
-        "publishedAt": "2026-12-22T16:58:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T17:51:40.338+08:00",
+    "fetchedAt": "2026-12-22T18:01:50.315+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T17:51:41.068+08:00",
+      "fetchedAt": "2026-12-22T18:01:51.060+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T17:51:41.071+08:00",
+      "fetchedAt": "2026-12-22T18:01:51.063+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T17:51:41.080+08:00",
+      "fetchedAt": "2026-12-22T18:01:51.073+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T17:51:41.081+08:00",
+      "fetchedAt": "2026-12-22T18:01:51.073+08:00",
       "error": "未启用",
       "disabled": true
     }
