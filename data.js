@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T14:18:06.254+08:00",
+  "updatedAt": "2026-12-22T14:28:16.712+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-22T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T14:18:06.254+08:00",
+    "fetchedAt": "2026-12-22T14:28:16.712+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "福建聚力护航闽企出海 涉外法治保障水平进一步提升",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752863.shtml",
-        "publishedAt": "2026-12-22T14:13:09.000+08:00"
+        "title": "印度银行遭网络攻击 涉案金额超9亿卢比",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752880.shtml",
+        "publishedAt": "2026-12-22T14:23:50.000+08:00"
       },
       {
-        "title": "公羊救援队，如何突围？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752870.shtml",
-        "publishedAt": "2026-12-22T14:12:11.000+08:00"
+        "title": "一颗榴莲的“三级跳”",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-22/10752876.shtml",
+        "publishedAt": "2026-12-22T14:18:32.000+08:00"
       },
       {
-        "title": "四项指标创新高 前11个月我国跨区域人员流动量达622.8亿人次",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752869.shtml",
-        "publishedAt": "2026-12-22T14:11:39.000+08:00"
+        "title": "国家大剧院举办开放日活动 邀观众共庆建院19周年",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214618.shtml",
+        "publishedAt": "2026-12-22T14:18:10.000+08:00"
       },
       {
-        "title": "“敢闯”更“敢创”，赣商与家乡如何共享“新”机遇？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752861.shtml",
-        "publishedAt": "2026-12-22T14:11:01.000+08:00"
+        "title": "AI“培训贷”，盯上年轻人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752873.shtml",
+        "publishedAt": "2026-12-22T14:15:26.000+08:00"
       },
       {
-        "title": "创新药定价有了新标尺 好药更快惠及患者",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-22/10752868.shtml",
-        "publishedAt": "2026-12-22T14:10:55.000+08:00"
+        "title": "多地花市“姹紫嫣红”人气足 年宵花集中上市供销两旺",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752872.shtml",
+        "publishedAt": "2026-12-22T14:15:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T14:18:03.939+08:00",
+    "fetchedAt": "2026-12-22T14:28:14.364+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T14:18:04.646+08:00",
+      "fetchedAt": "2026-12-22T14:28:15.079+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T19:18:06.000+08:00"
+          "resetAt": "2026-12-22T19:28:16.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T14:18:04.648+08:00",
+      "fetchedAt": "2026-12-22T14:28:15.082+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T14:18:04.657+08:00",
+      "fetchedAt": "2026-12-22T14:28:15.092+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T14:18:04.657+08:00",
+      "fetchedAt": "2026-12-22T14:28:15.092+08:00",
       "error": "未启用",
       "disabled": true
     }
