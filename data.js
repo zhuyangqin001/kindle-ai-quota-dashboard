@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T19:23:12.455+08:00",
+  "updatedAt": "2026-12-22T19:33:23.049+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.7,
-    "feelsLikeC": 7.7,
+    "tempC": 9.6,
+    "feelsLikeC": 7.5,
     "humidity": 67,
-    "windKph": 3.4,
+    "windKph": 3.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-22T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T19:23:12.455+08:00",
+    "observedAt": "2026-12-22T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T19:33:23.049+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753048.shtml",
+        "publishedAt": "2026-12-22T19:23:39.000+08:00"
+      },
+      {
+        "title": "朱昌日被推荐为朝鲜最高人民会议常任委员会委员长",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753040.shtml",
+        "publishedAt": "2026-12-22T19:22:07.000+08:00"
+      },
       {
         "title": "直播：“一湾山海·岁岁团圆”2026大湾区冬至晚会",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10753037.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "日本民众正为所谓“良性循环”买单",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753017.shtml",
         "publishedAt": "2026-12-22T19:03:26.000+08:00"
-      },
-      {
-        "title": "东西问丨李伟华：阔时节何以见证傈僳族“一步跨千年”？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-22/10753011.shtml",
-        "publishedAt": "2026-12-22T18:56:25.000+08:00"
-      },
-      {
-        "title": "中柬联合公益义诊与传统医药文化科普活动在柬埔寨举行",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214640.shtml",
-        "publishedAt": "2026-12-22T18:53:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T19:23:09.365+08:00",
+    "fetchedAt": "2026-12-22T19:33:20.223+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-22T19:23:10.102+08:00",
+      "fetchedAt": "2026-12-22T19:33:20.977+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T19:23:10.104+08:00",
+      "fetchedAt": "2026-12-22T19:33:20.980+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T19:23:10.110+08:00",
+      "fetchedAt": "2026-12-22T19:33:20.990+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-22T19:23:10.111+08:00",
+      "fetchedAt": "2026-12-22T19:33:20.990+08:00",
       "error": "未启用",
       "disabled": true
     }
