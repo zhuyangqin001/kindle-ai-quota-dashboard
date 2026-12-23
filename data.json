@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T09:26:56.598+08:00",
+  "updatedAt": "2026-12-23T09:37:07.403+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.4,
-    "feelsLikeC": 6.9,
-    "humidity": 88,
-    "windKph": 3.6,
+    "tempC": 8.5,
+    "feelsLikeC": 7,
+    "humidity": 87,
+    "windKph": 3.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T09:26:56.598+08:00",
+    "observedAt": "2026-12-23T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T09:37:07.403+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "宁夏出台土地征收操作规范文本 标准化流程闭环管控征地全链条",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753265.shtml",
-        "publishedAt": "2026-12-23T09:16:41.000+08:00"
+        "title": "“日本应立即停止威胁地区和平稳定的行动”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753284.shtml",
+        "publishedAt": "2026-12-23T09:31:02.000+08:00"
       },
       {
-        "title": "日本东京一列车突发脱轨事故 已致4人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753272.shtml",
-        "publishedAt": "2026-12-23T09:15:53.000+08:00"
+        "title": "12月23日人民币对美元中间价报6.7081 下调21个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753286.shtml",
+        "publishedAt": "2026-12-23T09:30:38.000+08:00"
       },
       {
-        "title": "宁夏小麦新品种“宁春73号”拍出102万元 刷新宁夏粮食作物品种转化纪录",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753264.shtml",
-        "publishedAt": "2026-12-23T09:06:18.000+08:00"
+        "title": "商务部消费促进司负责人谈2026年1-11月我国消费市场情况",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753291.shtml",
+        "publishedAt": "2026-12-23T09:30:36.000+08:00"
       },
       {
-        "title": "今年以来水上交通运输多项指标稳步增长 2.7亿人次旅客出行出游",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753267.shtml",
-        "publishedAt": "2026-12-23T09:05:00.000+08:00"
+        "title": "一餐一饭里的中国“侨”味",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753289.shtml",
+        "publishedAt": "2026-12-23T09:28:36.000+08:00"
       },
       {
-        "title": "从“人山人海”到“Duanju（短剧）”，看中国表达的国际化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753266.shtml",
-        "publishedAt": "2026-12-23T09:03:22.000+08:00"
+        "title": "马斯克再赞中国：“我对中国怀有极大的敬意”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753275.shtml",
+        "publishedAt": "2026-12-23T09:28:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T09:26:54.494+08:00",
+    "fetchedAt": "2026-12-23T09:37:05.007+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T09:26:55.193+08:00",
+      "fetchedAt": "2026-12-23T09:37:05.848+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T09:26:55.196+08:00",
+      "fetchedAt": "2026-12-23T09:37:05.852+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T09:26:55.205+08:00",
+      "fetchedAt": "2026-12-23T09:37:05.863+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T09:26:55.206+08:00",
+      "fetchedAt": "2026-12-23T09:37:05.864+08:00",
       "error": "未启用",
       "disabled": true
     }
