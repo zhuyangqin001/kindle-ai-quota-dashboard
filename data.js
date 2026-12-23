@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T17:45:46.207+08:00",
+  "updatedAt": "2026-12-23T17:55:56.505+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T17:45:46.207+08:00",
+    "fetchedAt": "2026-12-23T17:55:56.505+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753635.shtml",
-        "publishedAt": "2026-12-23T17:33:27.000+08:00"
+        "title": "靖安县委统战部：探索“统战+民宿”融合发展新模式 激活乡村振兴新动能",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
+        "publishedAt": "2026-12-23T17:50:44.000+08:00"
       },
       {
-        "title": "截至今年9月中国网民规模达11.34亿人",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753634.shtml",
-        "publishedAt": "2026-12-23T17:30:45.000+08:00"
+        "title": "同心烹出“靖安官庄味” ——靖安县委统战部以食为媒探索“统战+中餐文化”融合新路",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753643.shtml",
+        "publishedAt": "2026-12-23T17:48:32.000+08:00"
       },
       {
-        "title": "台艺人主持“双城论坛”遭攻击 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753632.shtml",
-        "publishedAt": "2026-12-23T17:29:49.000+08:00"
+        "title": "云南：“新阶层·建设力” 何以在边疆基层回响（六）",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753642.shtml",
+        "publishedAt": "2026-12-23T17:45:38.000+08:00"
       },
       {
-        "title": "广东省广州市人大常委会原副主任彭高峰接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753630.shtml",
-        "publishedAt": "2026-12-23T17:08:34.000+08:00"
+        "title": "标普上调上海电气发行人评级至A- 展望为稳定",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753641.shtml",
+        "publishedAt": "2026-12-23T17:42:32.000+08:00"
       },
       {
-        "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml",
-        "publishedAt": "2026-12-23T17:02:35.000+08:00"
+        "title": "《两京十五日》在台带动“历史热”升温 国台办：体现传统文化吸引力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753633.shtml",
+        "publishedAt": "2026-12-23T17:41:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T17:45:43.793+08:00",
+    "fetchedAt": "2026-12-23T17:55:54.393+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T17:45:44.523+08:00",
+      "fetchedAt": "2026-12-23T17:55:55.143+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 48,
+          "usedPct": 50,
           "resetAt": "2026-12-23T18:19:35.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T17:45:44.526+08:00",
+      "fetchedAt": "2026-12-23T17:55:55.146+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T17:45:44.536+08:00",
+      "fetchedAt": "2026-12-23T17:55:55.155+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T17:45:44.536+08:00",
+      "fetchedAt": "2026-12-23T17:55:55.155+08:00",
       "error": "未启用",
       "disabled": true
     }
