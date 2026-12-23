@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T00:23:15.528+08:00",
+  "updatedAt": "2026-12-24T00:33:26.185+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.7,
-    "feelsLikeC": 6.4,
+    "feelsLikeC": 6.2,
     "humidity": 97,
-    "windKph": 4.3,
+    "windKph": 5.2,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T00:23:15.528+08:00",
+    "observedAt": "2026-12-24T00:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T00:33:26.185+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山西新绛一化工企业发生爆炸 处置正在进行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
+        "publishedAt": "2026-12-24T00:27:29.000+08:00"
+      },
       {
         "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "接得住、管得细、随访实 让优质医疗资源在基层扎下根",
         "url": "https://www.chinanews.com.cn/jk/2026/12-23/10753838.shtml",
         "publishedAt": "2026-12-23T23:39:04.000+08:00"
-      },
-      {
-        "title": "一“码”一“单”见证金融高水平开放步伐加快",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
-        "publishedAt": "2026-12-23T23:32:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T00:23:13.160+08:00",
+    "fetchedAt": "2026-12-24T00:33:23.630+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T00:23:13.895+08:00",
+      "fetchedAt": "2026-12-24T00:33:24.379+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T05:23:15.000+08:00"
+          "resetAt": "2026-12-24T05:33:25.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T00:23:13.898+08:00",
+      "fetchedAt": "2026-12-24T00:33:24.381+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T00:23:13.907+08:00",
+      "fetchedAt": "2026-12-24T00:33:24.391+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T00:23:13.907+08:00",
+      "fetchedAt": "2026-12-24T00:33:24.392+08:00",
       "error": "未启用",
       "disabled": true
     }
