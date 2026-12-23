@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T14:32:15.252+08:00",
+  "updatedAt": "2026-12-23T14:42:27.924+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T14:32:15.252+08:00",
+    "fetchedAt": "2026-12-23T14:42:27.924+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "大学生做作业花费千余元买AI 专家提醒：应避免盲目跟风消费",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753459.shtml",
-        "publishedAt": "2026-12-23T14:22:29.000+08:00"
+        "title": "国台办：两岸服务业优势互补理应合作共赢",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753439.shtml",
+        "publishedAt": "2026-12-23T14:37:06.000+08:00"
       },
       {
-        "title": "（年终特稿）直面超强厄尔尼诺考验 中国织密防灾网",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753449.shtml",
-        "publishedAt": "2026-12-23T14:21:55.000+08:00"
+        "title": "people mountain people sea（人山人海）入牛津词典 “中式英语”转正就可以随便用",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753464.shtml",
+        "publishedAt": "2026-12-23T14:34:06.000+08:00"
       },
       {
-        "title": "2026年消费品以旧换新政策惠及超3亿人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753457.shtml",
-        "publishedAt": "2026-12-23T14:20:19.000+08:00"
+        "title": "中国高能同步辐射光源通过国家验收面向全球开放运行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753463.shtml",
+        "publishedAt": "2026-12-23T14:32:40.000+08:00"
       },
       {
-        "title": "民建振华委员会扎根“国之重器” 书写“专业报国”新答卷",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753428.shtml",
-        "publishedAt": "2026-12-23T14:19:45.000+08:00"
+        "title": "厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml",
+        "publishedAt": "2026-12-23T14:31:31.000+08:00"
       },
       {
-        "title": "老外的冬至餐桌 家常菜品“中国味”",
-        "url": "http://www.chinanews.com.cn/shipin/cns/2026/12-23/news1078735.shtml",
-        "publishedAt": "2026-12-23T14:18:24.000+08:00"
+        "title": "上海票根联动平台“随申GO”正式上线 打造城市级智能化消费新基建",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753447.shtml",
+        "publishedAt": "2026-12-23T14:30:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T14:32:12.890+08:00",
+    "fetchedAt": "2026-12-23T14:42:25.412+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T14:32:13.586+08:00",
+      "fetchedAt": "2026-12-23T14:42:26.097+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T14:32:13.589+08:00",
+      "fetchedAt": "2026-12-23T14:42:26.100+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T14:32:13.598+08:00",
+      "fetchedAt": "2026-12-23T14:42:26.109+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T14:32:13.599+08:00",
+      "fetchedAt": "2026-12-23T14:42:26.109+08:00",
       "error": "未启用",
       "disabled": true
     }
