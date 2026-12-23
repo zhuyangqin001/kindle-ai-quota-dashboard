@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:48:21.040+08:00",
+  "updatedAt": "2026-12-23T10:58:32.133+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T10:48:21.040+08:00",
+    "fetchedAt": "2026-12-23T10:58:32.133+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新国标充电宝上飞机将留合理过渡期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753349.shtml",
-        "publishedAt": "2026-12-23T10:42:21.000+08:00"
+        "title": "会宁地震灾区：雪后放晴，爱让这片土地生生不息",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753320.shtml",
+        "publishedAt": "2026-12-23T10:50:09.000+08:00"
       },
       {
-        "title": "幸福生活“圈内”享 宁夏建成129个一刻钟便民生活圈",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753321.shtml",
-        "publishedAt": "2026-12-23T10:41:47.000+08:00"
+        "title": "国台办：两岸服务业优势互补 理应合作共赢",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753348.shtml",
+        "publishedAt": "2026-12-23T10:49:17.000+08:00"
       },
       {
-        "title": "发生事故签协议9700元“私了” 伤者事后查出十级伤残，损失合计17万",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-23/10753346.shtml",
-        "publishedAt": "2026-12-23T10:38:17.000+08:00"
+        "title": "智能体越能干，越需管得好",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753352.shtml",
+        "publishedAt": "2026-12-23T10:48:39.000+08:00"
       },
       {
-        "title": "“数”说身边新变化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753318.shtml",
-        "publishedAt": "2026-12-23T10:34:23.000+08:00"
+        "title": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml",
+        "publishedAt": "2026-12-23T10:48:25.000+08:00"
       },
       {
-        "title": "台湾艺人主持“双城论坛”遭绿营侧翼攻击 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753342.shtml",
-        "publishedAt": "2026-12-23T10:33:28.000+08:00"
+        "title": "以“动”制“冻”，“煤龙奔涌”托举民生暖意",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753336.shtml",
+        "publishedAt": "2026-12-23T10:46:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T10:48:18.788+08:00",
+    "fetchedAt": "2026-12-23T10:58:29.541+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T10:48:19.513+08:00",
+      "fetchedAt": "2026-12-23T10:58:30.290+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 80,
-          "resetAt": "2026-12-23T13:32:11.000+08:00"
+          "resetAt": "2026-12-23T13:32:12.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T10:48:19.516+08:00",
+      "fetchedAt": "2026-12-23T10:58:30.293+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T10:48:19.526+08:00",
+      "fetchedAt": "2026-12-23T10:58:30.302+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T10:48:19.526+08:00",
+      "fetchedAt": "2026-12-23T10:58:30.303+08:00",
       "error": "未启用",
       "disabled": true
     }
