@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T15:23:14.718+08:00",
+  "updatedAt": "2026-12-23T15:33:25.805+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 10.1,
-    "feelsLikeC": 7.5,
-    "humidity": 80,
-    "windKph": 11.7,
+    "tempC": 9.6,
+    "feelsLikeC": 7.1,
+    "humidity": 84,
+    "windKph": 11.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T15:23:14.718+08:00",
+    "observedAt": "2026-12-23T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T15:33:25.805+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“老树”何以抽“新芽”？——岳阳产业援藏赋能桑日高质量发展观察",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753509.shtml",
+        "publishedAt": "2026-12-23T15:27:31.000+08:00"
+      },
+      {
+        "title": "特朗普称仍在考虑是否否决美国输华芯片法案 中方回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753508.shtml",
+        "publishedAt": "2026-12-23T15:26:39.000+08:00"
+      },
+      {
+        "title": "我国首个预包装食品数字标签国家标准发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753507.shtml",
+        "publishedAt": "2026-12-23T15:25:07.000+08:00"
+      },
       {
         "title": "我国网络基础设施建设稳步推进",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753506.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "【这个城市有点潮】内蒙古呼伦贝尔：山河留白 闯入辽阔北疆雪原",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214680.shtml",
         "publishedAt": "2026-12-23T15:12:35.000+08:00"
-      },
-      {
-        "title": "2026年韩国前10个月出生人口同比增长13.9%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753483.shtml",
-        "publishedAt": "2026-12-23T15:12:30.000+08:00"
-      },
-      {
-        "title": "2027年全韩中国学人学者迎新年文艺联欢会在首尔举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753452.shtml",
-        "publishedAt": "2026-12-23T15:11:40.000+08:00"
-      },
-      {
-        "title": "霸王茶姬发布2025年度ESG报告：从产业到文化多重价值并举",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753487.shtml",
-        "publishedAt": "2026-12-23T15:10:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T15:23:12.187+08:00",
+    "fetchedAt": "2026-12-23T15:33:23.114+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T15:23:12.927+08:00",
+      "fetchedAt": "2026-12-23T15:33:23.834+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T15:23:12.930+08:00",
+      "fetchedAt": "2026-12-23T15:33:23.837+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T15:23:12.939+08:00",
+      "fetchedAt": "2026-12-23T15:33:23.844+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T15:23:12.940+08:00",
+      "fetchedAt": "2026-12-23T15:33:23.844+08:00",
       "error": "未启用",
       "disabled": true
     }
