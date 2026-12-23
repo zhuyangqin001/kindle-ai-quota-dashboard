@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T16:54:51.620+08:00",
+  "updatedAt": "2026-12-23T17:05:03.069+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.5,
-    "feelsLikeC": 6.5,
+    "feelsLikeC": 6.6,
     "humidity": 91,
-    "windKph": 8.5,
+    "windKph": 7.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:54:51.620+08:00",
+    "observedAt": "2026-12-23T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T17:05:03.069+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本新“安保三文件”，为扩军备战猛踩油门",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml",
-        "publishedAt": "2026-12-23T16:48:34.000+08:00"
+        "title": "“就在苏州·校企合作”产才对接系列活动在苏州启动",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753622.shtml",
+        "publishedAt": "2026-12-23T17:00:49.000+08:00"
       },
       {
-        "title": "“雾凇之都”吉林推出系列冰雪活动迎元旦",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753604.shtml",
-        "publishedAt": "2026-12-23T16:47:20.000+08:00"
+        "title": "新疆科协举办2026中外科技工作者年末科技人文交流活动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753623.shtml",
+        "publishedAt": "2026-12-23T17:00:41.000+08:00"
       },
       {
-        "title": "国务院学位委员会印发《博士硕士学位授予点合格评估办法》 新增即时合格评估方式",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753611.shtml",
-        "publishedAt": "2026-12-23T16:47:06.000+08:00"
+        "title": "从泵站群到源头绿廊：江都擦亮“江淮明珠”生态底色",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753620.shtml",
+        "publishedAt": "2026-12-23T17:00:21.000+08:00"
       },
       {
-        "title": "马拉多纳死亡案宣判：6名医护人员获刑 最高被判10年",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753607.shtml",
-        "publishedAt": "2026-12-23T16:44:46.000+08:00"
+        "title": "何以中国·长城脊梁丨长城脚下 一炉钢水淬出工业报国脊梁",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753608.shtml",
+        "publishedAt": "2026-12-23T16:59:59.000+08:00"
       },
       {
-        "title": "维森特·索托出任菲律宾副总统",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753558.shtml",
-        "publishedAt": "2026-12-23T16:44:30.000+08:00"
+        "title": "第四十届西安城墙新春灯会进入开幕“倒计时”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753619.shtml",
+        "publishedAt": "2026-12-23T16:59:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:54:49.196+08:00",
+    "fetchedAt": "2026-12-23T17:05:00.636+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T16:54:49.950+08:00",
+      "fetchedAt": "2026-12-23T17:05:01.410+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:54:49.953+08:00",
+      "fetchedAt": "2026-12-23T17:05:01.414+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:54:49.963+08:00",
+      "fetchedAt": "2026-12-23T17:05:01.423+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:54:49.963+08:00",
+      "fetchedAt": "2026-12-23T17:05:01.424+08:00",
       "error": "未启用",
       "disabled": true
     }
