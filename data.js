@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T19:37:50.419+08:00",
+  "updatedAt": "2026-12-23T19:48:01.120+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.4,
-    "feelsLikeC": 6.9,
+    "feelsLikeC": 7,
     "humidity": 96,
-    "windKph": 5.7,
+    "windKph": 5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T19:37:50.419+08:00",
+    "observedAt": "2026-12-23T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T19:48:01.120+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026中国企业全球形象高峰论坛在京举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753665.shtml",
+        "publishedAt": "2026-12-23T19:41:33.000+08:00"
+      },
+      {
+        "title": "日均交易量超万吨！新疆大型农产品批发市场货足价稳交易旺",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753664.shtml",
+        "publishedAt": "2026-12-23T19:36:11.000+08:00"
+      },
+      {
+        "title": "安徽拥有871个省级以上传统村落",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753663.shtml",
+        "publishedAt": "2026-12-23T19:34:37.000+08:00"
+      },
+      {
+        "title": "全球首台多场景通用型岩石隧道掘进机在长沙下线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753662.shtml",
+        "publishedAt": "2026-12-23T19:34:23.000+08:00"
+      },
+      {
         "title": "科创板ETF年内净流入超2310亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753661.shtml",
         "publishedAt": "2026-12-23T19:30:41.000+08:00"
-      },
-      {
-        "title": "驶往哥斯达黎加利蒙港 江苏镇江港首次出口新能源汽车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753660.shtml",
-        "publishedAt": "2026-12-23T19:28:44.000+08:00"
-      },
-      {
-        "title": "6国华裔青少年“侨”见海南 开启“中国寻根之旅”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753673.shtml",
-        "publishedAt": "2026-12-23T19:27:48.000+08:00"
-      },
-      {
-        "title": "西藏那曲10名家长代表赴浙实地探访 见证组团式就业帮扶成效",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753659.shtml",
-        "publishedAt": "2026-12-23T19:25:26.000+08:00"
-      },
-      {
-        "title": "进一步规范网络餐饮服务经营行为 五起“幽灵外卖”典型案例公布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753671.shtml",
-        "publishedAt": "2026-12-23T19:22:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T19:37:48.233+08:00",
+    "fetchedAt": "2026-12-23T19:47:58.917+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T19:37:48.877+08:00",
+      "fetchedAt": "2026-12-23T19:47:59.531+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T19:37:48.880+08:00",
+      "fetchedAt": "2026-12-23T19:47:59.534+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T19:37:48.889+08:00",
+      "fetchedAt": "2026-12-23T19:47:59.544+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T19:37:48.890+08:00",
+      "fetchedAt": "2026-12-23T19:47:59.544+08:00",
       "error": "未启用",
       "disabled": true
     }
