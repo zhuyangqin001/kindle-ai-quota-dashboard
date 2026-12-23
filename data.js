@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T07:09:49.010+08:00",
+  "updatedAt": "2026-12-24T07:19:58.529+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 7,
     "feelsLikeC": 5.4,
-    "humidity": 98,
-    "windKph": 4.6,
+    "humidity": 97,
+    "windKph": 5.3,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T07:09:49.010+08:00",
+    "observedAt": "2026-12-24T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T07:19:58.529+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山西新绛化工厂爆炸事故已致5人失联1人轻伤",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753859.shtml",
+        "publishedAt": "2026-12-24T07:11:23.000+08:00"
+      },
       {
         "title": "12月24日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-24/10753858.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026，你的时间都去哪儿了",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753855.shtml",
         "publishedAt": "2026-12-24T06:38:11.000+08:00"
-      },
-      {
-        "title": "新能源汽车出海，这些城市是“隐性搭子”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml",
-        "publishedAt": "2026-12-24T06:32:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T07:09:46.943+08:00",
+    "fetchedAt": "2026-12-24T07:19:56.608+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T07:09:47.657+08:00",
+      "fetchedAt": "2026-12-24T07:19:57.138+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T12:09:48.000+08:00"
+          "resetAt": "2026-12-24T12:19:58.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T07:09:47.658+08:00",
+      "fetchedAt": "2026-12-24T07:19:57.141+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T07:09:47.664+08:00",
+      "fetchedAt": "2026-12-24T07:19:57.150+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T07:09:47.665+08:00",
+      "fetchedAt": "2026-12-24T07:19:57.150+08:00",
       "error": "未启用",
       "disabled": true
     }
