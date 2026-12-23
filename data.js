@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T18:26:29.573+08:00",
+  "updatedAt": "2026-12-23T18:36:40.870+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.5,
     "feelsLikeC": 6.7,
-    "humidity": 92,
-    "windKph": 7.8,
+    "humidity": 93,
+    "windKph": 7.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T18:26:29.573+08:00",
+    "observedAt": "2026-12-23T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T18:36:40.870+08:00",
     "error": null
   },
   "news": {
@@ -20,14 +20,19 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国务院食安办印发通知部署做好元旦、春节期间食品安全工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml",
-        "publishedAt": "2026-12-23T18:18:52.000+08:00"
+        "title": "中国银行西藏区分行原副行长谢尔京被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753648.shtml",
+        "publishedAt": "2026-12-23T18:30:31.000+08:00"
       },
       {
         "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753646.shtml",
-        "publishedAt": "2026-12-23T18:02:43.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753631.shtml",
+        "publishedAt": "2026-12-23T18:25:40.000+08:00"
+      },
+      {
+        "title": "国务院食安办部署做好元旦、春节期间食品安全工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml",
+        "publishedAt": "2026-12-23T18:18:52.000+08:00"
       },
       {
         "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "靖安县委统战部：探索“统战+民宿”融合发展新模式 激活乡村振兴新动能",
         "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
         "publishedAt": "2026-12-23T17:50:44.000+08:00"
-      },
-      {
-        "title": "同心烹出“靖安官庄味” ——靖安县委统战部以食为媒探索“统战+中餐文化”融合新路",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753643.shtml",
-        "publishedAt": "2026-12-23T17:48:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T18:26:27.107+08:00",
+    "fetchedAt": "2026-12-23T18:36:38.227+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T18:26:27.678+08:00",
+      "fetchedAt": "2026-12-23T18:36:38.972+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 27,
+          "usedPct": 36,
           "resetAt": "2026-12-23T23:19:50.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 20,
+          "usedPct": 21,
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T18:26:27.680+08:00",
+      "fetchedAt": "2026-12-23T18:36:38.975+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T18:26:27.688+08:00",
+      "fetchedAt": "2026-12-23T18:36:38.981+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T18:26:27.688+08:00",
+      "fetchedAt": "2026-12-23T18:36:38.981+08:00",
       "error": "未启用",
       "disabled": true
     }
