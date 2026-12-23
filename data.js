@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T14:22:03.880+08:00",
+  "updatedAt": "2026-12-23T14:32:15.252+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.5,
-    "feelsLikeC": 7.3,
-    "humidity": 80,
-    "windKph": 8.6,
+    "tempC": 9.2,
+    "feelsLikeC": 7,
+    "humidity": 83,
+    "windKph": 9.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T14:22:03.880+08:00",
+    "observedAt": "2026-12-23T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T14:32:15.252+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年度中国职业教育十大学术热点发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753429.shtml",
-        "publishedAt": "2026-12-23T14:07:26.000+08:00"
+        "title": "大学生做作业花费千余元买AI 专家提醒：应避免盲目跟风消费",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753459.shtml",
+        "publishedAt": "2026-12-23T14:22:29.000+08:00"
       },
       {
-        "title": "中老缅泰四国在云南举行联合打击湄公河流域违法犯罪演练",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753444.shtml",
-        "publishedAt": "2026-12-23T14:06:22.000+08:00"
+        "title": "（年终特稿）直面超强厄尔尼诺考验 中国织密防灾网",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753449.shtml",
+        "publishedAt": "2026-12-23T14:21:55.000+08:00"
       },
       {
-        "title": "城楼为幕彝绣为裳 云南楚雄上演非遗展演",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753440.shtml",
-        "publishedAt": "2026-12-23T14:06:02.000+08:00"
+        "title": "2026年消费品以旧换新政策惠及超3亿人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753457.shtml",
+        "publishedAt": "2026-12-23T14:20:19.000+08:00"
       },
       {
-        "title": "新一轮寒潮影响中国大部 局地气温下降超14℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753438.shtml",
-        "publishedAt": "2026-12-23T14:05:28.000+08:00"
+        "title": "民建振华委员会扎根“国之重器” 书写“专业报国”新答卷",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753428.shtml",
+        "publishedAt": "2026-12-23T14:19:45.000+08:00"
       },
       {
-        "title": "滇中引水工程昆明段全线贯通",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753445.shtml",
-        "publishedAt": "2026-12-23T14:04:22.000+08:00"
+        "title": "老外的冬至餐桌 家常菜品“中国味”",
+        "url": "http://www.chinanews.com.cn/shipin/cns/2026/12-23/news1078735.shtml",
+        "publishedAt": "2026-12-23T14:18:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T14:22:01.545+08:00",
+    "fetchedAt": "2026-12-23T14:32:12.890+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T14:22:02.291+08:00",
+      "fetchedAt": "2026-12-23T14:32:13.586+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T14:22:02.295+08:00",
+      "fetchedAt": "2026-12-23T14:32:13.589+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T14:22:02.304+08:00",
+      "fetchedAt": "2026-12-23T14:32:13.598+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T14:22:02.304+08:00",
+      "fetchedAt": "2026-12-23T14:32:13.599+08:00",
       "error": "未启用",
       "disabled": true
     }
