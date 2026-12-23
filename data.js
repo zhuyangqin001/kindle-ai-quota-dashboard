@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T20:18:36.072+08:00",
+  "updatedAt": "2026-12-23T20:28:47.261+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T20:18:36.072+08:00",
+    "fetchedAt": "2026-12-23T20:28:47.261+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东西问丨程耀东：一座“会移动”的关，何以写进两千年的诗与史？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-23/10753716.shtml",
+        "publishedAt": "2026-12-23T20:18:50.000+08:00"
+      },
       {
         "title": "当AI接管了“怎么做”，设计教育要“怎么教”？",
         "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753713.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "东西问丨郑春颖：中国东北古代民族服饰“混搭风”从何而来？",
         "url": "https://www.chinanews.com.cn/dxw/2026/12-23/10753715.shtml",
         "publishedAt": "2026-12-23T20:06:31.000+08:00"
-      },
-      {
-        "title": "李九红任西安市委书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753725.shtml",
-        "publishedAt": "2026-12-23T20:04:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T20:18:32.907+08:00",
+    "fetchedAt": "2026-12-23T20:28:44.298+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T20:18:33.648+08:00",
+      "fetchedAt": "2026-12-23T20:28:44.830+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T20:18:33.651+08:00",
+      "fetchedAt": "2026-12-23T20:28:44.832+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T20:18:33.660+08:00",
+      "fetchedAt": "2026-12-23T20:28:44.842+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T20:18:33.661+08:00",
+      "fetchedAt": "2026-12-23T20:28:44.842+08:00",
       "error": "未启用",
       "disabled": true
     }
