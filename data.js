@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T18:46:51.764+08:00",
+  "updatedAt": "2026-12-23T18:57:02.283+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T18:46:51.764+08:00",
+    "fetchedAt": "2026-12-23T18:57:02.283+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "两部门：依法严厉打击以校外培训退费名义实施的电信网络诈骗",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753650.shtml",
+        "publishedAt": "2026-12-23T18:50:58.000+08:00"
+      },
+      {
+        "title": "中国数学家王虹再获国际大奖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753651.shtml",
+        "publishedAt": "2026-12-23T18:45:44.000+08:00"
+      },
       {
         "title": "中国银行西藏区分行原副行长谢尔京被“双开”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753648.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "国务院食安办部署做好元旦、春节期间食品安全工作",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml",
         "publishedAt": "2026-12-23T18:18:52.000+08:00"
-      },
-      {
-        "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753645.shtml",
-        "publishedAt": "2026-12-23T17:54:47.000+08:00"
-      },
-      {
-        "title": "靖安县委统战部：探索“统战+民宿”融合发展新模式 激活乡村振兴新动能",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
-        "publishedAt": "2026-12-23T17:50:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T18:46:48.717+08:00",
+    "fetchedAt": "2026-12-23T18:56:59.567+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T18:46:49.465+08:00",
+      "fetchedAt": "2026-12-23T18:57:00.310+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T18:46:49.468+08:00",
+      "fetchedAt": "2026-12-23T18:57:00.314+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T18:46:49.477+08:00",
+      "fetchedAt": "2026-12-23T18:57:00.323+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T18:46:49.477+08:00",
+      "fetchedAt": "2026-12-23T18:57:00.324+08:00",
       "error": "未启用",
       "disabled": true
     }
