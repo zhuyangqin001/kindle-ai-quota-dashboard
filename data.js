@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T16:03:57.289+08:00",
+  "updatedAt": "2026-12-23T16:14:08.266+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:03:57.290+08:00",
+    "fetchedAt": "2026-12-23T16:14:08.266+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中共中央批准 汤勇同志任重庆市委委员、常委",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753523.shtml",
-        "publishedAt": "2026-12-23T15:49:01.000+08:00"
+        "title": "【理响中国·铿锵有理|蓝图里的新机遇】“好日子”要配“好房子”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753515.shtml",
+        "publishedAt": "2026-12-23T16:10:46.000+08:00"
       },
       {
-        "title": "外媒：维森特·索托成为菲律宾副总统",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753519.shtml",
-        "publishedAt": "2026-12-23T15:42:50.000+08:00"
+        "title": "今年前11个月海南果蔬汁出口金额同比增长3.4倍",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753527.shtml",
+        "publishedAt": "2026-12-23T16:09:12.000+08:00"
       },
       {
-        "title": "李强将出席澜沧江—湄公河合作第五次领导人会议 外交部介绍会议期待",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753518.shtml",
-        "publishedAt": "2026-12-23T15:40:22.000+08:00"
+        "title": "税务部门公告提醒潘张欣等5人办理离岸信托个税申报",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753563.shtml",
+        "publishedAt": "2026-12-23T16:09:06.000+08:00"
       },
       {
-        "title": "云南：手足相亲，同心同行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753516.shtml",
-        "publishedAt": "2026-12-23T15:40:18.000+08:00"
+        "title": "中国商务部对两家在华日资企业作出行政处罚",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753552.shtml",
+        "publishedAt": "2026-12-23T16:09:02.000+08:00"
       },
       {
-        "title": "外企惊叹“深圳周期” 外交部：中国创新惠及全球的缩影",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753513.shtml",
-        "publishedAt": "2026-12-23T15:33:24.000+08:00"
+        "title": "好评中国丨快递箱里的“中国跃迁”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753530.shtml",
+        "publishedAt": "2026-12-23T16:08:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:03:54.740+08:00",
+    "fetchedAt": "2026-12-23T16:14:05.882+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T16:03:55.486+08:00",
+      "fetchedAt": "2026-12-23T16:14:06.600+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:03:55.489+08:00",
+      "fetchedAt": "2026-12-23T16:14:06.603+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:03:55.498+08:00",
+      "fetchedAt": "2026-12-23T16:14:06.612+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:03:55.499+08:00",
+      "fetchedAt": "2026-12-23T16:14:06.612+08:00",
       "error": "未启用",
       "disabled": true
     }
