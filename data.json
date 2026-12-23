@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:07:49.296+08:00",
+  "updatedAt": "2026-12-24T05:17:59.076+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@
     "tempC": 6.9,
     "feelsLikeC": 5.7,
     "humidity": 97,
-    "windKph": 2.3,
-    "windDir": "西南风",
+    "windKph": 2.2,
+    "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T05:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T05:07:49.296+08:00",
+    "observedAt": "2026-12-24T05:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T05:17:59.076+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-24T00:27:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T05:07:47.277+08:00",
+    "fetchedAt": "2026-12-24T05:17:56.960+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T05:07:47.912+08:00",
+      "fetchedAt": "2026-12-24T05:17:57.713+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T10:07:49.000+08:00"
+          "resetAt": "2026-12-24T10:17:58.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T05:07:47.916+08:00",
+      "fetchedAt": "2026-12-24T05:17:57.717+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T05:07:47.925+08:00",
+      "fetchedAt": "2026-12-24T05:17:57.726+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T05:07:47.926+08:00",
+      "fetchedAt": "2026-12-24T05:17:57.726+08:00",
       "error": "未启用",
       "disabled": true
     }
