@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T22:41:18.718+08:00",
+  "updatedAt": "2026-12-23T22:51:30.280+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.8,
     "feelsLikeC": 6.2,
     "humidity": 97,
-    "windKph": 6.2,
+    "windKph": 5.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T22:41:18.718+08:00",
+    "observedAt": "2026-12-23T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T22:51:30.281+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "记者世界·2026丨危险的油门",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753825.shtml",
+        "publishedAt": "2026-12-23T22:40:40.000+08:00"
+      },
       {
         "title": "2025年香港本地创新活动总开支达540.57亿港元 同比上升5%",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中国发起并举办首次余震预测技术国际大赛",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
         "publishedAt": "2026-12-23T22:20:15.000+08:00"
-      },
-      {
-        "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
-        "publishedAt": "2026-12-23T22:19:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T22:41:15.847+08:00",
+    "fetchedAt": "2026-12-23T22:51:27.942+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T22:41:16.582+08:00",
+      "fetchedAt": "2026-12-23T22:51:28.547+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T22:41:16.586+08:00",
+      "fetchedAt": "2026-12-23T22:51:28.550+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:41:16.596+08:00",
+      "fetchedAt": "2026-12-23T22:51:28.560+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:41:16.596+08:00",
+      "fetchedAt": "2026-12-23T22:51:28.560+08:00",
       "error": "未启用",
       "disabled": true
     }
