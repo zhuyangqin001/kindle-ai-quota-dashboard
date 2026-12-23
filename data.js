@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T16:34:29.890+08:00",
+  "updatedAt": "2026-12-23T16:44:40.378+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:34:29.890+08:00",
+    "fetchedAt": "2026-12-23T16:44:40.379+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年医保账本里的百姓获得感",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753562.shtml",
-        "publishedAt": "2026-12-23T16:30:23.000+08:00"
+        "title": "新疆新源县：健康治理不是卫生部门唱独角戏",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753598.shtml",
+        "publishedAt": "2026-12-23T16:38:22.000+08:00"
       },
       {
-        "title": "湖南郴州竹制餐具“飞”上国际航班 “00后”把产品卖到30多国",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753551.shtml",
-        "publishedAt": "2026-12-23T16:30:07.000+08:00"
+        "title": "多项政策举措鼓励民营企业参与国家重大项目建设",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753569.shtml",
+        "publishedAt": "2026-12-23T16:37:14.000+08:00"
       },
       {
-        "title": "今年以来上海口岸出入境人数已超去年总量",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753549.shtml",
-        "publishedAt": "2026-12-23T16:29:29.000+08:00"
+        "title": "上海出租汽车新规落地 记者探访虹桥枢纽打车情况",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753593.shtml",
+        "publishedAt": "2026-12-23T16:36:38.000+08:00"
       },
       {
-        "title": "令人期待！不只薄荷、甘薯、生菜，天宫“菜篮子”将越来越丰富",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753586.shtml",
-        "publishedAt": "2026-12-23T16:27:31.000+08:00"
+        "title": "走进美洲首家鲁班工坊 尼加拉瓜的年轻人在这里学什么？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753579.shtml",
+        "publishedAt": "2026-12-23T16:35:34.000+08:00"
       },
       {
-        "title": "河南郑州：游人冬日品读文庙古韵",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753566.shtml",
-        "publishedAt": "2026-12-23T16:27:15.000+08:00"
+        "title": "湄洲妈祖巡安泰国吸引超50万人次参与",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753578.shtml",
+        "publishedAt": "2026-12-23T16:33:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:34:26.979+08:00",
+    "fetchedAt": "2026-12-23T16:44:37.932+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T16:34:27.716+08:00",
+      "fetchedAt": "2026-12-23T16:44:38.566+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:34:27.719+08:00",
+      "fetchedAt": "2026-12-23T16:44:38.569+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:34:27.729+08:00",
+      "fetchedAt": "2026-12-23T16:44:38.579+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:34:27.730+08:00",
+      "fetchedAt": "2026-12-23T16:44:38.579+08:00",
       "error": "未启用",
       "disabled": true
     }
