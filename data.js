@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T06:49:29.376+08:00",
+  "updatedAt": "2026-12-24T06:59:39.450+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T06:49:29.376+08:00",
+    "fetchedAt": "2026-12-24T06:59:39.450+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
+        "publishedAt": "2026-12-24T06:46:35.000+08:00"
+      },
       {
         "title": "2026，你的时间都去哪儿了",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753855.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml",
         "publishedAt": "2026-12-24T06:17:01.000+08:00"
-      },
-      {
-        "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
-        "publishedAt": "2026-12-24T06:14:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T06:49:27.152+08:00",
+    "fetchedAt": "2026-12-24T06:59:37.153+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T06:49:27.894+08:00",
+      "fetchedAt": "2026-12-24T06:59:37.895+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T11:49:29.000+08:00"
+          "resetAt": "2026-12-24T11:59:39.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T06:49:27.897+08:00",
+      "fetchedAt": "2026-12-24T06:59:37.898+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T06:49:27.906+08:00",
+      "fetchedAt": "2026-12-24T06:59:37.907+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T06:49:27.906+08:00",
+      "fetchedAt": "2026-12-24T06:59:37.908+08:00",
       "error": "未启用",
       "disabled": true
     }
