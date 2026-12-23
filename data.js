@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T21:40:05.276+08:00",
+  "updatedAt": "2026-12-23T21:50:17.410+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8,
-    "feelsLikeC": 6.4,
+    "tempC": 7.9,
+    "feelsLikeC": 6.3,
     "humidity": 97,
-    "windKph": 6.1,
+    "windKph": 6.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T21:40:05.276+08:00",
+    "observedAt": "2026-12-23T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T21:50:17.410+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "成都兴城投资集团有限公司原党委副书记、总经理张俊涛严重违纪违法被开除党籍",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753690.shtml",
-        "publishedAt": "2026-12-23T21:37:08.000+08:00"
+        "title": "中外联合飞行，航天员张志远：真切感受到“同一个世界、同一个梦想”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753776.shtml",
+        "publishedAt": "2026-12-23T21:48:15.000+08:00"
       },
       {
-        "title": "不止樱桃、番茄、小麦，天宫“菜篮子”品种将继续丰富扩大",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753751.shtml",
-        "publishedAt": "2026-12-23T21:36:28.000+08:00"
+        "title": "中日“粉丝”相聚广西 冒雨为旅日归国大熊猫“明浜”庆生",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214748.shtml",
+        "publishedAt": "2026-12-23T21:47:59.000+08:00"
       },
       {
-        "title": "第十六届海峡两岸曲艺欢乐汇在汕头举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753693.shtml",
-        "publishedAt": "2026-12-23T21:35:14.000+08:00"
+        "title": "中国载人航天工程首位外籍航天员谈首飞感受：亲历这段历史是毕生无上荣光",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753775.shtml",
+        "publishedAt": "2026-12-23T21:47:17.000+08:00"
       },
       {
-        "title": "七地市场监管部门建立边销茶监管执法协作机制",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753688.shtml",
-        "publishedAt": "2026-12-23T21:34:14.000+08:00"
+        "title": "12月23日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-23/10753785.shtml",
+        "publishedAt": "2026-12-23T21:44:47.000+08:00"
       },
       {
-        "title": "新疆油田新能源年度发电量突破5亿千瓦时",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753687.shtml",
-        "publishedAt": "2026-12-23T21:34:00.000+08:00"
+        "title": "从太空首次落泪到最珍贵的生日礼物，航天员黎家盈谈到这些信",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753750.shtml",
+        "publishedAt": "2026-12-23T21:43:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T21:40:02.688+08:00",
+    "fetchedAt": "2026-12-23T21:50:14.309+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T21:40:03.429+08:00",
+      "fetchedAt": "2026-12-23T21:50:15.059+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T21:40:03.432+08:00",
+      "fetchedAt": "2026-12-23T21:50:15.062+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T21:40:03.442+08:00",
+      "fetchedAt": "2026-12-23T21:50:15.071+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T21:40:03.442+08:00",
+      "fetchedAt": "2026-12-23T21:50:15.071+08:00",
       "error": "未启用",
       "disabled": true
     }
