@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T08:15:45.130+08:00",
+  "updatedAt": "2026-12-23T08:25:54.957+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T08:15:45.130+08:00",
+    "fetchedAt": "2026-12-23T08:25:54.957+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中央气象台：12月23日起将有寒潮影响我国",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753244.shtml",
+        "publishedAt": "2026-12-23T08:15:29.000+08:00"
+      },
       {
         "title": "百万元“抗癌针”诊疗进医保 怎么做到的？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753246.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "创新药首发价格，由哪些因素决定？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753242.shtml",
         "publishedAt": "2026-12-23T07:54:08.000+08:00"
-      },
-      {
-        "title": "买菜怕缺斤短两？诚信计量评价新规这样管好集市“秤杆子”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753241.shtml",
-        "publishedAt": "2026-12-23T07:51:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T08:15:43.037+08:00",
+    "fetchedAt": "2026-12-23T08:25:52.924+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T08:15:43.751+08:00",
+      "fetchedAt": "2026-12-23T08:25:53.539+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T13:15:44.000+08:00"
+          "resetAt": "2026-12-23T13:25:54.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T08:15:43.754+08:00",
+      "fetchedAt": "2026-12-23T08:25:53.542+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T08:15:43.762+08:00",
+      "fetchedAt": "2026-12-23T08:25:53.551+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T08:15:43.763+08:00",
+      "fetchedAt": "2026-12-23T08:25:53.551+08:00",
       "error": "未启用",
       "disabled": true
     }
