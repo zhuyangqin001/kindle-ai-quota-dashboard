@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T01:14:11.473+08:00",
+  "updatedAt": "2026-12-24T01:24:23.649+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.6,
-    "feelsLikeC": 5.9,
+    "feelsLikeC": 5.8,
     "humidity": 98,
-    "windKph": 6.6,
+    "windKph": 6.8,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T01:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T01:14:11.473+08:00",
+    "observedAt": "2026-12-24T01:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T01:24:23.649+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
+        "publishedAt": "2026-12-24T01:07:24.000+08:00"
+      },
       {
         "title": "最新调查显示：柬埔寨全国人口约1780万",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
         "publishedAt": "2026-12-23T23:58:15.000+08:00"
-      },
-      {
-        "title": "李家超为“香港女儿”黎家盈自豪 盼其经历鼓舞青年追梦",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
-        "publishedAt": "2026-12-23T23:48:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T01:14:08.281+08:00",
+    "fetchedAt": "2026-12-24T01:24:20.951+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T01:14:08.986+08:00",
+      "fetchedAt": "2026-12-24T01:24:21.707+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T06:14:10.000+08:00"
+          "resetAt": "2026-12-24T06:24:22.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T01:14:08.989+08:00",
+      "fetchedAt": "2026-12-24T01:24:21.710+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T01:14:08.999+08:00",
+      "fetchedAt": "2026-12-24T01:24:21.719+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T01:14:08.999+08:00",
+      "fetchedAt": "2026-12-24T01:24:21.719+08:00",
       "error": "未启用",
       "disabled": true
     }
