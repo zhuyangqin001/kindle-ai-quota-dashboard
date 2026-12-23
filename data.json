@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:04:00.113+08:00",
+  "updatedAt": "2026-12-24T01:14:11.473+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T01:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T01:04:00.113+08:00",
+    "fetchedAt": "2026-12-24T01:14:11.473+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "最新调查显示：柬埔寨全国人口约1780万",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
+        "publishedAt": "2026-12-24T01:04:26.000+08:00"
+      },
       {
         "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
@@ -38,14 +43,9 @@
         "title": "李家超为“香港女儿”黎家盈自豪 盼其经历鼓舞青年追梦",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
         "publishedAt": "2026-12-23T23:48:17.000+08:00"
-      },
-      {
-        "title": "马上评｜让世界看见“我们的节日”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml",
-        "publishedAt": "2026-12-23T23:42:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T01:03:57.069+08:00",
+    "fetchedAt": "2026-12-24T01:14:08.281+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T01:03:57.809+08:00",
+      "fetchedAt": "2026-12-24T01:14:08.986+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T06:03:59.000+08:00"
+          "resetAt": "2026-12-24T06:14:10.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T01:03:57.812+08:00",
+      "fetchedAt": "2026-12-24T01:14:08.989+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T01:03:57.822+08:00",
+      "fetchedAt": "2026-12-24T01:14:08.999+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T01:03:57.822+08:00",
+      "fetchedAt": "2026-12-24T01:14:08.999+08:00",
       "error": "未启用",
       "disabled": true
     }
