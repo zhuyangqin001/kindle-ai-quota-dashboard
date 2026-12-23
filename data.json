@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:00:28.023+08:00",
+  "updatedAt": "2026-12-23T22:10:41.889+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T22:00:28.023+08:00",
+    "fetchedAt": "2026-12-23T22:10:41.889+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "安徽推出新春文旅大餐 邀海内外游客过大年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753703.shtml",
-        "publishedAt": "2026-12-23T21:58:14.000+08:00"
+        "title": "中国环境记协主席刘友宾：深度融入国际环境主流叙事",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753706.shtml",
+        "publishedAt": "2026-12-23T22:03:02.000+08:00"
       },
       {
-        "title": "广西监管部门出实招 守护“舌尖”与“药箱”安全防线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753695.shtml",
-        "publishedAt": "2026-12-23T21:57:26.000+08:00"
+        "title": "上海出租汽车新规实施初期运行平稳 三项合规指标连续三日保持在90%以上",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753792.shtml",
+        "publishedAt": "2026-12-23T22:02:58.000+08:00"
       },
       {
-        "title": "4家公司融资4700余万元经营网约车 背后竟是同一伙人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753692.shtml",
-        "publishedAt": "2026-12-23T21:55:44.000+08:00"
+        "title": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753711.shtml",
+        "publishedAt": "2026-12-23T22:02:30.000+08:00"
       },
       {
-        "title": "好水育好蚝 广东阳西程村蚝美食周开启产销对接新通道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753694.shtml",
-        "publishedAt": "2026-12-23T21:54:22.000+08:00"
+        "title": "以影像探源中华文明 纪录片《伏羲》研讨会举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753710.shtml",
+        "publishedAt": "2026-12-23T22:02:18.000+08:00"
       },
       {
-        "title": "成都铁路运输中级法院审判委员会委员、执行局副局长、审判员孙红宇接受纪律审查和监察调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753691.shtml",
-        "publishedAt": "2026-12-23T21:54:16.000+08:00"
+        "title": "首届长沙世界青年影像艺术季在长沙启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753812.shtml",
+        "publishedAt": "2026-12-23T22:01:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T22:00:25.644+08:00",
+    "fetchedAt": "2026-12-23T22:10:38.178+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T22:00:26.016+08:00",
+      "fetchedAt": "2026-12-23T22:10:38.928+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T22:00:26.018+08:00",
+      "fetchedAt": "2026-12-23T22:10:38.931+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:00:26.023+08:00",
+      "fetchedAt": "2026-12-23T22:10:38.940+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:00:26.023+08:00",
+      "fetchedAt": "2026-12-23T22:10:38.941+08:00",
       "error": "未启用",
       "disabled": true
     }
