@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T16:14:08.266+08:00",
+  "updatedAt": "2026-12-23T16:24:18.655+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.8,
+    "tempC": 8.7,
     "feelsLikeC": 6.4,
-    "humidity": 90,
-    "windKph": 11.5,
+    "humidity": 91,
+    "windKph": 10.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:14:08.266+08:00",
+    "observedAt": "2026-12-23T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T16:24:18.655+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【理响中国·铿锵有理|蓝图里的新机遇】“好日子”要配“好房子”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753515.shtml",
-        "publishedAt": "2026-12-23T16:10:46.000+08:00"
+        "title": "广西河池轻资产直播基地两月助农销售387万元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753542.shtml",
+        "publishedAt": "2026-12-23T16:15:32.000+08:00"
       },
       {
-        "title": "今年前11个月海南果蔬汁出口金额同比增长3.4倍",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753527.shtml",
-        "publishedAt": "2026-12-23T16:09:12.000+08:00"
+        "title": "能源、交通等多领域捷报频传，彰显中国底气！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753534.shtml",
+        "publishedAt": "2026-12-23T16:15:24.000+08:00"
       },
       {
-        "title": "税务部门公告提醒潘张欣等5人办理离岸信托个税申报",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753563.shtml",
-        "publishedAt": "2026-12-23T16:09:06.000+08:00"
+        "title": "上海交通大学团队研发生物信息学大模型FX-Bio-1215上线",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753540.shtml",
+        "publishedAt": "2026-12-23T16:14:32.000+08:00"
       },
       {
-        "title": "中国商务部对两家在华日资企业作出行政处罚",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753552.shtml",
-        "publishedAt": "2026-12-23T16:09:02.000+08:00"
+        "title": "辽宁：叫响“暖冰热雪”新名片 激活冰雪经济新动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753539.shtml",
+        "publishedAt": "2026-12-23T16:14:16.000+08:00"
       },
       {
-        "title": "好评中国丨快递箱里的“中国跃迁”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753530.shtml",
-        "publishedAt": "2026-12-23T16:08:18.000+08:00"
+        "title": "2026年以来海南办理法律援助16420件",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753538.shtml",
+        "publishedAt": "2026-12-23T16:13:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:14:05.882+08:00",
+    "fetchedAt": "2026-12-23T16:24:16.012+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T16:14:06.600+08:00",
+      "fetchedAt": "2026-12-23T16:24:16.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:14:06.603+08:00",
+      "fetchedAt": "2026-12-23T16:24:16.766+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:14:06.612+08:00",
+      "fetchedAt": "2026-12-23T16:24:16.776+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T16:14:06.612+08:00",
+      "fetchedAt": "2026-12-23T16:24:16.776+08:00",
       "error": "未启用",
       "disabled": true
     }
