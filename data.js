@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T12:30:07.211+08:00",
+  "updatedAt": "2026-12-23T12:40:18.580+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T12:30:07.211+08:00",
+    "fetchedAt": "2026-12-23T12:40:18.580+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（年终特稿）一对书作，见证澳门前行新足迹",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753401.shtml",
+        "publishedAt": "2026-12-23T12:24:52.000+08:00"
+      },
       {
         "title": "A股午评：超4500只个股飘绿，三大指数集体下跌",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753396.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "6项智能化医疗器械国家标准发布",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
         "publishedAt": "2026-12-23T11:42:33.000+08:00"
-      },
-      {
-        "title": "以全面绿色转型培育绿色贸易发展新动能——解读《中国绿色贸易发展实践》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753390.shtml",
-        "publishedAt": "2026-12-23T11:40:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T12:30:04.414+08:00",
+    "fetchedAt": "2026-12-23T12:40:16.348+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T12:30:05.139+08:00",
+      "fetchedAt": "2026-12-23T12:40:16.976+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,8 +63,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 80,
-          "resetAt": "2026-12-23T13:32:12.000+08:00"
+          "usedPct": 81,
+          "resetAt": "2026-12-23T13:32:11.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T12:30:05.142+08:00",
+      "fetchedAt": "2026-12-23T12:40:16.978+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T12:30:05.151+08:00",
+      "fetchedAt": "2026-12-23T12:40:16.985+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T12:30:05.152+08:00",
+      "fetchedAt": "2026-12-23T12:40:16.986+08:00",
       "error": "未启用",
       "disabled": true
     }
