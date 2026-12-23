@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T12:50:29.280+08:00",
+  "updatedAt": "2026-12-23T13:00:39.503+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.8,
-    "feelsLikeC": 7.8,
+    "tempC": 9.7,
+    "feelsLikeC": 7.7,
     "humidity": 75,
-    "windKph": 5.4,
+    "windKph": 5.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T12:50:29.280+08:00",
+    "observedAt": "2026-12-23T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T13:00:39.504+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "这次，中华文明的千年长卷被唱成一首歌",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753400.shtml",
+        "publishedAt": "2026-12-23T12:50:55.000+08:00"
+      },
+      {
+        "title": "《城市可持续发展目标本地化评估指南》国家标准化指导性技术文件发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753402.shtml",
+        "publishedAt": "2026-12-23T12:46:23.000+08:00"
+      },
+      {
+        "title": "天天学习丨美美与共",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753395.shtml",
+        "publishedAt": "2026-12-23T12:38:16.000+08:00"
+      },
       {
         "title": "（年终特稿）一对书作，见证澳门前行新足迹",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753401.shtml",
@@ -28,24 +43,9 @@
         "title": "A股午评：超4500只个股飘绿，三大指数集体下跌",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753396.shtml",
         "publishedAt": "2026-12-23T11:56:42.000+08:00"
-      },
-      {
-        "title": "青海省信用担保集团有限公司总经理林博接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753393.shtml",
-        "publishedAt": "2026-12-23T11:46:47.000+08:00"
-      },
-      {
-        "title": "王沪宁对柬埔寨进行正式友好访问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753394.shtml",
-        "publishedAt": "2026-12-23T11:43:29.000+08:00"
-      },
-      {
-        "title": "6项智能化医疗器械国家标准发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
-        "publishedAt": "2026-12-23T11:42:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T12:50:26.721+08:00",
+    "fetchedAt": "2026-12-23T13:00:37.143+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T12:50:27.445+08:00",
+      "fetchedAt": "2026-12-23T13:00:37.805+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 81,
+          "usedPct": 84,
           "resetAt": "2026-12-23T13:32:11.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 77,
+          "usedPct": 78,
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T12:50:27.448+08:00",
+      "fetchedAt": "2026-12-23T13:00:37.807+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T12:50:27.458+08:00",
+      "fetchedAt": "2026-12-23T13:00:37.816+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T12:50:27.459+08:00",
+      "fetchedAt": "2026-12-23T13:00:37.817+08:00",
       "error": "未启用",
       "disabled": true
     }
