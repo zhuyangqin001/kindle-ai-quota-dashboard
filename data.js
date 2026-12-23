@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T22:20:55.616+08:00",
+  "updatedAt": "2026-12-23T22:31:06.807+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.8,
     "feelsLikeC": 6.2,
     "humidity": 97,
-    "windKph": 6.3,
+    "windKph": 6.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T22:20:55.616+08:00",
+    "observedAt": "2026-12-23T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T22:31:06.807+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "跨界对话：水生态故事怎样讲给大众听？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753760.shtml",
-        "publishedAt": "2026-12-23T22:13:09.000+08:00"
+        "title": "2025年香港本地创新活动总开支达540.57亿港元 同比上升5%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml",
+        "publishedAt": "2026-12-23T22:23:01.000+08:00"
       },
       {
-        "title": "“望长安——纪念赵望云诞辰120周年艺术研究展”在西安开展",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753809.shtml",
-        "publishedAt": "2026-12-23T22:13:05.000+08:00"
+        "title": "黑龙江省光彩事业促进会第五次会员代表大会在哈尔滨召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753794.shtml",
+        "publishedAt": "2026-12-23T22:21:47.000+08:00"
       },
       {
-        "title": "全球首台多场景通用型岩石隧道掘进机下线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753738.shtml",
-        "publishedAt": "2026-12-23T22:12:53.000+08:00"
+        "title": "侨心聚力兴酒旅 宁夏举杯邀世界",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml",
+        "publishedAt": "2026-12-23T22:21:35.000+08:00"
       },
       {
-        "title": "深圳盐田港年吞吐量首破1700万标箱",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753763.shtml",
-        "publishedAt": "2026-12-23T22:12:49.000+08:00"
+        "title": "中国发起并举办首次余震预测技术国际大赛",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
+        "publishedAt": "2026-12-23T22:20:15.000+08:00"
       },
       {
-        "title": "全新打开三体世界新想象 国创动画《三体短篇集：平行之境》开播",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753759.shtml",
-        "publishedAt": "2026-12-23T22:11:57.000+08:00"
+        "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
+        "publishedAt": "2026-12-23T22:19:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T22:20:52.196+08:00",
+    "fetchedAt": "2026-12-23T22:31:04.219+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T22:20:52.916+08:00",
+      "fetchedAt": "2026-12-23T22:31:04.766+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T22:20:52.920+08:00",
+      "fetchedAt": "2026-12-23T22:31:04.767+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:20:52.928+08:00",
+      "fetchedAt": "2026-12-23T22:31:04.775+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:20:52.929+08:00",
+      "fetchedAt": "2026-12-23T22:31:04.775+08:00",
       "error": "未启用",
       "disabled": true
     }
