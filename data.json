@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T22:10:41.889+08:00",
+  "updatedAt": "2026-12-23T22:20:55.616+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.9,
+    "tempC": 7.8,
     "feelsLikeC": 6.2,
     "humidity": 97,
-    "windKph": 6.5,
+    "windKph": 6.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T22:10:41.889+08:00",
+    "observedAt": "2026-12-23T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T22:20:55.616+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国环境记协主席刘友宾：深度融入国际环境主流叙事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753706.shtml",
-        "publishedAt": "2026-12-23T22:03:02.000+08:00"
+        "title": "跨界对话：水生态故事怎样讲给大众听？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753760.shtml",
+        "publishedAt": "2026-12-23T22:13:09.000+08:00"
       },
       {
-        "title": "上海出租汽车新规实施初期运行平稳 三项合规指标连续三日保持在90%以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753792.shtml",
-        "publishedAt": "2026-12-23T22:02:58.000+08:00"
+        "title": "“望长安——纪念赵望云诞辰120周年艺术研究展”在西安开展",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753809.shtml",
+        "publishedAt": "2026-12-23T22:13:05.000+08:00"
       },
       {
-        "title": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753711.shtml",
-        "publishedAt": "2026-12-23T22:02:30.000+08:00"
+        "title": "全球首台多场景通用型岩石隧道掘进机下线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753738.shtml",
+        "publishedAt": "2026-12-23T22:12:53.000+08:00"
       },
       {
-        "title": "以影像探源中华文明 纪录片《伏羲》研讨会举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753710.shtml",
-        "publishedAt": "2026-12-23T22:02:18.000+08:00"
+        "title": "深圳盐田港年吞吐量首破1700万标箱",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753763.shtml",
+        "publishedAt": "2026-12-23T22:12:49.000+08:00"
       },
       {
-        "title": "首届长沙世界青年影像艺术季在长沙启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753812.shtml",
-        "publishedAt": "2026-12-23T22:01:50.000+08:00"
+        "title": "全新打开三体世界新想象 国创动画《三体短篇集：平行之境》开播",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753759.shtml",
+        "publishedAt": "2026-12-23T22:11:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T22:10:38.178+08:00",
+    "fetchedAt": "2026-12-23T22:20:52.196+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T22:10:38.928+08:00",
+      "fetchedAt": "2026-12-23T22:20:52.916+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T22:10:38.931+08:00",
+      "fetchedAt": "2026-12-23T22:20:52.920+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:10:38.940+08:00",
+      "fetchedAt": "2026-12-23T22:20:52.928+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T22:10:38.941+08:00",
+      "fetchedAt": "2026-12-23T22:20:52.929+08:00",
       "error": "未启用",
       "disabled": true
     }
