@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T14:11:53.857+08:00",
+  "updatedAt": "2026-12-23T14:22:03.880+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.6,
-    "feelsLikeC": 7.4,
-    "humidity": 79,
-    "windKph": 8.1,
-    "windDir": "西北风",
+    "tempC": 9.5,
+    "feelsLikeC": 7.3,
+    "humidity": 80,
+    "windKph": 8.6,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T14:11:53.857+08:00",
+    "observedAt": "2026-12-23T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T14:22:03.880+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026年度中国职业教育十大学术热点发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753429.shtml",
+        "publishedAt": "2026-12-23T14:07:26.000+08:00"
+      },
+      {
+        "title": "中老缅泰四国在云南举行联合打击湄公河流域违法犯罪演练",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753444.shtml",
+        "publishedAt": "2026-12-23T14:06:22.000+08:00"
+      },
+      {
+        "title": "城楼为幕彝绣为裳 云南楚雄上演非遗展演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753440.shtml",
+        "publishedAt": "2026-12-23T14:06:02.000+08:00"
+      },
+      {
+        "title": "新一轮寒潮影响中国大部 局地气温下降超14℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753438.shtml",
+        "publishedAt": "2026-12-23T14:05:28.000+08:00"
+      },
+      {
         "title": "滇中引水工程昆明段全线贯通",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753445.shtml",
         "publishedAt": "2026-12-23T14:04:22.000+08:00"
-      },
-      {
-        "title": "桂林海关关于开展2027年1月份“关领导接待日” 的公告",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-23/10753442.shtml",
-        "publishedAt": "2026-12-23T14:01:10.000+08:00"
-      },
-      {
-        "title": "中国最长海底公路隧道服务隧道实现贯通",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753432.shtml",
-        "publishedAt": "2026-12-23T13:57:45.000+08:00"
-      },
-      {
-        "title": "昆明海关关于2026年12月“关长接待日”的通知",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-23/10753436.shtml",
-        "publishedAt": "2026-12-23T13:56:19.000+08:00"
-      },
-      {
-        "title": "日本东京一列车突发脱轨事故 已致4人受伤",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214670.shtml",
-        "publishedAt": "2026-12-23T13:55:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T14:11:51.549+08:00",
+    "fetchedAt": "2026-12-23T14:22:01.545+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T14:11:52.091+08:00",
+      "fetchedAt": "2026-12-23T14:22:02.291+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T14:11:52.093+08:00",
+      "fetchedAt": "2026-12-23T14:22:02.295+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T14:11:52.101+08:00",
+      "fetchedAt": "2026-12-23T14:22:02.304+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T14:11:52.101+08:00",
+      "fetchedAt": "2026-12-23T14:22:02.304+08:00",
       "error": "未启用",
       "disabled": true
     }
