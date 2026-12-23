@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T13:10:49.265+08:00",
+  "updatedAt": "2026-12-23T13:20:59.614+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "雨",
+    "iconKey": "rain",
     "tempC": 9.7,
     "feelsLikeC": 7.7,
-    "humidity": 75,
-    "windKph": 5.9,
+    "humidity": 76,
+    "windKph": 6.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T13:10:49.265+08:00",
+    "observedAt": "2026-12-23T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T13:20:59.614+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "王沪宁对柬埔寨进行正式友好访问",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214662.shtml",
-        "publishedAt": "2026-12-23T13:00:31.000+08:00"
+        "title": "30年来最高法审结各类知识产权案件5万余件 年均增长25%",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-23/10753413.shtml",
+        "publishedAt": "2026-12-23T13:18:01.000+08:00"
       },
       {
-        "title": "银发学习平台“兴趣岛”接连陷退费纠纷 卖课和诱导消费的界线在哪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753404.shtml",
-        "publishedAt": "2026-12-23T12:58:56.000+08:00"
+        "title": "日本反核团体抗议新版“安保三文件” 要求政府立即撤回",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753407.shtml",
+        "publishedAt": "2026-12-23T13:17:11.000+08:00"
       },
       {
-        "title": "新一股寒潮已发货！中东部多地气温将再创新低 东北等地降温最猛",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753403.shtml",
-        "publishedAt": "2026-12-23T12:55:49.000+08:00"
+        "title": "特朗普与以色列新总理首次会晤：谈伊朗、加沙，还收到特殊礼物",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753385.shtml",
+        "publishedAt": "2026-12-23T13:16:23.000+08:00"
       },
       {
-        "title": "这次，中华文明的千年长卷被唱成一首歌",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753400.shtml",
-        "publishedAt": "2026-12-23T12:50:55.000+08:00"
+        "title": "12306软件也有山寨版 识别官方App请记住三点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753411.shtml",
+        "publishedAt": "2026-12-23T13:14:33.000+08:00"
       },
       {
-        "title": "《城市可持续发展目标本地化评估指南》国家标准化指导性技术文件发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753402.shtml",
-        "publishedAt": "2026-12-23T12:46:23.000+08:00"
+        "title": "第172次中老缅泰湄公河联合巡逻执法行动今日启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753410.shtml",
+        "publishedAt": "2026-12-23T13:12:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T13:10:47.430+08:00",
+    "fetchedAt": "2026-12-23T13:20:57.591+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T13:10:47.971+08:00",
+      "fetchedAt": "2026-12-23T13:20:58.203+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,16 +63,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 92,
-          "resetAt": "2026-12-23T13:32:11.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-23T18:19:35.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 79,
-          "resetAt": "2026-12-27T08:10:04.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T13:10:47.973+08:00",
+      "fetchedAt": "2026-12-23T13:20:58.206+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T13:10:47.981+08:00",
+      "fetchedAt": "2026-12-23T13:20:58.213+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T13:10:47.981+08:00",
+      "fetchedAt": "2026-12-23T13:20:58.214+08:00",
       "error": "未启用",
       "disabled": true
     }
