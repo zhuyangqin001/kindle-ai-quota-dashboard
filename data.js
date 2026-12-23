@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T10:38:10.376+08:00",
+  "updatedAt": "2026-12-23T10:48:21.040+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.8,
-    "feelsLikeC": 7.3,
-    "humidity": 82,
-    "windKph": 3.6,
+    "tempC": 8.9,
+    "feelsLikeC": 7.4,
+    "humidity": 81,
+    "windKph": 3.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T10:38:10.376+08:00",
+    "observedAt": "2026-12-23T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T10:48:21.040+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办：“和平统一、一国两制”是解决台湾问题的最佳方式",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753339.shtml",
-        "publishedAt": "2026-12-23T10:27:24.000+08:00"
+        "title": "新国标充电宝上飞机将留合理过渡期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753349.shtml",
+        "publishedAt": "2026-12-23T10:42:21.000+08:00"
       },
       {
-        "title": "贵州省市场监督管理局原党组成员徐刘蔚被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753325.shtml",
-        "publishedAt": "2026-12-23T10:22:56.000+08:00"
+        "title": "幸福生活“圈内”享 宁夏建成129个一刻钟便民生活圈",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753321.shtml",
+        "publishedAt": "2026-12-23T10:41:47.000+08:00"
       },
       {
-        "title": "国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753333.shtml",
-        "publishedAt": "2026-12-23T10:21:58.000+08:00"
+        "title": "发生事故签协议9700元“私了” 伤者事后查出十级伤残，损失合计17万",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-23/10753346.shtml",
+        "publishedAt": "2026-12-23T10:38:17.000+08:00"
       },
       {
-        "title": "呼和浩特：塞外“千岛湖”雾凇映飞羽",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214658.shtml",
-        "publishedAt": "2026-12-23T10:17:31.000+08:00"
+        "title": "“数”说身边新变化",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753318.shtml",
+        "publishedAt": "2026-12-23T10:34:23.000+08:00"
       },
       {
-        "title": "（走进中国乡村）江西畲乡百年“冬至街”焕生机",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753326.shtml",
-        "publishedAt": "2026-12-23T10:15:23.000+08:00"
+        "title": "台湾艺人主持“双城论坛”遭绿营侧翼攻击 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753342.shtml",
+        "publishedAt": "2026-12-23T10:33:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T10:38:08.111+08:00",
+    "fetchedAt": "2026-12-23T10:48:18.788+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T10:38:08.847+08:00",
+      "fetchedAt": "2026-12-23T10:48:19.513+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T10:38:08.850+08:00",
+      "fetchedAt": "2026-12-23T10:48:19.516+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T10:38:08.859+08:00",
+      "fetchedAt": "2026-12-23T10:48:19.526+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T10:38:08.859+08:00",
+      "fetchedAt": "2026-12-23T10:48:19.526+08:00",
       "error": "未启用",
       "disabled": true
     }
