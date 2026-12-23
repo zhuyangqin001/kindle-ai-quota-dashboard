@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T09:47:17.264+08:00",
+  "updatedAt": "2026-12-23T09:57:27.016+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T09:47:17.264+08:00",
+    "fetchedAt": "2026-12-23T09:57:27.016+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【铸牢共同体 中华一家亲】新疆：同心协力 共筑未来",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753283.shtml",
-        "publishedAt": "2026-12-23T09:38:35.000+08:00"
+        "title": "冻雾天气致哈尔滨机场8架次航班延误",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753298.shtml",
+        "publishedAt": "2026-12-23T09:52:18.000+08:00"
       },
       {
-        "title": "日本防卫预算将连续第15年创新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753288.shtml",
-        "publishedAt": "2026-12-23T09:35:34.000+08:00"
+        "title": "这组数字，藏着西藏冬天的热度丨真相",
+        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-23/10753260.shtml",
+        "publishedAt": "2026-12-23T09:51:22.000+08:00"
       },
       {
-        "title": "12月23日央行开展1170亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753293.shtml",
-        "publishedAt": "2026-12-23T09:33:44.000+08:00"
+        "title": "哪一样盘活了，都比送一笔钱管用——徐州市委驻铜山区乡村振兴工作队帮扶纪实",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753295.shtml",
+        "publishedAt": "2026-12-23T09:50:16.000+08:00"
       },
       {
-        "title": "“日本应立即停止威胁地区和平稳定的行动”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753284.shtml",
-        "publishedAt": "2026-12-23T09:31:02.000+08:00"
+        "title": "2027我的新年愿望很小",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753292.shtml",
+        "publishedAt": "2026-12-23T09:46:51.000+08:00"
       },
       {
-        "title": "12月23日人民币对美元中间价报6.7081 下调21个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753286.shtml",
-        "publishedAt": "2026-12-23T09:30:38.000+08:00"
+        "title": "从宜宾到世界：五粮液携手全球经销商共筑国际化新版图",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753294.shtml",
+        "publishedAt": "2026-12-23T09:44:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T09:47:15.109+08:00",
+    "fetchedAt": "2026-12-23T09:57:25.064+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T09:47:15.847+08:00",
+      "fetchedAt": "2026-12-23T09:57:25.651+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T09:47:15.851+08:00",
+      "fetchedAt": "2026-12-23T09:57:25.654+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T09:47:15.860+08:00",
+      "fetchedAt": "2026-12-23T09:57:25.664+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T09:47:15.861+08:00",
+      "fetchedAt": "2026-12-23T09:57:25.664+08:00",
       "error": "未启用",
       "disabled": true
     }
