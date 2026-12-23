@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T10:17:48.806+08:00",
+  "updatedAt": "2026-12-23T10:28:00.203+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-23T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T10:17:48.806+08:00",
+    "fetchedAt": "2026-12-23T10:28:00.203+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "滇老合作是什么颜色",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-23/10753319.shtml",
-        "publishedAt": "2026-12-23T10:06:19.000+08:00"
+        "title": "国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753333.shtml",
+        "publishedAt": "2026-12-23T10:21:58.000+08:00"
       },
       {
-        "title": "《延安十三年与毛泽东思想》出版研讨会在京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753302.shtml",
-        "publishedAt": "2026-12-23T10:05:19.000+08:00"
+        "title": "呼和浩特：塞外“千岛湖”雾凇映飞羽",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214658.shtml",
+        "publishedAt": "2026-12-23T10:17:31.000+08:00"
       },
       {
-        "title": "台湾青年慢品福州：寻两岸同源",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753290.shtml",
-        "publishedAt": "2026-12-23T10:00:54.000+08:00"
+        "title": "（走进中国乡村）江西畲乡百年“冬至街”焕生机",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753326.shtml",
+        "publishedAt": "2026-12-23T10:15:23.000+08:00"
       },
       {
-        "title": "商务部：1-11月智能助行外骨骼网上零售额增长281.4%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753303.shtml",
-        "publishedAt": "2026-12-23T10:00:46.000+08:00"
+        "title": "前11个月辽宁大连造船出口突破600亿元 跃居全国第二位",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753323.shtml",
+        "publishedAt": "2026-12-23T10:14:05.000+08:00"
       },
       {
-        "title": "新华述评｜安全是发展的前提 发展是安全的保障",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753304.shtml",
-        "publishedAt": "2026-12-23T09:59:42.000+08:00"
+        "title": "我国最长海底公路隧道服务隧道实现贯通",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753329.shtml",
+        "publishedAt": "2026-12-23T10:13:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T10:17:46.556+08:00",
+    "fetchedAt": "2026-12-23T10:27:57.703+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T10:17:47.284+08:00",
+      "fetchedAt": "2026-12-23T10:27:58.442+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 78,
+          "usedPct": 79,
           "resetAt": "2026-12-23T13:32:11.000+08:00"
         },
         {
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T10:17:47.287+08:00",
+      "fetchedAt": "2026-12-23T10:27:58.445+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T10:17:47.295+08:00",
+      "fetchedAt": "2026-12-23T10:27:58.455+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T10:17:47.296+08:00",
+      "fetchedAt": "2026-12-23T10:27:58.455+08:00",
       "error": "未启用",
       "disabled": true
     }
