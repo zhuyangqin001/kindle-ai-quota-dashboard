@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T08:56:23.989+08:00",
+  "updatedAt": "2026-12-23T09:06:37.366+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
-    "feelsLikeC": 6.7,
-    "humidity": 91,
-    "windKph": 4.2,
+    "tempC": 8.3,
+    "feelsLikeC": 6.9,
+    "humidity": 90,
+    "windKph": 3.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T08:56:23.989+08:00",
+    "observedAt": "2026-12-23T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T09:06:37.366+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "从“人山人海”到“Duanju（短剧）”，看中国表达的国际化",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753266.shtml",
+        "publishedAt": "2026-12-23T09:03:22.000+08:00"
+      },
+      {
+        "title": "医保局直播间骂人事件：一次失言，多重警示",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753263.shtml",
+        "publishedAt": "2026-12-23T08:56:32.000+08:00"
+      },
+      {
         "title": "新一股寒潮来袭多地气温将创新低 北方部分地区有降雪",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753261.shtml",
         "publishedAt": "2026-12-23T08:50:13.000+08:00"
       },
       {
+        "title": "【理响中国·铿锵有理|蓝图里的新机遇】打开“民生账本”：一笔笔“直达个人”的温暖从哪来",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753249.shtml",
+        "publishedAt": "2026-12-23T08:44:05.000+08:00"
+      },
+      {
         "title": "低价“机动车商业电子单”非保险 发生事故车主仍需自行担责",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753259.shtml",
         "publishedAt": "2026-12-23T08:43:39.000+08:00"
-      },
-      {
-        "title": "【理响中国】现代化产业体系的基本特征是什么",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753251.shtml",
-        "publishedAt": "2026-12-23T08:42:27.000+08:00"
-      },
-      {
-        "title": "“垂钓兑奖”背后暗藏赌局 9名被告人因犯开设赌场罪被判刑",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753253.shtml",
-        "publishedAt": "2026-12-23T08:31:40.000+08:00"
-      },
-      {
-        "title": "直播海报：国新办请航天员和有关航天领域专家代表与中外记者见面交流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753254.shtml",
-        "publishedAt": "2026-12-23T08:27:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T08:56:21.667+08:00",
+    "fetchedAt": "2026-12-23T09:06:35.147+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T08:56:22.396+08:00",
+      "fetchedAt": "2026-12-23T09:06:35.835+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 77,
-          "resetAt": "2026-12-23T13:32:12.000+08:00"
+          "resetAt": "2026-12-23T13:32:11.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-27T08:10:04.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T08:56:22.399+08:00",
+      "fetchedAt": "2026-12-23T09:06:35.837+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T08:56:22.408+08:00",
+      "fetchedAt": "2026-12-23T09:06:35.845+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T08:56:22.409+08:00",
+      "fetchedAt": "2026-12-23T09:06:35.845+08:00",
       "error": "未启用",
       "disabled": true
     }
