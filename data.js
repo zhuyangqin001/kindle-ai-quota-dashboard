@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T23:52:40.818+08:00",
+  "updatedAt": "2026-12-24T00:02:52.121+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.8,
     "feelsLikeC": 6.5,
     "humidity": 97,
-    "windKph": 3.7,
+    "windKph": 3.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-23T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T23:52:40.818+08:00",
+    "observedAt": "2026-12-24T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T00:02:52.121+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
+        "publishedAt": "2026-12-23T23:58:15.000+08:00"
+      },
       {
         "title": "李家超为“香港女儿”黎家盈自豪 盼其经历鼓舞青年追梦",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "一“码”一“单”见证金融高水平开放步伐加快",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
         "publishedAt": "2026-12-23T23:32:58.000+08:00"
-      },
-      {
-        "title": "山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml",
-        "publishedAt": "2026-12-23T23:25:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T23:52:38.098+08:00",
+    "fetchedAt": "2026-12-24T00:02:49.104+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-23T23:52:38.834+08:00",
+      "fetchedAt": "2026-12-24T00:02:49.836+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T04:52:40.000+08:00"
+          "resetAt": "2026-12-24T05:02:51.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T23:52:38.837+08:00",
+      "fetchedAt": "2026-12-24T00:02:49.839+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T23:52:38.846+08:00",
+      "fetchedAt": "2026-12-24T00:02:49.849+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T23:52:38.847+08:00",
+      "fetchedAt": "2026-12-24T00:02:49.849+08:00",
       "error": "未启用",
       "disabled": true
     }
