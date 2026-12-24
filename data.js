@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T15:18:18.419+08:00",
+  "updatedAt": "2026-12-24T15:28:29.121+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T15:18:18.419+08:00",
+    "fetchedAt": "2026-12-24T15:28:29.121+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "绍什基奇被提名为塞尔维亚总理候选人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754082.shtml",
-        "publishedAt": "2026-12-24T15:07:48.000+08:00"
+        "title": "粤见先进制造：一块板卡连全球 一条产业链撑起广州显示",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754088.shtml",
+        "publishedAt": "2026-12-24T15:26:46.000+08:00"
       },
       {
-        "title": "2026年12月24日国内成品油价格调整",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754081.shtml",
-        "publishedAt": "2026-12-24T15:02:18.000+08:00"
+        "title": "持刀侵闯中国驻日使馆凶犯被判刑 外交部：判决避重就轻，中方强烈不满！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754104.shtml",
+        "publishedAt": "2026-12-24T15:26:36.000+08:00"
       },
       {
-        "title": "沈阳城市学院欧美同学会（留学人员联谊会）成立大会暨第一次会员代表大会召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754077.shtml",
-        "publishedAt": "2026-12-24T14:47:07.000+08:00"
+        "title": "外交部：欢迎南非重返G20合作并继续发挥建设性作用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754103.shtml",
+        "publishedAt": "2026-12-24T15:24:50.000+08:00"
       },
       {
-        "title": "尹锡悦涉嫌违法接受民调服务案终审被判无罪",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754076.shtml",
-        "publishedAt": "2026-12-24T14:45:49.000+08:00"
+        "title": "遇到火灾如何科学逃生？国家消防救援局：两大误区要警惕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754079.shtml",
+        "publishedAt": "2026-12-24T15:24:13.000+08:00"
       },
       {
-        "title": "西藏偏远又封闭？巴基斯坦记者：假消息！｜新闻会客厅",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754047.shtml",
-        "publishedAt": "2026-12-24T14:40:51.000+08:00"
+        "title": "托育服务法草案将二审 拟优化小微型托育机构管理",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754100.shtml",
+        "publishedAt": "2026-12-24T15:23:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T15:18:15.786+08:00",
+    "fetchedAt": "2026-12-24T15:28:26.831+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T15:18:16.534+08:00",
+      "fetchedAt": "2026-12-24T15:28:27.573+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T20:18:17.000+08:00"
+          "resetAt": "2026-12-24T20:28:28.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T15:18:16.537+08:00",
+      "fetchedAt": "2026-12-24T15:28:27.576+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T15:18:16.545+08:00",
+      "fetchedAt": "2026-12-24T15:28:27.586+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T15:18:16.545+08:00",
+      "fetchedAt": "2026-12-24T15:28:27.586+08:00",
       "error": "未启用",
       "disabled": true
     }
