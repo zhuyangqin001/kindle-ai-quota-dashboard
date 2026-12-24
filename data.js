@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T13:46:45.877+08:00",
+  "updatedAt": "2026-12-24T13:56:57.699+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T13:46:45.877+08:00",
+    "fetchedAt": "2026-12-24T13:56:57.699+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "（年终特稿）中国重塑长江航运格局",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754048.shtml",
+        "publishedAt": "2026-12-24T13:54:16.000+08:00"
+      },
+      {
+        "title": "用AI写总结，是偷懒还是提效？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754050.shtml",
+        "publishedAt": "2026-12-24T13:54:06.000+08:00"
+      },
+      {
+        "title": "我国今年实施城市更新项目近4.8万个",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754049.shtml",
+        "publishedAt": "2026-12-24T13:52:00.000+08:00"
+      },
+      {
+        "title": "广西为林木种质资源装上“数字大脑”",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754046.shtml",
+        "publishedAt": "2026-12-24T13:42:43.000+08:00"
+      },
+      {
         "title": "朝鲜发布备忘录 揭批日本加速转向战争国家罪行",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754044.shtml",
         "publishedAt": "2026-12-24T13:38:33.000+08:00"
-      },
-      {
-        "title": "日媒：美军驻留经费日方负担全貌曝光 总额约1.66万亿日元",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754043.shtml",
-        "publishedAt": "2026-12-24T13:38:23.000+08:00"
-      },
-      {
-        "title": "孙颖莎连续五年登顶女单年终世界第一",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754042.shtml",
-        "publishedAt": "2026-12-24T13:31:12.000+08:00"
-      },
-      {
-        "title": "宁夏发布寒潮蓝色预警 最低气温将降至-22℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754041.shtml",
-        "publishedAt": "2026-12-24T13:30:24.000+08:00"
-      },
-      {
-        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754040.shtml",
-        "publishedAt": "2026-12-24T13:29:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T13:46:43.324+08:00",
+    "fetchedAt": "2026-12-24T13:56:55.216+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T13:46:44.056+08:00",
+      "fetchedAt": "2026-12-24T13:56:55.955+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T18:46:45.000+08:00"
+          "resetAt": "2026-12-24T18:56:57.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T13:46:44.059+08:00",
+      "fetchedAt": "2026-12-24T13:56:55.959+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T13:46:44.069+08:00",
+      "fetchedAt": "2026-12-24T13:56:55.968+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T13:46:44.069+08:00",
+      "fetchedAt": "2026-12-24T13:56:55.968+08:00",
       "error": "未启用",
       "disabled": true
     }
