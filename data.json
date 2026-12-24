@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T12:35:26.324+08:00",
+  "updatedAt": "2026-12-24T12:45:38.505+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.2,
-    "feelsLikeC": 6.7,
-    "humidity": 91,
-    "windKph": 4.9,
+    "feelsLikeC": 6.6,
+    "humidity": 92,
+    "windKph": 5.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T12:35:26.324+08:00",
+    "observedAt": "2026-12-24T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T12:45:38.505+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754031.shtml",
+        "publishedAt": "2026-12-24T12:35:59.000+08:00"
+      },
+      {
+        "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214779.shtml",
+        "publishedAt": "2026-12-24T12:33:23.000+08:00"
+      },
       {
         "title": "4291.3万人次！上海口岸出入境人员总量已超去年全年",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754028.shtml",
@@ -33,19 +43,9 @@
         "title": "1.6万亿增量市场来了 这6个城市先行落地",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
         "publishedAt": "2026-12-24T11:56:38.000+08:00"
-      },
-      {
-        "title": "2026年全年粮食收购量达4亿吨",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754024.shtml",
-        "publishedAt": "2026-12-24T11:52:34.000+08:00"
-      },
-      {
-        "title": "2027年元旦假期北京口岸出入境客流预计19.1万人次",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754023.shtml",
-        "publishedAt": "2026-12-24T11:50:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T12:35:23.119+08:00",
+    "fetchedAt": "2026-12-24T12:45:35.366+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T12:35:24.143+08:00",
+      "fetchedAt": "2026-12-24T12:45:36.129+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,7 +63,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 35,
+          "usedPct": 36,
           "resetAt": "2026-12-24T13:25:48.000+08:00"
         },
         {
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T12:35:24.146+08:00",
+      "fetchedAt": "2026-12-24T12:45:36.133+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T12:35:24.155+08:00",
+      "fetchedAt": "2026-12-24T12:45:36.142+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T12:35:24.156+08:00",
+      "fetchedAt": "2026-12-24T12:45:36.143+08:00",
       "error": "未启用",
       "disabled": true
     }
