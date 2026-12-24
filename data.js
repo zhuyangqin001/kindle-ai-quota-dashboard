@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T19:43:11.905+08:00",
+  "updatedAt": "2026-12-24T19:53:22.463+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.2,
     "feelsLikeC": 4.8,
     "humidity": 97,
-    "windKph": 10.1,
-    "windDir": "西风",
+    "windKph": 10.5,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:43:11.905+08:00",
+    "observedAt": "2026-12-24T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T19:53:22.463+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从一锅卤味看湖南沅江传统食品产业转型升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754311.shtml",
-        "publishedAt": "2026-12-24T19:33:21.000+08:00"
+        "title": "怒江大峡谷各族少年“飞”出群山",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754326.shtml",
+        "publishedAt": "2026-12-24T19:46:52.000+08:00"
       },
       {
-        "title": "建好资源“一本账” 江西绘就赣鄱生态治理新图景",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754314.shtml",
-        "publishedAt": "2026-12-24T19:32:35.000+08:00"
+        "title": "“当干部就应该能吃亏” 报告文学《答卷》聚焦“七一勋章”获得者李连成",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754315.shtml",
+        "publishedAt": "2026-12-24T19:46:20.000+08:00"
       },
       {
-        "title": "从季节限定到全年供应 云南人工培育见手青落地成链",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754312.shtml",
-        "publishedAt": "2026-12-24T19:32:29.000+08:00"
+        "title": "第十四届洞庭湖国际观鸟节开幕 发布“十四五”越冬候鸟监测成果",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754304.shtml",
+        "publishedAt": "2026-12-24T19:46:12.000+08:00"
       },
       {
-        "title": "绍台两岸书画联展：百余件精品再聚“书法之乡”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754306.shtml",
-        "publishedAt": "2026-12-24T19:31:55.000+08:00"
+        "title": "海南“六水共治”让水更清、更足、更值钱",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754303.shtml",
+        "publishedAt": "2026-12-24T19:45:30.000+08:00"
       },
       {
-        "title": "从三重坐标，瞩望金砖“中国年”（望海楼）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754341.shtml",
-        "publishedAt": "2026-12-24T19:31:11.000+08:00"
+        "title": "快行通达慢行观景 探访上海黄浦江上首座悬索桥",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754294.shtml",
+        "publishedAt": "2026-12-24T19:44:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:43:09.633+08:00",
+    "fetchedAt": "2026-12-24T19:53:19.875+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T19:43:10.376+08:00",
+      "fetchedAt": "2026-12-24T19:53:20.623+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:43:10.379+08:00",
+      "fetchedAt": "2026-12-24T19:53:20.626+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T19:43:10.388+08:00",
+      "fetchedAt": "2026-12-24T19:53:20.635+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T19:43:10.388+08:00",
+      "fetchedAt": "2026-12-24T19:53:20.636+08:00",
       "error": "未启用",
       "disabled": true
     }
