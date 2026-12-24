@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T11:03:44.808+08:00",
+  "updatedAt": "2026-12-24T11:13:55.900+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T11:03:44.809+08:00",
+    "fetchedAt": "2026-12-24T11:13:55.900+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新加坡警方开枪击毙危险驾驶巴士司机",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753901.shtml",
-        "publishedAt": "2026-12-24T10:59:41.000+08:00"
+        "title": "民营企业参与重大项目能投啥、怎么投、咋保障 一组问答来详解",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754005.shtml",
+        "publishedAt": "2026-12-24T11:08:39.000+08:00"
       },
       {
-        "title": "交通运输部印发部属单位中央财政资金直接投资项目管理办法",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754006.shtml",
-        "publishedAt": "2026-12-24T10:58:09.000+08:00"
+        "title": "今年以来消费品以旧换新政策惠及超3亿人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754002.shtml",
+        "publishedAt": "2026-12-24T11:06:53.000+08:00"
       },
       {
-        "title": "法国2027年举债规模预计将达3400亿欧元",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
-        "publishedAt": "2026-12-24T10:56:01.000+08:00"
+        "title": "车船接力的每个早晨 重庆山里娃有了“希望专车”",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753996.shtml",
+        "publishedAt": "2026-12-24T11:05:19.000+08:00"
       },
       {
-        "title": "波兰采购价值约20亿美元火控雷达",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753897.shtml",
-        "publishedAt": "2026-12-24T10:55:33.000+08:00"
+        "title": "墨西哥恰帕斯州发生客车坠沟事故致十余人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753943.shtml",
+        "publishedAt": "2026-12-24T11:02:15.000+08:00"
       },
       {
-        "title": "菲律宾中部朗布隆省近一个月逾250只海龟死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753886.shtml",
-        "publishedAt": "2026-12-24T10:54:59.000+08:00"
+        "title": "“至高无上的荣耀！”穆罕默德·齐尚·阿里讲述在轨感受",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753933.shtml",
+        "publishedAt": "2026-12-24T11:00:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T11:03:41.622+08:00",
+    "fetchedAt": "2026-12-24T11:13:53.491+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T11:03:42.368+08:00",
+      "fetchedAt": "2026-12-24T11:13:54.134+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T11:03:42.371+08:00",
+      "fetchedAt": "2026-12-24T11:13:54.141+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T11:03:42.380+08:00",
+      "fetchedAt": "2026-12-24T11:13:54.149+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T11:03:42.381+08:00",
+      "fetchedAt": "2026-12-24T11:13:54.149+08:00",
       "error": "未启用",
       "disabled": true
     }
