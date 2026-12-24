@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T19:22:51.530+08:00",
+  "updatedAt": "2026-12-24T19:33:01.989+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.2,
-    "feelsLikeC": 4.9,
-    "humidity": 96,
-    "windKph": 9.6,
+    "feelsLikeC": 4.8,
+    "humidity": 97,
+    "windKph": 10.1,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:22:51.531+08:00",
+    "observedAt": "2026-12-24T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T19:33:01.989+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙江民革党员接续帮扶 红色山村展新颜",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754291.shtml",
-        "publishedAt": "2026-12-24T19:14:08.000+08:00"
+        "title": "医保账户“跨省走亲戚” 海南打通医保钱包双向共济通道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754308.shtml",
+        "publishedAt": "2026-12-24T19:25:13.000+08:00"
       },
       {
-        "title": "前10个月实际使用外资增11.8%，巨头们把总部、研发中心和首店留在上海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754319.shtml",
-        "publishedAt": "2026-12-24T19:13:12.000+08:00"
+        "title": "西渝高铁康渝段铺轨工程启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754309.shtml",
+        "publishedAt": "2026-12-24T19:25:07.000+08:00"
       },
       {
-        "title": "国家发改委开门纳企聚合力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754288.shtml",
-        "publishedAt": "2026-12-24T19:09:30.000+08:00"
+        "title": "“老地方”焕发新活力 浙江推进产业空间更新提质",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754305.shtml",
+        "publishedAt": "2026-12-24T19:24:27.000+08:00"
       },
       {
-        "title": "中新网评：员工自掏腰包凑单，撑不起品牌真正增长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754290.shtml",
-        "publishedAt": "2026-12-24T19:06:41.000+08:00"
+        "title": "文明，在寻常日子里生长",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754340.shtml",
+        "publishedAt": "2026-12-24T19:23:59.000+08:00"
       },
       {
-        "title": "中国成品油价迎年内“第八降” 2026年调价收官",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754261.shtml",
-        "publishedAt": "2026-12-24T19:06:01.000+08:00"
+        "title": "（年终特稿）华侨文化持续“破圈” 侨胞推动文明互鉴",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-24/10754334.shtml",
+        "publishedAt": "2026-12-24T19:22:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:22:49.151+08:00",
+    "fetchedAt": "2026-12-24T19:32:59.341+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T19:22:49.895+08:00",
+      "fetchedAt": "2026-12-24T19:33:00.051+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:22:49.898+08:00",
+      "fetchedAt": "2026-12-24T19:33:00.054+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T19:22:49.907+08:00",
+      "fetchedAt": "2026-12-24T19:33:00.063+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T19:22:49.908+08:00",
+      "fetchedAt": "2026-12-24T19:33:00.063+08:00",
       "error": "未启用",
       "disabled": true
     }
