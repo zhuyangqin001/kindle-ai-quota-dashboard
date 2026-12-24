@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T19:33:01.989+08:00",
+  "updatedAt": "2026-12-24T19:43:11.905+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:33:01.989+08:00",
+    "fetchedAt": "2026-12-24T19:43:11.905+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "医保账户“跨省走亲戚” 海南打通医保钱包双向共济通道",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754308.shtml",
-        "publishedAt": "2026-12-24T19:25:13.000+08:00"
+        "title": "从一锅卤味看湖南沅江传统食品产业转型升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754311.shtml",
+        "publishedAt": "2026-12-24T19:33:21.000+08:00"
       },
       {
-        "title": "西渝高铁康渝段铺轨工程启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754309.shtml",
-        "publishedAt": "2026-12-24T19:25:07.000+08:00"
+        "title": "建好资源“一本账” 江西绘就赣鄱生态治理新图景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754314.shtml",
+        "publishedAt": "2026-12-24T19:32:35.000+08:00"
       },
       {
-        "title": "“老地方”焕发新活力 浙江推进产业空间更新提质",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754305.shtml",
-        "publishedAt": "2026-12-24T19:24:27.000+08:00"
+        "title": "从季节限定到全年供应 云南人工培育见手青落地成链",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754312.shtml",
+        "publishedAt": "2026-12-24T19:32:29.000+08:00"
       },
       {
-        "title": "文明，在寻常日子里生长",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754340.shtml",
-        "publishedAt": "2026-12-24T19:23:59.000+08:00"
+        "title": "绍台两岸书画联展：百余件精品再聚“书法之乡”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754306.shtml",
+        "publishedAt": "2026-12-24T19:31:55.000+08:00"
       },
       {
-        "title": "（年终特稿）华侨文化持续“破圈” 侨胞推动文明互鉴",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-24/10754334.shtml",
-        "publishedAt": "2026-12-24T19:22:34.000+08:00"
+        "title": "从三重坐标，瞩望金砖“中国年”（望海楼）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754341.shtml",
+        "publishedAt": "2026-12-24T19:31:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:32:59.341+08:00",
+    "fetchedAt": "2026-12-24T19:43:09.633+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T19:33:00.051+08:00",
+      "fetchedAt": "2026-12-24T19:43:10.376+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:33:00.054+08:00",
+      "fetchedAt": "2026-12-24T19:43:10.379+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T19:33:00.063+08:00",
+      "fetchedAt": "2026-12-24T19:43:10.388+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T19:33:00.063+08:00",
+      "fetchedAt": "2026-12-24T19:43:10.388+08:00",
       "error": "未启用",
       "disabled": true
     }
