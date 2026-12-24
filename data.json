@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T21:55:28.061+08:00",
+  "updatedAt": "2026-12-24T22:05:39.439+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.4,
+    "tempC": 6.3,
     "feelsLikeC": 3.9,
     "humidity": 94,
-    "windKph": 9.4,
+    "windKph": 9.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T21:55:28.061+08:00",
+    "observedAt": "2026-12-24T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T22:05:39.439+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "百余个艺术品牌汇聚 第12届BIGGER艺术节（重庆站）启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754372.shtml",
-        "publishedAt": "2026-12-24T21:54:36.000+08:00"
+        "title": "中国驻乌兹别克斯坦使馆提醒中国公民新年期间加强安全防范",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754400.shtml",
+        "publishedAt": "2026-12-24T21:59:22.000+08:00"
       },
       {
-        "title": "到2030年湖南国土空间格局更加优化 自然资源现代化治理体系基本建成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754371.shtml",
-        "publishedAt": "2026-12-24T21:54:10.000+08:00"
+        "title": "人文故事叙温情 徐悲鸿纪念馆推出“意纸喵趣——大师与猫”展览",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754374.shtml",
+        "publishedAt": "2026-12-24T21:59:12.000+08:00"
       },
       {
-        "title": "5位“中国好人”代表在国新办与中外记者见面交流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754430.shtml",
-        "publishedAt": "2026-12-24T21:53:56.000+08:00"
+        "title": "第二艘国产大型邮轮首个无目的地海上游航次发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754431.shtml",
+        "publishedAt": "2026-12-24T21:59:04.000+08:00"
       },
       {
-        "title": "当代陶瓷与纸本艺术展开幕 呈现林学明跨媒介艺术探索",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754370.shtml",
-        "publishedAt": "2026-12-24T21:53:16.000+08:00"
+        "title": "河长制十年，河南河湖何以蝶变？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754373.shtml",
+        "publishedAt": "2026-12-24T21:58:58.000+08:00"
       },
       {
-        "title": "12月24日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-24/10754438.shtml",
-        "publishedAt": "2026-12-24T21:53:06.000+08:00"
+        "title": "一张处方兼顾治与防 广州启用“防治康管”一体化门诊",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-24/10754429.shtml",
+        "publishedAt": "2026-12-24T21:58:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T21:55:25.641+08:00",
+    "fetchedAt": "2026-12-24T22:05:36.529+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T21:55:26.375+08:00",
+      "fetchedAt": "2026-12-24T22:05:37.261+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@
       "windows": [
         {
           "name": "周",
-          "usedPct": 8,
+          "usedPct": 9,
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T21:55:26.379+08:00",
+      "fetchedAt": "2026-12-24T22:05:37.265+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T21:55:26.388+08:00",
+      "fetchedAt": "2026-12-24T22:05:37.274+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T21:55:26.389+08:00",
+      "fetchedAt": "2026-12-24T22:05:37.275+08:00",
       "error": "未启用",
       "disabled": true
     }
