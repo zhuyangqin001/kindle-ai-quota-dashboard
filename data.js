@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T14:47:43.468+08:00",
+  "updatedAt": "2026-12-24T14:57:55.207+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T14:47:43.468+08:00",
+    "fetchedAt": "2026-12-24T14:57:55.208+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "沈阳城市学院欧美同学会（留学人员联谊会）成立大会暨第一次会员代表大会召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754077.shtml",
+        "publishedAt": "2026-12-24T14:47:07.000+08:00"
+      },
+      {
+        "title": "尹锡悦涉嫌违法接受民调服务案终审被判无罪",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754076.shtml",
+        "publishedAt": "2026-12-24T14:45:49.000+08:00"
+      },
       {
         "title": "西藏偏远又封闭？巴基斯坦记者：假消息！ | 新闻会客厅",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754047.shtml",
@@ -32,20 +42,10 @@ window.DASH_DATA = {
       {
         "title": "民进长春市委会开展会员企业调研",
         "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754068.shtml",
-        "publishedAt": "2026-12-24T14:39:33.000+08:00"
-      },
-      {
-        "title": "广西多部门联合拆解销毁海洋“三无”船舶",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754067.shtml",
-        "publishedAt": "2026-12-24T14:38:05.000+08:00"
-      },
-      {
-        "title": "民建大连市委会赴合肥开展专题调研",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754072.shtml",
-        "publishedAt": "2026-12-24T14:35:48.000+08:00"
+        "publishedAt": "2026-12-24T14:38:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T14:47:40.680+08:00",
+    "fetchedAt": "2026-12-24T14:57:52.074+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T14:47:41.399+08:00",
+      "fetchedAt": "2026-12-24T14:57:52.810+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T19:47:43.000+08:00"
+          "resetAt": "2026-12-24T19:57:54.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T14:47:41.402+08:00",
+      "fetchedAt": "2026-12-24T14:57:52.813+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T14:47:41.412+08:00",
+      "fetchedAt": "2026-12-24T14:57:52.823+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T14:47:41.412+08:00",
+      "fetchedAt": "2026-12-24T14:57:52.823+08:00",
       "error": "未启用",
       "disabled": true
     }
