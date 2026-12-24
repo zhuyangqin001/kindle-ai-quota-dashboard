@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T14:57:55.207+08:00",
+  "updatedAt": "2026-12-24T15:08:06.826+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.2,
-    "feelsLikeC": 6.4,
+    "feelsLikeC": 6.3,
     "humidity": 94,
-    "windKph": 7.6,
-    "windDir": "西风",
+    "windKph": 7.7,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T14:57:55.208+08:00",
+    "observedAt": "2026-12-24T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T15:08:06.826+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年12月24日国内成品油价格调整",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754081.shtml",
+        "publishedAt": "2026-12-24T15:02:18.000+08:00"
+      },
       {
         "title": "沈阳城市学院欧美同学会（留学人员联谊会）成立大会暨第一次会员代表大会召开",
         "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754077.shtml",
@@ -30,7 +35,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-24T14:45:49.000+08:00"
       },
       {
-        "title": "西藏偏远又封闭？巴基斯坦记者：假消息！ | 新闻会客厅",
+        "title": "西藏偏远又封闭？巴基斯坦记者：假消息！｜新闻会客厅",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754047.shtml",
         "publishedAt": "2026-12-24T14:40:51.000+08:00"
       },
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "也门政府军与胡塞武装在塔伊兹省持续激战",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754039.shtml",
         "publishedAt": "2026-12-24T14:40:13.000+08:00"
-      },
-      {
-        "title": "民进长春市委会开展会员企业调研",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754068.shtml",
-        "publishedAt": "2026-12-24T14:38:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T14:57:52.074+08:00",
+    "fetchedAt": "2026-12-24T15:08:04.039+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T14:57:52.810+08:00",
+      "fetchedAt": "2026-12-24T15:08:04.776+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T19:57:54.000+08:00"
+          "resetAt": "2026-12-24T20:08:06.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T14:57:52.813+08:00",
+      "fetchedAt": "2026-12-24T15:08:04.780+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T14:57:52.823+08:00",
+      "fetchedAt": "2026-12-24T15:08:04.789+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T14:57:52.823+08:00",
+      "fetchedAt": "2026-12-24T15:08:04.789+08:00",
       "error": "未启用",
       "disabled": true
     }
