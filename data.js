@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T23:57:38.235+08:00",
+  "updatedAt": "2026-12-25T00:07:48.865+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 6.2,
     "feelsLikeC": 4.1,
     "humidity": 94,
-    "windKph": 6.4,
+    "windKph": 6.5,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T23:57:38.236+08:00",
+    "observedAt": "2026-12-25T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T00:07:48.865+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国成功发射遥感五十一号01-03星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
+        "publishedAt": "2026-12-25T00:03:04.000+08:00"
+      },
       {
         "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中柬考古团队首次携手探寻史前文明",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml",
         "publishedAt": "2026-12-24T23:30:32.000+08:00"
-      },
-      {
-        "title": "【好评中国】2026医保账本，装着13.31亿人的踏实与暖意",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-24/10754466.shtml",
-        "publishedAt": "2026-12-24T23:28:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T23:57:35.288+08:00",
+    "fetchedAt": "2026-12-25T00:07:46.275+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T23:57:36.020+08:00",
+      "fetchedAt": "2026-12-25T00:07:47.028+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T23:57:36.024+08:00",
+      "fetchedAt": "2026-12-25T00:07:47.031+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T23:57:36.033+08:00",
+      "fetchedAt": "2026-12-25T00:07:47.041+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T23:57:36.033+08:00",
+      "fetchedAt": "2026-12-25T00:07:47.041+08:00",
       "error": "未启用",
       "disabled": true
     }
