@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T22:15:50.646+08:00",
+  "updatedAt": "2026-12-24T22:26:01.824+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T22:15:50.646+08:00",
+    "fetchedAt": "2026-12-24T22:26:01.824+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754446.shtml",
-        "publishedAt": "2026-12-24T22:06:33.000+08:00"
+        "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
+        "publishedAt": "2026-12-24T22:24:14.000+08:00"
       },
       {
-        "title": "从一片林到一条链 湖南祁阳擦亮“中国油茶之乡”名片",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754403.shtml",
-        "publishedAt": "2026-12-24T22:05:37.000+08:00"
+        "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
+        "publishedAt": "2026-12-24T22:24:14.000+08:00"
       },
       {
-        "title": "50台机器人“入职”重庆解放碑商场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754387.shtml",
-        "publishedAt": "2026-12-24T22:04:59.000+08:00"
+        "title": "广东争取到2028年底能效基准水平以下产能基本清零",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
+        "publishedAt": "2026-12-24T22:22:14.000+08:00"
       },
       {
-        "title": "广州当前“入冬失败” 气象学上仍然是秋季",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754383.shtml",
-        "publishedAt": "2026-12-24T22:04:49.000+08:00"
+        "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
+        "publishedAt": "2026-12-24T22:21:58.000+08:00"
       },
       {
-        "title": "海南“六水共治”五年收官：劣Ⅴ类断面清零，城市黑臭水体消除",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754382.shtml",
-        "publishedAt": "2026-12-24T22:04:45.000+08:00"
+        "title": "40亿元投资落户 重庆巴南招商工作实现“季季有签约”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754415.shtml",
+        "publishedAt": "2026-12-24T22:21:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T22:15:47.847+08:00",
+    "fetchedAt": "2026-12-24T22:25:58.741+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T22:15:48.589+08:00",
+      "fetchedAt": "2026-12-24T22:25:59.479+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T22:15:48.593+08:00",
+      "fetchedAt": "2026-12-24T22:25:59.482+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T22:15:48.602+08:00",
+      "fetchedAt": "2026-12-24T22:25:59.491+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T22:15:48.602+08:00",
+      "fetchedAt": "2026-12-24T22:25:59.492+08:00",
       "error": "未启用",
       "disabled": true
     }
