@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T20:44:13.496+08:00",
+  "updatedAt": "2026-12-24T20:54:23.744+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.6,
-    "feelsLikeC": 4,
+    "tempC": 6.5,
+    "feelsLikeC": 3.9,
     "humidity": 96,
-    "windKph": 10.9,
+    "windKph": 10.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T20:44:13.496+08:00",
+    "observedAt": "2026-12-24T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T20:54:23.744+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "青海省人大常委会原副主任鸟成云被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754332.shtml",
-        "publishedAt": "2026-12-24T20:37:45.000+08:00"
+        "title": "河南“十五五”将新增灌溉面积384万亩",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754358.shtml",
+        "publishedAt": "2026-12-24T20:48:52.000+08:00"
       },
       {
-        "title": "海南长期护理保险制度落地一年：服务跨海进山 守护“养老不离家”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754301.shtml",
-        "publishedAt": "2026-12-24T20:36:37.000+08:00"
+        "title": "2027年度中国载人航天飞行任务公布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754331.shtml",
+        "publishedAt": "2026-12-24T20:47:08.000+08:00"
       },
       {
-        "title": "花好月圆逢佳期 鼓浪屿迎各地新人领取“甜蜜证婚书”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754328.shtml",
-        "publishedAt": "2026-12-24T20:35:53.000+08:00"
+        "title": "中国七部门发文：以统一规范柔性执法稳定企业经营预期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754330.shtml",
+        "publishedAt": "2026-12-24T20:46:14.000+08:00"
       },
       {
-        "title": "东西问丨高尔基眼中的中国何以拥有跨越时代的分量？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-24/10754348.shtml",
-        "publishedAt": "2026-12-24T20:31:43.000+08:00"
+        "title": "重庆发现命名华彩江州龙 系恐龙新属种",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754333.shtml",
+        "publishedAt": "2026-12-24T20:44:00.000+08:00"
       },
       {
-        "title": "中亚媒体新疆行参访团走进塔城 了解当地手风琴文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754325.shtml",
-        "publishedAt": "2026-12-24T20:28:57.000+08:00"
+        "title": "广东力争2027年推动超9000家工业企业开展技术改造",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754300.shtml",
+        "publishedAt": "2026-12-24T20:43:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T20:44:11.135+08:00",
+    "fetchedAt": "2026-12-24T20:54:21.693+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T20:44:11.794+08:00",
+      "fetchedAt": "2026-12-24T20:54:22.141+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T20:44:11.797+08:00",
+      "fetchedAt": "2026-12-24T20:54:22.142+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T20:44:11.807+08:00",
+      "fetchedAt": "2026-12-24T20:54:22.146+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T20:44:11.807+08:00",
+      "fetchedAt": "2026-12-24T20:54:22.147+08:00",
       "error": "未启用",
       "disabled": true
     }
