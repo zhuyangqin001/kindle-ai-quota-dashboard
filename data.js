@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T20:34:03.503+08:00",
+  "updatedAt": "2026-12-24T20:44:13.496+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T20:34:03.503+08:00",
+    "fetchedAt": "2026-12-24T20:44:13.496+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第62届国际野生生物摄影年赛获奖作品亮相上海",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754310.shtml",
-        "publishedAt": "2026-12-24T20:23:32.000+08:00"
+        "title": "青海省人大常委会原副主任鸟成云被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754332.shtml",
+        "publishedAt": "2026-12-24T20:37:45.000+08:00"
       },
       {
-        "title": "山东淄博：鲁派内画三代人的“壶中乾坤”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754302.shtml",
-        "publishedAt": "2026-12-24T20:22:52.000+08:00"
+        "title": "海南长期护理保险制度落地一年：服务跨海进山 守护“养老不离家”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754301.shtml",
+        "publishedAt": "2026-12-24T20:36:37.000+08:00"
       },
       {
-        "title": "99 组（件）丝路文物在兰州引观众沉浸式窥见盛唐万象",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754252.shtml",
-        "publishedAt": "2026-12-24T20:22:02.000+08:00"
+        "title": "花好月圆逢佳期 鼓浪屿迎各地新人领取“甜蜜证婚书”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754328.shtml",
+        "publishedAt": "2026-12-24T20:35:53.000+08:00"
       },
       {
-        "title": "“打起手鼓舞起龙”第三届乌鲁木齐社火展演启幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754237.shtml",
-        "publishedAt": "2026-12-24T20:20:52.000+08:00"
+        "title": "东西问丨高尔基眼中的中国何以拥有跨越时代的分量？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-24/10754348.shtml",
+        "publishedAt": "2026-12-24T20:31:43.000+08:00"
       },
       {
-        "title": "第五届钟南山青年科技创新奖发布及成果展示活动举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754187.shtml",
-        "publishedAt": "2026-12-24T20:20:20.000+08:00"
+        "title": "中亚媒体新疆行参访团走进塔城 了解当地手风琴文化",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754325.shtml",
+        "publishedAt": "2026-12-24T20:28:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T20:34:00.886+08:00",
+    "fetchedAt": "2026-12-24T20:44:11.135+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T20:34:01.497+08:00",
+      "fetchedAt": "2026-12-24T20:44:11.794+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 6,
+          "usedPct": 7,
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T20:34:01.500+08:00",
+      "fetchedAt": "2026-12-24T20:44:11.797+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T20:34:01.507+08:00",
+      "fetchedAt": "2026-12-24T20:44:11.807+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T20:34:01.508+08:00",
+      "fetchedAt": "2026-12-24T20:44:11.807+08:00",
       "error": "未启用",
       "disabled": true
     }
