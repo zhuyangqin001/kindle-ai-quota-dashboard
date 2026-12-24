@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T22:56:33.502+08:00",
+  "updatedAt": "2026-12-24T23:06:44.202+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.2,
-    "feelsLikeC": 3.9,
+    "feelsLikeC": 4,
     "humidity": 94,
-    "windKph": 7.8,
+    "windKph": 7.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T22:56:33.502+08:00",
+    "observedAt": "2026-12-24T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T23:06:44.202+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
+        "publishedAt": "2026-12-24T22:53:28.000+08:00"
+      },
       {
         "title": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754454.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
         "publishedAt": "2026-12-24T22:24:14.000+08:00"
-      },
-      {
-        "title": "广东争取到2028年底能效基准水平以下产能基本清零",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
-        "publishedAt": "2026-12-24T22:22:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T22:56:30.989+08:00",
+    "fetchedAt": "2026-12-24T23:06:42.078+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T22:56:31.748+08:00",
+      "fetchedAt": "2026-12-24T23:06:42.741+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T22:56:31.751+08:00",
+      "fetchedAt": "2026-12-24T23:06:42.744+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T22:56:31.760+08:00",
+      "fetchedAt": "2026-12-24T23:06:42.754+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T22:56:31.761+08:00",
+      "fetchedAt": "2026-12-24T23:06:42.754+08:00",
       "error": "未启用",
       "disabled": true
     }
