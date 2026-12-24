@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T07:50:28.058+08:00",
+  "updatedAt": "2026-12-24T08:00:37.879+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.2,
     "feelsLikeC": 5.3,
-    "humidity": 97,
-    "windKph": 6.7,
+    "humidity": 96,
+    "windKph": 7.5,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T07:50:28.058+08:00",
+    "observedAt": "2026-12-24T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T08:00:37.879+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "CAR-T医疗服务费用纳入医保，意味着什么？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753867.shtml",
+        "publishedAt": "2026-12-24T07:53:37.000+08:00"
+      },
       {
         "title": "转正前被通知“加时考察” 劳动者有权对延长试用期说不",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753866.shtml",
@@ -38,14 +43,9 @@
         "title": "寒潮蓝色预警：东北华北江南等地降温8至10℃ 局地降幅超14℃",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753863.shtml",
         "publishedAt": "2026-12-24T07:41:47.000+08:00"
-      },
-      {
-        "title": "事关你的钱袋子！快到年底了，这些事没做的抓紧",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753862.shtml",
-        "publishedAt": "2026-12-24T07:38:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T07:50:25.910+08:00",
+    "fetchedAt": "2026-12-24T08:00:35.772+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T07:50:26.650+08:00",
+      "fetchedAt": "2026-12-24T08:00:36.506+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T12:50:27.000+08:00"
+          "resetAt": "2026-12-24T13:00:37.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T07:50:26.653+08:00",
+      "fetchedAt": "2026-12-24T08:00:36.509+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T07:50:26.663+08:00",
+      "fetchedAt": "2026-12-24T08:00:36.518+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T07:50:26.663+08:00",
+      "fetchedAt": "2026-12-24T08:00:36.519+08:00",
       "error": "未启用",
       "disabled": true
     }
