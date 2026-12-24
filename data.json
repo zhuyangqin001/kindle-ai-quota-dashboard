@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T05:54:05.132+08:00",
+  "updatedAt": "2026-12-25T06:04:15.978+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.9,
     "feelsLikeC": 2.6,
-    "humidity": 79,
-    "windKph": 10.5,
+    "humidity": 78,
+    "windKph": 10.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T05:54:05.132+08:00",
+    "observedAt": "2026-12-25T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T06:04:15.978+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国30年期贷款利率升至7.21%",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
+        "publishedAt": "2026-12-25T05:56:26.000+08:00"
+      },
+      {
+        "title": "柬埔寨拓展国际航线推动旅游业复苏",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754472.shtml",
+        "publishedAt": "2026-12-25T05:53:12.000+08:00"
+      },
       {
         "title": "中国成功发射遥感五十一号01-03星",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
@@ -33,19 +43,9 @@
         "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml",
         "publishedAt": "2026-12-24T23:37:26.000+08:00"
-      },
-      {
-        "title": "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754468.shtml",
-        "publishedAt": "2026-12-24T23:34:06.000+08:00"
-      },
-      {
-        "title": "中柬考古团队首次携手探寻史前文明",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml",
-        "publishedAt": "2026-12-24T23:30:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T05:54:02.558+08:00",
+    "fetchedAt": "2026-12-25T06:04:13.379+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T05:54:03.305+08:00",
+      "fetchedAt": "2026-12-25T06:04:14.127+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T05:54:03.309+08:00",
+      "fetchedAt": "2026-12-25T06:04:14.131+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T05:54:03.318+08:00",
+      "fetchedAt": "2026-12-25T06:04:14.140+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T05:54:03.318+08:00",
+      "fetchedAt": "2026-12-25T06:04:14.140+08:00",
       "error": "未启用",
       "disabled": true
     }
