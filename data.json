@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:01:29.520+08:00",
+  "updatedAt": "2026-12-24T18:11:39.179+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T18:01:29.520+08:00",
+    "fetchedAt": "2026-12-24T18:11:39.179+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "两部门会商调度低温雨雪冰冻灾害防范应对工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754236.shtml",
-        "publishedAt": "2026-12-24T17:58:03.000+08:00"
+        "title": "文化润边聚合力 构筑边境中华民族共有精神家园",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754106.shtml",
+        "publishedAt": "2026-12-24T18:07:48.000+08:00"
       },
       {
-        "title": "最高人民法院、国家金融监督管理总局联合发布金融领域纠纷多元化解典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754254.shtml",
-        "publishedAt": "2026-12-24T17:53:53.000+08:00"
+        "title": "写好“人” 文学才能抵达时代深处",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754095.shtml",
+        "publishedAt": "2026-12-24T18:06:44.000+08:00"
       },
       {
-        "title": "辽宁推进20项重点任务打造“五个一流”市场环境",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754220.shtml",
-        "publishedAt": "2026-12-24T17:48:15.000+08:00"
+        "title": "大医生来了｜“眼里看见病，心里装着人”，一位边疆肿瘤医生的三十余年",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-24/10754071.shtml",
+        "publishedAt": "2026-12-24T18:05:18.000+08:00"
       },
       {
-        "title": "湾区特殊资产投资基金在穗启动设立 首期规模拟超20亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754211.shtml",
-        "publishedAt": "2026-12-24T17:47:28.000+08:00"
+        "title": "理响中国·党校微讲堂（第四季） | 第十讲：国货潮牌如何“出海”？",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-24/10754265.shtml",
+        "publishedAt": "2026-12-24T18:03:48.000+08:00"
       },
       {
-        "title": "产业铺路 就业托底 增收富民",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754238.shtml",
-        "publishedAt": "2026-12-24T17:45:34.000+08:00"
+        "title": "民营经济代表人士学习贯彻中央经济工作会议精神专题研讨班在京举办 李干杰出席并讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754255.shtml",
+        "publishedAt": "2026-12-24T18:02:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T18:01:26.825+08:00",
+    "fetchedAt": "2026-12-24T18:11:37.130+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T18:01:27.602+08:00",
+      "fetchedAt": "2026-12-24T18:11:37.873+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T18:01:27.605+08:00",
+      "fetchedAt": "2026-12-24T18:11:37.877+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T18:01:27.615+08:00",
+      "fetchedAt": "2026-12-24T18:11:37.886+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T18:01:27.615+08:00",
+      "fetchedAt": "2026-12-24T18:11:37.886+08:00",
       "error": "未启用",
       "disabled": true
     }
