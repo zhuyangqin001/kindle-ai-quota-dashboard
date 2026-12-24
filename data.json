@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:02:39.311+08:00",
+  "updatedAt": "2026-12-24T10:12:50.411+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T10:02:39.311+08:00",
+    "fetchedAt": "2026-12-24T10:12:50.412+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（台湾写真）“理科生”陈夏生的中国结半生缘",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753942.shtml",
-        "publishedAt": "2026-12-24T09:59:57.000+08:00"
+        "title": "冬日暖阳走西藏｜“日光城”里“追太阳的人”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753926.shtml",
+        "publishedAt": "2026-12-24T10:02:33.000+08:00"
       },
       {
-        "title": "【光明论坛】走好新时代党的群众路线",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-24/10753931.shtml",
-        "publishedAt": "2026-12-24T09:57:37.000+08:00"
+        "title": "交通运输部再启台湾岛以东海域海上执法",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753959.shtml",
+        "publishedAt": "2026-12-24T10:01:33.000+08:00"
       },
       {
-        "title": "职教报考升温，热度中看变化",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
-        "publishedAt": "2026-12-24T09:54:55.000+08:00"
+        "title": "“美好安徽智汇行”活动累计对接170多个产学研项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753948.shtml",
+        "publishedAt": "2026-12-24T10:01:21.000+08:00"
       },
       {
-        "title": "【理响中国·经视图】推进新型基础设施集约高效发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753928.shtml",
-        "publishedAt": "2026-12-24T09:54:33.000+08:00"
+        "title": "青冈“好物”走进大湾区 寒地黑土农产品加速对接粤港澳市场",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10753945.shtml",
+        "publishedAt": "2026-12-24T10:00:21.000+08:00"
       },
       {
-        "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
-        "publishedAt": "2026-12-24T09:53:35.000+08:00"
+        "title": "武汉明确六项重点任务 绘就“十五五”生态新图景",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753944.shtml",
+        "publishedAt": "2026-12-24T10:00:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T10:02:36.820+08:00",
+    "fetchedAt": "2026-12-24T10:12:48.273+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T10:02:37.575+08:00",
+      "fetchedAt": "2026-12-24T10:12:49.026+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T10:02:37.578+08:00",
+      "fetchedAt": "2026-12-24T10:12:49.028+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T10:02:37.587+08:00",
+      "fetchedAt": "2026-12-24T10:12:49.034+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T10:02:37.587+08:00",
+      "fetchedAt": "2026-12-24T10:12:49.034+08:00",
       "error": "未启用",
       "disabled": true
     }
