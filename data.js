@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T06:24:35.839+08:00",
+  "updatedAt": "2026-12-25T06:34:45.768+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.9,
-    "feelsLikeC": 2.6,
-    "humidity": 77,
+    "tempC": 5.8,
+    "feelsLikeC": 2.5,
+    "humidity": 76,
     "windKph": 10.3,
-    "windDir": "西北风",
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T06:24:35.839+08:00",
+    "observedAt": "2026-12-25T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T06:34:45.768+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026，教育直面重构",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+        "publishedAt": "2026-12-25T06:30:52.000+08:00"
+      },
+      {
+        "title": "先合规再上路，骑手用车如何兼顾速度与安全？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754477.shtml",
+        "publishedAt": "2026-12-25T06:25:40.000+08:00"
+      },
+      {
+        "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
+        "publishedAt": "2026-12-25T06:20:58.000+08:00"
+      },
+      {
+        "title": "秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754475.shtml",
+        "publishedAt": "2026-12-25T06:19:08.000+08:00"
+      },
+      {
         "title": "情绪消费如何撬动大市场？记者多地探访",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
         "publishedAt": "2026-12-25T06:16:03.000+08:00"
-      },
-      {
-        "title": "美国30年期贷款利率升至7.21%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
-        "publishedAt": "2026-12-25T05:56:26.000+08:00"
-      },
-      {
-        "title": "柬埔寨拓展国际航线推动旅游业复苏",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754472.shtml",
-        "publishedAt": "2026-12-25T05:53:12.000+08:00"
-      },
-      {
-        "title": "中国成功发射遥感五十一号01-03星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
-        "publishedAt": "2026-12-25T00:03:04.000+08:00"
-      },
-      {
-        "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
-        "publishedAt": "2026-12-24T23:40:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T06:24:33.775+08:00",
+    "fetchedAt": "2026-12-25T06:34:43.218+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T06:24:34.129+08:00",
+      "fetchedAt": "2026-12-25T06:34:43.963+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T06:24:34.131+08:00",
+      "fetchedAt": "2026-12-25T06:34:43.967+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T06:24:34.136+08:00",
+      "fetchedAt": "2026-12-25T06:34:43.976+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T06:24:34.136+08:00",
+      "fetchedAt": "2026-12-25T06:34:43.977+08:00",
       "error": "未启用",
       "disabled": true
     }
