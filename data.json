@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T15:59:04.406+08:00",
+  "updatedAt": "2026-12-24T16:09:15.983+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8,
-    "feelsLikeC": 6,
+    "feelsLikeC": 5.9,
     "humidity": 96,
-    "windKph": 8.9,
+    "windKph": 9.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T15:59:04.406+08:00",
+    "observedAt": "2026-12-24T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T16:09:15.983+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "前十月城镇新增就业超千万 “产业树”长出更多“就业果”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754125.shtml",
-        "publishedAt": "2026-12-24T15:47:21.000+08:00"
+        "title": "我国将开展数据赋能服务业扩能提质行动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754135.shtml",
+        "publishedAt": "2026-12-24T16:02:48.000+08:00"
       },
       {
-        "title": "全国绿色食品销售中心开馆 六省区市绿色食品亮相北京",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754102.shtml",
-        "publishedAt": "2026-12-24T15:45:53.000+08:00"
+        "title": "从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754101.shtml",
+        "publishedAt": "2026-12-24T16:02:32.000+08:00"
       },
       {
-        "title": "中国外交部：中俄关系坚持不结盟、不对抗、不针对第三方",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754123.shtml",
-        "publishedAt": "2026-12-24T15:45:01.000+08:00"
+        "title": "货运量超500万吨 平陆运河交出通航百日答卷",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754134.shtml",
+        "publishedAt": "2026-12-24T16:01:20.000+08:00"
       },
       {
-        "title": "请记住，“平安夜”是这么来的！",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754121.shtml",
-        "publishedAt": "2026-12-24T15:41:27.000+08:00"
+        "title": "“小白杨”扎根甘肃的五年",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754092.shtml",
+        "publishedAt": "2026-12-24T16:00:50.000+08:00"
       },
       {
-        "title": "报道称在伊朗无人机中发现的芯片与中国有关 中方：反对没有根据的恶意关联",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754120.shtml",
-        "publishedAt": "2026-12-24T15:40:22.000+08:00"
+        "title": "接待游客年均增25% 银川提速建设国际旅游目的地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754099.shtml",
+        "publishedAt": "2026-12-24T15:59:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T15:59:00.352+08:00",
+    "fetchedAt": "2026-12-24T16:09:13.330+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T15:59:01.078+08:00",
+      "fetchedAt": "2026-12-24T16:09:14.083+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T20:59:02.000+08:00"
+          "resetAt": "2026-12-24T21:09:15.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T15:59:01.082+08:00",
+      "fetchedAt": "2026-12-24T16:09:14.086+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T15:59:01.091+08:00",
+      "fetchedAt": "2026-12-24T16:09:14.096+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T15:59:01.091+08:00",
+      "fetchedAt": "2026-12-24T16:09:14.096+08:00",
       "error": "未启用",
       "disabled": true
     }
