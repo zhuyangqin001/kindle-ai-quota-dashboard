@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T10:33:11.449+08:00",
+  "updatedAt": "2026-12-24T10:43:22.194+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T10:33:11.449+08:00",
+    "fetchedAt": "2026-12-24T10:43:22.194+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "时隔24年再扩军，NBA第31支球队为何落户拉斯维加斯？",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753979.shtml",
+        "publishedAt": "2026-12-24T10:33:49.000+08:00"
+      },
+      {
+        "title": "“等等党”等了一年，却等来“涨”声一片",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753994.shtml",
+        "publishedAt": "2026-12-24T10:33:01.000+08:00"
+      },
+      {
+        "title": "16国华裔青少年哈尔滨研学 东北虎“圈粉”海外少年",
+        "url": "http://www.chinanews.com.cn/hr/shipin/cns-d/2026/12-24/news1078825.shtml",
+        "publishedAt": "2026-12-24T10:29:18.000+08:00"
+      },
       {
         "title": "3.4万亿元、2000亿件、2.6亿款，这组数据太提气！",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753976.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "商务部：1-11月我国全行业对外直接投资10438.9亿元人民币",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
         "publishedAt": "2026-12-24T10:25:55.000+08:00"
-      },
-      {
-        "title": "商务部：1-11月我国企业共向境外派出各类劳务人员46万人",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753971.shtml",
-        "publishedAt": "2026-12-24T10:22:21.000+08:00"
-      },
-      {
-        "title": "国家消防救援局通报五类严重火灾隐患整治进展：发现并处理隐患8.6万处",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753981.shtml",
-        "publishedAt": "2026-12-24T10:22:01.000+08:00"
-      },
-      {
-        "title": "年终报道｜词说·我们的2026",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753972.shtml",
-        "publishedAt": "2026-12-24T10:21:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T10:33:08.973+08:00",
+    "fetchedAt": "2026-12-24T10:43:19.689+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T10:33:09.695+08:00",
+      "fetchedAt": "2026-12-24T10:43:20.437+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T10:33:09.699+08:00",
+      "fetchedAt": "2026-12-24T10:43:20.440+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T10:33:09.708+08:00",
+      "fetchedAt": "2026-12-24T10:43:20.450+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T10:33:09.708+08:00",
+      "fetchedAt": "2026-12-24T10:43:20.450+08:00",
       "error": "未启用",
       "disabled": true
     }
