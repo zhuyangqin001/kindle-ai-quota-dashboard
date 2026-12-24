@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T21:24:54.594+08:00",
+  "updatedAt": "2026-12-24T21:35:05.709+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.4,
-    "feelsLikeC": 3.9,
+    "feelsLikeC": 3.8,
     "humidity": 95,
-    "windKph": 10,
+    "windKph": 9.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T21:24:54.594+08:00",
+    "observedAt": "2026-12-24T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T21:35:05.709+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "高速上一辆运载新能源汽车的半挂货车轮胎起火，4名“00后”大学生教科书式救火：“喊我们一声爷们！”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754412.shtml",
+        "publishedAt": "2026-12-24T21:29:06.000+08:00"
+      },
+      {
+        "title": "探访重庆“熊猫列车”：交旅融合的新尝试",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754379.shtml",
+        "publishedAt": "2026-12-24T21:26:22.000+08:00"
+      },
+      {
+        "title": "中国央行25日开展2000亿元MLF操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
+        "publishedAt": "2026-12-24T21:21:42.000+08:00"
+      },
       {
         "title": "中国住建部：预计2026年实施城市更新项目近4.8万个",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754359.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "吉林推出十项便利措施保障大冬会出入境",
         "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754336.shtml",
         "publishedAt": "2026-12-24T21:18:34.000+08:00"
-      },
-      {
-        "title": "洞庭湖区珍稀候鸟种群持续扩容 “鸟中大熊猫”5年增长逾11倍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754357.shtml",
-        "publishedAt": "2026-12-24T21:16:48.000+08:00"
-      },
-      {
-        "title": "中国漠河副极地环境综合观测研究站投入运行 助力天地协同观测",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754356.shtml",
-        "publishedAt": "2026-12-24T21:16:22.000+08:00"
-      },
-      {
-        "title": "中国住建部：努力稳住房地产市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754363.shtml",
-        "publishedAt": "2026-12-24T21:11:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T21:24:51.804+08:00",
+    "fetchedAt": "2026-12-24T21:35:03.325+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T21:24:52.543+08:00",
+      "fetchedAt": "2026-12-24T21:35:04.078+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T21:24:52.546+08:00",
+      "fetchedAt": "2026-12-24T21:35:04.081+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T21:24:52.555+08:00",
+      "fetchedAt": "2026-12-24T21:35:04.091+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T21:24:52.556+08:00",
+      "fetchedAt": "2026-12-24T21:35:04.091+08:00",
       "error": "未启用",
       "disabled": true
     }
