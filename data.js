@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T10:12:50.411+08:00",
+  "updatedAt": "2026-12-24T10:23:00.978+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "雨",
+    "iconKey": "rain",
     "tempC": 7.5,
     "feelsLikeC": 5.3,
     "humidity": 93,
-    "windKph": 8.6,
+    "windKph": 8.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T10:12:50.412+08:00",
+    "observedAt": "2026-12-24T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T10:23:00.978+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "冬日暖阳走西藏｜“日光城”里“追太阳的人”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753926.shtml",
-        "publishedAt": "2026-12-24T10:02:33.000+08:00"
+        "title": "海外博主看中国 | 中国——让我看见人类的更多可能",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753957.shtml",
+        "publishedAt": "2026-12-24T10:14:42.000+08:00"
       },
       {
-        "title": "交通运输部再启台湾岛以东海域海上执法",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753959.shtml",
-        "publishedAt": "2026-12-24T10:01:33.000+08:00"
+        "title": "驱逐移民被称“胜利”，美国经济或先“入不敷出”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753965.shtml",
+        "publishedAt": "2026-12-24T10:14:18.000+08:00"
       },
       {
-        "title": "“美好安徽智汇行”活动累计对接170多个产学研项目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753948.shtml",
-        "publishedAt": "2026-12-24T10:01:21.000+08:00"
+        "title": "广州为AI立法 明年起实施",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10753968.shtml",
+        "publishedAt": "2026-12-24T10:13:12.000+08:00"
       },
       {
-        "title": "青冈“好物”走进大湾区 寒地黑土农产品加速对接粤港澳市场",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10753945.shtml",
-        "publishedAt": "2026-12-24T10:00:21.000+08:00"
+        "title": "中国饺子遇上土耳其Manti：一张面皮里的千年丝路故事",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753955.shtml",
+        "publishedAt": "2026-12-24T10:12:44.000+08:00"
       },
       {
-        "title": "武汉明确六项重点任务 绘就“十五五”生态新图景",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753944.shtml",
-        "publishedAt": "2026-12-24T10:00:15.000+08:00"
+        "title": "记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753940.shtml",
+        "publishedAt": "2026-12-24T10:09:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T10:12:48.273+08:00",
+    "fetchedAt": "2026-12-24T10:22:58.397+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T10:12:49.026+08:00",
+      "fetchedAt": "2026-12-24T10:22:59.146+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T10:12:49.028+08:00",
+      "fetchedAt": "2026-12-24T10:22:59.150+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T10:12:49.034+08:00",
+      "fetchedAt": "2026-12-24T10:22:59.159+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T10:12:49.034+08:00",
+      "fetchedAt": "2026-12-24T10:22:59.159+08:00",
       "error": "未启用",
       "disabled": true
     }
