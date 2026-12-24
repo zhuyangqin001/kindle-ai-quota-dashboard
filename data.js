@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T11:44:29.135+08:00",
+  "updatedAt": "2026-12-24T11:54:40.327+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.9,
-    "feelsLikeC": 6.3,
-    "humidity": 91,
-    "windKph": 4.9,
+    "tempC": 8.1,
+    "feelsLikeC": 6.5,
+    "humidity": 90,
+    "windKph": 4.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T11:44:29.135+08:00",
+    "observedAt": "2026-12-24T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T11:54:40.328+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“广州过年 花城看花”2027新春文旅盛情邀约活动上演剧目《广秀—鳌·狮》",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754001.shtml",
-        "publishedAt": "2026-12-24T11:34:39.000+08:00"
+        "title": "2027年元旦假期北京口岸出入境客流预计19.1万人次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754023.shtml",
+        "publishedAt": "2026-12-24T11:50:22.000+08:00"
       },
       {
-        "title": "国家消防救援局：今年重大火灾均有堵塞生命通道问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754011.shtml",
-        "publishedAt": "2026-12-24T11:28:15.000+08:00"
+        "title": "从宋城古韵到产业新景 中外网络达人探寻江西赣州“魅力密码”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754019.shtml",
+        "publishedAt": "2026-12-24T11:48:02.000+08:00"
       },
       {
-        "title": "截至11月底全国累计发电装机容量42亿千瓦 同比增长10.8%",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754009.shtml",
-        "publishedAt": "2026-12-24T11:20:20.000+08:00"
+        "title": "山西新绛一化工厂爆炸 造成5人失联1人轻伤",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214774.shtml",
+        "publishedAt": "2026-12-24T11:47:43.000+08:00"
       },
       {
-        "title": "印度在首都核心区给达赖集团“安家”，“安”的什么心？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754010.shtml",
-        "publishedAt": "2026-12-24T11:19:22.000+08:00"
+        "title": "从“老手艺”到“新动能” 江苏扬州发布历史经典产业高质量发展“路线图”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754021.shtml",
+        "publishedAt": "2026-12-24T11:45:16.000+08:00"
       },
       {
-        "title": "甘肃会宁安置点持续做好精细化服务（在现场）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754008.shtml",
-        "publishedAt": "2026-12-24T11:12:50.000+08:00"
+        "title": "安徽对安全生产工作明查暗访并“点名道姓”披露问题",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754020.shtml",
+        "publishedAt": "2026-12-24T11:44:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T11:44:26.667+08:00",
+    "fetchedAt": "2026-12-24T11:54:37.889+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T11:44:27.413+08:00",
+      "fetchedAt": "2026-12-24T11:54:38.637+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T11:44:27.416+08:00",
+      "fetchedAt": "2026-12-24T11:54:38.641+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T11:44:27.426+08:00",
+      "fetchedAt": "2026-12-24T11:54:38.650+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T11:44:27.426+08:00",
+      "fetchedAt": "2026-12-24T11:54:38.650+08:00",
       "error": "未启用",
       "disabled": true
     }
