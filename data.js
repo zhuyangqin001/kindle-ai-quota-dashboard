@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T09:42:18.823+08:00",
+  "updatedAt": "2026-12-24T09:52:29.211+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.5,
     "feelsLikeC": 5.2,
     "humidity": 93,
-    "windKph": 9.5,
-    "windDir": "西风",
+    "windKph": 9.1,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T09:42:18.823+08:00",
+    "observedAt": "2026-12-24T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T09:52:29.212+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "美收紧芯片出口管制得不偿失",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
+        "publishedAt": "2026-12-24T09:49:12.000+08:00"
+      },
+      {
+        "title": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753941.shtml",
+        "publishedAt": "2026-12-24T09:47:52.000+08:00"
+      },
+      {
+        "title": "日本反核团体要求政府立即撤回新版“安保三文件”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753902.shtml",
+        "publishedAt": "2026-12-24T09:47:14.000+08:00"
+      },
+      {
+        "title": "数字游民“下乡”之路该咋走",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753937.shtml",
+        "publishedAt": "2026-12-24T09:42:48.000+08:00"
+      },
+      {
         "title": "员工入职先买“推广套餐”，“短剧投资”梦醒钱空",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753932.shtml",
         "publishedAt": "2026-12-24T09:39:18.000+08:00"
-      },
-      {
-        "title": "12月24日央行开展585亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753927.shtml",
-        "publishedAt": "2026-12-24T09:37:50.000+08:00"
-      },
-      {
-        "title": "寒潮将逐步影响中东部地区 气温下降注意防寒保暖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753915.shtml",
-        "publishedAt": "2026-12-24T09:37:10.000+08:00"
-      },
-      {
-        "title": "12月24日人民币对美元中间价报6.7040 上调41个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml",
-        "publishedAt": "2026-12-24T09:36:14.000+08:00"
-      },
-      {
-        "title": "国家税务总局大连市税务局原一级巡视员谷兆春被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753903.shtml",
-        "publishedAt": "2026-12-24T09:35:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T09:42:16.339+08:00",
+    "fetchedAt": "2026-12-24T09:52:27.050+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T09:42:16.837+08:00",
+      "fetchedAt": "2026-12-24T09:52:27.799+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T09:42:16.840+08:00",
+      "fetchedAt": "2026-12-24T09:52:27.802+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T09:42:16.847+08:00",
+      "fetchedAt": "2026-12-24T09:52:27.812+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T09:42:16.847+08:00",
+      "fetchedAt": "2026-12-24T09:52:27.812+08:00",
       "error": "未启用",
       "disabled": true
     }
