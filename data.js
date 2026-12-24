@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T08:00:37.879+08:00",
+  "updatedAt": "2026-12-24T08:10:47.634+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
+    "tempC": 7.3,
     "feelsLikeC": 5.3,
     "humidity": 96,
-    "windKph": 7.5,
+    "windKph": 7.8,
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T08:00:37.879+08:00",
+    "fetchedAt": "2026-12-24T08:10:47.635+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753869.shtml",
+        "publishedAt": "2026-12-24T08:01:32.000+08:00"
+      },
+      {
+        "title": "感冒药和退烧药别盲目同服 流感出现这3个信号快就医",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-24/10753868.shtml",
+        "publishedAt": "2026-12-24T07:54:35.000+08:00"
+      },
       {
         "title": "CAR-T医疗服务费用纳入医保，意味着什么？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753867.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "全国公物仓应用服务平台累计盘活资产64.6万件次",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753865.shtml",
         "publishedAt": "2026-12-24T07:45:47.000+08:00"
-      },
-      {
-        "title": "大风蓝色预警：10省区市部分地区有大风 局地阵风可达10级以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753864.shtml",
-        "publishedAt": "2026-12-24T07:43:47.000+08:00"
-      },
-      {
-        "title": "寒潮蓝色预警：东北华北江南等地降温8至10℃ 局地降幅超14℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753863.shtml",
-        "publishedAt": "2026-12-24T07:41:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T08:00:35.772+08:00",
+    "fetchedAt": "2026-12-24T08:10:45.499+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T08:00:36.506+08:00",
+      "fetchedAt": "2026-12-24T08:10:46.233+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T13:00:37.000+08:00"
+          "resetAt": "2026-12-24T13:10:47.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T08:00:36.509+08:00",
+      "fetchedAt": "2026-12-24T08:10:46.237+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T08:00:36.518+08:00",
+      "fetchedAt": "2026-12-24T08:10:46.246+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T08:00:36.519+08:00",
+      "fetchedAt": "2026-12-24T08:10:46.246+08:00",
       "error": "未启用",
       "disabled": true
     }
