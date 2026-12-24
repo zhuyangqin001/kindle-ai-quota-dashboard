@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T20:03:33.135+08:00",
+  "updatedAt": "2026-12-24T20:13:43.678+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T20:03:33.135+08:00",
+    "fetchedAt": "2026-12-24T20:13:43.678+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家粮食和物资储备局：2026年粮食收购量预计保持在4亿吨水平",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754267.shtml",
-        "publishedAt": "2026-12-24T19:53:52.000+08:00"
+        "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛怒江站收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754307.shtml",
+        "publishedAt": "2026-12-24T20:02:07.000+08:00"
       },
       {
-        "title": "托育服务法草案将二审 拟推动托幼一体化发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754264.shtml",
-        "publishedAt": "2026-12-24T19:53:30.000+08:00"
+        "title": "新疆博州：“十四五”GDP连跨两个百亿台阶",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754327.shtml",
+        "publishedAt": "2026-12-24T20:01:29.000+08:00"
       },
       {
-        "title": "智利国际关系学者：应警惕日本加速军事化",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754350.shtml",
-        "publishedAt": "2026-12-24T19:50:40.000+08:00"
+        "title": "加快实现“病有良医” 深圳将实施“100+30”专科建设计划",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10754316.shtml",
+        "publishedAt": "2026-12-24T20:01:25.000+08:00"
       },
       {
-        "title": "董军会见沙特国防大臣",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754257.shtml",
-        "publishedAt": "2026-12-24T19:49:44.000+08:00"
+        "title": "上冰场、进雪场 新疆北屯万名中小学生乐享雪假",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754353.shtml",
+        "publishedAt": "2026-12-24T20:00:19.000+08:00"
       },
       {
-        "title": "怒江大峡谷各族少年“飞”出群山",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754326.shtml",
-        "publishedAt": "2026-12-24T19:46:52.000+08:00"
+        "title": "（经济观察）中国推出“一揽子”政策包回应民企核心关切",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754351.shtml",
+        "publishedAt": "2026-12-24T19:58:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T20:03:30.442+08:00",
+    "fetchedAt": "2026-12-24T20:13:41.269+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T20:03:31.199+08:00",
+      "fetchedAt": "2026-12-24T20:13:41.917+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -62,17 +62,12 @@ window.DASH_DATA = {
       "label": "Codex",
       "windows": [
         {
-          "name": "5小时",
-          "usedPct": 100,
-          "resetAt": "2026-12-24T21:14:12.000+08:00"
-        },
-        {
           "name": "周",
-          "usedPct": 50,
+          "usedPct": 6,
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T20:03:31.203+08:00",
+      "fetchedAt": "2026-12-24T20:13:41.920+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T20:03:31.212+08:00",
+      "fetchedAt": "2026-12-24T20:13:41.929+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T20:03:31.213+08:00",
+      "fetchedAt": "2026-12-24T20:13:41.930+08:00",
       "error": "未启用",
       "disabled": true
     }
