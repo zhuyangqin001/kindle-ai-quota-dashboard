@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T18:42:10.919+08:00",
+  "updatedAt": "2026-12-24T18:52:21.006+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.2,
     "feelsLikeC": 5.1,
     "humidity": 96,
-    "windKph": 8.4,
+    "windKph": 8.8,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T18:42:10.919+08:00",
+    "observedAt": "2026-12-24T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T18:52:21.006+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中办 国办印发《关于做好2027年元旦春节期间有关工作的通知》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754277.shtml",
-        "publishedAt": "2026-12-24T18:14:30.000+08:00"
+        "title": "银川数字经济积蓄发展新动能 规上企业超150家",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754231.shtml",
+        "publishedAt": "2026-12-24T18:48:46.000+08:00"
       },
       {
-        "title": "京冀首条跨省域地铁开通在即",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214790.shtml",
-        "publishedAt": "2026-12-24T18:11:42.000+08:00"
+        "title": "京津冀共建“法治走廊” 助力三地创新发展产业融合",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754232.shtml",
+        "publishedAt": "2026-12-24T18:48:10.000+08:00"
       },
       {
-        "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
-        "publishedAt": "2026-12-24T18:09:54.000+08:00"
+        "title": "“以石问渠——灵渠碑拓展”在广西南宁开展",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754230.shtml",
+        "publishedAt": "2026-12-24T18:48:04.000+08:00"
       },
       {
-        "title": "文化润边聚合力 构筑边境中华民族共有精神家园",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754106.shtml",
-        "publishedAt": "2026-12-24T18:07:48.000+08:00"
+        "title": "提质扩域激活宋韵底蕴 古都开封推动文旅经济“长红”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754227.shtml",
+        "publishedAt": "2026-12-24T18:47:58.000+08:00"
       },
       {
-        "title": "写好“人” 文学才能抵达时代深处",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754095.shtml",
-        "publishedAt": "2026-12-24T18:06:44.000+08:00"
+        "title": "日本政治资金丑闻发酵，高市被曝违规收3000万日元献金，网民斥“钻法律空子”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754287.shtml",
+        "publishedAt": "2026-12-24T18:47:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T18:42:08.084+08:00",
+    "fetchedAt": "2026-12-24T18:52:18.729+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T18:42:08.796+08:00",
+      "fetchedAt": "2026-12-24T18:52:19.486+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 100,
-          "resetAt": "2026-12-24T21:14:13.000+08:00"
+          "resetAt": "2026-12-24T21:14:12.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T18:42:08.799+08:00",
+      "fetchedAt": "2026-12-24T18:52:19.489+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T18:42:08.809+08:00",
+      "fetchedAt": "2026-12-24T18:52:19.499+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T18:42:08.809+08:00",
+      "fetchedAt": "2026-12-24T18:52:19.499+08:00",
       "error": "未启用",
       "disabled": true
     }
