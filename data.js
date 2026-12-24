@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T13:26:23.941+08:00",
+  "updatedAt": "2026-12-24T13:36:34.446+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.2,
     "feelsLikeC": 6.5,
     "humidity": 93,
-    "windKph": 6,
+    "windKph": 6.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T13:26:23.942+08:00",
+    "observedAt": "2026-12-24T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T13:36:34.446+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "阿富汗称对巴基斯坦发动报复性空袭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml",
-        "publishedAt": "2026-12-24T13:16:05.000+08:00"
+        "title": "孙颖莎连续五年登顶女单年终世界第一",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754042.shtml",
+        "publishedAt": "2026-12-24T13:31:12.000+08:00"
       },
       {
-        "title": "朝鲜发布备忘录揭露日本新军国主义危险意图",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754034.shtml",
-        "publishedAt": "2026-12-24T13:15:33.000+08:00"
+        "title": "宁夏发布寒潮蓝色预警 最低气温将降至-22℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754041.shtml",
+        "publishedAt": "2026-12-24T13:30:24.000+08:00"
       },
       {
-        "title": "筑墙设卡，暴露霸权焦虑 | 新漫评",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754025.shtml",
-        "publishedAt": "2026-12-24T13:14:23.000+08:00"
+        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754040.shtml",
+        "publishedAt": "2026-12-24T13:29:20.000+08:00"
       },
       {
-        "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754037.shtml",
-        "publishedAt": "2026-12-24T13:05:23.000+08:00"
+        "title": "（年终特稿）2600万个充电枪算出中国能源安全账",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754038.shtml",
+        "publishedAt": "2026-12-24T13:21:00.000+08:00"
       },
       {
-        "title": "依法护航“十五五”统计改革发展 扎实开展第四次全国农业普查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754033.shtml",
-        "publishedAt": "2026-12-24T13:00:28.000+08:00"
+        "title": "巴西外交部谴责美国威胁对古巴动武言论",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml",
+        "publishedAt": "2026-12-24T13:16:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T13:26:21.169+08:00",
+    "fetchedAt": "2026-12-24T13:36:32.193+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T13:26:21.909+08:00",
+      "fetchedAt": "2026-12-24T13:36:32.936+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,7 +64,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T18:26:23.000+08:00"
+          "resetAt": "2026-12-24T18:36:34.000+08:00"
         },
         {
           "name": "周",
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T13:26:21.912+08:00",
+      "fetchedAt": "2026-12-24T13:36:32.939+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T13:26:21.922+08:00",
+      "fetchedAt": "2026-12-24T13:36:32.948+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T13:26:21.922+08:00",
+      "fetchedAt": "2026-12-24T13:36:32.948+08:00",
       "error": "未启用",
       "disabled": true
     }
