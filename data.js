@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T12:55:49.697+08:00",
+  "updatedAt": "2026-12-24T13:06:00.851+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.2,
-    "feelsLikeC": 6.6,
+    "feelsLikeC": 6.5,
     "humidity": 92,
-    "windKph": 5.4,
+    "windKph": 5.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T12:55:49.697+08:00",
+    "observedAt": "2026-12-24T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T13:06:00.851+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,19 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "依法护航“十五五”统计改革发展 扎实开展第四次全国农业普查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754033.shtml",
+        "publishedAt": "2026-12-24T13:00:28.000+08:00"
+      },
+      {
+        "title": "住房城乡建设部：努力稳住房地产市场",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754036.shtml",
+        "publishedAt": "2026-12-24T12:57:02.000+08:00"
+      },
+      {
         "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754031.shtml",
-        "publishedAt": "2026-12-24T12:35:59.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754035.shtml",
+        "publishedAt": "2026-12-24T12:54:18.000+08:00"
       },
       {
         "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "4291.3万人次！上海口岸出入境人员总量已超去年全年",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754028.shtml",
         "publishedAt": "2026-12-24T12:28:06.000+08:00"
-      },
-      {
-        "title": "中国海警局部署开展“两节”期间打击海上走私专项行动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754027.shtml",
-        "publishedAt": "2026-12-24T12:26:54.000+08:00"
-      },
-      {
-        "title": "1.6万亿增量市场来了 这6个城市先行落地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
-        "publishedAt": "2026-12-24T11:56:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T12:55:46.915+08:00",
+    "fetchedAt": "2026-12-24T13:05:58.379+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T12:55:47.673+08:00",
+      "fetchedAt": "2026-12-24T13:05:58.965+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -72,7 +72,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T12:55:47.677+08:00",
+      "fetchedAt": "2026-12-24T13:05:58.968+08:00",
       "error": null
     },
     "mimo": {
@@ -81,7 +81,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T12:55:47.686+08:00",
+      "fetchedAt": "2026-12-24T13:05:58.976+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +91,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T12:55:47.686+08:00",
+      "fetchedAt": "2026-12-24T13:05:58.976+08:00",
       "error": "未启用",
       "disabled": true
     }
