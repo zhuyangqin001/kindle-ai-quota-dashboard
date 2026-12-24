@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T16:49:59.503+08:00",
+  "updatedAt": "2026-12-24T17:00:14.296+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.6,
-    "feelsLikeC": 5.5,
+    "tempC": 7.5,
+    "feelsLikeC": 5.4,
     "humidity": 96,
-    "windKph": 8.9,
+    "windKph": 8.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T16:49:59.503+08:00",
+    "observedAt": "2026-12-24T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T17:00:14.296+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "百年越剧何以至今仍能触动人心？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754139.shtml",
+        "publishedAt": "2026-12-24T16:51:53.000+08:00"
+      },
+      {
+        "title": "今年中国五类火灾隐患和消防安全违法行为突出",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754146.shtml",
+        "publishedAt": "2026-12-24T16:50:59.000+08:00"
+      },
+      {
+        "title": "赓续立德树人初心 东南大学原创话剧《燃灯》焕新上演",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-24/10754170.shtml",
+        "publishedAt": "2026-12-24T16:50:03.000+08:00"
+      },
       {
         "title": "东方雨虹董事长李卫国的“四个尽可能”，说透了穿越周期的底层逻辑",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754083.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "检察机关依法分别对刘升勤、高尚、段庆、张爱红提起公诉",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754156.shtml",
         "publishedAt": "2026-12-24T16:32:52.000+08:00"
-      },
-      {
-        "title": "宁夏西吉县6名地震伤员已全部出院",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754158.shtml",
-        "publishedAt": "2026-12-24T16:31:18.000+08:00"
-      },
-      {
-        "title": "从神舟、天舟到梦舟、轻舟、揽月，2027年度中国载人航天飞行任务公布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754157.shtml",
-        "publishedAt": "2026-12-24T16:31:02.000+08:00"
-      },
-      {
-        "title": "聚焦数字经济、人工智能等领域，新职业征集启动！",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754153.shtml",
-        "publishedAt": "2026-12-24T16:26:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T16:49:56.987+08:00",
+    "fetchedAt": "2026-12-24T17:00:07.909+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T16:49:57.647+08:00",
+      "fetchedAt": "2026-12-24T17:00:08.566+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -73,7 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-24T16:49:57.649+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-24T17:00:08.569+08:00"
     },
     "mimo": {
       "ok": false,
@@ -81,7 +83,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T16:49:57.656+08:00",
+      "fetchedAt": "2026-12-24T17:00:08.576+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -91,7 +93,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T16:49:57.657+08:00",
+      "fetchedAt": "2026-12-24T17:00:08.577+08:00",
       "error": "未启用",
       "disabled": true
     }
