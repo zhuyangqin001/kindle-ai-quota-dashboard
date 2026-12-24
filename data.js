@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T06:14:26.705+08:00",
+  "updatedAt": "2026-12-25T06:24:35.839+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.9,
     "feelsLikeC": 2.6,
-    "humidity": 78,
-    "windKph": 10.4,
+    "humidity": 77,
+    "windKph": 10.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T06:14:26.706+08:00",
+    "observedAt": "2026-12-25T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T06:24:35.839+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "情绪消费如何撬动大市场？记者多地探访",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
+        "publishedAt": "2026-12-25T06:16:03.000+08:00"
+      },
       {
         "title": "美国30年期贷款利率升至7.21%",
         "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
         "publishedAt": "2026-12-24T23:40:31.000+08:00"
-      },
-      {
-        "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml",
-        "publishedAt": "2026-12-24T23:37:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T06:14:24.104+08:00",
+    "fetchedAt": "2026-12-25T06:24:33.775+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T06:14:24.863+08:00",
+      "fetchedAt": "2026-12-25T06:24:34.129+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T06:14:24.867+08:00",
+      "fetchedAt": "2026-12-25T06:24:34.131+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T06:14:24.876+08:00",
+      "fetchedAt": "2026-12-25T06:24:34.136+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T06:14:24.876+08:00",
+      "fetchedAt": "2026-12-25T06:24:34.136+08:00",
       "error": "未启用",
       "disabled": true
     }
