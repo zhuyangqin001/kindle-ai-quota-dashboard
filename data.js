@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T23:06:44.202+08:00",
+  "updatedAt": "2026-12-24T23:16:54.981+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 6.2,
     "feelsLikeC": 4,
     "humidity": 94,
-    "windKph": 7.3,
+    "windKph": 6.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-24T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T23:06:44.202+08:00",
+    "observedAt": "2026-12-24T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T23:16:54.982+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国成功发射遥感五十一号01-03星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754461.shtml",
+        "publishedAt": "2026-12-24T23:07:51.000+08:00"
+      },
+      {
+        "title": "把内需潜力变为发展势能 这些赛道增长可期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml",
+        "publishedAt": "2026-12-24T23:04:34.000+08:00"
+      },
       {
         "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "冰雪微笑曲线｜一片冰雪串起一条链，吉林让“冷资源”奔涌“热动能”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754452.shtml",
         "publishedAt": "2026-12-24T22:34:48.000+08:00"
-      },
-      {
-        "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
-        "publishedAt": "2026-12-24T22:24:14.000+08:00"
-      },
-      {
-        "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
-        "publishedAt": "2026-12-24T22:24:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T23:06:42.078+08:00",
+    "fetchedAt": "2026-12-24T23:16:52.345+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T23:06:42.741+08:00",
+      "fetchedAt": "2026-12-24T23:16:53.100+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T23:06:42.744+08:00",
+      "fetchedAt": "2026-12-24T23:16:53.103+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T23:06:42.754+08:00",
+      "fetchedAt": "2026-12-24T23:16:53.112+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T23:06:42.754+08:00",
+      "fetchedAt": "2026-12-24T23:16:53.113+08:00",
       "error": "未启用",
       "disabled": true
     }
