@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T21:45:16.643+08:00",
+  "updatedAt": "2026-12-24T21:55:28.061+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-24T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T21:45:16.644+08:00",
+    "fetchedAt": "2026-12-24T21:55:28.061+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "应对极端暴雨频发 河南“十五五”构建现代化防洪减灾体系",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754369.shtml",
-        "publishedAt": "2026-12-24T21:35:05.000+08:00"
+        "title": "百余个艺术品牌汇聚 第12届BIGGER艺术节（重庆站）启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754372.shtml",
+        "publishedAt": "2026-12-24T21:54:36.000+08:00"
       },
       {
-        "title": "商业航天新技术亮相长沙 湖南造“筷子”计划2028年前后首次“夹”火箭",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754368.shtml",
-        "publishedAt": "2026-12-24T21:34:03.000+08:00"
+        "title": "到2030年湖南国土空间格局更加优化 自然资源现代化治理体系基本建成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754371.shtml",
+        "publishedAt": "2026-12-24T21:54:10.000+08:00"
       },
       {
-        "title": "2026年以来青海省入境游客同比增长1.5倍",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754399.shtml",
-        "publishedAt": "2026-12-24T21:33:09.000+08:00"
+        "title": "5位“中国好人”代表在国新办与中外记者见面交流",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754430.shtml",
+        "publishedAt": "2026-12-24T21:53:56.000+08:00"
       },
       {
-        "title": "从 “看冰雪” 到 “入大戏” 沈阳棋盘山打造沉浸式冰雪跨年狂欢季",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754397.shtml",
-        "publishedAt": "2026-12-24T21:32:25.000+08:00"
+        "title": "当代陶瓷与纸本艺术展开幕 呈现林学明跨媒介艺术探索",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754370.shtml",
+        "publishedAt": "2026-12-24T21:53:16.000+08:00"
       },
       {
-        "title": "冬季老人为何会浑身酸痛？专家：或与天气日照减少、户外运动不足有关",
-        "url": "https://www.chinanews.com.cn/life/2026/12-24/10754367.shtml",
-        "publishedAt": "2026-12-24T21:30:53.000+08:00"
+        "title": "12月24日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-24/10754438.shtml",
+        "publishedAt": "2026-12-24T21:53:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T21:45:14.071+08:00",
+    "fetchedAt": "2026-12-24T21:55:25.641+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-24T21:45:14.808+08:00",
+      "fetchedAt": "2026-12-24T21:55:26.375+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T21:45:14.812+08:00",
+      "fetchedAt": "2026-12-24T21:55:26.379+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T21:45:14.821+08:00",
+      "fetchedAt": "2026-12-24T21:55:26.388+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T21:45:14.821+08:00",
+      "fetchedAt": "2026-12-24T21:55:26.389+08:00",
       "error": "未启用",
       "disabled": true
     }
