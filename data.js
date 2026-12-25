@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:38:16.514+08:00",
+  "updatedAt": "2026-12-25T18:48:31.360+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 8,
-    "feelsLikeC": 3.3,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 7.8,
+    "feelsLikeC": 2.9,
     "humidity": 51,
-    "windKph": 16.1,
+    "windKph": 17.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:38:16.515+08:00",
+    "observedAt": "2026-12-25T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T18:48:31.360+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "博士、律师、大厂产品经理……2026网络文学榜样作家出炉",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754868.shtml",
+        "publishedAt": "2026-12-25T18:39:17.000+08:00"
+      },
+      {
+        "title": "从红色金融记忆看“裕国便民”新征程实践",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754923.shtml",
+        "publishedAt": "2026-12-25T18:37:31.000+08:00"
+      },
+      {
+        "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754889.shtml",
+        "publishedAt": "2026-12-25T18:36:53.000+08:00"
+      },
       {
         "title": "第十届中国金球奖各奖项候选人揭晓",
         "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754821.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "从果树更新到全链提质 湖南永兴冰糖橙重塑产业竞争力",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754864.shtml",
         "publishedAt": "2026-12-25T18:33:08.000+08:00"
-      },
-      {
-        "title": "河北省工商联以数字化手段整合服务资源、畅通企业诉求渠道、提升助企服务质效",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754922.shtml",
-        "publishedAt": "2026-12-25T18:32:56.000+08:00"
-      },
-      {
-        "title": "湖北十堰张湾区光储氢一体化项目进入冲刺阶段",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754863.shtml",
-        "publishedAt": "2026-12-25T18:30:52.000+08:00"
-      },
-      {
-        "title": "外籍化工船浙江沿海遇危 边检紧急开启救助绿色通道",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754862.shtml",
-        "publishedAt": "2026-12-25T18:29:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:38:13.541+08:00",
+    "fetchedAt": "2026-12-25T18:48:28.076+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T18:38:14.258+08:00",
+      "fetchedAt": "2026-12-25T18:48:28.785+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:38:14.260+08:00",
+      "fetchedAt": "2026-12-25T18:48:28.788+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T18:38:14.269+08:00",
+      "fetchedAt": "2026-12-25T18:48:28.796+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T18:38:14.270+08:00",
+      "fetchedAt": "2026-12-25T18:48:28.796+08:00",
       "error": "未启用",
       "disabled": true
     }
