@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T15:34:43.020+08:00",
+  "updatedAt": "2026-12-25T15:44:55.269+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T15:34:43.020+08:00",
+    "fetchedAt": "2026-12-25T15:44:55.269+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中方：作为区域合作“金色样板”，澜湄合作“含金量”日益显现",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754779.shtml",
+        "publishedAt": "2026-12-25T15:38:01.000+08:00"
+      },
       {
         "title": "市场监管总局发布植物甾醇类保健食品消费提示",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754751.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "外交部：中方对圣多美和普林西比政府的积极表态表示赞赏",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754760.shtml",
         "publishedAt": "2026-12-25T15:23:06.000+08:00"
-      },
-      {
-        "title": "外交部：日方有关行径公然践踏人类良知 必然会遭到各国共同抵制",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754756.shtml",
-        "publishedAt": "2026-12-25T15:19:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T15:34:40.127+08:00",
+    "fetchedAt": "2026-12-25T15:44:52.371+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T15:34:40.808+08:00",
+      "fetchedAt": "2026-12-25T15:44:53.111+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T15:34:40.811+08:00",
+      "fetchedAt": "2026-12-25T15:44:53.114+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T15:34:40.820+08:00",
+      "fetchedAt": "2026-12-25T15:44:53.124+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T15:34:40.821+08:00",
+      "fetchedAt": "2026-12-25T15:44:53.124+08:00",
       "error": "未启用",
       "disabled": true
     }
