@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T23:23:47.808+08:00",
+  "updatedAt": "2026-12-25T23:33:59.335+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.1,
-    "feelsLikeC": -1.6,
+    "tempC": 3.9,
+    "feelsLikeC": -1.7,
     "humidity": 47,
-    "windKph": 19,
+    "windKph": 18.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T23:23:47.808+08:00",
+    "observedAt": "2026-12-25T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T23:33:59.335+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "目录“上新”，用药选择更多负担更轻",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10755103.shtml",
+        "publishedAt": "2026-12-25T23:32:09.000+08:00"
+      },
+      {
+        "title": "财经老王丨明年，国家的钱要怎么花？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
+        "publishedAt": "2026-12-25T23:28:31.000+08:00"
+      },
+      {
+        "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
+        "publishedAt": "2026-12-25T23:18:56.000+08:00"
+      },
       {
         "title": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "台青知世派｜台商二代：大陆是台胞安心发展的沃土",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml",
         "publishedAt": "2026-12-25T22:58:17.000+08:00"
-      },
-      {
-        "title": "衡水产品吸引中外人士关注",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755098.shtml",
-        "publishedAt": "2026-12-25T22:57:45.000+08:00"
-      },
-      {
-        "title": "在河北李家庄感受家国情怀的传承与回响",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755097.shtml",
-        "publishedAt": "2026-12-25T22:56:41.000+08:00"
-      },
-      {
-        "title": "河北景县深耕“活”字文章",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755096.shtml",
-        "publishedAt": "2026-12-25T22:56:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T23:23:44.909+08:00",
+    "fetchedAt": "2026-12-25T23:33:56.252+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T23:23:45.658+08:00",
+      "fetchedAt": "2026-12-25T23:33:56.993+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T23:23:45.662+08:00",
+      "fetchedAt": "2026-12-25T23:33:56.996+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T23:23:45.671+08:00",
+      "fetchedAt": "2026-12-25T23:33:57.005+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T23:23:45.671+08:00",
+      "fetchedAt": "2026-12-25T23:33:57.005+08:00",
       "error": "未启用",
       "disabled": true
     }
