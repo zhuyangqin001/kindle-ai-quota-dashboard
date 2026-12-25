@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T13:22:09.286+08:00",
+  "updatedAt": "2026-12-25T13:32:22.135+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.5,
-    "feelsLikeC": 5.5,
+    "feelsLikeC": 5.6,
     "humidity": 41,
-    "windKph": 17.1,
+    "windKph": 16.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T13:22:09.286+08:00",
+    "observedAt": "2026-12-25T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T13:32:22.135+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“重装铁骑”驰骋钢铁运输线",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754695.shtml",
-        "publishedAt": "2026-12-25T13:16:14.000+08:00"
+        "title": "贵州：加快推进长期护理保险制度 破解失能家庭“照护难”问题",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754701.shtml",
+        "publishedAt": "2026-12-25T13:26:35.000+08:00"
       },
       {
-        "title": "“深海一号”船起航 执行中国大洋101航次科学考察任务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754700.shtml",
-        "publishedAt": "2026-12-25T13:15:26.000+08:00"
+        "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754703.shtml",
+        "publishedAt": "2026-12-25T13:24:54.000+08:00"
       },
       {
-        "title": "广湛园开放十大应用场景 以智慧农业助湛江特色农渔产业升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754694.shtml",
-        "publishedAt": "2026-12-25T13:13:16.000+08:00"
+        "title": "日本正在撕下“和平国家”假面",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754677.shtml",
+        "publishedAt": "2026-12-25T13:22:34.000+08:00"
       },
       {
-        "title": "化肥减量、技术增效 海南以农业绿色发展推动“六水共治”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754693.shtml",
-        "publishedAt": "2026-12-25T13:12:26.000+08:00"
+        "title": "日本民众在首相官邸前举行集会 反对修宪扩军",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754673.shtml",
+        "publishedAt": "2026-12-25T13:20:56.000+08:00"
       },
       {
-        "title": "山城“解题”世界“阅卷” 重庆数智气象方案加速走向全球",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754692.shtml",
-        "publishedAt": "2026-12-25T13:11:24.000+08:00"
+        "title": "日本政府大幅增加防卫费遭批：加重国民负担 极不负责",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml",
+        "publishedAt": "2026-12-25T13:20:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T13:22:06.534+08:00",
+    "fetchedAt": "2026-12-25T13:32:19.060+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T13:22:07.235+08:00",
+      "fetchedAt": "2026-12-25T13:32:19.814+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T13:22:07.238+08:00",
+      "fetchedAt": "2026-12-25T13:32:19.817+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T13:22:07.247+08:00",
+      "fetchedAt": "2026-12-25T13:32:19.826+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T13:22:07.247+08:00",
+      "fetchedAt": "2026-12-25T13:32:19.826+08:00",
       "error": "未启用",
       "disabled": true
     }
