@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:17:52.390+08:00",
+  "updatedAt": "2026-12-25T18:28:04.067+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:17:52.390+08:00",
+    "fetchedAt": "2026-12-25T18:28:04.067+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "聚焦文学的海外传播 《人民文学》十语种外文版特展开幕对谈活动举办",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754854.shtml",
+        "publishedAt": "2026-12-25T18:22:04.000+08:00"
+      },
       {
         "title": "国务院国资委中国大连高级经理学院原党委书记王文权被开除党籍",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754895.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "《工程建设标准“十五五”规划》印发 加快“好房子”标准体系建设",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754920.shtml",
         "publishedAt": "2026-12-25T18:13:39.000+08:00"
-      },
-      {
-        "title": "冬奥遗产破季“生长” 全链协同释放发展动能",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754901.shtml",
-        "publishedAt": "2026-12-25T18:10:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:17:49.597+08:00",
+    "fetchedAt": "2026-12-25T18:28:01.055+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T18:17:50.358+08:00",
+      "fetchedAt": "2026-12-25T18:28:01.833+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:17:50.361+08:00",
+      "fetchedAt": "2026-12-25T18:28:01.836+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T18:17:50.371+08:00",
+      "fetchedAt": "2026-12-25T18:28:01.846+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T18:17:50.371+08:00",
+      "fetchedAt": "2026-12-25T18:28:01.846+08:00",
       "error": "未启用",
       "disabled": true
     }
