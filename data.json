@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:01:04.394+08:00",
+  "updatedAt": "2026-12-25T21:11:15.369+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T21:01:04.394+08:00",
+    "fetchedAt": "2026-12-25T21:11:15.369+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "让AI“办事” 专家学者建言用“更少、更清洁的电”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754978.shtml",
+        "publishedAt": "2026-12-25T21:05:28.000+08:00"
+      },
+      {
+        "title": "国宝重器“拍CT” 湖北曾侯乙建鼓座研究成果发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10755003.shtml",
+        "publishedAt": "2026-12-25T21:02:34.000+08:00"
+      },
+      {
+        "title": "中国共产党的KPI｜习近平：“三兴三旺”，这就是人民群众的美好愿望",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755005.shtml",
+        "publishedAt": "2026-12-25T20:55:03.000+08:00"
+      },
       {
         "title": "北京地区2027年计划举办17场马拉松",
         "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754914.shtml",
@@ -28,24 +43,9 @@
         "title": "毕加索油画真迹在渝展出《举着胳膊的女人》《朵拉的肖像》亮相",
         "url": "https://www.chinanews.com.cn/tp/2026/12-25/10755020.shtml",
         "publishedAt": "2026-12-25T20:51:55.000+08:00"
-      },
-      {
-        "title": "以雪为媒激活冬日“热经济” 陕西省冬季文旅消费季启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754888.shtml",
-        "publishedAt": "2026-12-25T20:51:05.000+08:00"
-      },
-      {
-        "title": "中缅泰警方合作在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755024.shtml",
-        "publishedAt": "2026-12-25T20:49:37.000+08:00"
-      },
-      {
-        "title": "陕西汇聚村社发展合力 解锁乡村发展新方向",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754887.shtml",
-        "publishedAt": "2026-12-25T20:48:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T21:01:01.532+08:00",
+    "fetchedAt": "2026-12-25T21:11:12.731+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T21:01:02.283+08:00",
+      "fetchedAt": "2026-12-25T21:11:13.458+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T21:01:02.286+08:00",
+      "fetchedAt": "2026-12-25T21:11:13.461+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T21:01:02.295+08:00",
+      "fetchedAt": "2026-12-25T21:11:13.468+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T21:01:02.295+08:00",
+      "fetchedAt": "2026-12-25T21:11:13.469+08:00",
       "error": "未启用",
       "disabled": true
     }
