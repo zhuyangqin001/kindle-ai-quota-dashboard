@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T10:59:31.021+08:00",
+  "updatedAt": "2026-12-25T11:09:41.716+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.9,
-    "feelsLikeC": 4.6,
-    "humidity": 53,
-    "windKph": 14.3,
+    "tempC": 9.2,
+    "feelsLikeC": 4.9,
+    "humidity": 51,
+    "windKph": 14.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T10:59:31.021+08:00",
+    "observedAt": "2026-12-25T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T11:09:41.716+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "江苏省生态环境厅党组成员、副厅长王燕枫被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754615.shtml",
-        "publishedAt": "2026-12-25T10:57:05.000+08:00"
+        "title": "元旦假期机票预订进入冲刺阶段 这些热门航线仍有“捡漏”机会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754630.shtml",
+        "publishedAt": "2026-12-25T11:06:02.000+08:00"
       },
       {
-        "title": "国家卫健委等17部门发布《国家职业健康保护“十五五”规划》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754612.shtml",
-        "publishedAt": "2026-12-25T10:55:49.000+08:00"
+        "title": "“前额叶训练”到底练什么？ 专家解读：适度尝试可当益智活动，不必夸大效果",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754628.shtml",
+        "publishedAt": "2026-12-25T11:04:12.000+08:00"
       },
       {
-        "title": "抽卡、刮奖、三无玩具扎堆 校门口“乱象一条街”亟待整治",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754624.shtml",
-        "publishedAt": "2026-12-25T10:54:47.000+08:00"
+        "title": "秘鲁泥石流冲击公路灾害死亡人数上升至64人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754620.shtml",
+        "publishedAt": "2026-12-25T11:03:20.000+08:00"
       },
       {
-        "title": "5岁娃退烧后喊腿疼确诊横纹肌溶解症 医生提醒：病愈别急着剧烈运动",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754619.shtml",
-        "publishedAt": "2026-12-25T10:52:57.000+08:00"
+        "title": "法国邮政银行因保险合同违规被处以650万欧元罚款",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754544.shtml",
+        "publishedAt": "2026-12-25T11:02:25.000+08:00"
       },
       {
-        "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754616.shtml",
-        "publishedAt": "2026-12-25T10:49:51.000+08:00"
+        "title": "十个关键词，回望会宁 5.8 级地震震后十日",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754608.shtml",
+        "publishedAt": "2026-12-25T11:02:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T10:59:28.195+08:00",
+    "fetchedAt": "2026-12-25T11:09:39.497+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T10:59:28.946+08:00",
+      "fetchedAt": "2026-12-25T11:09:40.254+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T10:59:28.949+08:00",
+      "fetchedAt": "2026-12-25T11:09:40.257+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T10:59:28.958+08:00",
+      "fetchedAt": "2026-12-25T11:09:40.267+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T10:59:28.958+08:00",
+      "fetchedAt": "2026-12-25T11:09:40.267+08:00",
       "error": "未启用",
       "disabled": true
     }
