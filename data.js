@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T19:19:06.715+08:00",
+  "updatedAt": "2026-12-25T19:29:19.449+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T19:19:06.716+08:00",
+    "fetchedAt": "2026-12-25T19:29:19.449+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "沧州打造“诗同轩”专属AI形象",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754957.shtml",
+        "publishedAt": "2026-12-25T19:23:52.000+08:00"
+      },
       {
         "title": "述评：创新是长跑，浙江以耐心赢长远",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754873.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "浙江：“青春小店试验场”降低青年微创业门槛",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754872.shtml",
         "publishedAt": "2026-12-25T19:04:22.000+08:00"
-      },
-      {
-        "title": "“奥运冠军之城”七台河以冠军IP和多元业态点燃冬日冰雪经济",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754871.shtml",
-        "publishedAt": "2026-12-25T18:59:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T19:19:03.492+08:00",
+    "fetchedAt": "2026-12-25T19:29:16.297+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T19:19:04.227+08:00",
+      "fetchedAt": "2026-12-25T19:29:17.057+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T19:19:04.230+08:00",
+      "fetchedAt": "2026-12-25T19:29:17.060+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T19:19:04.240+08:00",
+      "fetchedAt": "2026-12-25T19:29:17.069+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T19:19:04.240+08:00",
+      "fetchedAt": "2026-12-25T19:29:17.069+08:00",
       "error": "未启用",
       "disabled": true
     }
