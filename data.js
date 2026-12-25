@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T17:26:53.691+08:00",
+  "updatedAt": "2026-12-25T17:37:05.030+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.4,
-    "feelsLikeC": 5,
-    "humidity": 49,
-    "windKph": 14.7,
+    "tempC": 9.1,
+    "feelsLikeC": 4.7,
+    "humidity": 50,
+    "windKph": 14.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:26:53.691+08:00",
+    "observedAt": "2026-12-25T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T17:37:05.031+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国务院安委办、应急管理部视频调度岁末年初安全防范工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754829.shtml",
+        "publishedAt": "2026-12-25T17:28:30.000+08:00"
+      },
       {
         "title": "千年长城显文明底蕴 燕赵之约聚中外心声",
         "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754877.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "四川：到2030年进出川大通道将达70条以上",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754808.shtml",
         "publishedAt": "2026-12-25T17:13:33.000+08:00"
-      },
-      {
-        "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
-        "publishedAt": "2026-12-25T17:12:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:26:51.009+08:00",
+    "fetchedAt": "2026-12-25T17:37:02.222+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T17:26:51.764+08:00",
+      "fetchedAt": "2026-12-25T17:37:02.864+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:26:51.767+08:00",
+      "fetchedAt": "2026-12-25T17:37:02.866+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:26:51.776+08:00",
+      "fetchedAt": "2026-12-25T17:37:02.874+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:26:51.777+08:00",
+      "fetchedAt": "2026-12-25T17:37:02.875+08:00",
       "error": "未启用",
       "disabled": true
     }
