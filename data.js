@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T15:14:20.139+08:00",
+  "updatedAt": "2026-12-25T15:24:31.137+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 11,
     "feelsLikeC": 6.5,
     "humidity": 44,
-    "windKph": 15.4,
+    "windKph": 15.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T15:14:20.139+08:00",
+    "observedAt": "2026-12-25T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T15:24:31.138+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "外交部：中方对圣多美和普林西比政府的积极表态表示赞赏",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754760.shtml",
+        "publishedAt": "2026-12-25T15:23:06.000+08:00"
+      },
+      {
+        "title": "外交部：日方有关行径公然践踏人类良知 必然会遭到各国共同抵制",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754756.shtml",
+        "publishedAt": "2026-12-25T15:19:52.000+08:00"
+      },
+      {
+        "title": "A股收评：震荡日，超4700只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754754.shtml",
+        "publishedAt": "2026-12-25T15:18:50.000+08:00"
+      },
+      {
+        "title": "专盯年轻男性 敲诈勒索上千人！警方起底美容店强迫交易套路",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-25/10754752.shtml",
+        "publishedAt": "2026-12-25T15:17:08.000+08:00"
+      },
+      {
         "title": "中国迈入全球制造强国行列 制造强国发展指数位居全球第三",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754738.shtml",
         "publishedAt": "2026-12-25T15:08:45.000+08:00"
-      },
-      {
-        "title": "分区管控为发展“划界” 湖南城步守好苗乡绿水青山",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754736.shtml",
-        "publishedAt": "2026-12-25T15:05:41.000+08:00"
-      },
-      {
-        "title": "多国青年走进重庆史迪威博物馆重温中美并肩抗战记忆",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754735.shtml",
-        "publishedAt": "2026-12-25T15:03:35.000+08:00"
-      },
-      {
-        "title": "从台北到江西上饶：“老游”咖啡店成了“街坊聚集点”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754734.shtml",
-        "publishedAt": "2026-12-25T15:00:47.000+08:00"
-      },
-      {
-        "title": "“毛孩子”购物车升级 它经济迈入精细化消费时代",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754742.shtml",
-        "publishedAt": "2026-12-25T14:58:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T15:14:16.972+08:00",
+    "fetchedAt": "2026-12-25T15:24:28.769+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T15:14:17.717+08:00",
+      "fetchedAt": "2026-12-25T15:24:29.379+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T15:14:17.720+08:00",
+      "fetchedAt": "2026-12-25T15:24:29.382+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T15:14:17.729+08:00",
+      "fetchedAt": "2026-12-25T15:24:29.388+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T15:14:17.729+08:00",
+      "fetchedAt": "2026-12-25T15:24:29.389+08:00",
       "error": "未启用",
       "disabled": true
     }
