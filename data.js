@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T17:37:05.030+08:00",
+  "updatedAt": "2026-12-25T17:47:18.354+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.1,
-    "feelsLikeC": 4.7,
+    "tempC": 8.8,
+    "feelsLikeC": 4.4,
     "humidity": 50,
-    "windKph": 14.5,
+    "windKph": 14.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:37:05.031+08:00",
+    "observedAt": "2026-12-25T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T17:47:18.354+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国务院安委办、应急管理部视频调度岁末年初安全防范工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754829.shtml",
-        "publishedAt": "2026-12-25T17:28:30.000+08:00"
+        "title": "中国国家算力互联互通科研行业节点工程建设启动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
+        "publishedAt": "2026-12-25T17:44:21.000+08:00"
       },
       {
-        "title": "千年长城显文明底蕴 燕赵之约聚中外心声",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754877.shtml",
-        "publishedAt": "2026-12-25T17:24:44.000+08:00"
+        "title": "报告：中国2025年制造强国发展指数位居全球第三",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
+        "publishedAt": "2026-12-25T17:44:13.000+08:00"
       },
       {
-        "title": "商务部：2026年1-11月全国吸收外资6616.3亿元人民币",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
-        "publishedAt": "2026-12-25T17:16:25.000+08:00"
+        "title": "韩国上调寒潮灾害预警级别",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754737.shtml",
+        "publishedAt": "2026-12-25T17:39:21.000+08:00"
       },
       {
-        "title": "水利部会商部署黄河封河期防凌工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml",
-        "publishedAt": "2026-12-25T17:13:41.000+08:00"
+        "title": "韩国西南部海域两船相撞致重油泄漏",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml",
+        "publishedAt": "2026-12-25T17:38:39.000+08:00"
       },
       {
-        "title": "四川：到2030年进出川大通道将达70条以上",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754808.shtml",
-        "publishedAt": "2026-12-25T17:13:33.000+08:00"
+        "title": "直播海报：连接燕郊、平谷 记者体验北京地铁22号线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754884.shtml",
+        "publishedAt": "2026-12-25T17:33:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:37:02.222+08:00",
+    "fetchedAt": "2026-12-25T17:47:15.192+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T17:37:02.864+08:00",
+      "fetchedAt": "2026-12-25T17:47:15.950+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:37:02.866+08:00",
+      "fetchedAt": "2026-12-25T17:47:15.954+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:37:02.874+08:00",
+      "fetchedAt": "2026-12-25T17:47:15.963+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:37:02.875+08:00",
+      "fetchedAt": "2026-12-25T17:47:15.964+08:00",
       "error": "未启用",
       "disabled": true
     }
