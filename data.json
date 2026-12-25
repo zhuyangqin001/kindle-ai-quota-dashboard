@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T17:06:31.565+08:00",
+  "updatedAt": "2026-12-25T17:16:42.478+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.7,
-    "feelsLikeC": 5.2,
-    "humidity": 48,
-    "windKph": 14.8,
+    "tempC": 9.4,
+    "feelsLikeC": 5,
+    "humidity": 49,
+    "windKph": 14.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:06:31.565+08:00",
+    "observedAt": "2026-12-25T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T17:16:42.479+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "湖南江永腊香粿香漫乡野 传统美食添活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754801.shtml",
-        "publishedAt": "2026-12-25T16:55:40.000+08:00"
+        "title": "中美经贸磋商联合安排延期有助“降风险、减压力、强预期”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754819.shtml",
+        "publishedAt": "2026-12-25T17:07:47.000+08:00"
       },
       {
-        "title": "寒潮影响持续！为何这次降温幅度更大？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754839.shtml",
-        "publishedAt": "2026-12-25T16:55:34.000+08:00"
+        "title": "2.6亿种消费品正在放入你我“购物车”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754814.shtml",
+        "publishedAt": "2026-12-25T17:06:31.000+08:00"
       },
       {
-        "title": "第45届省港杯足球赛公布赛程 广东队以中甲冠军班底出战",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754803.shtml",
-        "publishedAt": "2026-12-25T16:54:12.000+08:00"
+        "title": "推动海洋产业融合发展 激发海洋经济新活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
+        "publishedAt": "2026-12-25T17:05:45.000+08:00"
       },
       {
-        "title": "全国摄影艺术展览精品展湖南桃江巡展",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754807.shtml",
-        "publishedAt": "2026-12-25T16:53:42.000+08:00"
+        "title": "民盟湖南省第十五届委员会第七次全体会议召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754805.shtml",
+        "publishedAt": "2026-12-25T17:04:59.000+08:00"
       },
       {
-        "title": "报告：支持自由贸易、维护多边贸易体制符合中德共同关切",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754809.shtml",
-        "publishedAt": "2026-12-25T16:52:24.000+08:00"
+        "title": "稳健前行，当好世界经济增长的“稳定锚”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754835.shtml",
+        "publishedAt": "2026-12-25T17:04:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:06:28.856+08:00",
+    "fetchedAt": "2026-12-25T17:16:39.622+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T17:06:29.522+08:00",
+      "fetchedAt": "2026-12-25T17:16:40.285+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:06:29.525+08:00",
+      "fetchedAt": "2026-12-25T17:16:40.289+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:06:29.534+08:00",
+      "fetchedAt": "2026-12-25T17:16:40.298+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:06:29.534+08:00",
+      "fetchedAt": "2026-12-25T17:16:40.298+08:00",
       "error": "未启用",
       "disabled": true
     }
