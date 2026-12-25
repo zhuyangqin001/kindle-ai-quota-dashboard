@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T15:44:55.269+08:00",
+  "updatedAt": "2026-12-25T15:55:06.489+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11,
-    "feelsLikeC": 6.4,
+    "tempC": 10.9,
+    "feelsLikeC": 6.3,
     "humidity": 44,
-    "windKph": 15.7,
+    "windKph": 16,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T15:44:55.269+08:00",
+    "observedAt": "2026-12-25T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T15:55:06.489+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中方：作为区域合作“金色样板”，澜湄合作“含金量”日益显现",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754779.shtml",
-        "publishedAt": "2026-12-25T15:38:01.000+08:00"
+        "title": "瞄准近视、肥胖、脊柱弯曲：广东探索AI赋能学生健康干预",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754757.shtml",
+        "publishedAt": "2026-12-25T15:51:55.000+08:00"
       },
       {
-        "title": "市场监管总局发布植物甾醇类保健食品消费提示",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754751.shtml",
-        "publishedAt": "2026-12-25T15:31:11.000+08:00"
+        "title": "赵东斌同志任山东省委常委",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754787.shtml",
+        "publishedAt": "2026-12-25T15:51:05.000+08:00"
       },
       {
-        "title": "日本推动在有关国家设立日军“慰灵碑” 中方：必然遭到各国共同抵制",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754775.shtml",
-        "publishedAt": "2026-12-25T15:30:15.000+08:00"
+        "title": "花在国外的论文处理费：一年80亿",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754778.shtml",
+        "publishedAt": "2026-12-25T15:48:57.000+08:00"
       },
       {
-        "title": "外交部：美方应立即停止对古巴的武力威胁",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754768.shtml",
-        "publishedAt": "2026-12-25T15:26:31.000+08:00"
+        "title": "把AI当“情绪树洞”，为何让年轻人更脆弱？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754746.shtml",
+        "publishedAt": "2026-12-25T15:47:33.000+08:00"
       },
       {
-        "title": "外交部：中方对圣多美和普林西比政府的积极表态表示赞赏",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754760.shtml",
-        "publishedAt": "2026-12-25T15:23:06.000+08:00"
+        "title": "中国驻札幌总领馆提醒领区中国公民注意防范暴雪等恶劣天气",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-25/10754766.shtml",
+        "publishedAt": "2026-12-25T15:46:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T15:44:52.371+08:00",
+    "fetchedAt": "2026-12-25T15:55:03.805+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T15:44:53.111+08:00",
+      "fetchedAt": "2026-12-25T15:55:04.544+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T15:44:53.114+08:00",
+      "fetchedAt": "2026-12-25T15:55:04.547+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T15:44:53.124+08:00",
+      "fetchedAt": "2026-12-25T15:55:04.557+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T15:44:53.124+08:00",
+      "fetchedAt": "2026-12-25T15:55:04.557+08:00",
       "error": "未启用",
       "disabled": true
     }
