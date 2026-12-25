@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T09:48:13.055+08:00",
+  "updatedAt": "2026-12-25T09:58:23.715+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T09:48:13.055+08:00",
+    "fetchedAt": "2026-12-25T09:58:23.715+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "A股三大指数集体火速翻红，超3400只个股下跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
+        "publishedAt": "2026-12-25T09:50:15.000+08:00"
+      },
+      {
+        "title": "销量暴涨80%！今年“黑五”，中国造在海外卖爆了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754549.shtml",
+        "publishedAt": "2026-12-25T09:50:11.000+08:00"
+      },
+      {
+        "title": "北方出现大风降温天气 寒潮继续影响中东部地区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754554.shtml",
+        "publishedAt": "2026-12-25T09:46:59.000+08:00"
+      },
       {
         "title": "A股开盘：超2700只个股飘绿，三大指数集体低开",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "打造“冰雪+森林”文旅新场景 伊春·林都冰雪秘境开园",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754545.shtml",
         "publishedAt": "2026-12-25T09:43:16.000+08:00"
-      },
-      {
-        "title": "贵州品牌农产品推介活动走进深圳 对接湾区市场",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-25/10754538.shtml",
-        "publishedAt": "2026-12-25T09:42:18.000+08:00"
-      },
-      {
-        "title": "京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754532.shtml",
-        "publishedAt": "2026-12-25T09:40:44.000+08:00"
-      },
-      {
-        "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754560.shtml",
-        "publishedAt": "2026-12-25T09:40:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T09:48:10.687+08:00",
+    "fetchedAt": "2026-12-25T09:58:21.150+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T09:48:11.282+08:00",
+      "fetchedAt": "2026-12-25T09:58:21.899+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T09:48:11.284+08:00",
+      "fetchedAt": "2026-12-25T09:58:21.902+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T09:48:11.289+08:00",
+      "fetchedAt": "2026-12-25T09:58:21.909+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T09:48:11.289+08:00",
+      "fetchedAt": "2026-12-25T09:58:21.909+08:00",
       "error": "未启用",
       "disabled": true
     }
