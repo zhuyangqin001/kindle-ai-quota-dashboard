@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T22:22:38.439+08:00",
+  "updatedAt": "2026-12-25T22:32:49.674+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.1,
-    "feelsLikeC": -0.8,
-    "humidity": 47,
-    "windKph": 21,
+    "tempC": 4.9,
+    "feelsLikeC": -1,
+    "humidity": 46,
+    "windKph": 20.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T22:22:38.439+08:00",
+    "observedAt": "2026-12-25T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T22:32:49.674+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中缅泰联合打击电诈在缅甸妙瓦底抓获478人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755069.shtml",
-        "publishedAt": "2026-12-25T22:16:12.000+08:00"
+        "title": "铜韵伴渔歌 云南江川第十九届开渔系列活动启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755084.shtml",
+        "publishedAt": "2026-12-25T22:25:41.000+08:00"
       },
       {
-        "title": "湖南完成一例罕见白血病化疗后脑-心联合搭桥手术",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754951.shtml",
-        "publishedAt": "2026-12-25T22:16:00.000+08:00"
+        "title": "“童伴妈妈”惠及95万余名乡村儿童 专家建言推动多方共创共建",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754989.shtml",
+        "publishedAt": "2026-12-25T22:25:37.000+08:00"
       },
       {
-        "title": "三年来拉萨综保区业务规模从千万级迈入十亿级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755068.shtml",
-        "publishedAt": "2026-12-25T22:15:36.000+08:00"
+        "title": "探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754990.shtml",
+        "publishedAt": "2026-12-25T22:24:47.000+08:00"
       },
       {
-        "title": "拉萨市两级法院家事审判工作新闻发布会召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754994.shtml",
-        "publishedAt": "2026-12-25T22:15:10.000+08:00"
+        "title": "中国国际友好城市联合会第六届理事会第二次会议在长沙召开",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754988.shtml",
+        "publishedAt": "2026-12-25T22:23:53.000+08:00"
       },
       {
-        "title": "美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml",
-        "publishedAt": "2026-12-25T22:14:40.000+08:00"
+        "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
+        "publishedAt": "2026-12-25T22:22:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T22:22:35.358+08:00",
+    "fetchedAt": "2026-12-25T22:32:46.250+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T22:22:36.062+08:00",
+      "fetchedAt": "2026-12-25T22:32:46.962+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T22:22:36.065+08:00",
+      "fetchedAt": "2026-12-25T22:32:46.965+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T22:22:36.075+08:00",
+      "fetchedAt": "2026-12-25T22:32:46.974+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T22:22:36.075+08:00",
+      "fetchedAt": "2026-12-25T22:32:46.974+08:00",
       "error": "未启用",
       "disabled": true
     }
