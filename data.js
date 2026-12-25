@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T21:41:49.461+08:00",
+  "updatedAt": "2026-12-25T21:52:01.938+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.8,
-    "feelsLikeC": -0.2,
-    "humidity": 49,
-    "windKph": 22.5,
+    "tempC": 5.6,
+    "feelsLikeC": -0.3,
+    "humidity": 48,
+    "windKph": 22,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T21:41:49.462+08:00",
+    "observedAt": "2026-12-25T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T21:52:01.938+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国年味“抢鲜”出海！河北盐山春卷端上欧洲餐桌",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10755062.shtml",
-        "publishedAt": "2026-12-25T21:40:26.000+08:00"
+        "title": "湖南怀化柑橘出口全程冷链直达马来西亚",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755063.shtml",
+        "publishedAt": "2026-12-25T21:45:49.000+08:00"
       },
       {
-        "title": "浙江杭州：西湖迎新市集开启 荷桂跨季相逢串联烟火与共富",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10755060.shtml",
-        "publishedAt": "2026-12-25T21:37:56.000+08:00"
+        "title": "浙江致公着墨社会服务：山海之间，“实”字如何落笔",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10755058.shtml",
+        "publishedAt": "2026-12-25T21:45:15.000+08:00"
       },
       {
-        "title": "广西三江匠人巧制银饰迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10755045.shtml",
-        "publishedAt": "2026-12-25T21:31:02.000+08:00"
+        "title": "报告建议将AI赋能食品安全治理作为公共设施统筹建设、依法共享",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755064.shtml",
+        "publishedAt": "2026-12-25T21:44:26.000+08:00"
       },
       {
-        "title": "12月25日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-25/10755066.shtml",
-        "publishedAt": "2026-12-25T21:30:34.000+08:00"
+        "title": "从“小仲裁”到“大规则”：广州南沙为湾区治理现代化探路",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-25/10755054.shtml",
+        "publishedAt": "2026-12-25T21:43:54.000+08:00"
       },
       {
-        "title": "广西桂林装扮一新迎接澜沧江—湄公河合作第五次领导人会议",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10755036.shtml",
-        "publishedAt": "2026-12-25T21:27:45.000+08:00"
+        "title": "广西岑溪以孝寿文化串起农文旅康养线路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755061.shtml",
+        "publishedAt": "2026-12-25T21:43:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T21:41:46.837+08:00",
+    "fetchedAt": "2026-12-25T21:51:58.919+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T21:41:47.526+08:00",
+      "fetchedAt": "2026-12-25T21:51:59.663+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T21:41:47.529+08:00",
+      "fetchedAt": "2026-12-25T21:51:59.667+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T21:41:47.539+08:00",
+      "fetchedAt": "2026-12-25T21:51:59.676+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T21:41:47.540+08:00",
+      "fetchedAt": "2026-12-25T21:51:59.676+08:00",
       "error": "未启用",
       "disabled": true
     }
