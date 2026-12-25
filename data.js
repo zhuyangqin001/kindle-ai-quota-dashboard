@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T16:25:44.198+08:00",
+  "updatedAt": "2026-12-25T16:35:56.035+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.6,
-    "feelsLikeC": 5.9,
-    "humidity": 45,
-    "windKph": 16,
+    "tempC": 10.3,
+    "feelsLikeC": 5.7,
+    "humidity": 46,
+    "windKph": 15.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T16:25:44.198+08:00",
+    "observedAt": "2026-12-25T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T16:35:56.035+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026，中国篮球的阵痛与突围",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754824.shtml",
+        "publishedAt": "2026-12-25T16:28:34.000+08:00"
+      },
+      {
+        "title": "“新东方·霞客号”列车首发 在冰雪与人文之间读懂东北",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754786.shtml",
+        "publishedAt": "2026-12-25T16:23:57.000+08:00"
+      },
       {
         "title": "甘肃会宁安置点里的“安全课”：科普服务接续暖心",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754796.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
         "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754788.shtml",
         "publishedAt": "2026-12-25T16:21:09.000+08:00"
-      },
-      {
-        "title": "重庆：照母山，缘何吸引众多央企落子扎根？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754765.shtml",
-        "publishedAt": "2026-12-25T16:20:31.000+08:00"
-      },
-      {
-        "title": "特写丨在土耳其感受“中文热”升温",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754810.shtml",
-        "publishedAt": "2026-12-25T16:19:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T16:25:41.326+08:00",
+    "fetchedAt": "2026-12-25T16:35:52.816+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T16:25:42.063+08:00",
+      "fetchedAt": "2026-12-25T16:35:53.804+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T16:25:42.066+08:00",
+      "fetchedAt": "2026-12-25T16:35:53.807+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T16:25:42.076+08:00",
+      "fetchedAt": "2026-12-25T16:35:53.816+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T16:25:42.076+08:00",
+      "fetchedAt": "2026-12-25T16:35:53.816+08:00",
       "error": "未启用",
       "disabled": true
     }
