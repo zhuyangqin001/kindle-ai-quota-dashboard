@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T23:54:22.844+08:00",
+  "updatedAt": "2026-12-26T00:04:36.479+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.7,
-    "feelsLikeC": -1.9,
-    "humidity": 48,
-    "windKph": 18,
+    "tempC": 3.5,
+    "feelsLikeC": -2,
+    "humidity": 49,
+    "windKph": 17.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T23:54:22.844+08:00",
+    "observedAt": "2026-12-26T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T00:04:36.479+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一图读懂·公益诉讼检察工作情况",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
+        "publishedAt": "2026-12-25T23:45:58.000+08:00"
+      },
       {
         "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
         "publishedAt": "2026-12-25T23:18:56.000+08:00"
-      },
-      {
-        "title": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
-        "publishedAt": "2026-12-25T23:03:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T23:54:19.972+08:00",
+    "fetchedAt": "2026-12-26T00:04:33.297+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T23:54:20.726+08:00",
+      "fetchedAt": "2026-12-26T00:04:34.001+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T23:54:20.729+08:00",
+      "fetchedAt": "2026-12-26T00:04:34.004+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T23:54:20.738+08:00",
+      "fetchedAt": "2026-12-26T00:04:34.012+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T23:54:20.739+08:00",
+      "fetchedAt": "2026-12-26T00:04:34.013+08:00",
       "error": "未启用",
       "disabled": true
     }
