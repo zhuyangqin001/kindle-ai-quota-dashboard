@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:46:08.515+08:00",
+  "updatedAt": "2026-12-25T16:56:20.111+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T16:46:08.515+08:00",
+    "fetchedAt": "2026-12-25T16:56:20.111+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "广西梧州银发力量活跃城乡一线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754798.shtml",
+        "publishedAt": "2026-12-25T16:48:02.000+08:00"
+      },
+      {
+        "title": "国家统计局：2026年全国棉花生产总体稳定",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754834.shtml",
+        "publishedAt": "2026-12-25T16:46:02.000+08:00"
+      },
+      {
+        "title": "全国首份五金刀剪行业转型金融实施指南在穗发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754797.shtml",
+        "publishedAt": "2026-12-25T16:45:17.000+08:00"
+      },
+      {
+        "title": "何以中国·长城脊梁|甘肃，缘何承载三代长城？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754823.shtml",
+        "publishedAt": "2026-12-25T16:44:19.000+08:00"
+      },
+      {
         "title": "2026年医疗民生“成绩单”，这些变化与你我都有关",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754820.shtml",
         "publishedAt": "2026-12-25T16:43:29.000+08:00"
-      },
-      {
-        "title": "给科研人员更大自由！广东将试点专家实名推荐非共识项目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754794.shtml",
-        "publishedAt": "2026-12-25T16:42:35.000+08:00"
-      },
-      {
-        "title": "想不到的中国经济 | 草原上的Token工厂",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754817.shtml",
-        "publishedAt": "2026-12-25T16:42:29.000+08:00"
-      },
-      {
-        "title": "为“星星的孩子”点亮前路",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754830.shtml",
-        "publishedAt": "2026-12-25T16:42:15.000+08:00"
-      },
-      {
-        "title": "国家统计局：2026年全国棉花总产量达658.4万吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754825.shtml",
-        "publishedAt": "2026-12-25T16:39:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T16:46:04.431+08:00",
+    "fetchedAt": "2026-12-25T16:56:17.242+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T16:46:05.186+08:00",
+      "fetchedAt": "2026-12-25T16:56:17.990+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T16:46:05.189+08:00",
+      "fetchedAt": "2026-12-25T16:56:17.994+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T16:46:05.199+08:00",
+      "fetchedAt": "2026-12-25T16:56:18.003+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T16:46:05.200+08:00",
+      "fetchedAt": "2026-12-25T16:56:18.003+08:00",
       "error": "未启用",
       "disabled": true
     }
