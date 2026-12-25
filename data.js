@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:58:42.161+08:00",
+  "updatedAt": "2026-12-25T19:08:54.263+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.8,
-    "feelsLikeC": 2.9,
+    "tempC": 7.5,
+    "feelsLikeC": 2.5,
     "humidity": 51,
-    "windKph": 17.1,
+    "windKph": 17.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:58:42.162+08:00",
+    "observedAt": "2026-12-25T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T19:08:54.263+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "上海国际邮轮港启用出入境办证服务站 “海上游”旅客登船当天可应急办证",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754867.shtml",
-        "publishedAt": "2026-12-25T18:46:37.000+08:00"
+        "title": "浙江：“青春小店试验场”降低青年微创业门槛",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754872.shtml",
+        "publishedAt": "2026-12-25T19:04:22.000+08:00"
       },
       {
-        "title": "专家学者沈阳共探统战工作融入基层社会治理路径",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754865.shtml",
-        "publishedAt": "2026-12-25T18:46:17.000+08:00"
+        "title": "“奥运冠军之城”七台河以冠军IP和多元业态点燃冬日冰雪经济",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754871.shtml",
+        "publishedAt": "2026-12-25T18:59:18.000+08:00"
       },
       {
-        "title": "2026，中国体育的青春刻度",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754879.shtml",
-        "publishedAt": "2026-12-25T18:39:27.000+08:00"
+        "title": "今年以来1850余架次公务机从上海虹桥国际机场口岸出入境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754870.shtml",
+        "publishedAt": "2026-12-25T18:58:52.000+08:00"
       },
       {
-        "title": "博士、律师、大厂产品经理……2026网络文学榜样作家出炉",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754868.shtml",
-        "publishedAt": "2026-12-25T18:39:17.000+08:00"
+        "title": "国家邮政局对中通快递开展行政约谈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml",
+        "publishedAt": "2026-12-25T18:53:24.000+08:00"
       },
       {
-        "title": "从红色金融记忆看“裕国便民”新征程实践",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754923.shtml",
-        "publishedAt": "2026-12-25T18:37:31.000+08:00"
+        "title": "浙江瞄准海洋电子信息产业 力争产值年增速超15%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754869.shtml",
+        "publishedAt": "2026-12-25T18:51:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:58:39.282+08:00",
+    "fetchedAt": "2026-12-25T19:08:50.881+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T18:58:39.991+08:00",
+      "fetchedAt": "2026-12-25T19:08:51.631+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:58:39.994+08:00",
+      "fetchedAt": "2026-12-25T19:08:51.635+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T18:58:40.001+08:00",
+      "fetchedAt": "2026-12-25T19:08:51.644+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T18:58:40.001+08:00",
+      "fetchedAt": "2026-12-25T19:08:51.645+08:00",
       "error": "未启用",
       "disabled": true
     }
