@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T10:08:34.752+08:00",
+  "updatedAt": "2026-12-25T10:18:46.308+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.7,
-    "feelsLikeC": 3.9,
-    "humidity": 61,
-    "windKph": 12.2,
+    "tempC": 8,
+    "feelsLikeC": 4.1,
+    "humidity": 59,
+    "windKph": 12.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T10:08:34.753+08:00",
+    "observedAt": "2026-12-25T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T10:18:46.309+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "慢一点，也挺好：成都“慢咖啡”里的特殊学生实训课",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754576.shtml",
-        "publishedAt": "2026-12-25T10:01:24.000+08:00"
+        "title": "最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754583.shtml",
+        "publishedAt": "2026-12-25T10:10:48.000+08:00"
       },
       {
-        "title": "湖北宜昌：一笼花馍的“花样”之路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754574.shtml",
-        "publishedAt": "2026-12-25T09:57:29.000+08:00"
+        "title": "壹视界·任平文章解读｜发展和安全两手抓，中国经济无惧风浪挺立潮头",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754541.shtml",
+        "publishedAt": "2026-12-25T10:07:36.000+08:00"
       },
       {
-        "title": "公安部环境资源和食品药品犯罪侦查局下发通知要求 依法严打元旦春节期间食品领域突出犯罪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754579.shtml",
-        "publishedAt": "2026-12-25T09:57:13.000+08:00"
+        "title": "【新思想引领新征程】富民产业托起乡村幸福生活",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754533.shtml",
+        "publishedAt": "2026-12-25T10:05:26.000+08:00"
       },
       {
-        "title": "A股三大指数集体火速翻红，超3400只个股下跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
-        "publishedAt": "2026-12-25T09:50:15.000+08:00"
+        "title": "时政微观察丨2026，中国经济稳健前行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754526.shtml",
+        "publishedAt": "2026-12-25T10:03:14.000+08:00"
       },
       {
-        "title": "销量暴涨80%！今年“黑五”，中国造在海外卖爆了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754549.shtml",
-        "publishedAt": "2026-12-25T09:50:11.000+08:00"
+        "title": "花近15000元抽120单盲盒博大奖全是钥匙扣 男子起诉退款被法院驳回",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-25/10754581.shtml",
+        "publishedAt": "2026-12-25T10:02:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T10:08:32.215+08:00",
+    "fetchedAt": "2026-12-25T10:18:43.615+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T10:08:32.960+08:00",
+      "fetchedAt": "2026-12-25T10:18:44.344+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 9,
+          "usedPct": 10,
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T10:08:32.963+08:00",
+      "fetchedAt": "2026-12-25T10:18:44.348+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T10:08:32.973+08:00",
+      "fetchedAt": "2026-12-25T10:18:44.357+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T10:08:32.973+08:00",
+      "fetchedAt": "2026-12-25T10:18:44.357+08:00",
       "error": "未启用",
       "disabled": true
     }
