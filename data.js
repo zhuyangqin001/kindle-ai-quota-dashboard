@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T00:25:01.687+08:00",
+  "updatedAt": "2026-12-26T00:35:12.873+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.3,
-    "feelsLikeC": -2.1,
-    "humidity": 49,
-    "windKph": 16.8,
+    "tempC": 3.1,
+    "feelsLikeC": -2.2,
+    "humidity": 50,
+    "windKph": 16.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T00:25:01.687+08:00",
+    "observedAt": "2026-12-26T00:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T00:35:12.873+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
+        "publishedAt": "2026-12-26T00:22:34.000+08:00"
+      },
       {
         "title": "一图读懂·公益诉讼检察工作情况",
         "url": "https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "财经老王丨明年，国家的钱要怎么花？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
         "publishedAt": "2026-12-25T23:28:31.000+08:00"
-      },
-      {
-        "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
-        "publishedAt": "2026-12-25T23:18:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T00:24:57.477+08:00",
+    "fetchedAt": "2026-12-26T00:35:09.753+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T00:24:58.224+08:00",
+      "fetchedAt": "2026-12-26T00:35:10.498+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T00:24:58.227+08:00",
+      "fetchedAt": "2026-12-26T00:35:10.502+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T00:24:58.237+08:00",
+      "fetchedAt": "2026-12-26T00:35:10.511+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T00:24:58.237+08:00",
+      "fetchedAt": "2026-12-26T00:35:10.511+08:00",
       "error": "未启用",
       "disabled": true
     }
