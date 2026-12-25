@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T17:16:42.478+08:00",
+  "updatedAt": "2026-12-25T17:26:53.691+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:16:42.479+08:00",
+    "fetchedAt": "2026-12-25T17:26:53.691+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中美经贸磋商联合安排延期有助“降风险、减压力、强预期”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754819.shtml",
-        "publishedAt": "2026-12-25T17:07:47.000+08:00"
+        "title": "千年长城显文明底蕴 燕赵之约聚中外心声",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754877.shtml",
+        "publishedAt": "2026-12-25T17:24:44.000+08:00"
       },
       {
-        "title": "2.6亿种消费品正在放入你我“购物车”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754814.shtml",
-        "publishedAt": "2026-12-25T17:06:31.000+08:00"
+        "title": "商务部：2026年1-11月全国吸收外资6616.3亿元人民币",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
+        "publishedAt": "2026-12-25T17:16:25.000+08:00"
       },
       {
-        "title": "推动海洋产业融合发展 激发海洋经济新活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
-        "publishedAt": "2026-12-25T17:05:45.000+08:00"
+        "title": "水利部会商部署黄河封河期防凌工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml",
+        "publishedAt": "2026-12-25T17:13:41.000+08:00"
       },
       {
-        "title": "民盟湖南省第十五届委员会第七次全体会议召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754805.shtml",
-        "publishedAt": "2026-12-25T17:04:59.000+08:00"
+        "title": "四川：到2030年进出川大通道将达70条以上",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754808.shtml",
+        "publishedAt": "2026-12-25T17:13:33.000+08:00"
       },
       {
-        "title": "稳健前行，当好世界经济增长的“稳定锚”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754835.shtml",
-        "publishedAt": "2026-12-25T17:04:03.000+08:00"
+        "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
+        "publishedAt": "2026-12-25T17:12:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:16:39.622+08:00",
+    "fetchedAt": "2026-12-25T17:26:51.009+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T17:16:40.285+08:00",
+      "fetchedAt": "2026-12-25T17:26:51.764+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:16:40.289+08:00",
+      "fetchedAt": "2026-12-25T17:26:51.767+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:16:40.298+08:00",
+      "fetchedAt": "2026-12-25T17:26:51.776+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T17:16:40.298+08:00",
+      "fetchedAt": "2026-12-25T17:26:51.777+08:00",
       "error": "未启用",
       "disabled": true
     }
