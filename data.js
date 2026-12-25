@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T06:41:25.268+08:00",
+  "updatedAt": "2026-12-26T06:51:34.448+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.1,
-    "feelsLikeC": -5.1,
+    "tempC": -0.2,
+    "feelsLikeC": -5.2,
     "humidity": 53,
-    "windKph": 12.7,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T06:41:25.268+08:00",
+    "observedAt": "2026-12-26T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-26T06:51:34.448+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月26日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
+        "publishedAt": "2026-12-26T06:47:23.000+08:00"
+      },
+      {
+        "title": "中国人民银行：推动货币政策操作框架改革完善",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+        "publishedAt": "2026-12-26T06:38:16.000+08:00"
+      },
       {
         "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "一票难求！APEC盛会主会场开放预约",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
         "publishedAt": "2026-12-26T06:17:55.000+08:00"
-      },
-      {
-        "title": "金价今年跌超16% 明年或将怎么走？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
-        "publishedAt": "2026-12-26T06:07:40.000+08:00"
-      },
-      {
-        "title": "普京签署总统令征召28.6万人入伍",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
-        "publishedAt": "2026-12-26T06:05:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T06:41:23.642+08:00",
+    "fetchedAt": "2026-12-26T06:51:32.410+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T06:41:23.993+08:00",
+      "fetchedAt": "2026-12-26T06:51:33.139+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 10,
-          "resetAt": "2026-12-30T13:19:35.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2027-01-02T06:51:34.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T06:41:23.996+08:00",
+      "fetchedAt": "2026-12-26T06:51:33.143+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T06:41:24.001+08:00",
+      "fetchedAt": "2026-12-26T06:51:33.152+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T06:41:24.001+08:00",
+      "fetchedAt": "2026-12-26T06:51:33.153+08:00",
       "error": "未启用",
       "disabled": true
     }
