@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T22:02:14.290+08:00",
+  "updatedAt": "2026-12-25T22:12:26.528+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-25T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T22:02:14.291+08:00",
+    "fetchedAt": "2026-12-25T22:12:26.528+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "聚焦“超低轨空间认知与利用” 136个关键科技问题在北京发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755035.shtml",
-        "publishedAt": "2026-12-25T21:56:13.000+08:00"
+        "title": "“最美五老”走进国新办 与中外记者分享培育时代新人心得体会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755022.shtml",
+        "publishedAt": "2026-12-25T22:05:38.000+08:00"
       },
       {
-        "title": "今天，我们为何要“重识”陶濬宣？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10755040.shtml",
-        "publishedAt": "2026-12-25T21:55:31.000+08:00"
+        "title": "“幸福阳光号”旅游专列从北京站发车 开启“阳光暖冬·燕赵文化行”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754948.shtml",
+        "publishedAt": "2026-12-25T22:05:26.000+08:00"
       },
       {
-        "title": "“科创筑梦·星火微课堂”九三学社南开区委员会中小学科普进校园",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754896.shtml",
-        "publishedAt": "2026-12-25T21:55:23.000+08:00"
+        "title": "海外华人科技社团在津“扎下根”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754925.shtml",
+        "publishedAt": "2026-12-25T22:04:40.000+08:00"
       },
       {
-        "title": "天津在第一届民主党派、无党派人士“四新”、“三好”评选表彰中获得8项荣誉",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754894.shtml",
-        "publishedAt": "2026-12-25T21:54:43.000+08:00"
+        "title": "山西归集6905个气象站点 共享数据服务多行业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754946.shtml",
+        "publishedAt": "2026-12-25T22:03:58.000+08:00"
       },
       {
-        "title": "广西融安金桔装上“智慧大脑” 助力特色果业提质增效",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755041.shtml",
-        "publishedAt": "2026-12-25T21:53:55.000+08:00"
+        "title": "（乡村行·看振兴）广西龙州：良田提质 甘蔗甜出好日子",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755038.shtml",
+        "publishedAt": "2026-12-25T22:03:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T22:02:11.572+08:00",
+    "fetchedAt": "2026-12-25T22:12:23.257+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T22:02:12.326+08:00",
+      "fetchedAt": "2026-12-25T22:12:23.996+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T22:02:12.329+08:00",
+      "fetchedAt": "2026-12-25T22:12:23.999+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T22:02:12.338+08:00",
+      "fetchedAt": "2026-12-25T22:12:24.008+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T22:02:12.338+08:00",
+      "fetchedAt": "2026-12-25T22:12:24.008+08:00",
       "error": "未启用",
       "disabled": true
     }
