@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T06:31:16.333+08:00",
+  "updatedAt": "2026-12-26T06:41:25.268+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T06:31:16.333+08:00",
+    "fetchedAt": "2026-12-26T06:41:25.268+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+        "publishedAt": "2026-12-26T06:26:29.000+08:00"
+      },
+      {
+        "title": "“AI数学家”袭来，人类数学家何为",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
+        "publishedAt": "2026-12-26T06:22:41.000+08:00"
+      },
       {
         "title": "一票难求！APEC盛会主会场开放预约",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "普京签署总统令征召28.6万人入伍",
         "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
         "publishedAt": "2026-12-26T06:05:00.000+08:00"
-      },
-      {
-        "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
-        "publishedAt": "2026-12-26T06:03:38.000+08:00"
-      },
-      {
-        "title": "直播：连接燕郊、平谷 记者体验北京地铁22号线",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
-        "publishedAt": "2026-12-26T05:31:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T06:31:14.192+08:00",
+    "fetchedAt": "2026-12-26T06:41:23.642+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T06:31:14.927+08:00",
+      "fetchedAt": "2026-12-26T06:41:23.993+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T06:31:14.930+08:00",
+      "fetchedAt": "2026-12-26T06:41:23.996+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T06:31:14.939+08:00",
+      "fetchedAt": "2026-12-26T06:41:24.001+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T06:31:14.939+08:00",
+      "fetchedAt": "2026-12-26T06:41:24.001+08:00",
       "error": "未启用",
       "disabled": true
     }
