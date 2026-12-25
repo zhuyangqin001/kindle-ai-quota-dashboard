@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T09:38:01.675+08:00",
+  "updatedAt": "2026-12-25T09:48:13.055+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 3.6,
-    "humidity": 65,
-    "windKph": 10.9,
+    "tempC": 7.4,
+    "feelsLikeC": 3.7,
+    "humidity": 63,
+    "windKph": 11.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-25T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T09:38:01.675+08:00",
+    "observedAt": "2026-12-25T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T09:48:13.055+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第二批农村物流高质量发展典型案例公布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754531.shtml",
-        "publishedAt": "2026-12-25T09:35:22.000+08:00"
+        "title": "A股开盘：超2700只个股飘绿，三大指数集体低开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
+        "publishedAt": "2026-12-25T09:43:43.000+08:00"
       },
       {
-        "title": "12月25日人民币对美元中间价报6.7004 上调36个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754537.shtml",
-        "publishedAt": "2026-12-25T09:31:22.000+08:00"
+        "title": "打造“冰雪+森林”文旅新场景 伊春·林都冰雪秘境开园",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754545.shtml",
+        "publishedAt": "2026-12-25T09:43:16.000+08:00"
       },
       {
-        "title": "一边热卖一边赶工：羊年文创带旺年货消费",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754534.shtml",
-        "publishedAt": "2026-12-25T09:27:31.000+08:00"
+        "title": "贵州品牌农产品推介活动走进深圳 对接湾区市场",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-25/10754538.shtml",
+        "publishedAt": "2026-12-25T09:42:18.000+08:00"
       },
       {
-        "title": "天津数据产业集团揭牌成立 聚力激活数据要素潜能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754530.shtml",
-        "publishedAt": "2026-12-25T09:27:07.000+08:00"
+        "title": "京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754532.shtml",
+        "publishedAt": "2026-12-25T09:40:44.000+08:00"
       },
       {
-        "title": "马绍尔群岛籍邮轮“娜蒂卡”号首访三亚",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754525.shtml",
-        "publishedAt": "2026-12-25T09:26:39.000+08:00"
+        "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754560.shtml",
+        "publishedAt": "2026-12-25T09:40:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T09:37:58.913+08:00",
+    "fetchedAt": "2026-12-25T09:48:10.687+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-25T09:37:59.626+08:00",
+      "fetchedAt": "2026-12-25T09:48:11.282+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2026-12-30T13:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T09:37:59.627+08:00",
+      "fetchedAt": "2026-12-25T09:48:11.284+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T09:37:59.633+08:00",
+      "fetchedAt": "2026-12-25T09:48:11.289+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T09:37:59.633+08:00",
+      "fetchedAt": "2026-12-25T09:48:11.289+08:00",
       "error": "未启用",
       "disabled": true
     }
