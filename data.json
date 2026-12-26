@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:17:52.745+08:00",
+  "updatedAt": "2026-12-26T13:28:02.911+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T13:17:52.745+08:00",
+    "fetchedAt": "2026-12-26T13:28:02.911+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“提笔不忘字”挑战走红 熟悉的字为何一提笔，大脑就像断了网？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
+        "publishedAt": "2026-12-26T13:20:07.000+08:00"
+      },
+      {
+        "title": "泰国沙功那空府举行圣诞星灯巡游吸引各国游客",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755167.shtml",
+        "publishedAt": "2026-12-26T13:15:43.000+08:00"
+      },
       {
         "title": "广西东盟天然药物研究院揭牌成立",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-26/10755189.shtml",
@@ -33,19 +43,9 @@
         "title": "数智化改造持续推进 AI如何赋能物业行业转型升级",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml",
         "publishedAt": "2026-12-26T13:04:40.000+08:00"
-      },
-      {
-        "title": "央广财评丨百万亿央企“含科量” 从“量大”向“质优”华丽转身",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755192.shtml",
-        "publishedAt": "2026-12-26T13:01:30.000+08:00"
-      },
-      {
-        "title": "托木尔峰下的“护绿人”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755187.shtml",
-        "publishedAt": "2026-12-26T12:50:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T13:17:50.151+08:00",
+    "fetchedAt": "2026-12-26T13:28:00.749+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T13:17:50.898+08:00",
+      "fetchedAt": "2026-12-26T13:28:01.493+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T13:17:50.901+08:00",
+      "fetchedAt": "2026-12-26T13:28:01.496+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T13:17:50.911+08:00",
+      "fetchedAt": "2026-12-26T13:28:01.506+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T13:17:50.912+08:00",
+      "fetchedAt": "2026-12-26T13:28:01.506+08:00",
       "error": "未启用",
       "disabled": true
     }
