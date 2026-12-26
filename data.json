@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:31:12.554+08:00",
+  "updatedAt": "2026-12-26T16:41:22.741+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T16:31:12.554+08:00",
+    "fetchedAt": "2026-12-26T16:41:22.742+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃会宁地震灾区：烟火升腾 生活有序",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755269.shtml",
+        "publishedAt": "2026-12-26T16:33:33.000+08:00"
+      },
+      {
+        "title": "各地各部门出台多项关爱举措 保障困难群众温暖过节",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755266.shtml",
+        "publishedAt": "2026-12-26T16:30:45.000+08:00"
+      },
       {
         "title": "（年终特稿）中国汽车驶向“全球化2.0”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755251.shtml",
@@ -33,19 +43,9 @@
         "title": "安徽合肥：万余名科创少年同台竞技AI创新",
         "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755244.shtml",
         "publishedAt": "2026-12-26T16:24:21.000+08:00"
-      },
-      {
-        "title": "（年终特稿）安徽特色文旅催生县域经济新图景",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755249.shtml",
-        "publishedAt": "2026-12-26T16:24:17.000+08:00"
-      },
-      {
-        "title": "财政金融协同 政策落地助力中小民企扩产增资",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755260.shtml",
-        "publishedAt": "2026-12-26T16:23:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T16:31:10.064+08:00",
+    "fetchedAt": "2026-12-26T16:41:19.662+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T16:31:10.806+08:00",
+      "fetchedAt": "2026-12-26T16:41:20.427+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T16:31:10.809+08:00",
+      "fetchedAt": "2026-12-26T16:41:20.429+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T16:31:10.818+08:00",
+      "fetchedAt": "2026-12-26T16:41:20.440+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T16:31:10.819+08:00",
+      "fetchedAt": "2026-12-26T16:41:20.440+08:00",
       "error": "未启用",
       "disabled": true
     }
