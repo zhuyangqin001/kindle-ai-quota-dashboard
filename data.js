@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T22:07:10.009+08:00",
+  "updatedAt": "2026-12-26T22:17:21.782+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.6,
-    "feelsLikeC": -3.3,
-    "humidity": 59,
-    "windKph": 6.3,
+    "tempC": 0.4,
+    "feelsLikeC": -3.4,
+    "humidity": 61,
+    "windKph": 5.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T22:07:10.009+08:00",
+    "observedAt": "2026-12-26T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T22:17:21.783+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "期待金砖“中国年”好戏连台",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
+        "publishedAt": "2026-12-26T22:03:10.000+08:00"
+      },
       {
         "title": "海外博主看中国｜中国农业无人机还能这么用？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "【好评中国】超3亿人次以旧换新，从百姓生活的“含新量”看经济的“含金量”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755409.shtml",
         "publishedAt": "2026-12-26T21:37:51.000+08:00"
-      },
-      {
-        "title": "好评中国丨数瞰新发展：三组数字读懂一个流动的中国",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml",
-        "publishedAt": "2026-12-26T21:32:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T22:07:07.555+08:00",
+    "fetchedAt": "2026-12-26T22:17:18.738+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T22:07:08.240+08:00",
+      "fetchedAt": "2026-12-26T22:17:19.465+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T22:07:08.243+08:00",
+      "fetchedAt": "2026-12-26T22:17:19.468+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T22:07:08.252+08:00",
+      "fetchedAt": "2026-12-26T22:17:19.477+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T22:07:08.252+08:00",
+      "fetchedAt": "2026-12-26T22:17:19.478+08:00",
       "error": "未启用",
       "disabled": true
     }
