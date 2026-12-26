@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T06:46:18.937+08:00",
+  "updatedAt": "2026-12-27T06:56:29.306+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-27T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T06:46:18.937+08:00",
+    "fetchedAt": "2026-12-27T06:56:29.306+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月27日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-27/10755435.shtml",
+        "publishedAt": "2026-12-27T06:43:19.000+08:00"
+      },
       {
         "title": "以军称打死黎真主党武装总参谋长",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
         "publishedAt": "2026-12-27T06:09:59.000+08:00"
-      },
-      {
-        "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
-        "publishedAt": "2026-12-27T06:07:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T06:46:16.833+08:00",
+    "fetchedAt": "2026-12-27T06:56:26.850+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T06:46:17.441+08:00",
+      "fetchedAt": "2026-12-27T06:56:27.593+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-03T06:46:18.000+08:00"
+          "resetAt": "2027-01-03T06:56:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T06:46:17.444+08:00",
+      "fetchedAt": "2026-12-27T06:56:27.596+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T06:46:17.454+08:00",
+      "fetchedAt": "2026-12-27T06:56:27.606+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T06:46:17.454+08:00",
+      "fetchedAt": "2026-12-27T06:56:27.606+08:00",
       "error": "未启用",
       "disabled": true
     }
