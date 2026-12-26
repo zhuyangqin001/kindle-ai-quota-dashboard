@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T20:35:28.049+08:00",
+  "updatedAt": "2026-12-26T20:45:38.484+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.4,
-    "feelsLikeC": -2.7,
-    "humidity": 55,
-    "windKph": 7.7,
+    "tempC": 1.2,
+    "feelsLikeC": -2.8,
+    "humidity": 56,
+    "windKph": 7.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T20:35:28.049+08:00",
+    "observedAt": "2026-12-26T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-26T20:45:38.484+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全球储能竞速，中国企业优势何在？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+        "publishedAt": "2026-12-26T20:35:47.000+08:00"
+      },
       {
         "title": "太原海外王氏联谊后援会举行年会 凝聚宗亲力量服务祖地发展",
         "url": "https://www.chinanews.com.cn/txy/2026/12-26/10755368.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "我国成功发射遥感五十六号04-09星",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755362.shtml",
         "publishedAt": "2026-12-26T20:15:05.000+08:00"
-      },
-      {
-        "title": "广西三江侗乡欢喜庆侗年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755359.shtml",
-        "publishedAt": "2026-12-26T20:07:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T20:35:25.652+08:00",
+    "fetchedAt": "2026-12-26T20:45:35.933+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T20:35:26.395+08:00",
+      "fetchedAt": "2026-12-26T20:45:36.664+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T20:35:26.399+08:00",
+      "fetchedAt": "2026-12-26T20:45:36.668+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T20:35:26.408+08:00",
+      "fetchedAt": "2026-12-26T20:45:36.677+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T20:35:26.408+08:00",
+      "fetchedAt": "2026-12-26T20:45:36.678+08:00",
       "error": "未启用",
       "disabled": true
     }
