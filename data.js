@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T19:54:44.281+08:00",
+  "updatedAt": "2026-12-26T20:04:54.767+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2,
-    "feelsLikeC": -2.3,
-    "humidity": 49,
-    "windKph": 8,
+    "tempC": 1.8,
+    "feelsLikeC": -2.4,
+    "humidity": 50,
+    "windKph": 7.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T19:54:44.281+08:00",
+    "observedAt": "2026-12-26T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T20:04:54.767+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国风融冰雪 第30届长春冰雪节启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755356.shtml",
+        "publishedAt": "2026-12-26T19:59:24.000+08:00"
+      },
+      {
+        "title": "潮玩体育补链广州文旅 湾区都市冲浪综合体动工",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755352.shtml",
+        "publishedAt": "2026-12-26T19:57:54.000+08:00"
+      },
+      {
+        "title": "广东茂名市选举产生新一届市委领导班子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755353.shtml",
+        "publishedAt": "2026-12-26T19:57:48.000+08:00"
+      },
       {
         "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2026长沙橘子洲红色半程马拉松赛鸣枪开赛",
         "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755348.shtml",
         "publishedAt": "2026-12-26T19:33:27.000+08:00"
-      },
-      {
-        "title": "黑龙江双鸭山：2026年全国冰钓邀请赛开赛 360名选手冰上竞钓",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755344.shtml",
-        "publishedAt": "2026-12-26T19:32:53.000+08:00"
-      },
-      {
-        "title": "2026茂县冰雪嘉年华启幕 九鼎山滑雪场迎客",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755342.shtml",
-        "publishedAt": "2026-12-26T19:32:35.000+08:00"
-      },
-      {
-        "title": "解锁冬日新玩法 “雾凇之都”吉林市嬉雪点位持续上新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755350.shtml",
-        "publishedAt": "2026-12-26T19:32:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T19:54:42.068+08:00",
+    "fetchedAt": "2026-12-26T20:04:52.598+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T19:54:42.798+08:00",
+      "fetchedAt": "2026-12-26T20:04:53.341+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T19:54:42.801+08:00",
+      "fetchedAt": "2026-12-26T20:04:53.345+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T19:54:42.810+08:00",
+      "fetchedAt": "2026-12-26T20:04:53.354+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T19:54:42.810+08:00",
+      "fetchedAt": "2026-12-26T20:04:53.354+08:00",
       "error": "未启用",
       "disabled": true
     }
