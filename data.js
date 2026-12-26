@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T16:51:33.670+08:00",
+  "updatedAt": "2026-12-26T17:01:43.707+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.8,
-    "feelsLikeC": 0.8,
-    "humidity": 31,
-    "windKph": 12,
-    "windDir": "北风",
+    "tempC": 5.5,
+    "feelsLikeC": 0.5,
+    "humidity": 32,
+    "windKph": 11.7,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T16:51:33.670+08:00",
+    "observedAt": "2026-12-26T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T17:01:43.707+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "长株潭城际铁路开通运营十周年 累计发送旅客1.28亿人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755248.shtml",
-        "publishedAt": "2026-12-26T16:44:50.000+08:00"
+        "title": "唠“科”话｜滑雪季到来，如何做到“正确摔”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755281.shtml",
+        "publishedAt": "2026-12-26T16:54:25.000+08:00"
       },
       {
-        "title": "呼和浩特一商场内 巨型猫咪装置成热门打卡点",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755267.shtml",
-        "publishedAt": "2026-12-26T16:40:48.000+08:00"
+        "title": "数千名跑者齐聚重庆巴南 以奔跑活力迎新年",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755275.shtml",
+        "publishedAt": "2026-12-26T16:50:17.000+08:00"
       },
       {
-        "title": "甘肃会宁地震灾区：烟火升腾 生活有序",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755269.shtml",
-        "publishedAt": "2026-12-26T16:33:33.000+08:00"
+        "title": "太行山下有间爱心厨房 邯郸涉县小伙以烟火报恩情",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755274.shtml",
+        "publishedAt": "2026-12-26T16:49:30.000+08:00"
       },
       {
-        "title": "各地各部门出台多项关爱举措 保障困难群众温暖过节",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755266.shtml",
-        "publishedAt": "2026-12-26T16:30:45.000+08:00"
+        "title": "自重50吨以内最高载荷100吨 中国自研抱罐车将进入土耳其市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755265.shtml",
+        "publishedAt": "2026-12-26T16:47:50.000+08:00"
       },
       {
-        "title": "（年终特稿）中国汽车驶向“全球化2.0”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755251.shtml",
-        "publishedAt": "2026-12-26T16:28:03.000+08:00"
+        "title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
+        "publishedAt": "2026-12-26T16:46:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T16:51:31.296+08:00",
+    "fetchedAt": "2026-12-26T17:01:41.090+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T16:51:31.916+08:00",
+      "fetchedAt": "2026-12-26T17:01:41.816+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T16:51:31.919+08:00",
+      "fetchedAt": "2026-12-26T17:01:41.819+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T16:51:31.929+08:00",
+      "fetchedAt": "2026-12-26T17:01:41.829+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T16:51:31.929+08:00",
+      "fetchedAt": "2026-12-26T17:01:41.829+08:00",
       "error": "未启用",
       "disabled": true
     }
