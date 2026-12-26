@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:45:38.484+08:00",
+  "updatedAt": "2026-12-26T20:55:49.149+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T20:45:38.484+08:00",
+    "fetchedAt": "2026-12-26T20:55:49.150+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全球储能竞速，中国企业优势何在？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
-        "publishedAt": "2026-12-26T20:35:47.000+08:00"
+        "title": "子弹库战国帛书保护研究进入三卷统筹、整体推进的新阶段",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755387.shtml",
+        "publishedAt": "2026-12-26T20:49:00.000+08:00"
       },
       {
-        "title": "太原海外王氏联谊后援会举行年会 凝聚宗亲力量服务祖地发展",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-26/10755368.shtml",
-        "publishedAt": "2026-12-26T20:24:02.000+08:00"
+        "title": "广西学子比拼汉字听写 在笔画间品味汉字意蕴",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755384.shtml",
+        "publishedAt": "2026-12-26T20:48:30.000+08:00"
       },
       {
-        "title": "黑龙江双鸭山：2026 “冰超” 冰泳挑战赛开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755365.shtml",
-        "publishedAt": "2026-12-26T20:22:12.000+08:00"
+        "title": "辛生书屋的故事让北京读者与海岛“寻光相遇”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755379.shtml",
+        "publishedAt": "2026-12-26T20:48:00.000+08:00"
       },
       {
-        "title": "专家：深骨数据库已收录30多万件脊椎动物标本信息并开放共享",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755357.shtml",
-        "publishedAt": "2026-12-26T20:19:20.000+08:00"
+        "title": "中国成功发射遥感五十六号04-09星",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214947.shtml",
+        "publishedAt": "2026-12-26T20:46:14.000+08:00"
       },
       {
-        "title": "我国成功发射遥感五十六号04-09星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755362.shtml",
-        "publishedAt": "2026-12-26T20:15:05.000+08:00"
+        "title": "东西问丨高文勇：巴西东北部走近中国，何以是“文明的重逢”？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-26/10755382.shtml",
+        "publishedAt": "2026-12-26T20:45:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T20:45:35.933+08:00",
+    "fetchedAt": "2026-12-26T20:55:46.721+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T20:45:36.664+08:00",
+      "fetchedAt": "2026-12-26T20:55:47.466+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T20:45:36.668+08:00",
+      "fetchedAt": "2026-12-26T20:55:47.469+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T20:45:36.677+08:00",
+      "fetchedAt": "2026-12-26T20:55:47.478+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T20:45:36.678+08:00",
+      "fetchedAt": "2026-12-26T20:55:47.479+08:00",
       "error": "未启用",
       "disabled": true
     }
