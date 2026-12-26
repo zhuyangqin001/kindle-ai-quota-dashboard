@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T13:48:22.956+08:00",
+  "updatedAt": "2026-12-26T13:58:34.142+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T13:48:22.956+08:00",
+    "fetchedAt": "2026-12-26T13:58:34.142+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755204.shtml",
+        "publishedAt": "2026-12-26T13:50:59.000+08:00"
+      },
+      {
+        "title": "多地出台办法 违规徒步者遇险须承担社会救援费用",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755203.shtml",
+        "publishedAt": "2026-12-26T13:47:07.000+08:00"
+      },
+      {
+        "title": "全国化工领域首个育人共同体在京成立",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755200.shtml",
+        "publishedAt": "2026-12-26T13:43:43.000+08:00"
+      },
+      {
+        "title": "中西器乐“对话”荒野影像：《听见万物》走进星海音乐厅",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755201.shtml",
+        "publishedAt": "2026-12-26T13:43:09.000+08:00"
+      },
+      {
         "title": "2026年我国人形机器人出货量占全球九成以上",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml",
         "publishedAt": "2026-12-26T13:42:07.000+08:00"
-      },
-      {
-        "title": "理响中国·党校微讲堂（第四季） | 第十一讲：脱贫之后怎样确保不发生规模性返贫？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755190.shtml",
-        "publishedAt": "2026-12-26T13:29:52.000+08:00"
-      },
-      {
-        "title": "青春华章•青春问答 | 韩璧丞：从微弱脑信号到“读懂”人心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755191.shtml",
-        "publishedAt": "2026-12-26T13:29:06.000+08:00"
-      },
-      {
-        "title": "重庆举行2026中外友好交流活动 各国青年山城迎新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755193.shtml",
-        "publishedAt": "2026-12-26T13:25:52.000+08:00"
-      },
-      {
-        "title": "世遗泉州·海丝同韵——中国当代艺术家世遗泉州写生作品展启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755194.shtml",
-        "publishedAt": "2026-12-26T13:25:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T13:48:20.583+08:00",
+    "fetchedAt": "2026-12-26T13:58:31.088+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T13:48:21.315+08:00",
+      "fetchedAt": "2026-12-26T13:58:31.835+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T13:48:21.319+08:00",
+      "fetchedAt": "2026-12-26T13:58:31.839+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T13:48:21.329+08:00",
+      "fetchedAt": "2026-12-26T13:58:31.848+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T13:48:21.329+08:00",
+      "fetchedAt": "2026-12-26T13:58:31.849+08:00",
       "error": "未启用",
       "disabled": true
     }
