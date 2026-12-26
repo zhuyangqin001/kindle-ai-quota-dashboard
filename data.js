@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T14:39:16.437+08:00",
+  "updatedAt": "2026-12-26T14:49:27.710+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.3,
     "feelsLikeC": 1.7,
     "humidity": 26,
-    "windKph": 15.7,
+    "windKph": 15.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T14:39:16.438+08:00",
+    "observedAt": "2026-12-26T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-26T14:49:27.710+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "剧作家罗怀谈创作：创新需要向源头回望",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755215.shtml",
-        "publishedAt": "2026-12-26T14:31:54.000+08:00"
+        "title": "广西最大侨乡玉林市容县通高铁",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755227.shtml",
+        "publishedAt": "2026-12-26T14:43:57.000+08:00"
       },
       {
-        "title": "安徽省文化馆和安徽省非物质文化遗产馆开启试运营",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755208.shtml",
-        "publishedAt": "2026-12-26T14:31:46.000+08:00"
+        "title": "2026第十三届时代记忆大会在津举行，共话中国产业新图景",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755222.shtml",
+        "publishedAt": "2026-12-26T14:42:57.000+08:00"
       },
       {
-        "title": "风浪之下，中国饭碗稳稳在手",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755214.shtml",
-        "publishedAt": "2026-12-26T14:29:38.000+08:00"
+        "title": "“超级镜子发电站”落地 吉林新能源再添稳定电源",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755221.shtml",
+        "publishedAt": "2026-12-26T14:41:59.000+08:00"
       },
       {
-        "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755211.shtml",
-        "publishedAt": "2026-12-26T14:23:41.000+08:00"
+        "title": "破解农业科创成果转化堵点 沈阳农科硅谷孵化园正式开园",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755220.shtml",
+        "publishedAt": "2026-12-26T14:40:48.000+08:00"
       },
       {
-        "title": "黑河—布拉戈维申斯克浮箱固冰通道客货运输开通",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755207.shtml",
-        "publishedAt": "2026-12-26T14:13:43.000+08:00"
+        "title": "河北省保定市产学研合作推进大会召开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755226.shtml",
+        "publishedAt": "2026-12-26T14:39:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T14:39:13.826+08:00",
+    "fetchedAt": "2026-12-26T14:49:25.308+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T14:39:14.553+08:00",
+      "fetchedAt": "2026-12-26T14:49:26.066+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T14:39:14.556+08:00",
+      "fetchedAt": "2026-12-26T14:49:26.068+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T14:39:14.565+08:00",
+      "fetchedAt": "2026-12-26T14:49:26.078+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T14:39:14.565+08:00",
+      "fetchedAt": "2026-12-26T14:49:26.078+08:00",
       "error": "未启用",
       "disabled": true
     }
