@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T18:33:19.278+08:00",
+  "updatedAt": "2026-12-26T18:43:29.961+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T18:33:19.279+08:00",
+    "fetchedAt": "2026-12-26T18:43:29.961+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "武夷山林“酿”出新滋味：小蜂箱里的生态致富经",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755328.shtml",
+        "publishedAt": "2026-12-26T18:36:33.000+08:00"
+      },
+      {
+        "title": "吉林长白山：“冰心玫瑰”冬日绽放",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755313.shtml",
+        "publishedAt": "2026-12-26T18:36:21.000+08:00"
+      },
       {
         "title": "云南省级重大项目年度计划投资完成率超100%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755318.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
         "publishedAt": "2026-12-26T18:23:38.000+08:00"
-      },
-      {
-        "title": "第十三届北京市民快乐冰雪季系列活动冰雪嘉年华启动",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755322.shtml",
-        "publishedAt": "2026-12-26T18:23:00.000+08:00"
-      },
-      {
-        "title": "（走进中国乡村）“一人公司”进村 安徽“00后”村庄长出创客新生态",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
-        "publishedAt": "2026-12-26T18:22:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T18:33:17.113+08:00",
+    "fetchedAt": "2026-12-26T18:43:27.217+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T18:33:17.868+08:00",
+      "fetchedAt": "2026-12-26T18:43:27.689+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T18:33:17.872+08:00",
+      "fetchedAt": "2026-12-26T18:43:27.691+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T18:33:17.881+08:00",
+      "fetchedAt": "2026-12-26T18:43:27.702+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T18:33:17.881+08:00",
+      "fetchedAt": "2026-12-26T18:43:27.703+08:00",
       "error": "未启用",
       "disabled": true
     }
