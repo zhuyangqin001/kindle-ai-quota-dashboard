@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T10:14:49.445+08:00",
+  "updatedAt": "2026-12-26T10:24:59.069+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.6,
-    "feelsLikeC": -1.2,
-    "humidity": 39,
-    "windKph": 11.1,
+    "tempC": 4,
+    "feelsLikeC": -0.8,
+    "humidity": 38,
+    "windKph": 11.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T10:14:49.445+08:00",
+    "observedAt": "2026-12-26T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T10:24:59.069+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
+        "publishedAt": "2026-12-26T10:16:48.000+08:00"
+      },
+      {
+        "title": "习言道｜领导干部要时时处处抵住“围猎”和侵蚀",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755119.shtml",
+        "publishedAt": "2026-12-26T10:14:04.000+08:00"
+      },
+      {
+        "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
+        "publishedAt": "2026-12-26T10:11:02.000+08:00"
+      },
       {
         "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "12月26日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
         "publishedAt": "2026-12-26T06:47:23.000+08:00"
-      },
-      {
-        "title": "中国人民银行：推动货币政策操作框架改革完善",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
-        "publishedAt": "2026-12-26T06:38:16.000+08:00"
-      },
-      {
-        "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
-        "publishedAt": "2026-12-26T06:26:29.000+08:00"
-      },
-      {
-        "title": "“AI数学家”袭来，人类数学家何为",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
-        "publishedAt": "2026-12-26T06:22:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T10:14:47.144+08:00",
+    "fetchedAt": "2026-12-26T10:24:56.904+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T10:14:47.903+08:00",
+      "fetchedAt": "2026-12-26T10:24:57.575+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T10:14:47.906+08:00",
+      "fetchedAt": "2026-12-26T10:24:57.578+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T10:14:47.916+08:00",
+      "fetchedAt": "2026-12-26T10:24:57.587+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T10:14:47.916+08:00",
+      "fetchedAt": "2026-12-26T10:24:57.588+08:00",
       "error": "未启用",
       "disabled": true
     }
