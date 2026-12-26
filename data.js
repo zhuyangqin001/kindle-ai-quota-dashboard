@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T19:34:23.206+08:00",
+  "updatedAt": "2026-12-26T19:44:34.363+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T19:34:23.206+08:00",
+    "fetchedAt": "2026-12-26T19:44:34.363+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "黄河陕西段山东段出现流凌 当地加强巡查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755346.shtml",
-        "publishedAt": "2026-12-26T19:25:30.000+08:00"
+        "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+        "publishedAt": "2026-12-26T19:33:49.000+08:00"
       },
       {
-        "title": "四川泸县发生4.5级地震 中国地震局启动四级应急响应",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755338.shtml",
-        "publishedAt": "2026-12-26T19:22:48.000+08:00"
+        "title": "2026长沙橘子洲红色半程马拉松赛鸣枪开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755348.shtml",
+        "publishedAt": "2026-12-26T19:33:27.000+08:00"
       },
       {
-        "title": "换个分类就能绕开国标？揭开“作业糖”的隐藏陷阱",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755334.shtml",
-        "publishedAt": "2026-12-26T19:21:10.000+08:00"
+        "title": "黑龙江双鸭山：2026年全国冰钓邀请赛开赛 360名选手冰上竞钓",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755344.shtml",
+        "publishedAt": "2026-12-26T19:32:53.000+08:00"
       },
       {
-        "title": "广西戏剧院彩调剧团把“七十年”唱给观众听",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755319.shtml",
-        "publishedAt": "2026-12-26T18:43:26.000+08:00"
+        "title": "2026茂县冰雪嘉年华启幕 九鼎山滑雪场迎客",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755342.shtml",
+        "publishedAt": "2026-12-26T19:32:35.000+08:00"
       },
       {
-        "title": "智利侨界连续13年举办圣诞新年慈善午宴",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-26/10755329.shtml",
-        "publishedAt": "2026-12-26T18:42:04.000+08:00"
+        "title": "解锁冬日新玩法 “雾凇之都”吉林市嬉雪点位持续上新",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755350.shtml",
+        "publishedAt": "2026-12-26T19:32:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T19:34:20.640+08:00",
+    "fetchedAt": "2026-12-26T19:44:31.822+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T19:34:21.376+08:00",
+      "fetchedAt": "2026-12-26T19:44:32.576+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-02T08:00:22.000+08:00"
+          "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T19:34:21.379+08:00",
+      "fetchedAt": "2026-12-26T19:44:32.579+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T19:34:21.388+08:00",
+      "fetchedAt": "2026-12-26T19:44:32.589+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T19:34:21.389+08:00",
+      "fetchedAt": "2026-12-26T19:44:32.589+08:00",
       "error": "未启用",
       "disabled": true
     }
