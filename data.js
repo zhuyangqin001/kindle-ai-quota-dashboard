@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T21:46:45.053+08:00",
+  "updatedAt": "2026-12-26T21:56:56.786+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-26T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T21:46:45.053+08:00",
+    "fetchedAt": "2026-12-26T21:56:56.786+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "世界发展越快，越需长远眼光",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
+        "publishedAt": "2026-12-26T21:43:17.000+08:00"
+      },
       {
         "title": "【好评中国】超3亿人次以旧换新，从百姓生活的“含新量”看经济的“含金量”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755409.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全国大众冰雪季主会场首次在广东启动",
         "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
         "publishedAt": "2026-12-26T21:25:48.000+08:00"
-      },
-      {
-        "title": "英媒：全球舆论朝对中国有利方向转变",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
-        "publishedAt": "2026-12-26T21:13:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T21:46:42.076+08:00",
+    "fetchedAt": "2026-12-26T21:56:53.885+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T21:46:42.830+08:00",
+      "fetchedAt": "2026-12-26T21:56:54.622+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T21:46:42.834+08:00",
+      "fetchedAt": "2026-12-26T21:56:54.626+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T21:46:42.843+08:00",
+      "fetchedAt": "2026-12-26T21:56:54.635+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T21:46:42.843+08:00",
+      "fetchedAt": "2026-12-26T21:56:54.635+08:00",
       "error": "未启用",
       "disabled": true
     }
