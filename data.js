@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T17:22:04.570+08:00",
+  "updatedAt": "2026-12-26T17:32:15.042+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.1,
-    "feelsLikeC": 0.1,
-    "humidity": 34,
-    "windKph": 11.6,
+    "tempC": 4.6,
+    "feelsLikeC": -0.3,
+    "humidity": 35,
+    "windKph": 11.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-26T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T17:22:04.570+08:00",
+    "observedAt": "2026-12-26T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T17:32:15.042+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026 不容易 了不起丨不怕 从头再来",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755280.shtml",
-        "publishedAt": "2026-12-26T17:16:44.000+08:00"
+        "title": "《消失的法老》太原馆启幕 国际沉浸式IP落地省级图书馆",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755295.shtml",
+        "publishedAt": "2026-12-26T17:29:17.000+08:00"
       },
       {
-        "title": "通江达海气象新——平陆运河通航百日记",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755279.shtml",
-        "publishedAt": "2026-12-26T17:13:22.000+08:00"
+        "title": "宁夏贺兰：冰雪游乐带火乡村冬日集市",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755296.shtml",
+        "publishedAt": "2026-12-26T17:27:09.000+08:00"
       },
       {
-        "title": "做好元旦春节期间正风肃纪工作 中纪委印发通知",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755284.shtml",
-        "publishedAt": "2026-12-26T17:03:03.000+08:00"
+        "title": "重庆一轿车坠塘5人被困 “00后”物业管家两度下水施救",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755273.shtml",
+        "publishedAt": "2026-12-26T17:26:41.000+08:00"
       },
       {
-        "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
-        "publishedAt": "2026-12-26T17:01:21.000+08:00"
+        "title": "宁夏农垦冬游系列活动启幕 千人火锅宴拉开冬日文旅大幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755299.shtml",
+        "publishedAt": "2026-12-26T17:25:47.000+08:00"
       },
       {
-        "title": "全球媒体聚焦 | 外媒热议：中国正掌握全球机器人竞赛的“钥匙”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755282.shtml",
-        "publishedAt": "2026-12-26T16:59:03.000+08:00"
+        "title": "从“评作品”到“育产品” 2026“白塔杯”百件佳作点亮西城创意",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755291.shtml",
+        "publishedAt": "2026-12-26T17:25:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T17:22:02.410+08:00",
+    "fetchedAt": "2026-12-26T17:32:12.779+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-26T17:22:03.160+08:00",
+      "fetchedAt": "2026-12-26T17:32:13.508+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T08:00:21.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T17:22:03.163+08:00",
+      "fetchedAt": "2026-12-26T17:32:13.511+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T17:22:03.173+08:00",
+      "fetchedAt": "2026-12-26T17:32:13.518+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T17:22:03.174+08:00",
+      "fetchedAt": "2026-12-26T17:32:13.519+08:00",
       "error": "未启用",
       "disabled": true
     }
