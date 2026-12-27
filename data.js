@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T21:51:43.820+08:00",
+  "updatedAt": "2026-12-27T22:01:54.902+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.8,
-    "feelsLikeC": -2.6,
-    "humidity": 61,
-    "windKph": 3.2,
+    "tempC": 0.6,
+    "feelsLikeC": -2.8,
+    "humidity": 62,
+    "windKph": 3.1,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T21:51:43.820+08:00",
+    "observedAt": "2026-12-27T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-27T22:01:54.902+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755704.shtml",
+        "publishedAt": "2026-12-27T21:51:22.000+08:00"
+      },
       {
         "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中新健康 | 雅培因变质风险召回52批次治疗性营养产品",
         "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755700.shtml",
         "publishedAt": "2026-12-27T21:30:45.000+08:00"
-      },
-      {
-        "title": "聚焦中国特色城市发展道路等，与会专家共探新思路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml",
-        "publishedAt": "2026-12-27T21:10:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T21:51:41.655+08:00",
+    "fetchedAt": "2026-12-27T22:01:52.381+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T21:51:42.405+08:00",
+      "fetchedAt": "2026-12-27T22:01:53.106+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T21:51:42.408+08:00",
+      "fetchedAt": "2026-12-27T22:01:53.109+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T21:51:42.417+08:00",
+      "fetchedAt": "2026-12-27T22:01:53.119+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T21:51:42.418+08:00",
+      "fetchedAt": "2026-12-27T22:01:53.119+08:00",
       "error": "未启用",
       "disabled": true
     }
