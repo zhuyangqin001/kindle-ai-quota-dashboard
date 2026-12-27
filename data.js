@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T19:29:13.791+08:00",
+  "updatedAt": "2026-12-27T19:39:24.423+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.9,
-    "feelsLikeC": -0.3,
+    "tempC": 2.7,
+    "feelsLikeC": -0.5,
     "humidity": 53,
-    "windKph": 2.2,
+    "windKph": 2,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T19:29:13.791+08:00",
+    "observedAt": "2026-12-27T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T19:39:24.423+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "重庆武隆仙女山冰雪季启幕 “冷资源”撬动“热经济”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755643.shtml",
-        "publishedAt": "2026-12-27T19:19:27.000+08:00"
+        "title": "第14届上海市“中华杯”职业技能竞赛收官 1644名选手角逐36个赛项",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755648.shtml",
+        "publishedAt": "2026-12-27T19:30:05.000+08:00"
       },
       {
-        "title": "陈昶当选上海市工商联主席",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755637.shtml",
-        "publishedAt": "2026-12-27T19:18:57.000+08:00"
+        "title": "澳门举行首届“社科研究征文”颁奖典礼",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755647.shtml",
+        "publishedAt": "2026-12-27T19:29:45.000+08:00"
       },
       {
-        "title": "国家安全学如何“立”起来 百余名专家学者云南腾冲论道",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755640.shtml",
-        "publishedAt": "2026-12-27T19:14:08.000+08:00"
+        "title": "1.2万名跑者“世界客都”竞逐2026梅州马拉松赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755651.shtml",
+        "publishedAt": "2026-12-27T19:29:45.000+08:00"
       },
       {
-        "title": "中国美术馆展出三千余件莫朴作品与文献 《南昌起义》创作稿首次集中亮相",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755639.shtml",
-        "publishedAt": "2026-12-27T19:10:34.000+08:00"
+        "title": "万名跑者竞逐滨江赛道 2026重庆半程马拉松向新开跑",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755650.shtml",
+        "publishedAt": "2026-12-27T19:28:51.000+08:00"
       },
       {
-        "title": "陈茂波：2026年香港经济表现胜于预期",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755636.shtml",
-        "publishedAt": "2026-12-27T19:07:46.000+08:00"
+        "title": "踏雪迎新纳福 七台河雪地徒步大赛开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755649.shtml",
+        "publishedAt": "2026-12-27T19:27:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T19:29:11.268+08:00",
+    "fetchedAt": "2026-12-27T19:39:22.120+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T19:29:12.005+08:00",
+      "fetchedAt": "2026-12-27T19:39:22.857+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T19:29:12.007+08:00",
+      "fetchedAt": "2026-12-27T19:39:22.860+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T19:29:12.016+08:00",
+      "fetchedAt": "2026-12-27T19:39:22.870+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T19:29:12.017+08:00",
+      "fetchedAt": "2026-12-27T19:39:22.870+08:00",
       "error": "未启用",
       "disabled": true
     }
