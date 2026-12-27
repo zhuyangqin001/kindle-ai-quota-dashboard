@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T12:52:29.526+08:00",
+  "updatedAt": "2026-12-27T13:02:39.704+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7,
+    "tempC": 7.1,
     "feelsLikeC": 3.9,
-    "humidity": 30,
-    "windKph": 3.1,
+    "humidity": 29,
+    "windKph": 3.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T12:52:29.527+08:00",
+    "observedAt": "2026-12-27T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-27T13:02:39.704+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "网购假农药，一年收成清零！谁在给农民“科普”假农药",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755528.shtml",
+        "publishedAt": "2026-12-27T12:51:50.000+08:00"
+      },
       {
         "title": "【好评中国·街巷新声】做好城市更新“加减法”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755476.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "瞭望·治国理政纪事｜保护和利用好历史文化街区",
         "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755475.shtml",
         "publishedAt": "2026-12-27T12:13:36.000+08:00"
-      },
-      {
-        "title": "“推动多边合作更好回应现实需求”",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-27/10755493.shtml",
-        "publishedAt": "2026-12-27T12:07:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T12:52:26.754+08:00",
+    "fetchedAt": "2026-12-27T13:02:36.780+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T12:52:27.292+08:00",
+      "fetchedAt": "2026-12-27T13:02:37.522+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T12:52:27.295+08:00",
+      "fetchedAt": "2026-12-27T13:02:37.524+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T12:52:27.304+08:00",
+      "fetchedAt": "2026-12-27T13:02:37.529+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T12:52:27.304+08:00",
+      "fetchedAt": "2026-12-27T13:02:37.529+08:00",
       "error": "未启用",
       "disabled": true
     }
