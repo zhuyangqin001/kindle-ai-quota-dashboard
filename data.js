@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T20:40:29.407+08:00",
+  "updatedAt": "2026-12-27T20:50:39.503+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.8,
-    "feelsLikeC": -1.5,
-    "humidity": 58,
-    "windKph": 3.2,
+    "tempC": 1.6,
+    "feelsLikeC": -1.8,
+    "humidity": 59,
+    "windKph": 3.6,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T20:40:29.407+08:00",
+    "observedAt": "2026-12-27T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-27T20:50:39.503+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
-        "publishedAt": "2026-12-27T20:23:41.000+08:00"
+        "title": "专家：彩调传承需以人为本 用乡土韵味续新声",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755677.shtml",
+        "publishedAt": "2026-12-27T20:42:16.000+08:00"
       },
       {
-        "title": "辽宁朝阳天鹅吸引游客前来拍照",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755665.shtml",
-        "publishedAt": "2026-12-27T20:23:25.000+08:00"
+        "title": "福州南平携手探索“铁路+文旅”新模式",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755676.shtml",
+        "publishedAt": "2026-12-27T20:41:38.000+08:00"
       },
       {
-        "title": "广西三江：大棚蔬菜富农家",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755655.shtml",
-        "publishedAt": "2026-12-27T20:21:19.000+08:00"
+        "title": "“北京观鹤季”开幕 国际鹤类摄影大赛开放报名",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755675.shtml",
+        "publishedAt": "2026-12-27T20:41:00.000+08:00"
       },
       {
-        "title": "深圳口岸年内出入境人员首破3亿人次",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755663.shtml",
-        "publishedAt": "2026-12-27T20:13:12.000+08:00"
+        "title": "第23届中国人力资源管理新年报告会暨中国人才发展高峰论坛举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755673.shtml",
+        "publishedAt": "2026-12-27T20:40:26.000+08:00"
       },
       {
-        "title": "近600名中越选手广西边境跨境跑叙情谊",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755662.shtml",
-        "publishedAt": "2026-12-27T20:12:26.000+08:00"
+        "title": "中亚媒体人新疆阿勒泰感受冰雪产业新业态",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755674.shtml",
+        "publishedAt": "2026-12-27T20:39:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T20:40:25.818+08:00",
+    "fetchedAt": "2026-12-27T20:50:36.815+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T20:40:26.391+08:00",
+      "fetchedAt": "2026-12-27T20:50:37.568+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T20:40:26.394+08:00",
+      "fetchedAt": "2026-12-27T20:50:37.571+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T20:40:26.404+08:00",
+      "fetchedAt": "2026-12-27T20:50:37.581+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T20:40:26.404+08:00",
+      "fetchedAt": "2026-12-27T20:50:37.581+08:00",
       "error": "未启用",
       "disabled": true
     }
