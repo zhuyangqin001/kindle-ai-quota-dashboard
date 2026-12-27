@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T18:07:49.839+08:00",
+  "updatedAt": "2026-12-27T18:18:00.022+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.8,
-    "feelsLikeC": 0.4,
-    "humidity": 49,
-    "windKph": 3.3,
+    "tempC": 3.5,
+    "feelsLikeC": 0.2,
+    "humidity": 50,
+    "windKph": 3.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T18:07:49.839+08:00",
+    "observedAt": "2026-12-27T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T18:18:00.022+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“和光同尘——卢江枫绘画作品展”在京开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755616.shtml",
-        "publishedAt": "2026-12-27T18:03:22.000+08:00"
+        "title": "专家称，安全应成为具身智能“与生俱来的属性”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755619.shtml",
+        "publishedAt": "2026-12-27T18:12:10.000+08:00"
       },
       {
-        "title": "追着那道多彩的光——文明交流互鉴摄影纪实",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214995.shtml",
-        "publishedAt": "2026-12-27T17:18:44.000+08:00"
+        "title": "美食文旅节目《寻味山海》在苏州、无锡、南通三城觅奇鲜",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755624.shtml",
+        "publishedAt": "2026-12-27T18:11:28.000+08:00"
       },
       {
-        "title": "中央军委表彰全军装备保障先进单位和先进个人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755607.shtml",
-        "publishedAt": "2026-12-27T17:14:55.000+08:00"
+        "title": "河南高等级航道实现“零的突破”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755622.shtml",
+        "publishedAt": "2026-12-27T18:08:36.000+08:00"
       },
       {
-        "title": "昊邦医药集团：把“植物王国”变成医药宝库",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755606.shtml",
-        "publishedAt": "2026-12-27T17:14:39.000+08:00"
+        "title": "全国多所高校学子广州比拼AIGC与计算传播创新创意",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755618.shtml",
+        "publishedAt": "2026-12-27T18:07:50.000+08:00"
       },
       {
-        "title": "乌苏里江畔“热雪”沸腾 黑龙江饶河县中俄冰雪户外运动嘉年华开幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755605.shtml",
-        "publishedAt": "2026-12-27T17:13:43.000+08:00"
+        "title": "百余名摩托车手竞逐云南安宁 矿山赛道考验控车硬功夫",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755617.shtml",
+        "publishedAt": "2026-12-27T18:07:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T18:07:47.489+08:00",
+    "fetchedAt": "2026-12-27T18:17:57.683+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T18:07:48.217+08:00",
+      "fetchedAt": "2026-12-27T18:17:58.411+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-03T07:57:10.000+08:00"
+          "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T18:07:48.221+08:00",
+      "fetchedAt": "2026-12-27T18:17:58.415+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T18:07:48.230+08:00",
+      "fetchedAt": "2026-12-27T18:17:58.424+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T18:07:48.230+08:00",
+      "fetchedAt": "2026-12-27T18:17:58.424+08:00",
       "error": "未启用",
       "disabled": true
     }
