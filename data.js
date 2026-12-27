@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T14:03:41.218+08:00",
+  "updatedAt": "2026-12-27T14:13:51.344+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-27T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T14:03:41.218+08:00",
+    "fetchedAt": "2026-12-27T14:13:51.344+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "企业“出题”、青年科学家“答题” 物理智能走进现实世界",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755541.shtml",
-        "publishedAt": "2026-12-27T13:41:57.000+08:00"
+        "title": "西藏交通部门护航巴青异地复课学子平安回家",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755545.shtml",
+        "publishedAt": "2026-12-27T14:05:23.000+08:00"
       },
       {
-        "title": "越剧《红楼梦》续“新声” 赵志刚、方亚芬携弟子登台",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755540.shtml",
-        "publishedAt": "2026-12-27T13:41:01.000+08:00"
+        "title": "湖北赤壁打造生态警务 护航“候鸟食堂”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755544.shtml",
+        "publishedAt": "2026-12-27T14:04:13.000+08:00"
       },
       {
-        "title": "青山是医案 广州累计开具超6万张“绿色处方”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755539.shtml",
-        "publishedAt": "2026-12-27T13:39:29.000+08:00"
+        "title": "“阅行千里·益路同心”成果分享 京甘少年在共读中接力长征路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755553.shtml",
+        "publishedAt": "2026-12-27T14:02:57.000+08:00"
       },
       {
-        "title": "黑龙江嘉荫“最大规模的雪雕展示”吉尼斯世界纪录挑战成功 中外游客共赴冰雪之约",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755537.shtml",
-        "publishedAt": "2026-12-27T13:38:27.000+08:00"
+        "title": "广西北部湾港果子山作业区泊位工程动工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755551.shtml",
+        "publishedAt": "2026-12-27T14:01:39.000+08:00"
       },
       {
-        "title": "新年临近 河北多地工艺品迎出口高峰",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755536.shtml",
-        "publishedAt": "2026-12-27T13:37:39.000+08:00"
+        "title": "文旅IP邂逅黄帝文化 陕西富平打造沉浸式文旅新场景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755543.shtml",
+        "publishedAt": "2026-12-27T14:00:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T14:03:38.765+08:00",
+    "fetchedAt": "2026-12-27T14:13:48.816+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T14:03:39.486+08:00",
+      "fetchedAt": "2026-12-27T14:13:49.543+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T14:03:39.490+08:00",
+      "fetchedAt": "2026-12-27T14:13:49.547+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T14:03:39.499+08:00",
+      "fetchedAt": "2026-12-27T14:13:49.556+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T14:03:39.499+08:00",
+      "fetchedAt": "2026-12-27T14:13:49.556+08:00",
       "error": "未启用",
       "disabled": true
     }
