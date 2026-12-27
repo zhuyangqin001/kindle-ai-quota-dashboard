@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T11:10:41.704+08:00",
+  "updatedAt": "2026-12-27T11:20:53.404+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.3,
-    "feelsLikeC": 2.1,
-    "humidity": 38,
-    "windKph": 1.8,
+    "tempC": 5.6,
+    "feelsLikeC": 2.5,
+    "humidity": 36,
+    "windKph": 1.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T11:10:41.705+08:00",
+    "observedAt": "2026-12-27T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T11:20:53.404+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "换一个角度，香港原来这么“硬核”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755501.shtml",
+        "publishedAt": "2026-12-27T11:07:18.000+08:00"
+      },
       {
         "title": "第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755500.shtml",
@@ -38,14 +43,9 @@
         "title": "从本土叙事到跨国对话 妈祖文化加快走向世界",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755497.shtml",
         "publishedAt": "2026-12-27T11:02:31.000+08:00"
-      },
-      {
-        "title": "CBA常规赛：北京首钢队战胜广东东阳光队",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214958.shtml",
-        "publishedAt": "2026-12-27T11:02:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T11:10:39.227+08:00",
+    "fetchedAt": "2026-12-27T11:20:50.958+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T11:10:39.902+08:00",
+      "fetchedAt": "2026-12-27T11:20:51.714+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T11:10:39.905+08:00",
+      "fetchedAt": "2026-12-27T11:20:51.717+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T11:10:39.911+08:00",
+      "fetchedAt": "2026-12-27T11:20:51.727+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T11:10:39.911+08:00",
+      "fetchedAt": "2026-12-27T11:20:51.727+08:00",
       "error": "未启用",
       "disabled": true
     }
