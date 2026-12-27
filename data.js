@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T13:02:39.704+08:00",
+  "updatedAt": "2026-12-27T13:12:51.220+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-27T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T13:02:39.704+08:00",
+    "fetchedAt": "2026-12-27T13:12:51.221+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "网购假农药，一年收成清零！谁在给农民“科普”假农药",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755528.shtml",
-        "publishedAt": "2026-12-27T12:51:50.000+08:00"
+        "title": "“收750元餐费月底清零”，陕西华山技师学院通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755531.shtml",
+        "publishedAt": "2026-12-27T13:04:05.000+08:00"
       },
       {
-        "title": "【好评中国·街巷新声】做好城市更新“加减法”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755476.shtml",
-        "publishedAt": "2026-12-27T12:43:22.000+08:00"
+        "title": "俄媒称约20架美国军机向佛罗里达州集结 古巴国家主席称不会投降",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml",
+        "publishedAt": "2026-12-27T13:03:47.000+08:00"
       },
       {
-        "title": "寒风难抑“追箭”热 游客山东海阳近海见证“一箭十二星”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755522.shtml",
-        "publishedAt": "2026-12-27T12:35:09.000+08:00"
+        "title": "普京签令，宣布征召28.6万俄公民参军服役",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml",
+        "publishedAt": "2026-12-27T13:02:53.000+08:00"
       },
       {
-        "title": "就冒用单位名义、伪造赛事公文一事 湖北省足协已报案",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755505.shtml",
-        "publishedAt": "2026-12-27T12:28:33.000+08:00"
+        "title": "2027年云南省新年戏曲晚会在昆明上演 唱响梨园雅韵",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755525.shtml",
+        "publishedAt": "2026-12-27T13:00:25.000+08:00"
       },
       {
-        "title": "瞭望·治国理政纪事｜保护和利用好历史文化街区",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755475.shtml",
-        "publishedAt": "2026-12-27T12:13:36.000+08:00"
+        "title": "“亲情中华·情满燕赵”2027侨界新年音乐会在石家庄举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755520.shtml",
+        "publishedAt": "2026-12-27T12:57:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T13:02:36.780+08:00",
+    "fetchedAt": "2026-12-27T13:12:49.131+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T13:02:37.522+08:00",
+      "fetchedAt": "2026-12-27T13:12:49.886+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T13:02:37.524+08:00",
+      "fetchedAt": "2026-12-27T13:12:49.889+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T13:02:37.529+08:00",
+      "fetchedAt": "2026-12-27T13:12:49.898+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T13:02:37.529+08:00",
+      "fetchedAt": "2026-12-27T13:12:49.899+08:00",
       "error": "未启用",
       "disabled": true
     }
