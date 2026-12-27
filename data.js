@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T07:30:53.960+08:00",
+  "updatedAt": "2026-12-28T07:41:03.204+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T07:30:53.960+08:00",
+    "fetchedAt": "2026-12-28T07:41:03.204+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml",
-        "publishedAt": "2026-12-28T07:19:34.000+08:00"
+        "title": "年度词语、流行语陆续公布——触动你的2026记忆了吗？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml",
+        "publishedAt": "2026-12-28T07:32:27.000+08:00"
       },
       {
-        "title": "厄尔尼诺的影响，不只鱼油涨价",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755718.shtml",
-        "publishedAt": "2026-12-28T07:19:00.000+08:00"
+        "title": "“碎片化睡眠”正在悄悄伤害身体 教你几招拥有好睡眠",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755724.shtml",
+        "publishedAt": "2026-12-28T07:31:45.000+08:00"
       },
       {
-        "title": "山东首趟直达香港高铁列车开行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755716.shtml",
-        "publishedAt": "2026-12-28T07:12:20.000+08:00"
+        "title": "中国日均词元调用量超1200万亿",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml",
+        "publishedAt": "2026-12-28T07:29:17.000+08:00"
       },
       {
-        "title": "12月28日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-28/10755715.shtml",
-        "publishedAt": "2026-12-28T07:05:17.000+08:00"
+        "title": "江西南昌鱼尾洲公园：“城市绿洲”斑斓冬景入画来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755670.shtml",
+        "publishedAt": "2026-12-28T07:29:05.000+08:00"
       },
       {
-        "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
-        "publishedAt": "2026-12-28T06:40:44.000+08:00"
+        "title": "安徽合肥：非遗巡游点燃文旅消费季",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755669.shtml",
+        "publishedAt": "2026-12-28T07:28:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T07:30:51.990+08:00",
+    "fetchedAt": "2026-12-28T07:41:01.270+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T07:30:52.740+08:00",
+      "fetchedAt": "2026-12-28T07:41:02.019+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T07:30:52.743+08:00",
+      "fetchedAt": "2026-12-28T07:41:02.022+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T07:30:52.752+08:00",
+      "fetchedAt": "2026-12-28T07:41:02.032+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T07:30:52.753+08:00",
+      "fetchedAt": "2026-12-28T07:41:02.032+08:00",
       "error": "未启用",
       "disabled": true
     }
