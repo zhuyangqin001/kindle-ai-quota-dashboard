@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T17:57:39.528+08:00",
+  "updatedAt": "2026-12-27T18:07:49.839+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.1,
-    "feelsLikeC": 0.8,
+    "tempC": 3.8,
+    "feelsLikeC": 0.4,
     "humidity": 49,
     "windKph": 3.3,
-    "windDir": "北风",
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T17:57:39.528+08:00",
+    "observedAt": "2026-12-27T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-27T18:07:49.839+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“和光同尘——卢江枫绘画作品展”在京开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755616.shtml",
+        "publishedAt": "2026-12-27T18:03:22.000+08:00"
+      },
       {
         "title": "追着那道多彩的光——文明交流互鉴摄影纪实",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214995.shtml",
@@ -38,14 +43,9 @@
         "title": "乌苏里江畔“热雪”沸腾 黑龙江饶河县中俄冰雪户外运动嘉年华开幕",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755605.shtml",
         "publishedAt": "2026-12-27T17:13:43.000+08:00"
-      },
-      {
-        "title": "“中国故事”AI影创产业高峰对话将在杭州举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755604.shtml",
-        "publishedAt": "2026-12-27T17:13:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T17:57:37.433+08:00",
+    "fetchedAt": "2026-12-27T18:07:47.489+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T17:57:38.065+08:00",
+      "fetchedAt": "2026-12-27T18:07:48.217+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-03T07:57:09.000+08:00"
+          "resetAt": "2027-01-03T07:57:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T17:57:38.066+08:00",
+      "fetchedAt": "2026-12-27T18:07:48.221+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T17:57:38.072+08:00",
+      "fetchedAt": "2026-12-27T18:07:48.230+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T17:57:38.073+08:00",
+      "fetchedAt": "2026-12-27T18:07:48.230+08:00",
       "error": "未启用",
       "disabled": true
     }
