@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T09:59:30.389+08:00",
+  "updatedAt": "2026-12-27T10:09:40.119+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.2,
-    "feelsLikeC": -0.1,
-    "humidity": 47,
-    "windKph": 1.5,
+    "tempC": 3.6,
+    "feelsLikeC": 0.3,
+    "humidity": 46,
+    "windKph": 1.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T09:59:30.389+08:00",
+    "observedAt": "2026-12-27T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-27T10:09:40.119+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“村超”燃动校园 贵州榕江“班超”托起少年足球梦",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755468.shtml",
+        "publishedAt": "2026-12-27T09:54:41.000+08:00"
+      },
+      {
+        "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+        "publishedAt": "2026-12-27T09:52:59.000+08:00"
+      },
       {
         "title": "中国成功发射吉利星座07组卫星",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214951.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "我国成功发射吉利星座07组卫星",
         "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755463.shtml",
         "publishedAt": "2026-12-27T09:31:58.000+08:00"
-      },
-      {
-        "title": "海军四川舰试验稳步推进 创新设计带来哪些新能力？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755462.shtml",
-        "publishedAt": "2026-12-27T09:30:46.000+08:00"
-      },
-      {
-        "title": "古巴国家主席：古巴不会投降 也不会措手不及",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
-        "publishedAt": "2026-12-27T09:29:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T09:59:28.124+08:00",
+    "fetchedAt": "2026-12-27T10:09:38.024+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T09:59:28.864+08:00",
+      "fetchedAt": "2026-12-27T10:09:38.747+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T09:59:28.867+08:00",
+      "fetchedAt": "2026-12-27T10:09:38.750+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T09:59:28.877+08:00",
+      "fetchedAt": "2026-12-27T10:09:38.760+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T09:59:28.878+08:00",
+      "fetchedAt": "2026-12-27T10:09:38.760+08:00",
       "error": "未启用",
       "disabled": true
     }
