@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T21:21:10.849+08:00",
+  "updatedAt": "2026-12-27T21:31:22.109+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.2,
-    "feelsLikeC": -2.3,
+    "tempC": 1,
+    "feelsLikeC": -2.4,
     "humidity": 60,
-    "windKph": 3.7,
+    "windKph": 3.4,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T21:21:10.850+08:00",
+    "observedAt": "2026-12-27T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T21:31:22.109+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "聚焦中国特色城市发展道路等，与会专家共探新思路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml",
+        "publishedAt": "2026-12-27T21:10:12.000+08:00"
+      },
+      {
+        "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛在德宏圆满落幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755698.shtml",
+        "publishedAt": "2026-12-27T21:07:25.000+08:00"
+      },
       {
         "title": "链接资本园区校友资源 长沙“满天星杯”赋能青年科创成果转化",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755697.shtml",
@@ -33,19 +43,9 @@
         "title": "50名中美青年相聚春城 以文化为桥感知“七彩云南”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755695.shtml",
         "publishedAt": "2026-12-27T21:05:41.000+08:00"
-      },
-      {
-        "title": "全国首次亚成体中华鲟海洋放归活动在浙江舟山举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755693.shtml",
-        "publishedAt": "2026-12-27T21:01:49.000+08:00"
-      },
-      {
-        "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
-        "publishedAt": "2026-12-27T21:00:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T21:21:08.612+08:00",
+    "fetchedAt": "2026-12-27T21:31:19.733+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T21:21:09.341+08:00",
+      "fetchedAt": "2026-12-27T21:31:20.500+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T21:21:09.344+08:00",
+      "fetchedAt": "2026-12-27T21:31:20.503+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T21:21:09.354+08:00",
+      "fetchedAt": "2026-12-27T21:31:20.512+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T21:21:09.354+08:00",
+      "fetchedAt": "2026-12-27T21:31:20.513+08:00",
       "error": "未启用",
       "disabled": true
     }
