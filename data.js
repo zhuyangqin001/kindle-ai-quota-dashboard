@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T15:35:15.699+08:00",
+  "updatedAt": "2026-12-27T15:45:25.870+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.5,
-    "feelsLikeC": 3.4,
+    "tempC": 7.4,
+    "feelsLikeC": 3.3,
     "humidity": 28,
-    "windKph": 5.6,
+    "windKph": 5.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T15:35:15.699+08:00",
+    "observedAt": "2026-12-27T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-27T15:45:25.871+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026福州马拉松鸣枪开跑",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755565.shtml",
+        "publishedAt": "2026-12-27T15:31:30.000+08:00"
+      },
       {
         "title": "特写：“越冷越激情”的内蒙古西部城市",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755570.shtml",
@@ -30,22 +35,17 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-27T15:17:27.000+08:00"
       },
       {
-        "title": "专家分析：明年“两新”政策将有进有退 持续优化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755562.shtml",
-        "publishedAt": "2026-12-27T14:37:17.000+08:00"
+        "title": "重庆武隆仙女山国家森林公园雪后初霁美如画",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214988.shtml",
+        "publishedAt": "2026-12-27T15:00:46.000+08:00"
       },
       {
-        "title": "我国节水交出年度成绩单，如何盘活每一滴水？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755561.shtml",
-        "publishedAt": "2026-12-27T14:36:27.000+08:00"
-      },
-      {
-        "title": "（走进中国乡村）西藏琼结久河卓舞“跳”出乡村新生活",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755560.shtml",
-        "publishedAt": "2026-12-27T14:21:10.000+08:00"
+        "title": "近五千架无人机点亮南昌夜空 绘就穿戴历史长卷",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214979.shtml",
+        "publishedAt": "2026-12-27T14:57:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T15:35:13.571+08:00",
+    "fetchedAt": "2026-12-27T15:45:23.668+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T15:35:14.305+08:00",
+      "fetchedAt": "2026-12-27T15:45:24.397+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T15:35:14.309+08:00",
+      "fetchedAt": "2026-12-27T15:45:24.400+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T15:35:14.318+08:00",
+      "fetchedAt": "2026-12-27T15:45:24.410+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T15:35:14.318+08:00",
+      "fetchedAt": "2026-12-27T15:45:24.410+08:00",
       "error": "未启用",
       "disabled": true
     }
