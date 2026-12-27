@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T16:26:07.745+08:00",
+  "updatedAt": "2026-12-27T16:36:18.651+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.9,
-    "feelsLikeC": 3,
-    "humidity": 32,
-    "windKph": 4.9,
-    "windDir": "西北风",
+    "tempC": 6.4,
+    "feelsLikeC": 2.7,
+    "humidity": 37,
+    "windKph": 4.4,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T16:26:07.745+08:00",
+    "observedAt": "2026-12-27T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T16:36:18.651+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“欧洲制造”治不好欧洲制造业病根",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755571.shtml",
-        "publishedAt": "2026-12-27T16:07:35.000+08:00"
+        "title": "2026 不容易 了不起丨换个方向试试 学出新路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755591.shtml",
+        "publishedAt": "2026-12-27T16:27:58.000+08:00"
       },
       {
-        "title": "（走进中国乡村）长三角“菜园子”冬日采收忙 产品畅销海内外",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755580.shtml",
-        "publishedAt": "2026-12-27T15:53:12.000+08:00"
+        "title": "从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755590.shtml",
+        "publishedAt": "2026-12-27T16:27:00.000+08:00"
       },
       {
-        "title": "入珠融湾 大湾区工程清花高速建成通车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755579.shtml",
-        "publishedAt": "2026-12-27T15:52:14.000+08:00"
+        "title": "一条地铁连京冀，通勤线也是发展线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755589.shtml",
+        "publishedAt": "2026-12-27T16:25:52.000+08:00"
       },
       {
-        "title": "京冀首条跨省域城市轨道交通线路开通试运营 国产盾构机助力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755578.shtml",
-        "publishedAt": "2026-12-27T15:50:34.000+08:00"
+        "title": "新场景新业态 北方冰雪游持续升温",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755588.shtml",
+        "publishedAt": "2026-12-27T16:24:26.000+08:00"
       },
       {
-        "title": "菲律宾西达沃省附近海域发生5.5级地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml",
-        "publishedAt": "2026-12-27T15:47:51.000+08:00"
+        "title": "2026黑河冰雪季暨逊克第九届雾凇冰雪节启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755584.shtml",
+        "publishedAt": "2026-12-27T16:22:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T16:26:05.505+08:00",
+    "fetchedAt": "2026-12-27T16:36:15.655+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T16:26:06.247+08:00",
+      "fetchedAt": "2026-12-27T16:36:16.316+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-03T07:57:09.000+08:00"
+          "resetAt": "2027-01-03T07:57:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T16:26:06.250+08:00",
+      "fetchedAt": "2026-12-27T16:36:16.319+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T16:26:06.260+08:00",
+      "fetchedAt": "2026-12-27T16:36:16.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T16:26:06.260+08:00",
+      "fetchedAt": "2026-12-27T16:36:16.329+08:00",
       "error": "未启用",
       "disabled": true
     }
