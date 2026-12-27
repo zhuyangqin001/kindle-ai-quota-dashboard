@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T18:18:00.022+08:00",
+  "updatedAt": "2026-12-27T18:28:10.204+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-27T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T18:18:00.022+08:00",
+    "fetchedAt": "2026-12-27T18:28:10.204+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "纯猪肉冒充！39.9元一斤“卤牛肉”翻车 商家被行政处罚",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755625.shtml",
+        "publishedAt": "2026-12-27T18:16:31.000+08:00"
+      },
       {
         "title": "专家称，安全应成为具身智能“与生俱来的属性”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755619.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全国多所高校学子广州比拼AIGC与计算传播创新创意",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755618.shtml",
         "publishedAt": "2026-12-27T18:07:50.000+08:00"
-      },
-      {
-        "title": "百余名摩托车手竞逐云南安宁 矿山赛道考验控车硬功夫",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755617.shtml",
-        "publishedAt": "2026-12-27T18:07:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T18:17:57.683+08:00",
+    "fetchedAt": "2026-12-27T18:28:07.908+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T18:17:58.411+08:00",
+      "fetchedAt": "2026-12-27T18:28:08.638+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T18:17:58.415+08:00",
+      "fetchedAt": "2026-12-27T18:28:08.641+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T18:17:58.424+08:00",
+      "fetchedAt": "2026-12-27T18:28:08.651+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T18:17:58.424+08:00",
+      "fetchedAt": "2026-12-27T18:28:08.651+08:00",
       "error": "未启用",
       "disabled": true
     }
