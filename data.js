@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T22:42:40.529+08:00",
+  "updatedAt": "2026-12-27T22:52:50.766+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.1,
-    "feelsLikeC": -3.2,
+    "tempC": -0.1,
+    "feelsLikeC": -3.5,
     "humidity": 64,
-    "windKph": 3.1,
+    "windKph": 3.3,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T22:42:40.529+08:00",
+    "observedAt": "2026-12-27T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-27T22:52:50.767+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-27T21:45:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T22:42:38.320+08:00",
+    "fetchedAt": "2026-12-27T22:52:48.386+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T22:42:39.044+08:00",
+      "fetchedAt": "2026-12-27T22:52:49.089+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 2,
-          "resetAt": "2027-01-03T07:57:09.000+08:00"
+          "resetAt": "2027-01-03T07:57:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T22:42:39.047+08:00",
+      "fetchedAt": "2026-12-27T22:52:49.092+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T22:42:39.056+08:00",
+      "fetchedAt": "2026-12-27T22:52:49.102+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T22:42:39.057+08:00",
+      "fetchedAt": "2026-12-27T22:52:49.103+08:00",
       "error": "未启用",
       "disabled": true
     }
