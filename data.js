@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T19:19:02.750+08:00",
+  "updatedAt": "2026-12-27T19:29:13.791+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-27T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T19:19:02.750+08:00",
+    "fetchedAt": "2026-12-27T19:29:13.791+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "重庆武隆仙女山冰雪季启幕 “冷资源”撬动“热经济”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755643.shtml",
+        "publishedAt": "2026-12-27T19:19:27.000+08:00"
+      },
+      {
+        "title": "陈昶当选上海市工商联主席",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755637.shtml",
+        "publishedAt": "2026-12-27T19:18:57.000+08:00"
+      },
       {
         "title": "国家安全学如何“立”起来 百余名专家学者云南腾冲论道",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755640.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "陈茂波：2026年香港经济表现胜于预期",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755636.shtml",
         "publishedAt": "2026-12-27T19:07:46.000+08:00"
-      },
-      {
-        "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
-        "publishedAt": "2026-12-27T19:04:28.000+08:00"
-      },
-      {
-        "title": "尼泊尔一直升机坠毁 机上4人全部遇难",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml",
-        "publishedAt": "2026-12-27T19:02:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T19:19:00.307+08:00",
+    "fetchedAt": "2026-12-27T19:29:11.268+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T19:19:01.078+08:00",
+      "fetchedAt": "2026-12-27T19:29:12.005+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T19:19:01.081+08:00",
+      "fetchedAt": "2026-12-27T19:29:12.007+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T19:19:01.091+08:00",
+      "fetchedAt": "2026-12-27T19:29:12.016+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T19:19:01.092+08:00",
+      "fetchedAt": "2026-12-27T19:29:12.017+08:00",
       "error": "未启用",
       "disabled": true
     }
