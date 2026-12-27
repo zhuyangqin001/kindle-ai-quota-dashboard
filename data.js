@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T23:13:12.573+08:00",
+  "updatedAt": "2026-12-27T23:23:24.428+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.3,
-    "feelsLikeC": -3.7,
-    "humidity": 65,
+    "tempC": -0.5,
+    "feelsLikeC": -3.9,
+    "humidity": 66,
     "windKph": 3.4,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T23:13:12.573+08:00",
+    "observedAt": "2026-12-27T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T23:23:24.428+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "鲫鱼为什么不适合随意放流？一条鲫鱼背后的放生之问",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755707.shtml",
+        "publishedAt": "2026-12-27T23:07:43.000+08:00"
+      },
       {
         "title": "断崖式降温易导致心梗高发 医生提醒：警惕隐蔽症状，抓住4分钟急救窗口",
         "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755706.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
         "publishedAt": "2026-12-27T21:46:02.000+08:00"
-      },
-      {
-        "title": "暖气不够热 能少交供暖费吗？法官详解用暖纠纷",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755702.shtml",
-        "publishedAt": "2026-12-27T21:45:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T23:13:10.363+08:00",
+    "fetchedAt": "2026-12-27T23:23:21.747+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T23:13:10.927+08:00",
+      "fetchedAt": "2026-12-27T23:23:22.477+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 2,
-          "resetAt": "2027-01-03T07:57:09.000+08:00"
+          "resetAt": "2027-01-03T07:57:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T23:13:10.929+08:00",
+      "fetchedAt": "2026-12-27T23:23:22.480+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T23:13:10.938+08:00",
+      "fetchedAt": "2026-12-27T23:23:22.489+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T23:13:10.939+08:00",
+      "fetchedAt": "2026-12-27T23:23:22.489+08:00",
       "error": "未启用",
       "disabled": true
     }
