@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T20:50:39.503+08:00",
+  "updatedAt": "2026-12-27T21:00:50.515+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.6,
-    "feelsLikeC": -1.8,
+    "tempC": 1.4,
+    "feelsLikeC": -2.1,
     "humidity": 59,
-    "windKph": 3.6,
+    "windKph": 3.7,
     "windDir": "东南风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T20:50:39.503+08:00",
+    "observedAt": "2026-12-27T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-27T21:00:50.515+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "专家：彩调传承需以人为本 用乡土韵味续新声",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755677.shtml",
-        "publishedAt": "2026-12-27T20:42:16.000+08:00"
+        "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
+        "publishedAt": "2026-12-27T21:00:21.000+08:00"
       },
       {
-        "title": "福州南平携手探索“铁路+文旅”新模式",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755676.shtml",
-        "publishedAt": "2026-12-27T20:41:38.000+08:00"
+        "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
+        "publishedAt": "2026-12-27T20:59:21.000+08:00"
       },
       {
-        "title": "“北京观鹤季”开幕 国际鹤类摄影大赛开放报名",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755675.shtml",
-        "publishedAt": "2026-12-27T20:41:00.000+08:00"
+        "title": "2026年生态文明论坛在广西贺州举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755689.shtml",
+        "publishedAt": "2026-12-27T20:59:01.000+08:00"
       },
       {
-        "title": "第23届中国人力资源管理新年报告会暨中国人才发展高峰论坛举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755673.shtml",
-        "publishedAt": "2026-12-27T20:40:26.000+08:00"
+        "title": "海阔扬帆——外贸蓄能突围的增长答卷",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755690.shtml",
+        "publishedAt": "2026-12-27T20:58:05.000+08:00"
       },
       {
-        "title": "中亚媒体人新疆阿勒泰感受冰雪产业新业态",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755674.shtml",
-        "publishedAt": "2026-12-27T20:39:56.000+08:00"
+        "title": "云南昆明机场口岸今年出入境人员突破400万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755684.shtml",
+        "publishedAt": "2026-12-27T20:55:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T20:50:36.815+08:00",
+    "fetchedAt": "2026-12-27T21:00:47.828+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T20:50:37.568+08:00",
+      "fetchedAt": "2026-12-27T21:00:48.550+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T20:50:37.571+08:00",
+      "fetchedAt": "2026-12-27T21:00:48.553+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T20:50:37.581+08:00",
+      "fetchedAt": "2026-12-27T21:00:48.563+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T20:50:37.581+08:00",
+      "fetchedAt": "2026-12-27T21:00:48.563+08:00",
       "error": "未启用",
       "disabled": true
     }
