@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T13:12:51.220+08:00",
+  "updatedAt": "2026-12-27T13:23:01.228+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.1,
+    "tempC": 7.3,
     "feelsLikeC": 3.9,
     "humidity": 29,
-    "windKph": 3.3,
+    "windKph": 3.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T13:12:51.221+08:00",
+    "observedAt": "2026-12-27T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T13:23:01.228+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国最高法发布案例解决涉商标案件审判争议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755532.shtml",
+        "publishedAt": "2026-12-27T13:16:00.000+08:00"
+      },
+      {
+        "title": "报告：中国海洋垃圾污染态势得到有效遏制",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755533.shtml",
+        "publishedAt": "2026-12-27T13:15:08.000+08:00"
+      },
       {
         "title": "“收750元餐费月底清零”，陕西华山技师学院通报",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755531.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "普京签令，宣布征召28.6万俄公民参军服役",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml",
         "publishedAt": "2026-12-27T13:02:53.000+08:00"
-      },
-      {
-        "title": "2027年云南省新年戏曲晚会在昆明上演 唱响梨园雅韵",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755525.shtml",
-        "publishedAt": "2026-12-27T13:00:25.000+08:00"
-      },
-      {
-        "title": "“亲情中华·情满燕赵”2027侨界新年音乐会在石家庄举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755520.shtml",
-        "publishedAt": "2026-12-27T12:57:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T13:12:49.131+08:00",
+    "fetchedAt": "2026-12-27T13:22:58.988+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T13:12:49.886+08:00",
+      "fetchedAt": "2026-12-27T13:22:59.720+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T13:12:49.889+08:00",
+      "fetchedAt": "2026-12-27T13:22:59.723+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T13:12:49.898+08:00",
+      "fetchedAt": "2026-12-27T13:22:59.733+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T13:12:49.899+08:00",
+      "fetchedAt": "2026-12-27T13:22:59.733+08:00",
       "error": "未启用",
       "disabled": true
     }
