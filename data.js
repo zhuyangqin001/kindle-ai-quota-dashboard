@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T17:27:08.205+08:00",
+  "updatedAt": "2026-12-27T17:37:19.998+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5,
-    "feelsLikeC": 1.8,
+    "tempC": 4.6,
+    "feelsLikeC": 1.3,
     "humidity": 49,
-    "windKph": 3.3,
+    "windKph": 3.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-27T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T17:27:08.205+08:00",
+    "observedAt": "2026-12-27T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T17:37:19.998+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "追着那道多彩的光——文明交流互鉴摄影纪实",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214995.shtml",
+        "publishedAt": "2026-12-27T17:18:44.000+08:00"
+      },
+      {
+        "title": "中央军委表彰全军装备保障先进单位和先进个人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755607.shtml",
+        "publishedAt": "2026-12-27T17:14:55.000+08:00"
+      },
       {
         "title": "昊邦医药集团：把“植物王国”变成医药宝库",
         "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755606.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“中国故事”AI影创产业高峰对话将在杭州举行",
         "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755604.shtml",
         "publishedAt": "2026-12-27T17:13:39.000+08:00"
-      },
-      {
-        "title": "气温骤降警惕！心梗为啥总挑冬夜下手？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755609.shtml",
-        "publishedAt": "2026-12-27T17:13:15.000+08:00"
-      },
-      {
-        "title": "“话说月季”对话沙龙举办 学者研讨种业创新与全产业链升级",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755603.shtml",
-        "publishedAt": "2026-12-27T17:11:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T17:27:05.874+08:00",
+    "fetchedAt": "2026-12-27T17:37:17.965+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-27T17:27:06.604+08:00",
+      "fetchedAt": "2026-12-27T17:37:18.670+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T17:27:06.608+08:00",
+      "fetchedAt": "2026-12-27T17:37:18.673+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T17:27:06.617+08:00",
+      "fetchedAt": "2026-12-27T17:37:18.682+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T17:27:06.617+08:00",
+      "fetchedAt": "2026-12-27T17:37:18.682+08:00",
       "error": "未启用",
       "disabled": true
     }
