@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T07:41:03.204+08:00",
+  "updatedAt": "2026-12-28T07:51:12.298+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -2.2,
-    "feelsLikeC": -6.1,
-    "humidity": 81,
-    "windKph": 7,
+    "tempC": -1.8,
+    "feelsLikeC": -5.8,
+    "humidity": 77,
+    "windKph": 8.3,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T07:41:03.204+08:00",
+    "observedAt": "2026-12-28T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T07:51:12.298+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "年度词语、流行语陆续公布——触动你的2026记忆了吗？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml",
-        "publishedAt": "2026-12-28T07:32:27.000+08:00"
+        "title": "最近的新爱好：在人社局上技能培训班（免费）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755732.shtml",
+        "publishedAt": "2026-12-28T07:48:54.000+08:00"
       },
       {
-        "title": "“碎片化睡眠”正在悄悄伤害身体 教你几招拥有好睡眠",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755724.shtml",
-        "publishedAt": "2026-12-28T07:31:45.000+08:00"
+        "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+        "publishedAt": "2026-12-28T07:45:52.000+08:00"
       },
       {
-        "title": "中国日均词元调用量超1200万亿",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml",
-        "publishedAt": "2026-12-28T07:29:17.000+08:00"
+        "title": "普京：“希望乌克兰实现和平，俄方愿恢复与欧洲全面关系”，并称“信任特朗普”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml",
+        "publishedAt": "2026-12-28T07:44:46.000+08:00"
       },
       {
-        "title": "江西南昌鱼尾洲公园：“城市绿洲”斑斓冬景入画来",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755670.shtml",
-        "publishedAt": "2026-12-28T07:29:05.000+08:00"
+        "title": "事关医保、税费、汽车 这些新规1月1日起实施",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755728.shtml",
+        "publishedAt": "2026-12-28T07:44:16.000+08:00"
       },
       {
-        "title": "安徽合肥：非遗巡游点燃文旅消费季",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755669.shtml",
-        "publishedAt": "2026-12-28T07:28:44.000+08:00"
+        "title": "AI在数学城堡一路闯关，下一个会是物理学吗",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755727.shtml",
+        "publishedAt": "2026-12-28T07:39:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T07:41:01.270+08:00",
+    "fetchedAt": "2026-12-28T07:51:10.305+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T07:41:02.019+08:00",
+      "fetchedAt": "2026-12-28T07:51:11.058+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T07:57:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T07:41:02.022+08:00",
+      "fetchedAt": "2026-12-28T07:51:11.061+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T07:41:02.032+08:00",
+      "fetchedAt": "2026-12-28T07:51:11.070+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T07:41:02.032+08:00",
+      "fetchedAt": "2026-12-28T07:51:11.071+08:00",
       "error": "未启用",
       "disabled": true
     }
