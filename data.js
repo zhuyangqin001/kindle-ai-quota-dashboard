@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T20:44:34.357+08:00",
+  "updatedAt": "2026-12-28T20:54:46.534+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.3,
-    "feelsLikeC": 0.9,
-    "humidity": 59,
-    "windKph": 5.4,
+    "tempC": 4.1,
+    "feelsLikeC": 0.7,
+    "humidity": 61,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T20:44:34.358+08:00",
+    "observedAt": "2026-12-28T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T20:54:46.534+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【理响中国·铿锵有理|蓝图里的新机遇】让绿色生产生活方式蔚然成风",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756196.shtml",
+        "publishedAt": "2026-12-28T20:51:08.000+08:00"
+      },
       {
         "title": "直播：美国对古巴发动军事打击 专家解读美古局势",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-28/10756222.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "黑龙江大兴安岭：“G331极寒侠客行”中国北部冰路自驾穿越活动启幕",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756194.shtml",
         "publishedAt": "2026-12-28T20:13:21.000+08:00"
-      },
-      {
-        "title": "历史性突破！国产运12E飞机实现南极首飞",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756218.shtml",
-        "publishedAt": "2026-12-28T20:09:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T20:44:31.660+08:00",
+    "fetchedAt": "2026-12-28T20:54:43.612+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T20:44:32.447+08:00",
+      "fetchedAt": "2026-12-28T20:54:44.392+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T20:44:32.450+08:00",
+      "fetchedAt": "2026-12-28T20:54:44.396+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T20:44:32.460+08:00",
+      "fetchedAt": "2026-12-28T20:54:44.405+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T20:44:32.460+08:00",
+      "fetchedAt": "2026-12-28T20:54:44.406+08:00",
       "error": "未启用",
       "disabled": true
     }
