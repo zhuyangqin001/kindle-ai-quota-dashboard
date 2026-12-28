@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T15:49:07.784+08:00",
+  "updatedAt": "2026-12-28T15:59:18.979+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-28T15:49:07.784+08:00",
+    "fetchedAt": "2026-12-28T15:59:18.979+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普称出口管制措施或引发台海军事冲突 中方回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755990.shtml",
-        "publishedAt": "2026-12-28T15:39:24.000+08:00"
+        "title": "外媒：美官员称暂无进一步打击古巴计划",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756003.shtml",
+        "publishedAt": "2026-12-28T15:56:27.000+08:00"
       },
       {
-        "title": "美媒称美军打击古巴“规模有限” 无进一步行动计划",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755988.shtml",
-        "publishedAt": "2026-12-28T15:37:52.000+08:00"
+        "title": "西藏粮食年产量再创新高 青稞占比近八成",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755989.shtml",
+        "publishedAt": "2026-12-28T15:55:49.000+08:00"
       },
       {
-        "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
-        "publishedAt": "2026-12-28T15:37:08.000+08:00"
+        "title": "岷江张坎航电枢纽启动 千吨级船舶2030年有望直航长江",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755986.shtml",
+        "publishedAt": "2026-12-28T15:53:13.000+08:00"
       },
       {
-        "title": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10755969.shtml",
-        "publishedAt": "2026-12-28T15:36:56.000+08:00"
+        "title": "美防长称F-35战机对古巴实施打击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756000.shtml",
+        "publishedAt": "2026-12-28T15:52:57.000+08:00"
       },
       {
-        "title": "纸短情长 见字如面：《尺牍情深——习近平书信里的故事》引发热烈反响",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755966.shtml",
-        "publishedAt": "2026-12-28T15:36:08.000+08:00"
+        "title": "浙江经济新刻度一线扫描：以开放之姿拓全球新局",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755983.shtml",
+        "publishedAt": "2026-12-28T15:52:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T15:49:05.533+08:00",
+    "fetchedAt": "2026-12-28T15:59:16.413+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T15:49:06.273+08:00",
+      "fetchedAt": "2026-12-28T15:59:17.170+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T15:49:06.275+08:00",
+      "fetchedAt": "2026-12-28T15:59:17.173+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T15:49:06.283+08:00",
+      "fetchedAt": "2026-12-28T15:59:17.182+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T15:49:06.283+08:00",
+      "fetchedAt": "2026-12-28T15:59:17.183+08:00",
       "error": "未启用",
       "disabled": true
     }
