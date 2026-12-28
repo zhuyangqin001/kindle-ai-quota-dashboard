@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T12:45:41.275+08:00",
+  "updatedAt": "2026-12-28T12:55:52.034+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-28T12:45:41.275+08:00",
+    "fetchedAt": "2026-12-28T12:55:52.034+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "断喙金雕“莽莽”早已康复为何冬天放飞？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755902.shtml",
+        "publishedAt": "2026-12-28T12:43:25.000+08:00"
+      },
       {
         "title": "算力平台集中落地 “人工智能+”赋能江西千行百业",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755889.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "安徽通报5起违反中央八项规定精神问题",
         "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
         "publishedAt": "2026-12-28T12:01:24.000+08:00"
-      },
-      {
-        "title": "2026海南“村VA”东南亚邀请赛收官 印度尼西亚队夺冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755887.shtml",
-        "publishedAt": "2026-12-28T11:59:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T12:45:38.938+08:00",
+    "fetchedAt": "2026-12-28T12:55:49.359+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T12:45:39.683+08:00",
+      "fetchedAt": "2026-12-28T12:55:50.114+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T12:45:39.687+08:00",
+      "fetchedAt": "2026-12-28T12:55:50.117+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T12:45:39.696+08:00",
+      "fetchedAt": "2026-12-28T12:55:50.126+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T12:45:39.696+08:00",
+      "fetchedAt": "2026-12-28T12:55:50.127+08:00",
       "error": "未启用",
       "disabled": true
     }
