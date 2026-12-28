@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T17:00:25.751+08:00",
+  "updatedAt": "2026-12-28T17:10:36.912+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T17:00:25.752+08:00",
+    "fetchedAt": "2026-12-28T17:10:36.913+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "我国黑土地质量有效提升",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756063.shtml",
-        "publishedAt": "2026-12-28T16:52:36.000+08:00"
+        "title": "点赞经贸实力、点赞文化魅力、点赞开放活力——2026，世界这样好评中国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756075.shtml",
+        "publishedAt": "2026-12-28T17:01:59.000+08:00"
       },
       {
-        "title": "共启金色新十年，共绘合作新图景，桂林峰会走向“澜湄合作2.0”",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-28/10756060.shtml",
-        "publishedAt": "2026-12-28T16:51:30.000+08:00"
+        "title": "特朗普称美国战机向古巴投下32枚导弹",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756078.shtml",
+        "publishedAt": "2026-12-28T17:01:33.000+08:00"
       },
       {
-        "title": "特朗普称美对古巴发动打击后，鲁比奥正与古巴对话",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756065.shtml",
-        "publishedAt": "2026-12-28T16:51:04.000+08:00"
+        "title": "享惠再升级 闽企深耕东盟外贸更便利——中国-东盟自贸区3.0版升级议定书正式生效",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-28/10756076.shtml",
+        "publishedAt": "2026-12-28T16:59:33.000+08:00"
       },
       {
-        "title": "【好评中国】回眸2026·奋进的一年：群众的“安心”，是人民至上最滚烫的注脚",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756051.shtml",
-        "publishedAt": "2026-12-28T16:49:06.000+08:00"
+        "title": "财政部、税务总局明确契税有关事项",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756061.shtml",
+        "publishedAt": "2026-12-28T16:59:31.000+08:00"
       },
       {
-        "title": "解读五中全会部署④：建设上下贯通、执行有力的严密组织体系｜理论及时语",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756044.shtml",
-        "publishedAt": "2026-12-28T16:49:00.000+08:00"
+        "title": "明年起我国将调整部分商品关税税率税目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756053.shtml",
+        "publishedAt": "2026-12-28T16:59:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T17:00:23.064+08:00",
+    "fetchedAt": "2026-12-28T17:10:34.408+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T17:00:23.805+08:00",
+      "fetchedAt": "2026-12-28T17:10:35.170+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T17:00:23.808+08:00",
+      "fetchedAt": "2026-12-28T17:10:35.173+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T17:00:23.818+08:00",
+      "fetchedAt": "2026-12-28T17:10:35.182+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T17:00:23.818+08:00",
+      "fetchedAt": "2026-12-28T17:10:35.183+08:00",
       "error": "未启用",
       "disabled": true
     }
