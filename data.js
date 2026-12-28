@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T11:04:05.184+08:00",
+  "updatedAt": "2026-12-28T11:14:14.289+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T11:04:05.184+08:00",
+    "fetchedAt": "2026-12-28T11:14:14.289+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国铁郑州局实行新的列车运行图 开行规模增至1519列",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755818.shtml",
-        "publishedAt": "2026-12-28T10:54:06.000+08:00"
+        "title": "地下管网织密民生脉 长春把“暖意”送到百姓家",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755854.shtml",
+        "publishedAt": "2026-12-28T11:09:47.000+08:00"
       },
       {
-        "title": "哈尔滨铁路增开多趟列车保障假期运力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755816.shtml",
-        "publishedAt": "2026-12-28T10:53:44.000+08:00"
+        "title": "工业软件加速突破 筑牢新型工业化底座",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755852.shtml",
+        "publishedAt": "2026-12-28T11:09:31.000+08:00"
       },
       {
-        "title": "“揭榜挂帅”，江苏一企业与科研机构联合攻关",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755838.shtml",
-        "publishedAt": "2026-12-28T10:50:34.000+08:00"
+        "title": "抵御寒潮 多地加力保障电煤天然气供应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755847.shtml",
+        "publishedAt": "2026-12-28T11:08:51.000+08:00"
       },
       {
-        "title": "（年终特稿）一张蓝图，绘就香港发展新未来",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755819.shtml",
-        "publishedAt": "2026-12-28T10:50:30.000+08:00"
+        "title": "全链条深度融合 福建漳州市举办石化新材料产业招商大会",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755851.shtml",
+        "publishedAt": "2026-12-28T11:07:49.000+08:00"
       },
       {
-        "title": "政策“含金量”提升发展获得感（大国小家这一年）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755836.shtml",
-        "publishedAt": "2026-12-28T10:50:18.000+08:00"
+        "title": "会宁地震灾区：医疗服务进板房",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755840.shtml",
+        "publishedAt": "2026-12-28T11:07:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T11:04:03.275+08:00",
+    "fetchedAt": "2026-12-28T11:14:12.047+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T11:04:03.999+08:00",
+      "fetchedAt": "2026-12-28T11:14:12.798+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T11:04:04.002+08:00",
+      "fetchedAt": "2026-12-28T11:14:12.801+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T11:04:04.011+08:00",
+      "fetchedAt": "2026-12-28T11:14:12.811+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T11:04:04.011+08:00",
+      "fetchedAt": "2026-12-28T11:14:12.811+08:00",
       "error": "未启用",
       "disabled": true
     }
