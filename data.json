@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:48:07.244+08:00",
+  "updatedAt": "2026-12-28T23:58:20.663+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-28T23:48:07.244+08:00",
+    "fetchedAt": "2026-12-28T23:58:20.663+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "古巴可能对美做出哪些军事回应？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
+        "publishedAt": "2026-12-28T23:51:51.000+08:00"
+      },
+      {
+        "title": "日子越过越有盼头！2026一路向前一路收获",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756330.shtml",
+        "publishedAt": "2026-12-28T23:46:07.000+08:00"
+      },
+      {
+        "title": "承接宇宙能量的“能量金字塔”里装着啥——办案法官揭示案件中“科技概念”骗局",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756329.shtml",
+        "publishedAt": "2026-12-28T23:40:40.000+08:00"
+      },
       {
         "title": "我国冬季旅游市场南北两旺",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml",
@@ -28,24 +43,9 @@
         "title": "财经老王丨我们的2026：两个字读懂中国经济",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756326.shtml",
         "publishedAt": "2026-12-28T23:35:30.000+08:00"
-      },
-      {
-        "title": "2026中国经济回眸｜激发“进”的动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756325.shtml",
-        "publishedAt": "2026-12-28T23:34:26.000+08:00"
-      },
-      {
-        "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
-        "publishedAt": "2026-12-28T23:16:07.000+08:00"
-      },
-      {
-        "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml",
-        "publishedAt": "2026-12-28T23:16:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T23:48:04.446+08:00",
+    "fetchedAt": "2026-12-28T23:58:17.759+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T23:48:05.226+08:00",
+      "fetchedAt": "2026-12-28T23:58:18.657+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T23:48:05.229+08:00",
+      "fetchedAt": "2026-12-28T23:58:18.661+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:48:05.238+08:00",
+      "fetchedAt": "2026-12-28T23:58:18.669+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:48:05.239+08:00",
+      "fetchedAt": "2026-12-28T23:58:18.669+08:00",
       "error": "未启用",
       "disabled": true
     }
