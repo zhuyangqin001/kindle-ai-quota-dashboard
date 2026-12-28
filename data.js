@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T06:55:28.628+08:00",
+  "updatedAt": "2026-12-29T07:05:39.098+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 0.1,
     "feelsLikeC": -2.7,
-    "humidity": 86,
-    "windKph": 2.4,
-    "windDir": "东南风",
+    "humidity": 87,
+    "windKph": 2.6,
+    "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T06:55:28.628+08:00",
+    "observedAt": "2026-12-29T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T07:05:39.098+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月29日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-29/10756343.shtml",
+        "publishedAt": "2026-12-29T07:00:08.000+08:00"
+      },
       {
         "title": "普京：俄导弹因技术故障侵入芬兰领空",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "联合国秘书长谴责美国袭击古巴",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
         "publishedAt": "2026-12-29T06:27:00.000+08:00"
-      },
-      {
-        "title": "香港青年代表团在尼泊尔开展人文交流",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-29/10756337.shtml",
-        "publishedAt": "2026-12-29T06:26:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T06:55:26.181+08:00",
+    "fetchedAt": "2026-12-29T07:05:36.507+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T06:55:26.921+08:00",
+      "fetchedAt": "2026-12-29T07:05:37.293+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-04T08:35:17.000+08:00"
+          "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T06:55:26.924+08:00",
+      "fetchedAt": "2026-12-29T07:05:37.297+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T06:55:26.933+08:00",
+      "fetchedAt": "2026-12-29T07:05:37.305+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T06:55:26.934+08:00",
+      "fetchedAt": "2026-12-29T07:05:37.305+08:00",
       "error": "未启用",
       "disabled": true
     }
