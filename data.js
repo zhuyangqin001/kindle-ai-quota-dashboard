@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T21:35:30.724+08:00",
+  "updatedAt": "2026-12-28T21:45:42.959+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.6,
-    "feelsLikeC": 0.2,
-    "humidity": 64,
+    "tempC": 3.5,
+    "feelsLikeC": 0.1,
+    "humidity": 65,
     "windKph": 6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T21:35:30.724+08:00",
+    "observedAt": "2026-12-28T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T21:45:42.960+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "从独木舟到巨轮 《中华考工记》讲述国人八千年向海图强的故事",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756236.shtml",
+        "publishedAt": "2026-12-28T21:38:34.000+08:00"
+      },
+      {
+        "title": "“九万里风鹏正举——王凯长篇小说《长风九万里》新书发布会”在京举办",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756234.shtml",
+        "publishedAt": "2026-12-28T21:38:28.000+08:00"
+      },
+      {
+        "title": "《中国生物经济发展报告2026》在广州发布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756233.shtml",
+        "publishedAt": "2026-12-28T21:38:26.000+08:00"
+      },
+      {
+        "title": "青海同仁：“於菟”走村入户祈福新年平安",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756263.shtml",
+        "publishedAt": "2026-12-28T21:38:10.000+08:00"
+      },
+      {
         "title": "直击现场！古巴首都哈瓦那港口附近遭袭后 建筑受损",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215124.shtml",
         "publishedAt": "2026-12-28T21:33:42.000+08:00"
-      },
-      {
-        "title": "李强会见泰国总理阿努廷",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756268.shtml",
-        "publishedAt": "2026-12-28T21:30:32.000+08:00"
-      },
-      {
-        "title": "香港业界：往来港澳人才签注政策实施范围扩大 助力人才双向流动",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756276.shtml",
-        "publishedAt": "2026-12-28T21:29:26.000+08:00"
-      },
-      {
-        "title": "直击古巴哈瓦那港口受袭后景象",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215117.shtml",
-        "publishedAt": "2026-12-28T21:28:57.000+08:00"
-      },
-      {
-        "title": "广州最低气温跌至2.7℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756232.shtml",
-        "publishedAt": "2026-12-28T21:28:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T21:35:28.265+08:00",
+    "fetchedAt": "2026-12-28T21:45:40.294+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T21:35:29.034+08:00",
+      "fetchedAt": "2026-12-28T21:45:41.058+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T21:35:29.038+08:00",
+      "fetchedAt": "2026-12-28T21:45:41.061+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T21:35:29.046+08:00",
+      "fetchedAt": "2026-12-28T21:45:41.068+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T21:35:29.046+08:00",
+      "fetchedAt": "2026-12-28T21:45:41.068+08:00",
       "error": "未启用",
       "disabled": true
     }
