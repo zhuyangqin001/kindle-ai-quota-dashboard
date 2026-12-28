@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T18:11:39.330+08:00",
+  "updatedAt": "2026-12-28T18:21:50.673+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.8,
-    "feelsLikeC": 3.2,
+    "tempC": 6.5,
+    "feelsLikeC": 3,
     "humidity": 47,
-    "windKph": 5.9,
+    "windKph": 5.6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T18:11:39.330+08:00",
+    "observedAt": "2026-12-28T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T18:21:50.673+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河北乐亭：皮影进校园 非遗润童心",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756107.shtml",
-        "publishedAt": "2026-12-28T18:07:11.000+08:00"
+        "title": "中国拟修法健全价格治理机制，规范市场价格秩序",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756131.shtml",
+        "publishedAt": "2026-12-28T18:16:26.000+08:00"
       },
       {
-        "title": "古巴谴责美国军事打击：这种侵略行径违反国际法",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756136.shtml",
-        "publishedAt": "2026-12-28T18:06:43.000+08:00"
+        "title": "胡塞武装对沙特实施四轮“重大军事行动” 也门塔伊兹及周边地区局势升级",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756098.shtml",
+        "publishedAt": "2026-12-28T18:15:52.000+08:00"
       },
       {
-        "title": "特朗普称袭击前“接触”古巴领导人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756135.shtml",
-        "publishedAt": "2026-12-28T18:04:27.000+08:00"
+        "title": "文旅融合，共赴“诗和远方”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756041.shtml",
+        "publishedAt": "2026-12-28T18:12:19.000+08:00"
       },
       {
-        "title": "古巴外长：美国寻找借口对古巴发动攻击 背后或是佛罗里达州少数政客的野心",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756132.shtml",
-        "publishedAt": "2026-12-28T18:01:47.000+08:00"
+        "title": "他们用脑机接口“接”入未来",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756073.shtml",
+        "publishedAt": "2026-12-28T18:12:07.000+08:00"
       },
       {
-        "title": "新版《生物降解塑料购物袋》国家标准2027年1月1日起实施",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756069.shtml",
-        "publishedAt": "2026-12-28T18:01:17.000+08:00"
+        "title": "长期主义的秘密",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756059.shtml",
+        "publishedAt": "2026-12-28T18:11:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T18:11:37.056+08:00",
+    "fetchedAt": "2026-12-28T18:21:48.182+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T18:11:37.711+08:00",
+      "fetchedAt": "2026-12-28T18:21:48.950+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T18:11:37.712+08:00",
+      "fetchedAt": "2026-12-28T18:21:48.953+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T18:11:37.719+08:00",
+      "fetchedAt": "2026-12-28T18:21:48.963+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T18:11:37.719+08:00",
+      "fetchedAt": "2026-12-28T18:21:48.964+08:00",
       "error": "未启用",
       "disabled": true
     }
