@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T21:25:19.835+08:00",
+  "updatedAt": "2026-12-28T21:35:30.724+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.8,
-    "feelsLikeC": 0.4,
+    "tempC": 3.6,
+    "feelsLikeC": 0.2,
     "humidity": 64,
     "windKph": 6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T21:25:19.835+08:00",
+    "observedAt": "2026-12-28T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T21:35:30.724+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "梅德韦杰夫评论美国袭击古巴：不会取得任何成果、行动将仅限于一次或几次象征性的打击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756271.shtml",
-        "publishedAt": "2026-12-28T21:17:47.000+08:00"
+        "title": "直击现场！古巴首都哈瓦那港口附近遭袭后 建筑受损",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215124.shtml",
+        "publishedAt": "2026-12-28T21:33:42.000+08:00"
       },
       {
-        "title": "12月28日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-28/10756266.shtml",
-        "publishedAt": "2026-12-28T21:16:03.000+08:00"
+        "title": "李强会见泰国总理阿努廷",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756268.shtml",
+        "publishedAt": "2026-12-28T21:30:32.000+08:00"
       },
       {
-        "title": "东西问丨白旭旻：从一个村庄的“一千零一夜”，读懂怎样的乡土中国？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-28/10756253.shtml",
-        "publishedAt": "2026-12-28T21:11:59.000+08:00"
+        "title": "香港业界：往来港澳人才签注政策实施范围扩大 助力人才双向流动",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756276.shtml",
+        "publishedAt": "2026-12-28T21:29:26.000+08:00"
       },
       {
-        "title": "青花瓷灯孔雀开屏迎客 沈阳丁香湖迎春灯会启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756213.shtml",
-        "publishedAt": "2026-12-28T21:06:02.000+08:00"
+        "title": "直击古巴哈瓦那港口受袭后景象",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215117.shtml",
+        "publishedAt": "2026-12-28T21:28:57.000+08:00"
       },
       {
-        "title": "瞄准生物制造产业 上海发布最新行动方案",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756217.shtml",
-        "publishedAt": "2026-12-28T21:05:26.000+08:00"
+        "title": "广州最低气温跌至2.7℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756232.shtml",
+        "publishedAt": "2026-12-28T21:28:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T21:25:17.082+08:00",
+    "fetchedAt": "2026-12-28T21:35:28.265+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T21:25:17.848+08:00",
+      "fetchedAt": "2026-12-28T21:35:29.034+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T21:25:17.851+08:00",
+      "fetchedAt": "2026-12-28T21:35:29.038+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T21:25:17.861+08:00",
+      "fetchedAt": "2026-12-28T21:35:29.046+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T21:25:17.861+08:00",
+      "fetchedAt": "2026-12-28T21:35:29.046+08:00",
       "error": "未启用",
       "disabled": true
     }
