@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T00:28:55.799+08:00",
+  "updatedAt": "2026-12-29T00:39:07.416+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 2.2,
-    "feelsLikeC": -0.8,
-    "humidity": 70,
-    "windKph": 3.6,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 2.1,
+    "feelsLikeC": -1,
+    "humidity": 71,
+    "windKph": 3.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T00:28:55.799+08:00",
+    "observedAt": "2026-12-29T00:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T00:39:07.416+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "在青河县感受边境小城的“热”雪沸腾",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756335.shtml",
+        "publishedAt": "2026-12-29T00:30:21.000+08:00"
+      },
       {
         "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "探索“深蓝” 我国海洋装备创新能力持续增强",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
         "publishedAt": "2026-12-28T23:58:29.000+08:00"
-      },
-      {
-        "title": "古巴可能对美做出哪些军事回应？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
-        "publishedAt": "2026-12-28T23:51:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T00:28:52.889+08:00",
+    "fetchedAt": "2026-12-29T00:39:04.435+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T00:28:53.635+08:00",
+      "fetchedAt": "2026-12-29T00:39:05.256+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T00:28:53.638+08:00",
+      "fetchedAt": "2026-12-29T00:39:05.258+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T00:28:53.648+08:00",
+      "fetchedAt": "2026-12-29T00:39:05.268+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T00:28:53.648+08:00",
+      "fetchedAt": "2026-12-29T00:39:05.268+08:00",
       "error": "未启用",
       "disabled": true
     }
