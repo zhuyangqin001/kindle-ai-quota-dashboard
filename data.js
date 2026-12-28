@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T14:27:34.901+08:00",
+  "updatedAt": "2026-12-28T14:37:46.186+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12,
-    "feelsLikeC": 8.3,
+    "tempC": 12.1,
+    "feelsLikeC": 8.4,
     "humidity": 28,
-    "windKph": 5.4,
+    "windKph": 5.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T14:27:34.901+08:00",
+    "observedAt": "2026-12-28T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T14:37:46.186+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（机遇香港）香港西九龙站直达内地站点增至135个 新开往返山东青岛路线",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755957.shtml",
+        "publishedAt": "2026-12-28T14:27:39.000+08:00"
+      },
+      {
+        "title": "黑龙江跳绳小将全国锦标赛揽“两金”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755959.shtml",
+        "publishedAt": "2026-12-28T14:27:17.000+08:00"
+      },
       {
         "title": "江苏扬州强化转型举措做强实体经济：推动发展向新、结构转优、质态问效",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755956.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "古巴国家主席：将不惜一切代价捍卫国家主权",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755881.shtml",
         "publishedAt": "2026-12-28T14:21:31.000+08:00"
-      },
-      {
-        "title": "萨伊契奇宣布赢得塞尔维亚总统选举",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755890.shtml",
-        "publishedAt": "2026-12-28T14:21:01.000+08:00"
-      },
-      {
-        "title": "用油画笔触绘东方写意 画家杨静代表作亮相中国美术馆",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml",
-        "publishedAt": "2026-12-28T14:18:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T14:27:32.262+08:00",
+    "fetchedAt": "2026-12-28T14:37:43.596+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T14:27:32.984+08:00",
+      "fetchedAt": "2026-12-28T14:37:44.338+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T14:27:32.988+08:00",
+      "fetchedAt": "2026-12-28T14:37:44.341+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:27:32.997+08:00",
+      "fetchedAt": "2026-12-28T14:37:44.351+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:27:32.997+08:00",
+      "fetchedAt": "2026-12-28T14:37:44.351+08:00",
       "error": "未启用",
       "disabled": true
     }
