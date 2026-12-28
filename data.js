@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T14:37:46.186+08:00",
+  "updatedAt": "2026-12-28T14:47:57.430+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 12.1,
-    "feelsLikeC": 8.4,
-    "humidity": 28,
-    "windKph": 5.3,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 11.7,
+    "feelsLikeC": 8.1,
+    "humidity": 30,
+    "windKph": 5.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T14:37:46.186+08:00",
+    "observedAt": "2026-12-28T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T14:47:57.430+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "衡港高铁开通 助力京津冀互联互通",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755962.shtml",
+        "publishedAt": "2026-12-28T14:37:50.000+08:00"
+      },
       {
         "title": "（机遇香港）香港西九龙站直达内地站点增至135个 新开往返山东青岛路线",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755957.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "致公党杭州市委会领导走访杭州师范大学",
         "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755958.shtml",
         "publishedAt": "2026-12-28T14:23:51.000+08:00"
-      },
-      {
-        "title": "古巴国家主席：将不惜一切代价捍卫国家主权",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755881.shtml",
-        "publishedAt": "2026-12-28T14:21:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T14:37:43.596+08:00",
+    "fetchedAt": "2026-12-28T14:47:54.905+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T14:37:44.338+08:00",
+      "fetchedAt": "2026-12-28T14:47:55.665+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T14:37:44.341+08:00",
+      "fetchedAt": "2026-12-28T14:47:55.668+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:37:44.351+08:00",
+      "fetchedAt": "2026-12-28T14:47:55.678+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:37:44.351+08:00",
+      "fetchedAt": "2026-12-28T14:47:55.678+08:00",
       "error": "未启用",
       "disabled": true
     }
