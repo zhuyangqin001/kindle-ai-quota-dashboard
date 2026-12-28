@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T13:16:15.172+08:00",
+  "updatedAt": "2026-12-28T13:26:25.916+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T13:16:15.172+08:00",
+    "fetchedAt": "2026-12-28T13:26:25.916+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "朱松纯：为机器立心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755908.shtml",
+        "publishedAt": "2026-12-28T13:19:47.000+08:00"
+      },
+      {
+        "title": "笔墨润童心 美育践初心——海口民革公益课堂第七学期教学任务圆满收官",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755906.shtml",
+        "publishedAt": "2026-12-28T13:18:07.000+08:00"
+      },
+      {
+        "title": "高市政府被批“把权力当儿戏” 民众对政治不信任感加剧",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755863.shtml",
+        "publishedAt": "2026-12-28T13:12:07.000+08:00"
+      },
       {
         "title": "民盟佳木斯市委会举办庆祝佳木斯民盟组织成立70周年暨学海行舟“同心教育行”活动汇报演出",
         "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755904.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "断喙金雕“莽莽”早已康复为何冬天放飞？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755902.shtml",
         "publishedAt": "2026-12-28T12:43:25.000+08:00"
-      },
-      {
-        "title": "算力平台集中落地 “人工智能+”赋能江西千行百业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755889.shtml",
-        "publishedAt": "2026-12-28T12:19:23.000+08:00"
-      },
-      {
-        "title": "2027年起中国将公民出入境证件“全程网办”扩至102城（地区）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755891.shtml",
-        "publishedAt": "2026-12-28T12:18:47.000+08:00"
-      },
-      {
-        "title": "雪域黑陶制成咖啡杯 迪庆非遗亮相昆明翠湖",
-        "url": "http://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-28/news1079130.shtml",
-        "publishedAt": "2026-12-28T12:16:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T13:16:12.662+08:00",
+    "fetchedAt": "2026-12-28T13:26:23.711+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T13:16:13.415+08:00",
+      "fetchedAt": "2026-12-28T13:26:24.474+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T13:16:13.418+08:00",
+      "fetchedAt": "2026-12-28T13:26:24.477+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T13:16:13.428+08:00",
+      "fetchedAt": "2026-12-28T13:26:24.487+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T13:16:13.428+08:00",
+      "fetchedAt": "2026-12-28T13:26:24.487+08:00",
       "error": "未启用",
       "disabled": true
     }
