@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T19:33:13.009+08:00",
+  "updatedAt": "2026-12-28T19:43:24.303+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T19:33:13.009+08:00",
+    "fetchedAt": "2026-12-28T19:43:24.303+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "李强会见泰国总理阿努廷",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756195.shtml",
+        "publishedAt": "2026-12-28T19:34:21.000+08:00"
+      },
       {
         "title": "古巴国家主席说将尽一切努力避免军事冲突升级",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756186.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "香港11月商品整体出口货值同比上升43.3%",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756182.shtml",
         "publishedAt": "2026-12-28T19:15:09.000+08:00"
-      },
-      {
-        "title": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756185.shtml",
-        "publishedAt": "2026-12-28T19:15:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T19:33:10.211+08:00",
+    "fetchedAt": "2026-12-28T19:43:21.638+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T19:33:10.966+08:00",
+      "fetchedAt": "2026-12-28T19:43:22.437+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T19:33:10.969+08:00",
+      "fetchedAt": "2026-12-28T19:43:22.441+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T19:33:10.978+08:00",
+      "fetchedAt": "2026-12-28T19:43:22.451+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T19:33:10.978+08:00",
+      "fetchedAt": "2026-12-28T19:43:22.451+08:00",
       "error": "未启用",
       "disabled": true
     }
