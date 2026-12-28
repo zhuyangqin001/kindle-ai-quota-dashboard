@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T23:17:32.221+08:00",
+  "updatedAt": "2026-12-28T23:27:43.891+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T23:17:32.221+08:00",
+    "fetchedAt": "2026-12-28T23:27:43.892+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "古巴外长：古巴革命领袖和国家主席将为保卫国家而战，必要时不惜牺牲生命",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756322.shtml",
-        "publishedAt": "2026-12-28T23:08:18.000+08:00"
+        "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
+        "publishedAt": "2026-12-28T23:16:07.000+08:00"
       },
       {
-        "title": "特朗普称不认为有必要对古巴采取更多行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756320.shtml",
-        "publishedAt": "2026-12-28T23:03:50.000+08:00"
+        "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml",
+        "publishedAt": "2026-12-28T23:16:05.000+08:00"
       },
       {
-        "title": "马来亚银行新加坡网上银行平台遭网络攻击 约1160名客户受影响",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756258.shtml",
-        "publishedAt": "2026-12-28T23:03:02.000+08:00"
+        "title": "马来西亚柔佛州水灾灾情加剧 临时安置灾民增至407人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756267.shtml",
+        "publishedAt": "2026-12-28T23:15:35.000+08:00"
       },
       {
-        "title": "特朗普就美国对古巴发动打击举行记者会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215128.shtml",
-        "publishedAt": "2026-12-28T22:59:17.000+08:00"
+        "title": "美国袭击古巴波及国际航班 多家航司调整古巴航线",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756261.shtml",
+        "publishedAt": "2026-12-28T23:14:57.000+08:00"
       },
       {
-        "title": "特朗普宣称对古巴的打击“完全成功”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756317.shtml",
-        "publishedAt": "2026-12-28T22:55:07.000+08:00"
+        "title": "研究建议推动更多公共财富用于保障和改善民生",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756321.shtml",
+        "publishedAt": "2026-12-28T23:13:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T23:17:29.541+08:00",
+    "fetchedAt": "2026-12-28T23:27:40.859+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T23:17:30.337+08:00",
+      "fetchedAt": "2026-12-28T23:27:41.656+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-04T08:35:16.000+08:00"
+          "resetAt": "2027-01-04T08:35:17.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T23:17:30.340+08:00",
+      "fetchedAt": "2026-12-28T23:27:41.659+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:17:30.350+08:00",
+      "fetchedAt": "2026-12-28T23:27:41.669+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:17:30.351+08:00",
+      "fetchedAt": "2026-12-28T23:27:41.669+08:00",
       "error": "未启用",
       "disabled": true
     }
