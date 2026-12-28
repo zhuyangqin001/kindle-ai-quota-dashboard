@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T08:41:56.469+08:00",
+  "updatedAt": "2026-12-28T08:52:05.300+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.6,
-    "feelsLikeC": -3.3,
-    "humidity": 64,
-    "windKph": 6.6,
+    "tempC": 1.6,
+    "feelsLikeC": -2,
+    "humidity": 59,
+    "windKph": 5.1,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T08:41:56.469+08:00",
+    "observedAt": "2026-12-28T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T08:52:05.300+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
+        "publishedAt": "2026-12-28T08:49:24.000+08:00"
+      },
       {
         "title": "居家可治 阿尔茨海默病治疗有新突破",
         "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755745.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "冷热皆宜、长短可选！元旦旅游市场持续升温",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755740.shtml",
         "publishedAt": "2026-12-28T08:25:14.000+08:00"
-      },
-      {
-        "title": "多部门研究部署，2027年要做这些事！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755739.shtml",
-        "publishedAt": "2026-12-28T08:24:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T08:41:54.834+08:00",
+    "fetchedAt": "2026-12-28T08:52:03.061+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T08:41:55.385+08:00",
+      "fetchedAt": "2026-12-28T08:52:03.782+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T08:41:55.388+08:00",
+      "fetchedAt": "2026-12-28T08:52:03.786+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T08:41:55.397+08:00",
+      "fetchedAt": "2026-12-28T08:52:03.795+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T08:41:55.398+08:00",
+      "fetchedAt": "2026-12-28T08:52:03.795+08:00",
       "error": "未启用",
       "disabled": true
     }
