@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T23:58:20.663+08:00",
+  "updatedAt": "2026-12-29T00:08:32.151+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.5,
+    "tempC": 2.4,
     "feelsLikeC": -0.7,
-    "humidity": 68,
-    "windKph": 4.5,
+    "humidity": 69,
+    "windKph": 3.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-28T23:58:20.663+08:00",
+    "observedAt": "2026-12-29T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T00:08:32.151+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "探索“深蓝” 我国海洋装备创新能力持续增强",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
+        "publishedAt": "2026-12-28T23:58:29.000+08:00"
+      },
       {
         "title": "古巴可能对美做出哪些军事回应？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "我国冬季旅游市场南北两旺",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml",
         "publishedAt": "2026-12-28T23:36:38.000+08:00"
-      },
-      {
-        "title": "财经老王丨我们的2026：两个字读懂中国经济",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756326.shtml",
-        "publishedAt": "2026-12-28T23:35:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T23:58:17.759+08:00",
+    "fetchedAt": "2026-12-29T00:08:29.733+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T23:58:18.657+08:00",
+      "fetchedAt": "2026-12-29T00:08:30.497+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T23:58:18.661+08:00",
+      "fetchedAt": "2026-12-29T00:08:30.500+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:58:18.669+08:00",
+      "fetchedAt": "2026-12-29T00:08:30.509+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:58:18.669+08:00",
+      "fetchedAt": "2026-12-29T00:08:30.510+08:00",
       "error": "未启用",
       "disabled": true
     }
