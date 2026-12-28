@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T14:17:23.503+08:00",
+  "updatedAt": "2026-12-28T14:27:34.901+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-28T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T14:17:23.503+08:00",
+    "fetchedAt": "2026-12-28T14:27:34.901+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml",
-        "publishedAt": "2026-12-28T14:14:42.000+08:00"
+        "title": "江苏扬州强化转型举措做强实体经济：推动发展向新、结构转优、质态问效",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755956.shtml",
+        "publishedAt": "2026-12-28T14:26:03.000+08:00"
       },
       {
-        "title": "2026年前11月中国电力市场交易电量突破7万亿千瓦时",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755946.shtml",
-        "publishedAt": "2026-12-28T14:09:28.000+08:00"
+        "title": "致公党杭州市委会领导走访杭州师范大学",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755958.shtml",
+        "publishedAt": "2026-12-28T14:23:51.000+08:00"
       },
       {
-        "title": "2026年北京TOP游泳国际公开赛收官",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755948.shtml",
-        "publishedAt": "2026-12-28T14:09:12.000+08:00"
+        "title": "古巴国家主席：将不惜一切代价捍卫国家主权",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755881.shtml",
+        "publishedAt": "2026-12-28T14:21:31.000+08:00"
       },
       {
-        "title": "沈阳故宫博物院建院百年百件文物展部分展品换新",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10755945.shtml",
-        "publishedAt": "2026-12-28T14:04:48.000+08:00"
+        "title": "萨伊契奇宣布赢得塞尔维亚总统选举",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755890.shtml",
+        "publishedAt": "2026-12-28T14:21:01.000+08:00"
       },
       {
-        "title": "2026三湘民营企业百强榜发布 营业收入总额达13691.42亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755941.shtml",
-        "publishedAt": "2026-12-28T14:03:04.000+08:00"
+        "title": "用油画笔触绘东方写意 画家杨静代表作亮相中国美术馆",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml",
+        "publishedAt": "2026-12-28T14:18:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T14:17:20.999+08:00",
+    "fetchedAt": "2026-12-28T14:27:32.262+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T14:17:21.743+08:00",
+      "fetchedAt": "2026-12-28T14:27:32.984+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T14:17:21.746+08:00",
+      "fetchedAt": "2026-12-28T14:27:32.988+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:17:21.755+08:00",
+      "fetchedAt": "2026-12-28T14:27:32.997+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:17:21.756+08:00",
+      "fetchedAt": "2026-12-28T14:27:32.997+08:00",
       "error": "未启用",
       "disabled": true
     }
