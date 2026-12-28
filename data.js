@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T03:11:40.603+08:00",
+  "updatedAt": "2026-12-29T03:21:51.074+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 0.7,
     "feelsLikeC": -2,
     "humidity": 86,
-    "windKph": 2.7,
+    "windKph": 2.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T03:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T03:11:40.603+08:00",
+    "observedAt": "2026-12-29T03:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T03:21:51.075+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-28T23:58:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T03:11:37.789+08:00",
+    "fetchedAt": "2026-12-29T03:21:48.911+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T03:11:38.539+08:00",
+      "fetchedAt": "2026-12-29T03:21:49.667+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-04T08:35:17.000+08:00"
+          "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T03:11:38.542+08:00",
+      "fetchedAt": "2026-12-29T03:21:49.670+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T03:11:38.552+08:00",
+      "fetchedAt": "2026-12-29T03:21:49.679+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T03:11:38.552+08:00",
+      "fetchedAt": "2026-12-29T03:21:49.680+08:00",
       "error": "未启用",
       "disabled": true
     }
