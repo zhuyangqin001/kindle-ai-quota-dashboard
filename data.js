@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T17:41:08.968+08:00",
+  "updatedAt": "2026-12-28T17:51:20.098+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
-    "feelsLikeC": 4.3,
+    "tempC": 7.2,
+    "feelsLikeC": 3.7,
     "humidity": 46,
-    "windKph": 5.8,
+    "windKph": 5.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T17:41:08.968+08:00",
+    "observedAt": "2026-12-28T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T17:51:20.098+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "自主创新算力筑基 福建AI产业规模化提速",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756104.shtml",
-        "publishedAt": "2026-12-28T17:35:05.000+08:00"
+        "title": "中国节能发布绿色低碳AI技术成果 启动央企数据互联互通工程",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756112.shtml",
+        "publishedAt": "2026-12-28T17:42:42.000+08:00"
       },
       {
-        "title": "陕西省无人机（室内）足球联赛总决赛西安落幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756095.shtml",
-        "publishedAt": "2026-12-28T17:34:21.000+08:00"
+        "title": "高安市召开全市法院、检察院工作情况通报会暨优化营商环境民主监督工作情况汇报会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756046.shtml",
+        "publishedAt": "2026-12-28T17:41:48.000+08:00"
       },
       {
-        "title": "四川雅砻江流域两座大型风光电站同步投产",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756093.shtml",
-        "publishedAt": "2026-12-28T17:33:37.000+08:00"
+        "title": "从南昌这场沉浸式“科技大集”，看见怎样的“未来”生活？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756109.shtml",
+        "publishedAt": "2026-12-28T17:40:55.000+08:00"
       },
       {
-        "title": "勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756071.shtml",
-        "publishedAt": "2026-12-28T17:32:45.000+08:00"
+        "title": "以精美影音再讲经典故事 《林冲：风雪山神庙》北京首映礼举办",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756108.shtml",
+        "publishedAt": "2026-12-28T17:39:59.000+08:00"
       },
       {
-        "title": "以大师之声，答青年之问 李政道图书馆宣传片《追问》发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756092.shtml",
-        "publishedAt": "2026-12-28T17:32:35.000+08:00"
+        "title": "吉林省中山书画院：金石铭初心 翰墨绘同心",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756038.shtml",
+        "publishedAt": "2026-12-28T17:39:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T17:41:06.626+08:00",
+    "fetchedAt": "2026-12-28T17:51:17.084+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T17:41:07.372+08:00",
+      "fetchedAt": "2026-12-28T17:51:17.826+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T17:41:07.375+08:00",
+      "fetchedAt": "2026-12-28T17:51:17.830+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T17:41:07.385+08:00",
+      "fetchedAt": "2026-12-28T17:51:17.839+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T17:41:07.385+08:00",
+      "fetchedAt": "2026-12-28T17:51:17.839+08:00",
       "error": "未启用",
       "disabled": true
     }
