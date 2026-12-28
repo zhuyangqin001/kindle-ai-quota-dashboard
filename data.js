@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T18:42:12.757+08:00",
+  "updatedAt": "2026-12-28T18:52:24.985+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 6.3,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 6.2,
     "feelsLikeC": 2.9,
     "humidity": 48,
-    "windKph": 5,
+    "windKph": 4.5,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T18:42:12.757+08:00",
+    "observedAt": "2026-12-28T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T18:52:24.985+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中央军委发出通知 部署军队出席党的二十一大代表选举工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756150.shtml",
-        "publishedAt": "2026-12-28T18:38:09.000+08:00"
+        "title": "破浪入海，奔赴人生下半场——专访香港艺人方力申",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756166.shtml",
+        "publishedAt": "2026-12-28T18:44:37.000+08:00"
       },
       {
-        "title": "中国农用地土壤重金属污染风险呈下降态势",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756159.shtml",
-        "publishedAt": "2026-12-28T18:37:57.000+08:00"
+        "title": "（年终特稿）国产算力撑起中国AI下一程",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
+        "publishedAt": "2026-12-28T18:43:03.000+08:00"
       },
       {
-        "title": "河南织密零碳运输通道 “十五五”布局257座新能源重卡充换电站",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756154.shtml",
-        "publishedAt": "2026-12-28T18:36:39.000+08:00"
+        "title": "海南创新不动产登记服务：产权不断档 资产可盘活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756156.shtml",
+        "publishedAt": "2026-12-28T18:41:45.000+08:00"
       },
       {
-        "title": "《陈望道年谱》27日在沪首发",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756152.shtml",
-        "publishedAt": "2026-12-28T18:33:09.000+08:00"
+        "title": "国产化实现突破 中国石化POE年产能达25万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756158.shtml",
+        "publishedAt": "2026-12-28T18:41:41.000+08:00"
       },
       {
-        "title": "第七届世界会长大会在博鳌举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756151.shtml",
-        "publishedAt": "2026-12-28T18:31:55.000+08:00"
+        "title": "北京离境退税商店超2300家",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756160.shtml",
+        "publishedAt": "2026-12-28T18:41:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T18:42:10.533+08:00",
+    "fetchedAt": "2026-12-28T18:52:21.995+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T18:42:11.168+08:00",
+      "fetchedAt": "2026-12-28T18:52:22.757+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-04T08:35:16.000+08:00"
+          "resetAt": "2027-01-04T08:35:17.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T18:42:11.171+08:00",
+      "fetchedAt": "2026-12-28T18:52:22.761+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T18:42:11.182+08:00",
+      "fetchedAt": "2026-12-28T18:52:22.771+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T18:42:11.182+08:00",
+      "fetchedAt": "2026-12-28T18:52:22.772+08:00",
       "error": "未启用",
       "disabled": true
     }
