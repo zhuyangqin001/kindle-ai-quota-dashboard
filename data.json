@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T07:36:09.415+08:00",
+  "updatedAt": "2026-12-29T07:46:19.644+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.5,
-    "feelsLikeC": -2.4,
-    "humidity": 88,
-    "windKph": 4.1,
-    "windDir": "东风",
+    "tempC": 0.9,
+    "feelsLikeC": -2.1,
+    "humidity": 87,
+    "windKph": 5.1,
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T07:36:09.416+08:00",
+    "observedAt": "2026-12-29T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T07:46:19.644+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "谁在为“幽灵外卖”开门？——超40亿元罚单背后的产业链调查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756351.shtml",
+        "publishedAt": "2026-12-29T07:40:16.000+08:00"
+      },
+      {
+        "title": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+        "publishedAt": "2026-12-29T07:33:56.000+08:00"
+      },
       {
         "title": "“十五五”期间我国汽车行业将制修订超1000项标准",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756349.shtml",
@@ -33,19 +43,9 @@
         "title": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
         "publishedAt": "2026-12-29T07:26:40.000+08:00"
-      },
-      {
-        "title": "头晕、乏力、嗓子干？自查你家取暖有没有超过这个温度",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756346.shtml",
-        "publishedAt": "2026-12-29T07:20:31.000+08:00"
-      },
-      {
-        "title": "成交额暴增超2500%！这门老手艺，火爆出圈",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756345.shtml",
-        "publishedAt": "2026-12-29T07:18:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T07:36:07.289+08:00",
+    "fetchedAt": "2026-12-29T07:46:17.412+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T07:36:08.045+08:00",
+      "fetchedAt": "2026-12-29T07:46:18.180+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T07:36:09.000+08:00"
+          "resetAt": "2027-01-05T07:46:19.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T07:36:08.049+08:00",
+      "fetchedAt": "2026-12-29T07:46:18.182+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T07:36:08.059+08:00",
+      "fetchedAt": "2026-12-29T07:46:18.189+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T07:36:08.059+08:00",
+      "fetchedAt": "2026-12-29T07:46:18.189+08:00",
       "error": "未启用",
       "disabled": true
     }
