@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T23:07:20.205+08:00",
+  "updatedAt": "2026-12-28T23:17:32.221+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.8,
-    "feelsLikeC": -0.6,
-    "humidity": 66,
-    "windKph": 6.2,
+    "tempC": 2.7,
+    "feelsLikeC": -0.7,
+    "humidity": 67,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T23:07:20.205+08:00",
+    "observedAt": "2026-12-28T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T23:17:32.221+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "古巴外长：古巴革命领袖和国家主席将为保卫国家而战，必要时不惜牺牲生命",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756322.shtml",
+        "publishedAt": "2026-12-28T23:08:18.000+08:00"
+      },
       {
         "title": "特朗普称不认为有必要对古巴采取更多行动",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756320.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "特朗普宣称对古巴的打击“完全成功”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756317.shtml",
         "publishedAt": "2026-12-28T22:55:07.000+08:00"
-      },
-      {
-        "title": "古巴：已请求召开联合国大会和安全理事会紧急会议",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756315.shtml",
-        "publishedAt": "2026-12-28T22:47:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T23:07:17.632+08:00",
+    "fetchedAt": "2026-12-28T23:17:29.541+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T23:07:18.387+08:00",
+      "fetchedAt": "2026-12-28T23:17:30.337+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T23:07:18.390+08:00",
+      "fetchedAt": "2026-12-28T23:17:30.340+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:07:18.401+08:00",
+      "fetchedAt": "2026-12-28T23:17:30.350+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T23:07:18.401+08:00",
+      "fetchedAt": "2026-12-28T23:17:30.351+08:00",
       "error": "未启用",
       "disabled": true
     }
