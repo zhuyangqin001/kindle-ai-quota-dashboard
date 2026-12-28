@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T14:07:12.580+08:00",
+  "updatedAt": "2026-12-28T14:17:23.503+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 11.9,
-    "feelsLikeC": 8.2,
-    "humidity": 27,
-    "windKph": 5.1,
-    "windDir": "东北风",
+    "tempC": 12,
+    "feelsLikeC": 8.3,
+    "humidity": 28,
+    "windKph": 5.4,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T14:07:12.581+08:00",
+    "observedAt": "2026-12-28T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T14:17:23.503+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一份建议推动口岸腹地一体化改革——通关时间从30分钟到10分钟",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-28/10755944.shtml",
-        "publishedAt": "2026-12-28T13:58:45.000+08:00"
+        "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml",
+        "publishedAt": "2026-12-28T14:14:42.000+08:00"
       },
       {
-        "title": "（年终特稿）动能转换关键期，中国民企发力破瓶颈",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755940.shtml",
-        "publishedAt": "2026-12-28T13:55:57.000+08:00"
+        "title": "2026年前11月中国电力市场交易电量突破7万亿千瓦时",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755946.shtml",
+        "publishedAt": "2026-12-28T14:09:28.000+08:00"
       },
       {
-        "title": "托育服务法草案二审 明确普惠性托育机构收费实行政府指导价",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755938.shtml",
-        "publishedAt": "2026-12-28T13:52:55.000+08:00"
+        "title": "2026年北京TOP游泳国际公开赛收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755948.shtml",
+        "publishedAt": "2026-12-28T14:09:12.000+08:00"
       },
       {
-        "title": "万载县委统战部举办AI专题培训",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755937.shtml",
-        "publishedAt": "2026-12-28T13:51:19.000+08:00"
+        "title": "沈阳故宫博物院建院百年百件文物展部分展品换新",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10755945.shtml",
+        "publishedAt": "2026-12-28T14:04:48.000+08:00"
       },
       {
-        "title": "安徽新春文旅系列活动启动 邀八方游客体验中式美学生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml",
-        "publishedAt": "2026-12-28T13:50:43.000+08:00"
+        "title": "2026三湘民营企业百强榜发布 营业收入总额达13691.42亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755941.shtml",
+        "publishedAt": "2026-12-28T14:03:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T14:07:10.365+08:00",
+    "fetchedAt": "2026-12-28T14:17:20.999+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T14:07:11.103+08:00",
+      "fetchedAt": "2026-12-28T14:17:21.743+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T14:07:11.106+08:00",
+      "fetchedAt": "2026-12-28T14:17:21.746+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:07:11.116+08:00",
+      "fetchedAt": "2026-12-28T14:17:21.755+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T14:07:11.116+08:00",
+      "fetchedAt": "2026-12-28T14:17:21.756+08:00",
       "error": "未启用",
       "disabled": true
     }
