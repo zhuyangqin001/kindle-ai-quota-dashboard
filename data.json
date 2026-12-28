@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T21:04:56.710+08:00",
+  "updatedAt": "2026-12-28T21:15:08.684+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.9,
-    "feelsLikeC": 0.5,
-    "humidity": 63,
+    "tempC": 3.8,
+    "feelsLikeC": 0.4,
+    "humidity": 64,
     "windKph": 6,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T21:04:56.710+08:00",
+    "observedAt": "2026-12-28T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T21:15:08.684+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "数字化赋能心理健康教育 江苏泰州19所学校常态化开课",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756205.shtml",
-        "publishedAt": "2026-12-28T20:58:50.000+08:00"
+        "title": "青花瓷灯孔雀开屏迎客 沈阳丁香湖迎春灯会启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756213.shtml",
+        "publishedAt": "2026-12-28T21:06:02.000+08:00"
       },
       {
-        "title": "西安至北京最快动车组开行 全程运行4小时09分",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756204.shtml",
-        "publishedAt": "2026-12-28T20:58:46.000+08:00"
+        "title": "瞄准生物制造产业 上海发布最新行动方案",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756217.shtml",
+        "publishedAt": "2026-12-28T21:05:26.000+08:00"
       },
       {
-        "title": "【理响中国·铿锵有理|蓝图里的新机遇】让绿色生产生活方式蔚然成风",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756196.shtml",
-        "publishedAt": "2026-12-28T20:51:08.000+08:00"
+        "title": "第172次中老缅泰湄公河联合巡逻执法行动结束",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756215.shtml",
+        "publishedAt": "2026-12-28T21:05:22.000+08:00"
       },
       {
-        "title": "直播：美国对古巴发动军事打击 专家解读美古局势",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-28/10756222.shtml",
-        "publishedAt": "2026-12-28T20:17:03.000+08:00"
+        "title": "武汉直飞台南航线30日复航 每周两班",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756214.shtml",
+        "publishedAt": "2026-12-28T21:05:20.000+08:00"
       },
       {
-        "title": "五问美国突袭古巴 专家：不排除两国紧张关系“阶梯式升级”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756223.shtml",
-        "publishedAt": "2026-12-28T20:16:37.000+08:00"
+        "title": "2027年元旦、春节期间西安将组织160场线下促消费活动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756202.shtml",
+        "publishedAt": "2026-12-28T21:03:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T21:04:54.261+08:00",
+    "fetchedAt": "2026-12-28T21:15:05.851+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T21:04:54.985+08:00",
+      "fetchedAt": "2026-12-28T21:15:06.625+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T21:04:54.987+08:00",
+      "fetchedAt": "2026-12-28T21:15:06.628+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T21:04:54.994+08:00",
+      "fetchedAt": "2026-12-28T21:15:06.639+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T21:04:54.995+08:00",
+      "fetchedAt": "2026-12-28T21:15:06.639+08:00",
       "error": "未启用",
       "disabled": true
     }
