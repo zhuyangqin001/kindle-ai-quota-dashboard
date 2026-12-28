@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T19:12:50.972+08:00",
+  "updatedAt": "2026-12-28T19:23:01.229+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6,
-    "feelsLikeC": 2.7,
-    "humidity": 49,
-    "windKph": 4.3,
+    "tempC": 5.7,
+    "feelsLikeC": 2.4,
+    "humidity": 50,
+    "windKph": 4.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-28T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T19:12:50.972+08:00",
+    "observedAt": "2026-12-28T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T19:23:01.230+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "外交部发言人就美国对古巴发动打击答记者问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756177.shtml",
-        "publishedAt": "2026-12-28T19:06:59.000+08:00"
+        "title": "河北乐亭建筑支护产业集群 “架”起外贸“出海桥”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756172.shtml",
+        "publishedAt": "2026-12-28T19:16:09.000+08:00"
       },
       {
-        "title": "中国新疆—中亚媒体沙龙在新疆阿勒泰市举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756176.shtml",
-        "publishedAt": "2026-12-28T19:06:57.000+08:00"
+        "title": "中国人权研究会发布《中国人权事业发展报告（2026）》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756183.shtml",
+        "publishedAt": "2026-12-28T19:15:55.000+08:00"
       },
       {
-        "title": "特朗普将在海湖庄园举行新闻发布会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756175.shtml",
-        "publishedAt": "2026-12-28T19:02:33.000+08:00"
+        "title": "香港11月商品整体出口货值同比上升43.3%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756182.shtml",
+        "publishedAt": "2026-12-28T19:15:09.000+08:00"
       },
       {
-        "title": "中亚媒体走进新疆阿勒泰 了解当地特色食品加工产业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756173.shtml",
-        "publishedAt": "2026-12-28T19:02:15.000+08:00"
+        "title": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756185.shtml",
+        "publishedAt": "2026-12-28T19:15:01.000+08:00"
       },
       {
-        "title": "萨米·盖尔范德担任广州龙狮篮球俱乐部主教练",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10756171.shtml",
-        "publishedAt": "2026-12-28T19:00:56.000+08:00"
+        "title": "提醒中国公民近期暂勿前往古巴",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756184.shtml",
+        "publishedAt": "2026-12-28T19:10:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T19:12:47.673+08:00",
+    "fetchedAt": "2026-12-28T19:22:58.551+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-28T19:12:48.408+08:00",
+      "fetchedAt": "2026-12-28T19:22:59.288+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:35:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T19:12:48.410+08:00",
+      "fetchedAt": "2026-12-28T19:22:59.291+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T19:12:48.416+08:00",
+      "fetchedAt": "2026-12-28T19:22:59.301+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T19:12:48.416+08:00",
+      "fetchedAt": "2026-12-28T19:22:59.301+08:00",
       "error": "未启用",
       "disabled": true
     }
