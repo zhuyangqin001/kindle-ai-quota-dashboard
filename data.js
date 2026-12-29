@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T10:08:43.141+08:00",
+  "updatedAt": "2026-12-29T10:18:53.659+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.3,
-    "feelsLikeC": 5.7,
-    "humidity": 55,
-    "windKph": 3.2,
+    "tempC": 9.1,
+    "feelsLikeC": 6.4,
+    "humidity": 52,
+    "windKph": 3.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T10:08:43.142+08:00",
+    "observedAt": "2026-12-29T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T10:18:53.659+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "加快动能转换，推动经济转型发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756389.shtml",
-        "publishedAt": "2026-12-29T09:57:47.000+08:00"
+        "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
+        "publishedAt": "2026-12-29T10:12:30.000+08:00"
       },
       {
-        "title": "【我们的2026】在新的长征路上奋力创造新的辉煌",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756374.shtml",
-        "publishedAt": "2026-12-29T09:57:41.000+08:00"
+        "title": "美企高管：中国成为企业全球创新策源地 规划新一轮在华投资",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
+        "publishedAt": "2026-12-29T10:08:48.000+08:00"
       },
       {
-        "title": "此行间·2026“向东看”，世界看到了什么？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756371.shtml",
-        "publishedAt": "2026-12-29T09:57:35.000+08:00"
+        "title": "投资加码网架升级 长春新型电网建设筑牢城市能源底座",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756405.shtml",
+        "publishedAt": "2026-12-29T10:07:18.000+08:00"
       },
       {
-        "title": "事关万亿美妆市场 化妆品标签新国标发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756408.shtml",
-        "publishedAt": "2026-12-29T09:55:29.000+08:00"
+        "title": "广东湛江市选举产生新一届市委领导班子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756396.shtml",
+        "publishedAt": "2026-12-29T10:07:08.000+08:00"
       },
       {
-        "title": "明明吃着不咸，盐却超标了？这些食物都是藏盐大户，很多人天天在吃",
-        "url": "https://www.chinanews.com.cn/life/2026/12-29/10756403.shtml",
-        "publishedAt": "2026-12-29T09:52:29.000+08:00"
+        "title": "戴高乐将军乡间故居被法国列为历史古迹",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756388.shtml",
+        "publishedAt": "2026-12-29T10:06:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T10:08:40.830+08:00",
+    "fetchedAt": "2026-12-29T10:18:51.253+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T10:08:41.634+08:00",
+      "fetchedAt": "2026-12-29T10:18:52.033+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T10:08:41.637+08:00",
+      "fetchedAt": "2026-12-29T10:18:52.036+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T10:08:41.646+08:00",
+      "fetchedAt": "2026-12-29T10:18:52.045+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T10:08:41.647+08:00",
+      "fetchedAt": "2026-12-29T10:18:52.046+08:00",
       "error": "未启用",
       "disabled": true
     }
