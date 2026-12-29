@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T13:22:02.607+08:00",
+  "updatedAt": "2026-12-29T13:32:13.352+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.3,
-    "feelsLikeC": 11.1,
+    "tempC": 14.5,
+    "feelsLikeC": 11.2,
     "humidity": 32,
     "windKph": 6.2,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T13:22:02.607+08:00",
+    "observedAt": "2026-12-29T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T13:32:13.352+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
-        "publishedAt": "2026-12-29T13:13:50.000+08:00"
+        "title": "疆小言·视评丨在人文叙事里感受活力新疆",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756411.shtml",
+        "publishedAt": "2026-12-29T13:29:27.000+08:00"
       },
       {
-        "title": "汇丰报告：全球经济增长动能有望逐步拓宽",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756508.shtml",
-        "publishedAt": "2026-12-29T13:11:27.000+08:00"
+        "title": "声动中国·年终盘点｜这一年，他们把日子过得滚烫",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756428.shtml",
+        "publishedAt": "2026-12-29T13:28:25.000+08:00"
       },
       {
-        "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
-        "publishedAt": "2026-12-29T13:09:43.000+08:00"
+        "title": "李强会见缅甸总统敏昂莱",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756492.shtml",
+        "publishedAt": "2026-12-29T13:25:06.000+08:00"
       },
       {
-        "title": "卫星图像显示古巴遭遇美军袭击前后的景象",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215152.shtml",
-        "publishedAt": "2026-12-29T13:00:43.000+08:00"
+        "title": "李强会见柬埔寨首相洪玛奈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756503.shtml",
+        "publishedAt": "2026-12-29T13:25:02.000+08:00"
       },
       {
-        "title": "中国财长：要解决钱从哪里来、钱该怎么用的问题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756505.shtml",
-        "publishedAt": "2026-12-29T12:57:03.000+08:00"
+        "title": "【理响中国·经视图】做大做强先进制造业怎么看、怎么干",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756442.shtml",
+        "publishedAt": "2026-12-29T13:23:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T13:21:59.805+08:00",
+    "fetchedAt": "2026-12-29T13:32:11.053+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T13:22:00.572+08:00",
+      "fetchedAt": "2026-12-29T13:32:11.838+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T13:22:00.575+08:00",
+      "fetchedAt": "2026-12-29T13:32:11.841+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T13:22:00.585+08:00",
+      "fetchedAt": "2026-12-29T13:32:11.850+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T13:22:00.585+08:00",
+      "fetchedAt": "2026-12-29T13:32:11.850+08:00",
       "error": "未启用",
       "disabled": true
     }
