@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T23:43:12.034+08:00",
+  "updatedAt": "2026-12-29T23:53:21.947+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 4.9,
     "feelsLikeC": 2.6,
     "humidity": 76,
-    "windKph": 2.5,
+    "windKph": 2.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T23:43:12.034+08:00",
+    "observedAt": "2026-12-29T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T23:53:21.947+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "普京与古巴国家主席通话",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756944.shtml",
+        "publishedAt": "2026-12-29T23:46:37.000+08:00"
+      },
       {
         "title": "述评：“同心共富路”是条什么“路”？",
         "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756943.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml",
         "publishedAt": "2026-12-29T23:31:35.000+08:00"
-      },
-      {
-        "title": "2026中国跨境电商行业蓝皮书在深首发",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml",
-        "publishedAt": "2026-12-29T23:30:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T23:43:09.567+08:00",
+    "fetchedAt": "2026-12-29T23:53:19.685+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T23:43:10.341+08:00",
+      "fetchedAt": "2026-12-29T23:53:20.370+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T23:43:10.344+08:00",
+      "fetchedAt": "2026-12-29T23:53:20.373+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T23:43:10.354+08:00",
+      "fetchedAt": "2026-12-29T23:53:20.383+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T23:43:10.354+08:00",
+      "fetchedAt": "2026-12-29T23:53:20.383+08:00",
       "error": "未启用",
       "disabled": true
     }
