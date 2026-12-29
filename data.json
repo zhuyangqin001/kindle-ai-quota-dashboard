@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T09:07:41.361+08:00",
+  "updatedAt": "2026-12-29T09:17:51.866+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.1,
-    "feelsLikeC": 2.3,
-    "humidity": 68,
-    "windKph": 3.7,
+    "tempC": 5.9,
+    "feelsLikeC": 3.2,
+    "humidity": 64,
+    "windKph": 3.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T09:07:41.361+08:00",
+    "observedAt": "2026-12-29T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T09:17:51.867+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "方寸阵地大文章，赤峰“阵地+”把民族团结宣传融入烟火日常",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756370.shtml",
+        "publishedAt": "2026-12-29T09:08:54.000+08:00"
+      },
+      {
+        "title": "快递进村 大山深处青年过上新生活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756376.shtml",
+        "publishedAt": "2026-12-29T09:06:12.000+08:00"
+      },
+      {
+        "title": "CBA常规赛：北京控股队战胜广东东阳光队",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215137.shtml",
+        "publishedAt": "2026-12-29T09:02:19.000+08:00"
+      },
+      {
+        "title": "这一年，人工智能“走”到哪了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756372.shtml",
+        "publishedAt": "2026-12-29T09:00:11.000+08:00"
+      },
+      {
         "title": "小伤口也会感染破伤风？这些处理细节别忽视",
         "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756368.shtml",
         "publishedAt": "2026-12-29T08:52:25.000+08:00"
-      },
-      {
-        "title": "2026世界年度账单出炉：150亿世界杯进项、483亿军费支出、1.18亿人背井离乡……还有多少“挂账”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756362.shtml",
-        "publishedAt": "2026-12-29T08:42:14.000+08:00"
-      },
-      {
-        "title": "中东部将先回暖后迎寒潮 明天南北方多地迎雨雪天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756364.shtml",
-        "publishedAt": "2026-12-29T08:40:40.000+08:00"
-      },
-      {
-        "title": "雷挺婕获得2026女子快棋世界冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml",
-        "publishedAt": "2026-12-29T08:35:26.000+08:00"
-      },
-      {
-        "title": "未来两天全国大部天气晴好 31日起寒潮影响中东部大部地区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756357.shtml",
-        "publishedAt": "2026-12-29T08:29:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T09:07:38.820+08:00",
+    "fetchedAt": "2026-12-29T09:17:49.711+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T09:07:39.578+08:00",
+      "fetchedAt": "2026-12-29T09:17:50.482+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T09:07:39.582+08:00",
+      "fetchedAt": "2026-12-29T09:17:50.485+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T09:07:39.592+08:00",
+      "fetchedAt": "2026-12-29T09:17:50.495+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T09:07:39.592+08:00",
+      "fetchedAt": "2026-12-29T09:17:50.495+08:00",
       "error": "未启用",
       "disabled": true
     }
