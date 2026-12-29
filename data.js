@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T20:19:23.676+08:00",
+  "updatedAt": "2026-12-29T20:29:35.380+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-29T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T20:19:23.676+08:00",
+    "fetchedAt": "2026-12-29T20:29:35.380+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "好评中国丨“时光进度条”上新突破镌刻中国奋进步伐",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756842.shtml",
+        "publishedAt": "2026-12-29T20:19:44.000+08:00"
+      },
       {
         "title": "多国冰雕艺术家齐聚哈尔滨 雕琢冰雪艺术盛宴",
         "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756840.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "报告：2026年全国一般公共预算安排职业教育经费超4200亿元",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756804.shtml",
         "publishedAt": "2026-12-29T20:06:00.000+08:00"
-      },
-      {
-        "title": "中国六部门：延续并优化实施财政金融协同促内需政策",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756805.shtml",
-        "publishedAt": "2026-12-29T20:05:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T20:19:21.319+08:00",
+    "fetchedAt": "2026-12-29T20:29:32.869+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T20:19:21.865+08:00",
+      "fetchedAt": "2026-12-29T20:29:33.648+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T20:19:21.869+08:00",
+      "fetchedAt": "2026-12-29T20:29:33.650+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:19:21.879+08:00",
+      "fetchedAt": "2026-12-29T20:29:33.661+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:19:21.880+08:00",
+      "fetchedAt": "2026-12-29T20:29:33.662+08:00",
       "error": "未启用",
       "disabled": true
     }
