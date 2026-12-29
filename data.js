@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T08:27:00.904+08:00",
+  "updatedAt": "2026-12-29T08:37:10.844+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.1,
-    "feelsLikeC": -0.9,
-    "humidity": 84,
-    "windKph": 5,
-    "windDir": "东风",
+    "tempC": 3.1,
+    "feelsLikeC": 0.2,
+    "humidity": 78,
+    "windKph": 4.6,
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T08:27:00.904+08:00",
+    "observedAt": "2026-12-29T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T08:37:10.844+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-29T08:02:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T08:26:58.376+08:00",
+    "fetchedAt": "2026-12-29T08:37:08.737+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T08:26:59.039+08:00",
+      "fetchedAt": "2026-12-29T08:37:09.401+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T08:26:59.041+08:00",
+      "fetchedAt": "2026-12-29T08:37:09.405+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T08:26:59.047+08:00",
+      "fetchedAt": "2026-12-29T08:37:09.416+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T08:26:59.047+08:00",
+      "fetchedAt": "2026-12-29T08:37:09.417+08:00",
       "error": "未启用",
       "disabled": true
     }
