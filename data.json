@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:43:29.780+08:00",
+  "updatedAt": "2026-12-29T14:53:39.969+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 14.8,
     "feelsLikeC": 11.4,
     "humidity": 31,
-    "windKph": 6.6,
+    "windKph": 6.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T14:43:29.780+08:00",
+    "observedAt": "2026-12-29T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T14:53:39.970+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国生物制造报告：成果转化力正成为创新力分化的关键变量",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756555.shtml",
+        "publishedAt": "2026-12-29T14:43:41.000+08:00"
+      },
+      {
+        "title": "沐曦股份：以全栈自研算力底座，跑出民营硬科技的长期之路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756552.shtml",
+        "publishedAt": "2026-12-29T14:41:49.000+08:00"
+      },
       {
         "title": "元旦假期日均出入境旅客将达236万人次 较去年同期增长7%",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756553.shtml",
@@ -33,19 +43,9 @@
         "title": "跨域轨交持续上新，带来哪些新变化？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756551.shtml",
         "publishedAt": "2026-12-29T14:34:39.000+08:00"
-      },
-      {
-        "title": "“台独”顽固分子滥用“罄竹难书”闹笑话，台湾退休语文教师用两个成语犀利点评：沐猴而冠、贻笑大方",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756543.shtml",
-        "publishedAt": "2026-12-29T14:32:57.000+08:00"
-      },
-      {
-        "title": "2026年广州在水网与地下管网领域开展超60个项目",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756548.shtml",
-        "publishedAt": "2026-12-29T14:32:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T14:43:27.213+08:00",
+    "fetchedAt": "2026-12-29T14:53:37.644+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T14:43:27.963+08:00",
+      "fetchedAt": "2026-12-29T14:53:38.394+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T14:43:27.966+08:00",
+      "fetchedAt": "2026-12-29T14:53:38.397+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T14:43:27.978+08:00",
+      "fetchedAt": "2026-12-29T14:53:38.408+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T14:43:27.978+08:00",
+      "fetchedAt": "2026-12-29T14:53:38.408+08:00",
       "error": "未启用",
       "disabled": true
     }
