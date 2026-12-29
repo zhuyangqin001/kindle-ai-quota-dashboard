@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:03:50.932+08:00",
+  "updatedAt": "2026-12-29T15:14:01.432+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-29T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T15:03:50.932+08:00",
+    "fetchedAt": "2026-12-29T15:14:01.432+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃：蓄一池水暖一方人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756566.shtml",
+        "publishedAt": "2026-12-29T15:04:19.000+08:00"
+      },
+      {
+        "title": "创新高 2026年我国航天发射次数达99次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756569.shtml",
+        "publishedAt": "2026-12-29T15:02:08.000+08:00"
+      },
+      {
+        "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756563.shtml",
+        "publishedAt": "2026-12-29T14:55:46.000+08:00"
+      },
       {
         "title": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
         "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756557.shtml",
@@ -28,24 +43,9 @@
         "title": "哈电国际沙特纳瑞亚2项目和鲁玛2项目2号燃机完成吊装",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756558.shtml",
         "publishedAt": "2026-12-29T14:52:50.000+08:00"
-      },
-      {
-        "title": "商路通四海 文脉贯古今——从《广州风云》说开去",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756561.shtml",
-        "publishedAt": "2026-12-29T14:52:00.000+08:00"
-      },
-      {
-        "title": "全国全民健身大赛职工匹克球赛总决赛广州举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756556.shtml",
-        "publishedAt": "2026-12-29T14:49:24.000+08:00"
-      },
-      {
-        "title": "中国生物制造报告：成果转化力正成为创新力分化的关键变量",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756555.shtml",
-        "publishedAt": "2026-12-29T14:43:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T15:03:48.139+08:00",
+    "fetchedAt": "2026-12-29T15:13:58.970+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T15:03:48.898+08:00",
+      "fetchedAt": "2026-12-29T15:13:59.734+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T15:03:48.902+08:00",
+      "fetchedAt": "2026-12-29T15:13:59.737+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T15:03:48.911+08:00",
+      "fetchedAt": "2026-12-29T15:13:59.747+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T15:03:48.912+08:00",
+      "fetchedAt": "2026-12-29T15:13:59.747+08:00",
       "error": "未启用",
       "disabled": true
     }
