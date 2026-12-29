@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T15:24:12.541+08:00",
+  "updatedAt": "2026-12-29T15:34:23.025+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 14.8,
     "feelsLikeC": 11.5,
-    "humidity": 31,
-    "windKph": 6.1,
+    "humidity": 32,
+    "windKph": 6,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T15:24:12.541+08:00",
+    "observedAt": "2026-12-29T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T15:34:23.026+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家统计局：2025年全国数字经济核心产业增加值占GDP比重为11.0%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756582.shtml",
-        "publishedAt": "2026-12-29T15:20:04.000+08:00"
+        "title": "济枣铁路全线最长隧道杏花峪隧道贯通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756588.shtml",
+        "publishedAt": "2026-12-29T15:30:50.000+08:00"
       },
       {
-        "title": "乌鲁木齐“十五五”规划纲要明确“八个新”目标与“十大工程”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756585.shtml",
-        "publishedAt": "2026-12-29T15:18:33.000+08:00"
+        "title": "复旦大学虹桥医学创新园区开工 一期工程将在2030年底初步建成",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756587.shtml",
+        "publishedAt": "2026-12-29T15:30:06.000+08:00"
       },
       {
-        "title": "重庆涪陵：7艘豪华游轮同步开工 订单总额超16亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756568.shtml",
-        "publishedAt": "2026-12-29T15:17:37.000+08:00"
+        "title": "全球媒体聚焦｜全球“种草”中式生活！外媒热议中国软实力提升！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756559.shtml",
+        "publishedAt": "2026-12-29T15:29:36.000+08:00"
       },
       {
-        "title": "东林“参天”模型填补林业类教育教学大模型空白",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756583.shtml",
-        "publishedAt": "2026-12-29T15:17:31.000+08:00"
+        "title": "美国古巴紧张关系升级：一年来，特朗普政府如何一步步走向动武？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756594.shtml",
+        "publishedAt": "2026-12-29T15:28:44.000+08:00"
       },
       {
-        "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756580.shtml",
-        "publishedAt": "2026-12-29T15:14:13.000+08:00"
+        "title": "纪录片丨《新疆之治》第三集《文脉里的新疆》",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756567.shtml",
+        "publishedAt": "2026-12-29T15:27:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T15:24:09.832+08:00",
+    "fetchedAt": "2026-12-29T15:34:20.571+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T15:24:10.605+08:00",
+      "fetchedAt": "2026-12-29T15:34:21.363+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T15:24:10.609+08:00",
+      "fetchedAt": "2026-12-29T15:34:21.367+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T15:24:10.619+08:00",
+      "fetchedAt": "2026-12-29T15:34:21.376+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T15:24:10.619+08:00",
+      "fetchedAt": "2026-12-29T15:34:21.376+08:00",
       "error": "未启用",
       "disabled": true
     }
