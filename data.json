@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T20:39:45.718+08:00",
+  "updatedAt": "2026-12-29T20:49:57.500+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.4,
-    "feelsLikeC": 3.7,
-    "humidity": 71,
-    "windKph": 5,
+    "tempC": 6.1,
+    "feelsLikeC": 3.5,
+    "humidity": 73,
+    "windKph": 4.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T20:39:45.718+08:00",
+    "observedAt": "2026-12-29T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T20:49:57.500+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "宁夏开展禁毒专项行动 戒断巩固率达97%",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756846.shtml",
-        "publishedAt": "2026-12-29T20:38:16.000+08:00"
+        "title": "国务院报告：2025年全国公立医院卫生人员总数达717万人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756849.shtml",
+        "publishedAt": "2026-12-29T20:45:40.000+08:00"
       },
       {
-        "title": "四川绵遂资内铁路绵遂段最长隧道太和隧道贯通",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756839.shtml",
-        "publishedAt": "2026-12-29T20:38:12.000+08:00"
+        "title": "2027年中国“两新”政策“上新” 突出精准化精细化要求",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+        "publishedAt": "2026-12-29T20:45:08.000+08:00"
       },
       {
-        "title": "技能成才：青年学子在产教融合中练就真本领",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756857.shtml",
-        "publishedAt": "2026-12-29T20:35:27.000+08:00"
+        "title": "中央广播电视总台《2027年春节联欢晚会》四地分会场发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756847.shtml",
+        "publishedAt": "2026-12-29T20:44:52.000+08:00"
       },
       {
-        "title": "（年终特稿）“通”字当先，两岸纽带更添韧性",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756852.shtml",
-        "publishedAt": "2026-12-29T20:33:17.000+08:00"
+        "title": "中国软件强认证纳入国际标准 原创密码成果破解全球身份认证困局",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756845.shtml",
+        "publishedAt": "2026-12-29T20:44:44.000+08:00"
       },
       {
-        "title": "民众在港参观“驭·鉴——中法马主题文化展” 多角度感受马文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756848.shtml",
-        "publishedAt": "2026-12-29T20:30:51.000+08:00"
+        "title": "西安市港澳台侨人士及归国留学人员迎新年联谊会举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756863.shtml",
+        "publishedAt": "2026-12-29T20:44:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T20:39:43.240+08:00",
+    "fetchedAt": "2026-12-29T20:49:55.012+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T20:39:43.987+08:00",
+      "fetchedAt": "2026-12-29T20:49:55.772+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T20:39:43.991+08:00",
+      "fetchedAt": "2026-12-29T20:49:55.775+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:39:44.001+08:00",
+      "fetchedAt": "2026-12-29T20:49:55.784+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:39:44.001+08:00",
+      "fetchedAt": "2026-12-29T20:49:55.784+08:00",
       "error": "未启用",
       "disabled": true
     }
