@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T18:27:23.746+08:00",
+  "updatedAt": "2026-12-29T18:37:34.479+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.2,
-    "feelsLikeC": 6.4,
-    "humidity": 57,
-    "windKph": 5.2,
+    "tempC": 8.8,
+    "feelsLikeC": 6,
+    "humidity": 60,
+    "windKph": 5.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T18:27:23.746+08:00",
+    "observedAt": "2026-12-29T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T18:37:34.479+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "单抗类生物药首次全国集采 临床主流产品普遍中选",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756763.shtml",
+        "publishedAt": "2026-12-29T18:31:46.000+08:00"
+      },
       {
         "title": "刨猪汤、九大碗迎新年 四川内江年货集市人气旺",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756757.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "廊坊市欧美同学会揭牌成立",
         "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756751.shtml",
         "publishedAt": "2026-12-29T18:01:16.000+08:00"
-      },
-      {
-        "title": "中越组织开展2026年北仑河口自由航行区联合巡航",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756752.shtml",
-        "publishedAt": "2026-12-29T18:01:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T18:27:21.092+08:00",
+    "fetchedAt": "2026-12-29T18:37:32.303+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T18:27:21.871+08:00",
+      "fetchedAt": "2026-12-29T18:37:33.055+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T18:27:21.875+08:00",
+      "fetchedAt": "2026-12-29T18:37:33.058+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T18:27:21.885+08:00",
+      "fetchedAt": "2026-12-29T18:37:33.068+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T18:27:21.885+08:00",
+      "fetchedAt": "2026-12-29T18:37:33.068+08:00",
       "error": "未启用",
       "disabled": true
     }
