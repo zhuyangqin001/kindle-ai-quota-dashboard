@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T22:42:02.461+08:00",
+  "updatedAt": "2026-12-29T22:52:14.377+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.4,
-    "feelsLikeC": 3,
+    "tempC": 5.1,
+    "feelsLikeC": 2.7,
     "humidity": 75,
-    "windKph": 2.7,
+    "windKph": 3.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T22:42:02.462+08:00",
+    "observedAt": "2026-12-29T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T22:52:14.377+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "消费品以旧换新政策突出精准化精细化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756917.shtml",
+        "publishedAt": "2026-12-29T22:44:42.000+08:00"
+      },
       {
         "title": "仁青措姆赶集买肉记",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756916.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "欢迎来中餐馆｜中国味道 融入各国民众烟火日常",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756913.shtml",
         "publishedAt": "2026-12-29T22:07:19.000+08:00"
-      },
-      {
-        "title": "联合国官员：这些新指数可见证中国绿色发展新进阶",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756911.shtml",
-        "publishedAt": "2026-12-29T22:04:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T22:41:59.058+08:00",
+    "fetchedAt": "2026-12-29T22:52:11.142+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T22:41:59.782+08:00",
+      "fetchedAt": "2026-12-29T22:52:11.914+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T22:41:59.788+08:00",
+      "fetchedAt": "2026-12-29T22:52:11.918+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T22:41:59.797+08:00",
+      "fetchedAt": "2026-12-29T22:52:11.929+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T22:41:59.798+08:00",
+      "fetchedAt": "2026-12-29T22:52:11.929+08:00",
       "error": "未启用",
       "disabled": true
     }
