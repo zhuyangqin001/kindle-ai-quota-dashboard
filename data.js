@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T07:21:00.699+08:00",
+  "updatedAt": "2026-12-30T07:31:10.866+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.5,
-    "feelsLikeC": 1,
-    "humidity": 77,
+    "tempC": 3.9,
+    "feelsLikeC": 1.4,
+    "humidity": 74,
     "windKph": 2.2,
-    "windDir": "东南风",
+    "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T07:21:00.700+08:00",
+    "observedAt": "2026-12-30T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T07:31:10.866+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家高等教育智慧教育平台2.0正式发布",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
+        "publishedAt": "2026-12-30T07:26:22.000+08:00"
+      },
+      {
+        "title": "第三届中国记协新闻道德委员会成立",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756959.shtml",
+        "publishedAt": "2026-12-30T07:20:18.000+08:00"
+      },
       {
         "title": "12月30日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-30/10756958.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中方在安理会强烈谴责美国军事打击古巴",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
         "publishedAt": "2026-12-30T06:38:07.000+08:00"
-      },
-      {
-        "title": "“三包”承诺变“等消息” 警惕出国务工推广套路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756955.shtml",
-        "publishedAt": "2026-12-30T06:29:35.000+08:00"
-      },
-      {
-        "title": "这样的“保险”很有风险！警惕几类骗局→",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml",
-        "publishedAt": "2026-12-30T01:40:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T07:20:58.551+08:00",
+    "fetchedAt": "2026-12-30T07:31:08.546+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T07:20:59.308+08:00",
+      "fetchedAt": "2026-12-30T07:31:09.298+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T07:20:59.312+08:00",
+      "fetchedAt": "2026-12-30T07:31:09.301+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T07:20:59.320+08:00",
+      "fetchedAt": "2026-12-30T07:31:09.310+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T07:20:59.321+08:00",
+      "fetchedAt": "2026-12-30T07:31:09.310+08:00",
       "error": "未启用",
       "disabled": true
     }
