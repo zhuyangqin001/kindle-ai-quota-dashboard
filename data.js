@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T19:18:18.732+08:00",
+  "updatedAt": "2026-12-29T19:28:29.354+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-29T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T19:18:18.732+08:00",
+    "fetchedAt": "2026-12-29T19:28:29.355+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "专访照诚法师：千年古刹文化远航 拓宽对外交流“朋友圈”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756782.shtml",
-        "publishedAt": "2026-12-29T19:11:34.000+08:00"
+        "title": "“榕台同心·工创未来”榕台职工2027年迎新交流活动在福州举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756801.shtml",
+        "publishedAt": "2026-12-29T19:22:41.000+08:00"
       },
       {
-        "title": "中共一大纪念馆今年接待外国游客超20万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756779.shtml",
-        "publishedAt": "2026-12-29T19:10:50.000+08:00"
+        "title": "美国袭击古巴，就凭几张“航模”照片？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756802.shtml",
+        "publishedAt": "2026-12-29T19:22:35.000+08:00"
       },
       {
-        "title": "中国旅行平台年度榜单：入境游持续高增长 上海位列榜首",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756780.shtml",
-        "publishedAt": "2026-12-29T19:10:44.000+08:00"
+        "title": "吉乌两国落实边界协议 逾千人获新国籍",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756785.shtml",
+        "publishedAt": "2026-12-29T19:22:13.000+08:00"
       },
       {
-        "title": "45个单抗类药品集采拟中选 患者何时能用上？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756788.shtml",
-        "publishedAt": "2026-12-29T19:07:52.000+08:00"
+        "title": "国内首艘LNG动力沥青运输船在扬州成功试航",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756803.shtml",
+        "publishedAt": "2026-12-29T19:21:47.000+08:00"
       },
       {
-        "title": "2027年“两新”政策“上新”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756771.shtml",
-        "publishedAt": "2026-12-29T18:50:19.000+08:00"
+        "title": "潮起之江“绿意”涌动 浙江绿色低碳转型有何“秘诀”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756799.shtml",
+        "publishedAt": "2026-12-29T19:20:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T19:18:15.789+08:00",
+    "fetchedAt": "2026-12-29T19:28:26.835+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T19:18:16.554+08:00",
+      "fetchedAt": "2026-12-29T19:28:27.598+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T19:18:16.558+08:00",
+      "fetchedAt": "2026-12-29T19:28:27.601+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T19:18:16.568+08:00",
+      "fetchedAt": "2026-12-29T19:28:27.610+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T19:18:16.568+08:00",
+      "fetchedAt": "2026-12-29T19:28:27.611+08:00",
       "error": "未启用",
       "disabled": true
     }
