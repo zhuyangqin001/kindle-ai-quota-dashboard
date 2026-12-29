@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T07:31:10.866+08:00",
+  "updatedAt": "2026-12-30T07:41:21.050+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-30T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T07:31:10.866+08:00",
+    "fetchedAt": "2026-12-30T07:41:21.050+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "香港飞鹅山塌坡夺命案，工人被活埋当场死亡，17人被捕",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10756965.shtml",
+        "publishedAt": "2026-12-30T07:38:15.000+08:00"
+      },
+      {
+        "title": "2027年“国补”政策来了！买哪些消费品有补贴？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml",
+        "publishedAt": "2026-12-30T07:34:27.000+08:00"
+      },
+      {
+        "title": "联合国安理会举行古巴局势紧急公开会",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215207.shtml",
+        "publishedAt": "2026-12-30T07:30:16.000+08:00"
+      },
+      {
+        "title": "2026年度字词 为何指向“人工智能”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
+        "publishedAt": "2026-12-30T07:29:41.000+08:00"
+      },
+      {
         "title": "国家高等教育智慧教育平台2.0正式发布",
         "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
         "publishedAt": "2026-12-30T07:26:22.000+08:00"
-      },
-      {
-        "title": "第三届中国记协新闻道德委员会成立",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756959.shtml",
-        "publishedAt": "2026-12-30T07:20:18.000+08:00"
-      },
-      {
-        "title": "12月30日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-30/10756958.shtml",
-        "publishedAt": "2026-12-30T06:59:51.000+08:00"
-      },
-      {
-        "title": "冬季血压别降得太狠 脑梗复发或与“降过头”有关",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10756957.shtml",
-        "publishedAt": "2026-12-30T06:47:58.000+08:00"
-      },
-      {
-        "title": "中方在安理会强烈谴责美国军事打击古巴",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
-        "publishedAt": "2026-12-30T06:38:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T07:31:08.546+08:00",
+    "fetchedAt": "2026-12-30T07:41:18.810+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T07:31:09.298+08:00",
+      "fetchedAt": "2026-12-30T07:41:19.557+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T07:31:09.301+08:00",
+      "fetchedAt": "2026-12-30T07:41:19.560+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T07:31:09.310+08:00",
+      "fetchedAt": "2026-12-30T07:41:19.571+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T07:31:09.310+08:00",
+      "fetchedAt": "2026-12-30T07:41:19.571+08:00",
       "error": "未启用",
       "disabled": true
     }
