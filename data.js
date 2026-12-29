@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T11:19:55.622+08:00",
+  "updatedAt": "2026-12-29T11:30:07.851+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.6,
-    "feelsLikeC": 8.6,
-    "humidity": 42,
-    "windKph": 5.1,
+    "tempC": 12,
+    "feelsLikeC": 9.1,
+    "humidity": 40,
+    "windKph": 5.4,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T11:19:55.622+08:00",
+    "observedAt": "2026-12-29T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T11:30:07.851+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【中新画报】2026，年度流行词照进现实",
-        "url": "http://www.chinanews.com.cn/shipin/2026/12-29/news1079217.shtml",
-        "publishedAt": "2026-12-29T11:09:55.000+08:00"
+        "title": "超级工厂助力中国绿色能源装备丰富全球供给",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756394.shtml",
+        "publishedAt": "2026-12-29T11:25:53.000+08:00"
       },
       {
-        "title": "这3个“睡大觉”误区，小心让你越睡越累",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756458.shtml",
-        "publishedAt": "2026-12-29T11:02:49.000+08:00"
+        "title": "雪山脚下，同住一个“家”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756474.shtml",
+        "publishedAt": "2026-12-29T11:25:15.000+08:00"
       },
       {
-        "title": "同饮一江水，命运紧相连：澜湄合作的10年答卷",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756438.shtml",
-        "publishedAt": "2026-12-29T11:01:23.000+08:00"
+        "title": "智能穿戴消费升温，南昌如何抢占新赛道？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756473.shtml",
+        "publishedAt": "2026-12-29T11:24:23.000+08:00"
       },
       {
-        "title": "重庆沙坪坝张治中旧居获民革中央命名民革党史教育基地",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756457.shtml",
-        "publishedAt": "2026-12-29T10:59:37.000+08:00"
+        "title": "中国-东盟人工智能教育合作迎新窗口期",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756469.shtml",
+        "publishedAt": "2026-12-29T11:23:39.000+08:00"
       },
       {
-        "title": "退烧后又发热，不一定是流感“反复”，专家提醒",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756456.shtml",
-        "publishedAt": "2026-12-29T10:55:47.000+08:00"
+        "title": "传承优秀传统文化 涵养优良家风家教——民进吉林省直工委举办“开明家庭教育指导”专题报告会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756471.shtml",
+        "publishedAt": "2026-12-29T11:23:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T11:19:53.165+08:00",
+    "fetchedAt": "2026-12-29T11:30:04.867+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T11:19:53.862+08:00",
+      "fetchedAt": "2026-12-29T11:30:05.636+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T11:19:53.865+08:00",
+      "fetchedAt": "2026-12-29T11:30:05.639+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T11:19:53.876+08:00",
+      "fetchedAt": "2026-12-29T11:30:05.650+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T11:19:53.876+08:00",
+      "fetchedAt": "2026-12-29T11:30:05.650+08:00",
       "error": "未启用",
       "disabled": true
     }
