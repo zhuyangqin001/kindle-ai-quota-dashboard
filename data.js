@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T16:15:06.433+08:00",
+  "updatedAt": "2026-12-29T16:25:16.538+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-29T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T16:15:06.434+08:00",
+    "fetchedAt": "2026-12-29T16:25:16.538+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级，主打动态真彩",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756631.shtml",
-        "publishedAt": "2026-12-29T16:10:13.000+08:00"
+        "title": "《欢迎来龙餐馆》印尼热映 华裔观众：吃中餐时会想起这部电影",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-29/10756649.shtml",
+        "publishedAt": "2026-12-29T16:21:08.000+08:00"
       },
       {
-        "title": "2027年全国新年登高健身大会即将启幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756642.shtml",
-        "publishedAt": "2026-12-29T16:09:57.000+08:00"
+        "title": "海峡零距离｜台胞的回家路，今年更“短”了",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756560.shtml",
+        "publishedAt": "2026-12-29T16:20:29.000+08:00"
       },
       {
-        "title": "2027年资产怎么配置？宁波银行策略会：先守住确定性，再谈收益弹性",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756620.shtml",
-        "publishedAt": "2026-12-29T16:08:37.000+08:00"
+        "title": "辽宁公安深入推进“平安护航”专项行动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756647.shtml",
+        "publishedAt": "2026-12-29T16:17:33.000+08:00"
       },
       {
-        "title": "高安市举办党外代表人士培训班",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756632.shtml",
-        "publishedAt": "2026-12-29T16:07:41.000+08:00"
+        "title": "广东省首条山岭重丘区高速公路改扩建项目贯通",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756648.shtml",
+        "publishedAt": "2026-12-29T16:17:29.000+08:00"
       },
       {
-        "title": "“同心Token”解锁中……看党外人士如何赋能AI产业发展",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756628.shtml",
-        "publishedAt": "2026-12-29T16:07:19.000+08:00"
+        "title": "江西生产安全事故起数较前三年同期下降28.77%",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756645.shtml",
+        "publishedAt": "2026-12-29T16:14:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T16:15:04.266+08:00",
+    "fetchedAt": "2026-12-29T16:25:14.185+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T16:15:05.042+08:00",
+      "fetchedAt": "2026-12-29T16:25:14.948+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T16:15:05.045+08:00",
+      "fetchedAt": "2026-12-29T16:25:14.951+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T16:15:05.055+08:00",
+      "fetchedAt": "2026-12-29T16:25:14.963+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T16:15:05.055+08:00",
+      "fetchedAt": "2026-12-29T16:25:14.964+08:00",
       "error": "未启用",
       "disabled": true
     }
