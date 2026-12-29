@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T20:09:13.590+08:00",
+  "updatedAt": "2026-12-29T20:19:23.676+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.7,
-    "feelsLikeC": 4.1,
-    "humidity": 72,
-    "windKph": 5.4,
+    "tempC": 6.8,
+    "feelsLikeC": 4,
+    "humidity": 69,
+    "windKph": 5.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T20:09:13.591+08:00",
+    "observedAt": "2026-12-29T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T20:19:23.676+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多国冰雕艺术家齐聚哈尔滨 雕琢冰雪艺术盛宴",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756840.shtml",
+        "publishedAt": "2026-12-29T20:12:06.000+08:00"
+      },
+      {
+        "title": "山西高平非遗彩灯绽放北大校园",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756838.shtml",
+        "publishedAt": "2026-12-29T20:08:56.000+08:00"
+      },
       {
         "title": "福州助力台资企业增资扩产、拓内销市场",
         "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756807.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国六部门：延续并优化实施财政金融协同促内需政策",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756805.shtml",
         "publishedAt": "2026-12-29T20:05:32.000+08:00"
-      },
-      {
-        "title": "福建海警位金门附近海域依法开展常态执法巡查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756814.shtml",
-        "publishedAt": "2026-12-29T19:57:43.000+08:00"
-      },
-      {
-        "title": "四川电网12项迎峰度冬重点工程全部进入试运行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756834.shtml",
-        "publishedAt": "2026-12-29T19:56:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T20:09:11.635+08:00",
+    "fetchedAt": "2026-12-29T20:19:21.319+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T20:09:12.224+08:00",
+      "fetchedAt": "2026-12-29T20:19:21.865+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T20:09:12.227+08:00",
+      "fetchedAt": "2026-12-29T20:19:21.869+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:09:12.236+08:00",
+      "fetchedAt": "2026-12-29T20:19:21.879+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:09:12.236+08:00",
+      "fetchedAt": "2026-12-29T20:19:21.880+08:00",
       "error": "未启用",
       "disabled": true
     }
