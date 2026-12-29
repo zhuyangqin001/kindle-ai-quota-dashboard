@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T07:41:21.050+08:00",
+  "updatedAt": "2026-12-30T07:51:31.056+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.9,
-    "feelsLikeC": 1.4,
-    "humidity": 74,
-    "windKph": 2.2,
+    "tempC": 4.3,
+    "feelsLikeC": 1.8,
+    "humidity": 72,
+    "windKph": 2.3,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T07:41:21.050+08:00",
+    "observedAt": "2026-12-30T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T07:51:31.056+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "香港飞鹅山塌坡夺命案，工人被活埋当场死亡，17人被捕",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10756965.shtml",
-        "publishedAt": "2026-12-30T07:38:15.000+08:00"
+        "title": "元旦要冻透，雨雪冻雨冰粒落区看这里→",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756971.shtml",
+        "publishedAt": "2026-12-30T07:47:56.000+08:00"
       },
       {
-        "title": "2027年“国补”政策来了！买哪些消费品有补贴？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml",
-        "publishedAt": "2026-12-30T07:34:27.000+08:00"
+        "title": "普京与古巴国家主席通话：俄方坚定支持古巴政府和人民",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756970.shtml",
+        "publishedAt": "2026-12-30T07:47:28.000+08:00"
       },
       {
-        "title": "联合国安理会举行古巴局势紧急公开会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215207.shtml",
-        "publishedAt": "2026-12-30T07:30:16.000+08:00"
+        "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml",
+        "publishedAt": "2026-12-30T07:46:24.000+08:00"
       },
       {
-        "title": "2026年度字词 为何指向“人工智能”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
-        "publishedAt": "2026-12-30T07:29:41.000+08:00"
+        "title": "今明天北京有大风降温天气 今夜部分地区或现弱降雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml",
+        "publishedAt": "2026-12-30T07:43:29.000+08:00"
       },
       {
-        "title": "国家高等教育智慧教育平台2.0正式发布",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
-        "publishedAt": "2026-12-30T07:26:22.000+08:00"
+        "title": "人这一辈子，一定要去一趟悦己的海口！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756967.shtml",
+        "publishedAt": "2026-12-30T07:43:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T07:41:18.810+08:00",
+    "fetchedAt": "2026-12-30T07:51:28.710+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T07:41:19.557+08:00",
+      "fetchedAt": "2026-12-30T07:51:29.468+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T07:41:19.560+08:00",
+      "fetchedAt": "2026-12-30T07:51:29.471+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T07:41:19.571+08:00",
+      "fetchedAt": "2026-12-30T07:51:29.482+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T07:41:19.571+08:00",
+      "fetchedAt": "2026-12-30T07:51:29.483+08:00",
       "error": "未启用",
       "disabled": true
     }
