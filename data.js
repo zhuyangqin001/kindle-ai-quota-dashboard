@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T16:55:48.060+08:00",
+  "updatedAt": "2026-12-29T17:05:59.040+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13,
-    "feelsLikeC": 10.6,
-    "humidity": 44,
-    "windKph": 3,
+    "tempC": 12.4,
+    "feelsLikeC": 10.1,
+    "humidity": 48,
+    "windKph": 2.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T16:55:48.060+08:00",
+    "observedAt": "2026-12-29T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T17:05:59.041+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "这一年，那些令人感动的“重逢”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756677.shtml",
-        "publishedAt": "2026-12-29T16:50:23.000+08:00"
+        "title": "广西以科技创新深化澜湄务实合作",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756718.shtml",
+        "publishedAt": "2026-12-29T17:01:04.000+08:00"
       },
       {
-        "title": "焦点访谈｜从实验室到生产线 中国科技创新跑出加速度",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756672.shtml",
-        "publishedAt": "2026-12-29T16:47:25.000+08:00"
+        "title": "海南省委原常委、秘书长倪强受贿案一审宣判",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756721.shtml",
+        "publishedAt": "2026-12-29T17:01:02.000+08:00"
       },
       {
-        "title": "把“炉子”烧旺 把“特长”用活——民盟甘肃省金昌市委会激发基层组织履职活力纪实",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756698.shtml",
-        "publishedAt": "2026-12-29T16:46:19.000+08:00"
+        "title": "九三学社社员程维明谈履职：要沉到基层提管用之策",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756717.shtml",
+        "publishedAt": "2026-12-29T17:00:06.000+08:00"
       },
       {
-        "title": "广东省内海关保税LNG监管加注量占全国总量超三成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756692.shtml",
-        "publishedAt": "2026-12-29T16:43:59.000+08:00"
+        "title": "天津新春消费嘉年华将推出超千场活动 30余家商场跨年夜延时营业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756716.shtml",
+        "publishedAt": "2026-12-29T16:59:38.000+08:00"
       },
       {
-        "title": "参政为公履职尽责 实干为民笃行不倦——九三学社甘肃省委会主题教育工作亮点撷英",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756691.shtml",
-        "publishedAt": "2026-12-29T16:43:11.000+08:00"
+        "title": "“秦皇岛造”高端装备扬帆出海 产品远销多国",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756715.shtml",
+        "publishedAt": "2026-12-29T16:59:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T16:55:45.789+08:00",
+    "fetchedAt": "2026-12-29T17:05:56.533+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T16:55:46.537+08:00",
+      "fetchedAt": "2026-12-29T17:05:57.305+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T16:55:46.540+08:00",
+      "fetchedAt": "2026-12-29T17:05:57.308+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T16:55:46.550+08:00",
+      "fetchedAt": "2026-12-29T17:05:57.318+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T16:55:46.551+08:00",
+      "fetchedAt": "2026-12-29T17:05:57.318+08:00",
       "error": "未启用",
       "disabled": true
     }
