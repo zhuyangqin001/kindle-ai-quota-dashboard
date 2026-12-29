@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T19:08:07.250+08:00",
+  "updatedAt": "2026-12-29T19:18:18.732+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
-    "feelsLikeC": 5.4,
-    "humidity": 65,
+    "tempC": 7.7,
+    "feelsLikeC": 5,
+    "humidity": 67,
     "windKph": 6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T19:08:07.250+08:00",
+    "observedAt": "2026-12-29T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T19:18:18.732+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "专访照诚法师：千年古刹文化远航 拓宽对外交流“朋友圈”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756782.shtml",
+        "publishedAt": "2026-12-29T19:11:34.000+08:00"
+      },
+      {
+        "title": "中共一大纪念馆今年接待外国游客超20万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756779.shtml",
+        "publishedAt": "2026-12-29T19:10:50.000+08:00"
+      },
+      {
+        "title": "中国旅行平台年度榜单：入境游持续高增长 上海位列榜首",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756780.shtml",
+        "publishedAt": "2026-12-29T19:10:44.000+08:00"
+      },
+      {
+        "title": "45个单抗类药品集采拟中选 患者何时能用上？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756788.shtml",
+        "publishedAt": "2026-12-29T19:07:52.000+08:00"
+      },
+      {
         "title": "2027年“两新”政策“上新”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756771.shtml",
         "publishedAt": "2026-12-29T18:50:19.000+08:00"
-      },
-      {
-        "title": "一组照片、一管粉末、一份假情报……美国对外动武的借口，有多离谱？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756769.shtml",
-        "publishedAt": "2026-12-29T18:49:13.000+08:00"
-      },
-      {
-        "title": "中国电信完成全球首次面向6G的每秒50Gb前传光模块试验",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756759.shtml",
-        "publishedAt": "2026-12-29T18:47:13.000+08:00"
-      },
-      {
-        "title": "2026年中国航天发射次数达99次 创历史新高",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756760.shtml",
-        "publishedAt": "2026-12-29T18:46:11.000+08:00"
-      },
-      {
-        "title": "杨秀玲任北京市副市长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756762.shtml",
-        "publishedAt": "2026-12-29T18:44:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T19:08:04.566+08:00",
+    "fetchedAt": "2026-12-29T19:18:15.789+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T19:08:05.317+08:00",
+      "fetchedAt": "2026-12-29T19:18:16.554+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T19:08:05.321+08:00",
+      "fetchedAt": "2026-12-29T19:18:16.558+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T19:08:05.331+08:00",
+      "fetchedAt": "2026-12-29T19:18:16.568+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T19:08:05.331+08:00",
+      "fetchedAt": "2026-12-29T19:18:16.568+08:00",
       "error": "未启用",
       "disabled": true
     }
