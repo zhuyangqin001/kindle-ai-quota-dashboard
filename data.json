@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T20:49:57.500+08:00",
+  "updatedAt": "2026-12-29T21:00:10.283+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.1,
-    "feelsLikeC": 3.5,
-    "humidity": 73,
-    "windKph": 4.3,
+    "tempC": 5.8,
+    "feelsLikeC": 3.4,
+    "humidity": 74,
+    "windKph": 3.7,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-29T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T20:49:57.500+08:00",
+    "observedAt": "2026-12-29T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T21:00:10.283+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国务院报告：2025年全国公立医院卫生人员总数达717万人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756849.shtml",
-        "publishedAt": "2026-12-29T20:45:40.000+08:00"
+        "title": "高市早苗遭日本政界批评：对美国依附到是非不分的地步",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756870.shtml",
+        "publishedAt": "2026-12-29T20:54:27.000+08:00"
       },
       {
-        "title": "2027年中国“两新”政策“上新” 突出精准化精细化要求",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
-        "publishedAt": "2026-12-29T20:45:08.000+08:00"
+        "title": "中哈合建哈萨克斯坦最大光储项目举行并网仪式",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756861.shtml",
+        "publishedAt": "2026-12-29T20:50:12.000+08:00"
       },
       {
-        "title": "中央广播电视总台《2027年春节联欢晚会》四地分会场发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756847.shtml",
-        "publishedAt": "2026-12-29T20:44:52.000+08:00"
+        "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756837.shtml",
+        "publishedAt": "2026-12-29T20:49:38.000+08:00"
       },
       {
-        "title": "中国软件强认证纳入国际标准 原创密码成果破解全球身份认证困局",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756845.shtml",
-        "publishedAt": "2026-12-29T20:44:44.000+08:00"
+        "title": "“人生的赛道不止一条”：6位世赛获奖选手共话技能成才",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756858.shtml",
+        "publishedAt": "2026-12-29T20:48:40.000+08:00"
       },
       {
-        "title": "西安市港澳台侨人士及归国留学人员迎新年联谊会举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756863.shtml",
-        "publishedAt": "2026-12-29T20:44:22.000+08:00"
+        "title": "台湾歌手吴克群再赴贵阳卖菜：村民把他当自家人",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756854.shtml",
+        "publishedAt": "2026-12-29T20:48:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T20:49:55.012+08:00",
+    "fetchedAt": "2026-12-29T21:00:07.856+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-29T20:49:55.772+08:00",
+      "fetchedAt": "2026-12-29T21:00:08.526+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T20:49:55.775+08:00",
+      "fetchedAt": "2026-12-29T21:00:08.529+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:49:55.784+08:00",
+      "fetchedAt": "2026-12-29T21:00:08.538+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T20:49:55.784+08:00",
+      "fetchedAt": "2026-12-29T21:00:08.539+08:00",
       "error": "未启用",
       "disabled": true
     }
