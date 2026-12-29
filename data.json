@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T01:35:13.057+08:00",
+  "updatedAt": "2026-12-30T01:45:23.313+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.1,
-    "feelsLikeC": 1.8,
-    "humidity": 80,
-    "windKph": 2.2,
+    "tempC": 4,
+    "feelsLikeC": 1.7,
+    "humidity": 81,
+    "windKph": 2.3,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T01:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T01:35:13.057+08:00",
+    "observedAt": "2026-12-30T01:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T01:45:23.314+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "这样的“保险”很有风险！警惕几类骗局→",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml",
+        "publishedAt": "2026-12-30T01:40:01.000+08:00"
+      },
+      {
+        "title": "美国AI公司Anthropic遭全球开发者社区抵制",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml",
+        "publishedAt": "2026-12-30T01:36:50.000+08:00"
+      },
       {
         "title": "隔了150公里，斗了67年：美国古巴这对老冤家，怎么又到了悬崖边？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml",
@@ -33,19 +43,9 @@
         "title": "“好好吃饭”！饭碗里的新变化：吃饱、吃好、吃放心",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756950.shtml",
         "publishedAt": "2026-12-30T00:38:41.000+08:00"
-      },
-      {
-        "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
-        "publishedAt": "2026-12-30T00:35:55.000+08:00"
-      },
-      {
-        "title": "细节里有温度 2026我们这样走过",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756948.shtml",
-        "publishedAt": "2026-12-30T00:34:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T01:35:10.036+08:00",
+    "fetchedAt": "2026-12-30T01:45:20.980+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T01:35:10.821+08:00",
+      "fetchedAt": "2026-12-30T01:45:21.713+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T01:35:10.825+08:00",
+      "fetchedAt": "2026-12-30T01:45:21.717+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T01:35:10.836+08:00",
+      "fetchedAt": "2026-12-30T01:45:21.727+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T01:35:10.836+08:00",
+      "fetchedAt": "2026-12-30T01:45:21.728+08:00",
       "error": "未启用",
       "disabled": true
     }
