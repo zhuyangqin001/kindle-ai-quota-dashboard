@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:04:44.214+08:00",
+  "updatedAt": "2026-12-30T11:14:54.278+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-30T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T11:04:44.214+08:00",
+    "fetchedAt": "2026-12-30T11:14:54.278+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办回应武汉台南航线停飞10年后复航",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757080.shtml",
-        "publishedAt": "2026-12-30T10:58:40.000+08:00"
+        "title": "西藏资本市场举行合规廉洁文化知识竞赛活动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757101.shtml",
+        "publishedAt": "2026-12-30T11:09:04.000+08:00"
       },
       {
-        "title": "2027年面向港澳台招收研究生工作将于近期启动 国台办介绍情况",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-30/10757093.shtml",
-        "publishedAt": "2026-12-30T10:55:43.000+08:00"
+        "title": "国台办回应特朗普表态称台湾属中国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757106.shtml",
+        "publishedAt": "2026-12-30T11:08:50.000+08:00"
       },
       {
-        "title": "国台办重申制度不同非两岸统一障碍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757092.shtml",
-        "publishedAt": "2026-12-30T10:54:35.000+08:00"
+        "title": "国台办警告日本停止在台海煽风点火",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757105.shtml",
+        "publishedAt": "2026-12-30T11:07:28.000+08:00"
       },
       {
-        "title": "国家发改委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml",
-        "publishedAt": "2026-12-30T10:51:31.000+08:00"
+        "title": "专家：2027年“两新”政策重在精准提效",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757100.shtml",
+        "publishedAt": "2026-12-30T11:06:26.000+08:00"
       },
       {
-        "title": "去墨脱奔赴“冬日暖阳”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757055.shtml",
-        "publishedAt": "2026-12-30T10:50:29.000+08:00"
+        "title": "印尼海丝学院举办2027级学生开学典礼",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757098.shtml",
+        "publishedAt": "2026-12-30T11:05:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T11:04:41.637+08:00",
+    "fetchedAt": "2026-12-30T11:14:52.122+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T11:04:42.410+08:00",
+      "fetchedAt": "2026-12-30T11:14:52.886+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-06T11:04:43.000+08:00"
+          "resetAt": "2027-01-06T11:14:54.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T11:04:42.413+08:00",
+      "fetchedAt": "2026-12-30T11:14:52.889+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T11:04:42.419+08:00",
+      "fetchedAt": "2026-12-30T11:14:52.897+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T11:04:42.419+08:00",
+      "fetchedAt": "2026-12-30T11:14:52.898+08:00",
       "error": "未启用",
       "disabled": true
     }
