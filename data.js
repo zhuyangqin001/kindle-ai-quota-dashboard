@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T13:57:41.036+08:00",
+  "updatedAt": "2026-12-30T14:07:51.331+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.9,
-    "feelsLikeC": 15,
+    "tempC": 17.1,
+    "feelsLikeC": 15.2,
     "humidity": 44,
-    "windKph": 3.2,
+    "windKph": 3.5,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T13:57:41.036+08:00",
+    "observedAt": "2026-12-30T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T14:07:51.331+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "南宁数字贸易创新发展大会引发热烈反响",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757212.shtml",
+        "publishedAt": "2026-12-30T13:58:53.000+08:00"
+      },
       {
         "title": "专家为南宁数字贸易创新发展“划重点”",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757207.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国台办：大陆在台湾岛以东海域专项执法是正义之举",
         "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757135.shtml",
         "publishedAt": "2026-12-30T13:41:40.000+08:00"
-      },
-      {
-        "title": "源头防范“幽灵店铺”！平台经济领域强制性国标发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757196.shtml",
-        "publishedAt": "2026-12-30T13:39:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T13:57:39.084+08:00",
+    "fetchedAt": "2026-12-30T14:07:48.846+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T13:57:39.621+08:00",
+      "fetchedAt": "2026-12-30T14:07:49.598+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-06T13:57:40.000+08:00"
+          "resetAt": "2027-01-06T14:07:50.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:57:39.623+08:00",
+      "fetchedAt": "2026-12-30T14:07:49.601+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T13:57:39.628+08:00",
+      "fetchedAt": "2026-12-30T14:07:49.611+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T13:57:39.629+08:00",
+      "fetchedAt": "2026-12-30T14:07:49.611+08:00",
       "error": "未启用",
       "disabled": true
     }
