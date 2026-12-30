@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T22:26:51.951+08:00",
+  "updatedAt": "2026-12-30T22:37:03.545+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 11.6,
-    "feelsLikeC": 10.5,
+    "feelsLikeC": 10.6,
     "humidity": 76,
-    "windKph": 3.2,
-    "windDir": "东风",
+    "windKph": 2.7,
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T22:26:51.951+08:00",
+    "observedAt": "2026-12-30T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T22:37:03.545+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "当非遗“住”进千年书院 “非遗在校园”系列活动在岳麓书院启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757574.shtml",
-        "publishedAt": "2026-12-30T22:11:26.000+08:00"
+        "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757591.shtml",
+        "publishedAt": "2026-12-30T22:32:41.000+08:00"
       },
       {
-        "title": "陕西召开全省侨务工作会议",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757577.shtml",
-        "publishedAt": "2026-12-30T22:10:08.000+08:00"
+        "title": "“五羊献瑞”生肖文创在京亮相",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757587.shtml",
+        "publishedAt": "2026-12-30T22:31:05.000+08:00"
       },
       {
-        "title": "新年戏曲晚会在京举行 习近平等出席观看",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757573.shtml",
-        "publishedAt": "2026-12-30T22:09:06.000+08:00"
+        "title": "香港金管局发布刊物协助金融业加强网络防卫韧性",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757585.shtml",
+        "publishedAt": "2026-12-30T22:30:25.000+08:00"
       },
       {
-        "title": "2026年广东省职工职业技能大赛带动超23万人参赛",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757576.shtml",
-        "publishedAt": "2026-12-30T22:08:36.000+08:00"
+        "title": "少年志｜我们的足球梦",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757551.shtml",
+        "publishedAt": "2026-12-30T22:30:11.000+08:00"
       },
       {
-        "title": "两家国有资本运营公司：坚定看好中国资本市场发展前景",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757572.shtml",
-        "publishedAt": "2026-12-30T22:01:25.000+08:00"
+        "title": "时习之丨重温习近平主席新年贺词，句句暖心!",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757550.shtml",
+        "publishedAt": "2026-12-30T22:29:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T22:26:48.976+08:00",
+    "fetchedAt": "2026-12-30T22:37:00.904+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T22:26:49.748+08:00",
+      "fetchedAt": "2026-12-30T22:37:01.685+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T22:26:49.752+08:00",
+      "fetchedAt": "2026-12-30T22:37:01.688+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T22:26:49.763+08:00",
+      "fetchedAt": "2026-12-30T22:37:01.698+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T22:26:49.763+08:00",
+      "fetchedAt": "2026-12-30T22:37:01.698+08:00",
       "error": "未启用",
       "disabled": true
     }
