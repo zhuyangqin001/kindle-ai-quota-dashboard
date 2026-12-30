@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T18:32:31.266+08:00",
+  "updatedAt": "2026-12-30T18:42:42.684+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-30T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T18:32:31.266+08:00",
+    "fetchedAt": "2026-12-30T18:42:42.684+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "吴克群协助护送抗日老兵骨灰返乡遭嘲讽 国台办回应",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757428.shtml",
+        "publishedAt": "2026-12-30T18:32:28.000+08:00"
+      },
       {
         "title": "第19届全国3D大赛多元探索 展现数智时代创新成果",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757431.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "天津市量子科技产业联盟成立 量子密码服务平台同步发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757424.shtml",
         "publishedAt": "2026-12-30T18:18:21.000+08:00"
-      },
-      {
-        "title": "2026年全国人大常委会预算工委推动各类财政预算事项依法备案",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757422.shtml",
-        "publishedAt": "2026-12-30T18:15:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T18:32:28.977+08:00",
+    "fetchedAt": "2026-12-30T18:42:39.155+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T18:32:29.742+08:00",
+      "fetchedAt": "2026-12-30T18:42:39.916+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T18:32:29.745+08:00",
+      "fetchedAt": "2026-12-30T18:42:39.919+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T18:32:29.756+08:00",
+      "fetchedAt": "2026-12-30T18:42:39.930+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T18:32:29.756+08:00",
+      "fetchedAt": "2026-12-30T18:42:39.931+08:00",
       "error": "未启用",
       "disabled": true
     }
