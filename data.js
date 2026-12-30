@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T12:36:17.304+08:00",
+  "updatedAt": "2026-12-30T12:46:27.926+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15.5,
-    "feelsLikeC": 14.1,
-    "humidity": 44,
-    "windKph": 1.3,
+    "tempC": 15.9,
+    "feelsLikeC": 14.4,
+    "humidity": 43,
+    "windKph": 1.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T12:36:17.304+08:00",
+    "observedAt": "2026-12-30T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T12:46:27.926+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+        "publishedAt": "2026-12-30T12:37:10.000+08:00"
+      },
+      {
+        "title": "日本4445种食品饮料计划涨价 物价走高引发民众对高市不满",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757167.shtml",
+        "publishedAt": "2026-12-30T12:32:24.000+08:00"
+      },
       {
         "title": "公安锅盔师：一炉酥香飞楚地 万家烟火系营生",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757166.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "打造城市美学新空间 南京MOMA艺术街区对外开放",
         "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757134.shtml",
         "publishedAt": "2026-12-30T12:12:58.000+08:00"
-      },
-      {
-        "title": "乐启新程 2027辽宁省新年音乐会在沈阳上演",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757162.shtml",
-        "publishedAt": "2026-12-30T12:12:00.000+08:00"
-      },
-      {
-        "title": "福建泉州：游客沉浸式体验闽南文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757131.shtml",
-        "publishedAt": "2026-12-30T12:11:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T12:36:15.061+08:00",
+    "fetchedAt": "2026-12-30T12:46:25.642+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T12:36:15.846+08:00",
+      "fetchedAt": "2026-12-30T12:46:26.430+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-06T12:36:17.000+08:00"
+          "resetAt": "2027-01-06T12:46:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T12:36:15.849+08:00",
+      "fetchedAt": "2026-12-30T12:46:26.434+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T12:36:15.860+08:00",
+      "fetchedAt": "2026-12-30T12:46:26.445+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T12:36:15.861+08:00",
+      "fetchedAt": "2026-12-30T12:46:26.445+08:00",
       "error": "未启用",
       "disabled": true
     }
