@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T06:35:26.287+08:00",
+  "updatedAt": "2026-12-31T06:45:36.387+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.5,
-    "feelsLikeC": 8.1,
-    "humidity": 67,
-    "windKph": 7.4,
+    "tempC": 10.4,
+    "feelsLikeC": 8,
+    "humidity": 66,
+    "windKph": 7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T06:35:26.287+08:00",
+    "observedAt": "2026-12-31T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T06:45:36.387+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "CBA常规赛：迪亚洛绝平三分球助山西加时赢下“卡位战”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757625.shtml",
+        "publishedAt": "2026-12-31T06:43:22.000+08:00"
+      },
+      {
+        "title": "欧盟《反森林砍伐条例》正式实施",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
+        "publishedAt": "2026-12-31T06:33:22.000+08:00"
+      },
       {
         "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
         "publishedAt": "2026-12-31T00:09:11.000+08:00"
-      },
-      {
-        "title": "App生成个人年度报告会否泄露隐私？背后是怎样的互动策略？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757620.shtml",
-        "publishedAt": "2026-12-31T00:02:45.000+08:00"
-      },
-      {
-        "title": "元旦高速不免费 三个短时出行高峰要注意→",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757619.shtml",
-        "publishedAt": "2026-12-31T00:02:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T06:35:23.696+08:00",
+    "fetchedAt": "2026-12-31T06:45:34.058+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T06:35:24.474+08:00",
+      "fetchedAt": "2026-12-31T06:45:34.826+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T06:35:24.477+08:00",
+      "fetchedAt": "2026-12-31T06:45:34.829+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T06:35:24.488+08:00",
+      "fetchedAt": "2026-12-31T06:45:34.840+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T06:35:24.488+08:00",
+      "fetchedAt": "2026-12-31T06:45:34.840+08:00",
       "error": "未启用",
       "disabled": true
     }
