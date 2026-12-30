@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:48:23.584+08:00",
+  "updatedAt": "2026-12-30T23:58:34.933+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-30T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T23:48:23.584+08:00",
+    "fetchedAt": "2026-12-30T23:58:34.933+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "乌官员称乌俄预计1月7日再交换被俘人员",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
+        "publishedAt": "2026-12-30T23:49:26.000+08:00"
+      },
       {
         "title": "厄尔尼诺致菲律宾农业损失逾110亿比索",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
@@ -38,14 +43,9 @@
         "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
         "publishedAt": "2026-12-30T23:20:28.000+08:00"
-      },
-      {
-        "title": "潮起香江启新程——2026年香港书写由治及兴新答卷",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757615.shtml",
-        "publishedAt": "2026-12-30T23:18:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T23:48:21.080+08:00",
+    "fetchedAt": "2026-12-30T23:58:32.689+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T23:48:21.735+08:00",
+      "fetchedAt": "2026-12-30T23:58:33.288+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T23:48:21.738+08:00",
+      "fetchedAt": "2026-12-30T23:58:33.290+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T23:48:21.750+08:00",
+      "fetchedAt": "2026-12-30T23:58:33.295+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T23:48:21.751+08:00",
+      "fetchedAt": "2026-12-30T23:58:33.295+08:00",
       "error": "未启用",
       "disabled": true
     }
