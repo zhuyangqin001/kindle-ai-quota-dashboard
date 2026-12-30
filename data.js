@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T07:26:17.199+08:00",
+  "updatedAt": "2026-12-31T07:36:27.586+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.3,
-    "feelsLikeC": 8,
+    "feelsLikeC": 8.1,
     "humidity": 65,
-    "windKph": 6,
+    "windKph": 5.5,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T07:26:17.199+08:00",
+    "observedAt": "2026-12-31T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T07:36:27.586+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冬季买保暖衣必看！分清各类 “绒” 不花冤枉钱",
+        "url": "https://www.chinanews.com.cn/life/2026/12-31/10757637.shtml",
+        "publishedAt": "2026-12-31T07:26:51.000+08:00"
+      },
       {
         "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757635.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "寒潮+大风双预警！部分地区降温将超18℃",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
         "publishedAt": "2026-12-31T07:14:50.000+08:00"
-      },
-      {
-        "title": "12月31日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-31/10757631.shtml",
-        "publishedAt": "2026-12-31T07:04:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T07:26:15.036+08:00",
+    "fetchedAt": "2026-12-31T07:36:25.186+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T07:26:15.771+08:00",
+      "fetchedAt": "2026-12-31T07:36:25.963+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T07:26:15.775+08:00",
+      "fetchedAt": "2026-12-31T07:36:25.967+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T07:26:15.783+08:00",
+      "fetchedAt": "2026-12-31T07:36:25.977+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T07:26:15.783+08:00",
+      "fetchedAt": "2026-12-31T07:36:25.978+08:00",
       "error": "未启用",
       "disabled": true
     }
