@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T14:28:13.415+08:00",
+  "updatedAt": "2026-12-30T14:38:24.820+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 17.2,
-    "feelsLikeC": 15.4,
-    "humidity": 44,
-    "windKph": 3.9,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 17.6,
+    "feelsLikeC": 15.6,
+    "humidity": 47,
+    "windKph": 7,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T14:28:13.415+08:00",
+    "observedAt": "2026-12-30T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T14:38:24.820+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国地震科学实验场红河断裂科学钻探工程主孔顺利钻达3000米",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757222.shtml",
-        "publishedAt": "2026-12-30T14:19:04.000+08:00"
+        "title": "武汉沉湖湿地：十万飞羽至 人鸟两相安",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml",
+        "publishedAt": "2026-12-30T14:34:03.000+08:00"
       },
       {
-        "title": "日本青森县突发4.9级地震 多地有震感",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757221.shtml",
-        "publishedAt": "2026-12-30T14:14:42.000+08:00"
+        "title": "助企纾困聚力共富 杭州市工商联多维度促进“两个健康”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757227.shtml",
+        "publishedAt": "2026-12-30T14:33:25.000+08:00"
       },
       {
-        "title": "福建泉州：科研院所市场化产业化改革焕发新活力",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757216.shtml",
-        "publishedAt": "2026-12-30T14:14:26.000+08:00"
+        "title": "直播间悲惨故事可能是剧本！“卖惨式”直播带货套路曝光",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757230.shtml",
+        "publishedAt": "2026-12-30T14:32:19.000+08:00"
       },
       {
-        "title": "报告：“十四五”时期中国卫生健康资金投入力度持续加大",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757219.shtml",
-        "publishedAt": "2026-12-30T14:12:38.000+08:00"
+        "title": "SpaceX拟部署605颗卫星打造“月链”地月通信网络，马斯克发声",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757228.shtml",
+        "publishedAt": "2026-12-30T14:27:39.000+08:00"
       },
       {
-        "title": "（年终特稿）天津成工业机器人“练兵场” “上岗”全球工厂",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757213.shtml",
-        "publishedAt": "2026-12-30T14:07:50.000+08:00"
+        "title": "民革河北中山书画院召开2027年度工作谋划座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757225.shtml",
+        "publishedAt": "2026-12-30T14:26:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T14:28:10.813+08:00",
+    "fetchedAt": "2026-12-30T14:38:22.480+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T14:28:11.601+08:00",
+      "fetchedAt": "2026-12-30T14:38:23.255+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-06T14:28:12.000+08:00"
+          "resetAt": "2027-01-06T14:38:24.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T14:28:11.605+08:00",
+      "fetchedAt": "2026-12-30T14:38:23.259+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T14:28:11.614+08:00",
+      "fetchedAt": "2026-12-30T14:38:23.270+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T14:28:11.615+08:00",
+      "fetchedAt": "2026-12-30T14:38:23.271+08:00",
       "error": "未启用",
       "disabled": true
     }
