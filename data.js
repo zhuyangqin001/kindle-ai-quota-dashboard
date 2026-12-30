@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T19:23:26.932+08:00",
+  "updatedAt": "2026-12-30T19:33:37.999+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.3,
-    "feelsLikeC": 11,
-    "humidity": 71,
-    "windKph": 3.9,
+    "tempC": 12.2,
+    "feelsLikeC": 10.8,
+    "humidity": 72,
+    "windKph": 4.3,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T19:23:26.932+08:00",
+    "observedAt": "2026-12-30T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T19:33:37.999+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "市场监管总局发布4项食品补充检验方法",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757447.shtml",
-        "publishedAt": "2026-12-30T19:15:45.000+08:00"
+        "title": "【好评中国】一年99次里的中国“问天”精气神",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757457.shtml",
+        "publishedAt": "2026-12-30T19:26:40.000+08:00"
       },
       {
-        "title": "将台湾种植的中草药改名“台草药”？国台办：荒唐可笑",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757441.shtml",
-        "publishedAt": "2026-12-30T19:10:33.000+08:00"
+        "title": "中国支付清算协会回应黑客借AI攻击：企业端财务系统遭零星攻击",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757449.shtml",
+        "publishedAt": "2026-12-30T19:25:56.000+08:00"
       },
       {
-        "title": "福建省委原常委、省纪委原书记魏晓奎被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757440.shtml",
-        "publishedAt": "2026-12-30T19:09:18.000+08:00"
+        "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757451.shtml",
+        "publishedAt": "2026-12-30T19:25:16.000+08:00"
       },
       {
-        "title": "2027年元旦假期进出京客流总量料近千万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757437.shtml",
-        "publishedAt": "2026-12-30T19:08:34.000+08:00"
+        "title": "国铁广州局元旦假期预计送客1230万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757450.shtml",
+        "publishedAt": "2026-12-30T19:25:12.000+08:00"
       },
       {
-        "title": "【好评中国·新角色】田埂上的“新”答卷",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757443.shtml",
-        "publishedAt": "2026-12-30T19:05:42.000+08:00"
+        "title": "好评中国丨一组岁末数据，读懂大国稳健向上之势",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757456.shtml",
+        "publishedAt": "2026-12-30T19:24:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T19:23:24.667+08:00",
+    "fetchedAt": "2026-12-30T19:33:35.004+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T19:23:25.366+08:00",
+      "fetchedAt": "2026-12-30T19:33:35.721+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T19:23:25.369+08:00",
+      "fetchedAt": "2026-12-30T19:33:35.724+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T19:23:25.379+08:00",
+      "fetchedAt": "2026-12-30T19:33:35.733+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T19:23:25.379+08:00",
+      "fetchedAt": "2026-12-30T19:33:35.734+08:00",
       "error": "未启用",
       "disabled": true
     }
