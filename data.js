@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T09:12:50.553+08:00",
+  "updatedAt": "2026-12-30T09:23:00.486+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.5,
-    "feelsLikeC": 5.4,
-    "humidity": 64,
-    "windKph": 1.3,
+    "tempC": 8.2,
+    "feelsLikeC": 6.1,
+    "humidity": 62,
+    "windKph": 1.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T09:12:50.553+08:00",
+    "observedAt": "2026-12-30T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T09:23:00.486+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "毒性强、无特效药！有这三个特征千万别吃",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757002.shtml",
+        "publishedAt": "2026-12-30T09:15:49.000+08:00"
+      },
+      {
+        "title": "2027年1月新规来了",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756999.shtml",
+        "publishedAt": "2026-12-30T09:14:35.000+08:00"
+      },
+      {
+        "title": "明后天寒潮影响多地 出行注意防风保暖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756997.shtml",
+        "publishedAt": "2026-12-30T09:10:41.000+08:00"
+      },
+      {
+        "title": "血管堵不堵，看脸和腿就能发现！这6个症状，千万别忽视→",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10756994.shtml",
+        "publishedAt": "2026-12-30T09:07:29.000+08:00"
+      },
+      {
         "title": "“地算”不如“天算”？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756993.shtml",
         "publishedAt": "2026-12-30T09:04:11.000+08:00"
-      },
-      {
-        "title": "【这个城市有点潮】河北藁城：“中国宫灯第一村”以一抹中国红，照见万家迎新",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215209.shtml",
-        "publishedAt": "2026-12-30T09:01:14.000+08:00"
-      },
-      {
-        "title": "特朗普称鲁比奥正与古巴代表谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
-        "publishedAt": "2026-12-30T08:53:46.000+08:00"
-      },
-      {
-        "title": "2027年1月起，这些新规将影响你我生活！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756988.shtml",
-        "publishedAt": "2026-12-30T08:44:59.000+08:00"
-      },
-      {
-        "title": "河南新野通报在编教师吃空饷：涉事教师被解聘 两校长被立案",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756985.shtml",
-        "publishedAt": "2026-12-30T08:42:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T09:12:48.416+08:00",
+    "fetchedAt": "2026-12-30T09:22:58.327+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T09:12:49.181+08:00",
+      "fetchedAt": "2026-12-30T09:22:59.068+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T09:12:49.184+08:00",
+      "fetchedAt": "2026-12-30T09:22:59.071+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T09:12:49.195+08:00",
+      "fetchedAt": "2026-12-30T09:22:59.081+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T09:12:49.196+08:00",
+      "fetchedAt": "2026-12-30T09:22:59.082+08:00",
       "error": "未启用",
       "disabled": true
     }
