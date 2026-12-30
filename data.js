@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T07:36:27.586+08:00",
+  "updatedAt": "2026-12-31T07:46:38.421+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 10.3,
     "feelsLikeC": 8.1,
     "humidity": 65,
-    "windKph": 5.5,
+    "windKph": 5.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T07:36:27.586+08:00",
+    "observedAt": "2026-12-31T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T07:46:38.421+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml",
+        "publishedAt": "2026-12-31T07:39:32.000+08:00"
+      },
+      {
+        "title": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215285.shtml",
+        "publishedAt": "2026-12-31T07:39:02.000+08:00"
+      },
+      {
+        "title": "学会这样呼吸，睡眠质量都悄悄变好了！但3类人不适合",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-31/10757639.shtml",
+        "publishedAt": "2026-12-31T07:34:23.000+08:00"
+      },
+      {
+        "title": "金饰克价一天降20元 这类产品销量大增",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+        "publishedAt": "2026-12-31T07:30:45.000+08:00"
+      },
+      {
         "title": "冬季买保暖衣必看！分清各类 “绒” 不花冤枉钱",
         "url": "https://www.chinanews.com.cn/life/2026/12-31/10757637.shtml",
         "publishedAt": "2026-12-31T07:26:51.000+08:00"
-      },
-      {
-        "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757635.shtml",
-        "publishedAt": "2026-12-31T07:23:51.000+08:00"
-      },
-      {
-        "title": "受大雾影响 海南海口“三港”已停运",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757634.shtml",
-        "publishedAt": "2026-12-31T07:22:15.000+08:00"
-      },
-      {
-        "title": "以旧换新、贷款贴息，2027如何实施？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
-        "publishedAt": "2026-12-31T07:17:46.000+08:00"
-      },
-      {
-        "title": "寒潮+大风双预警！部分地区降温将超18℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
-        "publishedAt": "2026-12-31T07:14:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T07:36:25.186+08:00",
+    "fetchedAt": "2026-12-31T07:46:35.822+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T07:36:25.963+08:00",
+      "fetchedAt": "2026-12-31T07:46:36.568+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T07:36:25.967+08:00",
+      "fetchedAt": "2026-12-31T07:46:36.571+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T07:36:25.977+08:00",
+      "fetchedAt": "2026-12-31T07:46:36.582+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T07:36:25.978+08:00",
+      "fetchedAt": "2026-12-31T07:46:36.582+08:00",
       "error": "未启用",
       "disabled": true
     }
