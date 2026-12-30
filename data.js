@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T18:12:10.583+08:00",
+  "updatedAt": "2026-12-30T18:22:21.030+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.9,
-    "feelsLikeC": 12.9,
-    "humidity": 64,
-    "windKph": 2,
+    "tempC": 13.5,
+    "feelsLikeC": 12.4,
+    "humidity": 65,
+    "windKph": 2.3,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T18:12:10.583+08:00",
+    "observedAt": "2026-12-30T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T18:22:21.030+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "同心聚合力 蝶变暖民心 ——统一战线打造赫章罗家坝“同心街区”侧记",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757416.shtml",
-        "publishedAt": "2026-12-30T18:01:44.000+08:00"
+        "title": "2026年全国人大常委会预算工委推动各类财政预算事项依法备案",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757422.shtml",
+        "publishedAt": "2026-12-30T18:15:33.000+08:00"
       },
       {
-        "title": "广东将受新冷空气影响 部分山区将出现冰（霜）冻",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757417.shtml",
-        "publishedAt": "2026-12-30T17:59:48.000+08:00"
+        "title": "广州地铁运营里程达814公里 426座车站遍布全城各区域",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757421.shtml",
+        "publishedAt": "2026-12-30T18:14:03.000+08:00"
       },
       {
-        "title": "郑州航空港区成立AI多媒体OPC产业联盟 千部AI短剧订单落地",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757418.shtml",
-        "publishedAt": "2026-12-30T17:59:00.000+08:00"
+        "title": "不只有煤和草原：内蒙古部署2027年经济工作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757423.shtml",
+        "publishedAt": "2026-12-30T18:12:27.000+08:00"
       },
       {
-        "title": "上海东站站本体主体结构基本建成 计划2027年7月建成投运",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757415.shtml",
-        "publishedAt": "2026-12-30T17:57:28.000+08:00"
+        "title": "中国国家卫健委：全国超九成县能够提供心理门诊服务",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757420.shtml",
+        "publishedAt": "2026-12-30T18:11:07.000+08:00"
       },
       {
-        "title": "美国AI开始“烧书” 谁在向知识“逃单”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757413.shtml",
-        "publishedAt": "2026-12-30T17:56:54.000+08:00"
+        "title": "山西：以高效能监管保障药品高水平安全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757419.shtml",
+        "publishedAt": "2026-12-30T18:10:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T18:12:08.256+08:00",
+    "fetchedAt": "2026-12-30T18:22:18.857+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T18:12:09.001+08:00",
+      "fetchedAt": "2026-12-30T18:22:19.619+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-06T17:58:52.000+08:00"
+          "resetAt": "2027-01-06T17:58:51.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T18:12:09.004+08:00",
+      "fetchedAt": "2026-12-30T18:22:19.622+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T18:12:09.014+08:00",
+      "fetchedAt": "2026-12-30T18:22:19.632+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T18:12:09.015+08:00",
+      "fetchedAt": "2026-12-30T18:22:19.633+08:00",
       "error": "未启用",
       "disabled": true
     }
