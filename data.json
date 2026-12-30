@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T10:54:33.869+08:00",
+  "updatedAt": "2026-12-30T11:04:44.214+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.4,
-    "feelsLikeC": 10.5,
-    "humidity": 49,
-    "windKph": 0.7,
+    "tempC": 13,
+    "feelsLikeC": 11.1,
+    "humidity": 48,
+    "windKph": 0.5,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T10:54:33.869+08:00",
+    "observedAt": "2026-12-30T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T11:04:44.214+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月全国降水量为1961年以来历史同期最多 气温略偏低",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757079.shtml",
-        "publishedAt": "2026-12-30T10:48:05.000+08:00"
+        "title": "国台办回应武汉台南航线停飞10年后复航",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757080.shtml",
+        "publishedAt": "2026-12-30T10:58:40.000+08:00"
       },
       {
-        "title": "大国外交2026｜多边主义",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757057.shtml",
-        "publishedAt": "2026-12-30T10:43:41.000+08:00"
+        "title": "2027年面向港澳台招收研究生工作将于近期启动 国台办介绍情况",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-30/10757093.shtml",
+        "publishedAt": "2026-12-30T10:55:43.000+08:00"
       },
       {
-        "title": "拾光纪·2027年“是党和国家政治生活中的重要一年”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757056.shtml",
-        "publishedAt": "2026-12-30T10:43:09.000+08:00"
+        "title": "国台办重申制度不同非两岸统一障碍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757092.shtml",
+        "publishedAt": "2026-12-30T10:54:35.000+08:00"
       },
       {
-        "title": "巴西总统卢拉与古巴国家主席通电话，声援古巴人民",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757066.shtml",
-        "publishedAt": "2026-12-30T10:41:55.000+08:00"
+        "title": "国家发改委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml",
+        "publishedAt": "2026-12-30T10:51:31.000+08:00"
       },
       {
-        "title": "暖意安居 甘肃会宁地震受灾群众生活秩序逐渐恢复",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757051.shtml",
-        "publishedAt": "2026-12-30T10:40:45.000+08:00"
+        "title": "去墨脱奔赴“冬日暖阳”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757055.shtml",
+        "publishedAt": "2026-12-30T10:50:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T10:54:31.535+08:00",
+    "fetchedAt": "2026-12-30T11:04:41.637+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T10:54:32.294+08:00",
+      "fetchedAt": "2026-12-30T11:04:42.410+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-06T10:54:33.000+08:00"
+          "resetAt": "2027-01-06T11:04:43.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T10:54:32.297+08:00",
+      "fetchedAt": "2026-12-30T11:04:42.413+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T10:54:32.307+08:00",
+      "fetchedAt": "2026-12-30T11:04:42.419+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T10:54:32.307+08:00",
+      "fetchedAt": "2026-12-30T11:04:42.419+08:00",
       "error": "未启用",
       "disabled": true
     }
