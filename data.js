@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T09:02:40.685+08:00",
+  "updatedAt": "2026-12-30T09:12:50.553+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-30T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T09:02:40.685+08:00",
+    "fetchedAt": "2026-12-30T09:12:50.553+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“地算”不如“天算”？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756993.shtml",
+        "publishedAt": "2026-12-30T09:04:11.000+08:00"
+      },
+      {
+        "title": "【这个城市有点潮】河北藁城：“中国宫灯第一村”以一抹中国红，照见万家迎新",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215209.shtml",
+        "publishedAt": "2026-12-30T09:01:14.000+08:00"
+      },
       {
         "title": "特朗普称鲁比奥正与古巴代表谈判",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "河南新野通报在编教师吃空饷：涉事教师被解聘 两校长被立案",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756985.shtml",
         "publishedAt": "2026-12-30T08:42:43.000+08:00"
-      },
-      {
-        "title": "AI电子产品有何新特征？如何跨过“尝鲜期”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756987.shtml",
-        "publishedAt": "2026-12-30T08:41:55.000+08:00"
-      },
-      {
-        "title": "31日起寒潮影响我国中东部大部地区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756984.shtml",
-        "publishedAt": "2026-12-30T08:40:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T09:02:38.539+08:00",
+    "fetchedAt": "2026-12-30T09:12:48.416+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T09:02:39.283+08:00",
+      "fetchedAt": "2026-12-30T09:12:49.181+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T08:03:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T09:02:39.286+08:00",
+      "fetchedAt": "2026-12-30T09:12:49.184+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T09:02:39.296+08:00",
+      "fetchedAt": "2026-12-30T09:12:49.195+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T09:02:39.297+08:00",
+      "fetchedAt": "2026-12-30T09:12:49.196+08:00",
       "error": "未启用",
       "disabled": true
     }
