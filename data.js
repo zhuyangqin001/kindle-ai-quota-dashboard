@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T20:34:44.584+08:00",
+  "updatedAt": "2026-12-30T20:44:55.638+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-30T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T20:34:44.584+08:00",
+    "fetchedAt": "2026-12-30T20:44:55.638+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "医养结合进社区 老百姓在家门口就能得到靠谱诊疗",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757521.shtml",
+        "publishedAt": "2026-12-30T20:39:52.000+08:00"
+      },
+      {
+        "title": "（年终特稿）一件快递里的中国经济动能之变",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757513.shtml",
+        "publishedAt": "2026-12-30T20:28:51.000+08:00"
+      },
       {
         "title": "专家：慢病人群需警惕带状疱疹 早防是关键",
         "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757511.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "古柏旁的新路：新高速对古蜀道的“近而不进”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757509.shtml",
         "publishedAt": "2026-12-30T20:16:15.000+08:00"
-      },
-      {
-        "title": "海南57项户籍业务实现“全省通办”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757504.shtml",
-        "publishedAt": "2026-12-30T20:15:43.000+08:00"
-      },
-      {
-        "title": "海南20款App违法违规收集使用个人信息被责令限期整改",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757505.shtml",
-        "publishedAt": "2026-12-30T20:14:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T20:34:42.235+08:00",
+    "fetchedAt": "2026-12-30T20:44:53.183+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T20:34:43.017+08:00",
+      "fetchedAt": "2026-12-30T20:44:53.926+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T20:34:43.019+08:00",
+      "fetchedAt": "2026-12-30T20:44:53.930+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T20:34:43.026+08:00",
+      "fetchedAt": "2026-12-30T20:44:53.940+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T20:34:43.026+08:00",
+      "fetchedAt": "2026-12-30T20:44:53.941+08:00",
       "error": "未启用",
       "disabled": true
     }
