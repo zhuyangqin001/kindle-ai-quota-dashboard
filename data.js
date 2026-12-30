@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T11:25:04.275+08:00",
+  "updatedAt": "2026-12-30T11:35:15.018+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 13.5,
-    "feelsLikeC": 11.8,
-    "humidity": 47,
-    "windKph": 0.4,
-    "windDir": "东风",
+    "tempC": 13.9,
+    "feelsLikeC": 12.4,
+    "humidity": 46,
+    "windKph": 0.2,
+    "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T11:25:04.275+08:00",
+    "observedAt": "2026-12-30T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T11:35:15.018+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "典籍古法邂逅浙江羊肉 浙旅院生肖宴“祥羊开泰”上新",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757118.shtml",
+        "publishedAt": "2026-12-30T11:23:13.000+08:00"
+      },
+      {
+        "title": "攻克多年难题 我国自主软件强认证技术纳入国际标准",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757127.shtml",
+        "publishedAt": "2026-12-30T11:22:29.000+08:00"
+      },
+      {
+        "title": "“斯宝兼美：三国至隋唐宝玉石器”展在杭启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757117.shtml",
+        "publishedAt": "2026-12-30T11:21:01.000+08:00"
+      },
+      {
+        "title": "全年行情大反转，金价或创2013年以来最大年度跌幅！明年黄金怎么走？最新判断来了",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-30/10757122.shtml",
+        "publishedAt": "2026-12-30T11:20:49.000+08:00"
+      },
+      {
         "title": "长沙2027年GDP预期增速3.5%左右",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757119.shtml",
         "publishedAt": "2026-12-30T11:19:41.000+08:00"
-      },
-      {
-        "title": "甘肃近两年省内有感或破坏性地震均实现震后6秒内预警",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757113.shtml",
-        "publishedAt": "2026-12-30T11:17:49.000+08:00"
-      },
-      {
-        "title": "“青鸟”妄称台北铺红路面替解放军指路 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757121.shtml",
-        "publishedAt": "2026-12-30T11:16:51.000+08:00"
-      },
-      {
-        "title": "2027元旦天气地图：全国大部以晴为主 跨年寒潮来袭多地寒冷开场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757120.shtml",
-        "publishedAt": "2026-12-30T11:15:55.000+08:00"
-      },
-      {
-        "title": "国台办发言人朱凤莲用闽南话客家话送2027新年祝福",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757115.shtml",
-        "publishedAt": "2026-12-30T11:13:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T11:25:02.211+08:00",
+    "fetchedAt": "2026-12-30T11:35:12.743+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T11:25:02.854+08:00",
+      "fetchedAt": "2026-12-30T11:35:13.485+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-06T11:25:04.000+08:00"
+          "resetAt": "2027-01-06T11:35:14.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T11:25:02.857+08:00",
+      "fetchedAt": "2026-12-30T11:35:13.488+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T11:25:02.869+08:00",
+      "fetchedAt": "2026-12-30T11:35:13.499+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T11:25:02.869+08:00",
+      "fetchedAt": "2026-12-30T11:35:13.499+08:00",
       "error": "未启用",
       "disabled": true
     }
