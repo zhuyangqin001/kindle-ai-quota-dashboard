@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T23:28:01.635+08:00",
+  "updatedAt": "2026-12-30T23:38:12.184+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.6,
-    "feelsLikeC": 10.7,
+    "tempC": 11.7,
+    "feelsLikeC": 10.9,
     "humidity": 76,
-    "windKph": 1.9,
-    "windDir": "北风",
+    "windKph": 1,
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T23:28:01.635+08:00",
+    "observedAt": "2026-12-30T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T23:38:12.184+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "厄尔尼诺致菲律宾农业损失逾110亿比索",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
+        "publishedAt": "2026-12-30T23:28:41.000+08:00"
+      },
+      {
+        "title": "东西问丨中外专家论道“文明的力量”",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-30/10757599.shtml",
+        "publishedAt": "2026-12-30T23:26:13.000+08:00"
+      },
       {
         "title": "新年将至 多地年宵花热销 监管护航安心购",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
@@ -33,19 +43,9 @@
         "title": "潮起香江启新程——2026年香港书写由治及兴新答卷",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757615.shtml",
         "publishedAt": "2026-12-30T23:18:26.000+08:00"
-      },
-      {
-        "title": "应对气候变化 中国以务实行动引领全球绿色转型发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757614.shtml",
-        "publishedAt": "2026-12-30T23:15:32.000+08:00"
-      },
-      {
-        "title": "景德镇宋元青白瓷展在北京开幕 431件（套）展品诠释“唯我青白”",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215281.shtml",
-        "publishedAt": "2026-12-30T23:15:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T23:27:57.920+08:00",
+    "fetchedAt": "2026-12-30T23:38:09.676+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T23:27:58.670+08:00",
+      "fetchedAt": "2026-12-30T23:38:10.456+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T23:27:58.674+08:00",
+      "fetchedAt": "2026-12-30T23:38:10.459+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T23:27:58.684+08:00",
+      "fetchedAt": "2026-12-30T23:38:10.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T23:27:58.684+08:00",
+      "fetchedAt": "2026-12-30T23:38:10.470+08:00",
       "error": "未启用",
       "disabled": true
     }
