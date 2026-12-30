@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T19:13:16.589+08:00",
+  "updatedAt": "2026-12-30T19:23:26.932+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.5,
-    "feelsLikeC": 11.2,
-    "humidity": 70,
-    "windKph": 3.5,
+    "tempC": 12.3,
+    "feelsLikeC": 11,
+    "humidity": 71,
+    "windKph": 3.9,
     "windDir": "东风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-30T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T19:13:16.589+08:00",
+    "observedAt": "2026-12-30T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T19:23:26.932+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "市场监管总局发布4项食品补充检验方法",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757447.shtml",
+        "publishedAt": "2026-12-30T19:15:45.000+08:00"
+      },
       {
         "title": "将台湾种植的中草药改名“台草药”？国台办：荒唐可笑",
         "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757441.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "【好评中国·新角色】田埂上的“新”答卷",
         "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757443.shtml",
         "publishedAt": "2026-12-30T19:05:42.000+08:00"
-      },
-      {
-        "title": "长三角铁路2027年寒假学生票预售期外预约服务上线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757442.shtml",
-        "publishedAt": "2026-12-30T19:00:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T19:13:13.926+08:00",
+    "fetchedAt": "2026-12-30T19:23:24.667+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T19:13:14.611+08:00",
+      "fetchedAt": "2026-12-30T19:23:25.366+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T19:13:14.614+08:00",
+      "fetchedAt": "2026-12-30T19:23:25.369+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T19:13:14.624+08:00",
+      "fetchedAt": "2026-12-30T19:23:25.379+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T19:13:14.625+08:00",
+      "fetchedAt": "2026-12-30T19:23:25.379+08:00",
       "error": "未启用",
       "disabled": true
     }
