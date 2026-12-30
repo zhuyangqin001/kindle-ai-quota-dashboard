@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:16:40.400+08:00",
+  "updatedAt": "2026-12-30T22:26:51.951+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-30T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T22:16:40.401+08:00",
+    "fetchedAt": "2026-12-30T22:26:51.951+08:00",
     "error": null
   },
   "news": {
@@ -22,7 +22,7 @@
       {
         "title": "当非遗“住”进千年书院 “非遗在校园”系列活动在岳麓书院启幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757574.shtml",
-        "publishedAt": "2026-12-30T22:11:10.000+08:00"
+        "publishedAt": "2026-12-30T22:11:26.000+08:00"
       },
       {
         "title": "陕西召开全省侨务工作会议",
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-30T22:01:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T22:16:37.302+08:00",
+    "fetchedAt": "2026-12-30T22:26:48.976+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-30T22:16:38.067+08:00",
+      "fetchedAt": "2026-12-30T22:26:49.748+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T22:16:38.069+08:00",
+      "fetchedAt": "2026-12-30T22:26:49.752+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T22:16:38.076+08:00",
+      "fetchedAt": "2026-12-30T22:26:49.763+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T22:16:38.077+08:00",
+      "fetchedAt": "2026-12-30T22:26:49.763+08:00",
       "error": "未启用",
       "disabled": true
     }
