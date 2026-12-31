@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T15:34:53.706+08:00",
+  "updatedAt": "2026-12-31T15:45:05.267+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.5,
+    "tempC": 12.6,
     "feelsLikeC": 9.4,
     "humidity": 50,
-    "windKph": 9.8,
+    "windKph": 9.6,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T15:34:53.706+08:00",
+    "observedAt": "2026-12-31T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T15:45:05.268+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第二艘国产大型邮轮搭载近4800名宾客赴香港跨年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757947.shtml",
-        "publishedAt": "2026-12-31T15:30:51.000+08:00"
+        "title": "国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757975.shtml",
+        "publishedAt": "2026-12-31T15:41:48.000+08:00"
       },
       {
-        "title": "南昌红谷滩算力券开放申领 企业最高可获50万元支持",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757945.shtml",
-        "publishedAt": "2026-12-31T15:30:49.000+08:00"
+        "title": "湖北巴东土店子：青瓦泥墙焕新颜 烟火气里见和美",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757969.shtml",
+        "publishedAt": "2026-12-31T15:40:20.000+08:00"
       },
       {
-        "title": "红果连起同心路——潞江坝咖啡采摘季里的同心账",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757941.shtml",
-        "publishedAt": "2026-12-31T15:29:53.000+08:00"
+        "title": "四川：铁路成都车站元旦假期预计发送旅客209.2万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757970.shtml",
+        "publishedAt": "2026-12-31T15:40:16.000+08:00"
       },
       {
-        "title": "吉林“乌拉满族过大年”启幕 百年老街上演热闹年俗",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757939.shtml",
-        "publishedAt": "2026-12-31T15:28:37.000+08:00"
+        "title": "120余位雕塑家用作品在京展开“理念与方法”的对话",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757968.shtml",
+        "publishedAt": "2026-12-31T15:39:02.000+08:00"
       },
       {
-        "title": "中方：人工智能不是少数国家和企业的专属",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757957.shtml",
-        "publishedAt": "2026-12-31T15:28:25.000+08:00"
+        "title": "江西原创文学IP转化平台首次正式推介 已促成9个文学IP转化",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757967.shtml",
+        "publishedAt": "2026-12-31T15:38:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T15:34:50.775+08:00",
+    "fetchedAt": "2026-12-31T15:45:02.667+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T15:34:51.503+08:00",
+      "fetchedAt": "2026-12-31T15:45:03.417+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T15:34:51.506+08:00",
+      "fetchedAt": "2026-12-31T15:45:03.420+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T15:34:51.516+08:00",
+      "fetchedAt": "2026-12-31T15:45:03.431+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T15:34:51.517+08:00",
+      "fetchedAt": "2026-12-31T15:45:03.431+08:00",
       "error": "未启用",
       "disabled": true
     }
