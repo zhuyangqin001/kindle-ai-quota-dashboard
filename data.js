@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T08:47:41.813+08:00",
+  "updatedAt": "2026-12-31T08:57:52.564+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.6,
-    "feelsLikeC": 8.1,
-    "humidity": 62,
-    "windKph": 6.4,
+    "tempC": 10.3,
+    "feelsLikeC": 7.6,
+    "humidity": 63,
+    "windKph": 7.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T08:47:41.814+08:00",
+    "fetchedAt": "2026-12-31T08:57:52.564+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "伊朗最高领袖穆杰塔巴罕见照片密集曝光；特朗普被曝正考虑重启对伊大规模军事打击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757662.shtml",
-        "publishedAt": "2026-12-31T08:42:58.000+08:00"
+        "title": "在App年度报告里“看见”自己 支付账单是受访青年必看“年度报告”首选",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757667.shtml",
+        "publishedAt": "2026-12-31T08:52:44.000+08:00"
       },
       {
-        "title": "跨年寒潮发力！未来三天中东部迎明显降温 南方阴雨天气频繁",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757656.shtml",
-        "publishedAt": "2026-12-31T08:29:27.000+08:00"
+        "title": "2026年三季度我国外债延续总体平稳态势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757666.shtml",
+        "publishedAt": "2026-12-31T08:52:26.000+08:00"
       },
       {
-        "title": "人民币跨境支付系统在莱索托启动",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757655.shtml",
-        "publishedAt": "2026-12-31T08:26:17.000+08:00"
+        "title": "因“AI转型、岗位消亡”被辞退，法院怎么判？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757664.shtml",
+        "publishedAt": "2026-12-31T08:46:48.000+08:00"
       },
       {
-        "title": "俄国防部：新年期间特别军事行动全线临时停火",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757654.shtml",
-        "publishedAt": "2026-12-31T08:25:45.000+08:00"
+        "title": "专家：中医药科学化要用数据说话",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-31/10757660.shtml",
+        "publishedAt": "2026-12-31T08:46:12.000+08:00"
       },
       {
-        "title": "全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757653.shtml",
-        "publishedAt": "2026-12-31T08:24:59.000+08:00"
+        "title": "金正恩发表施政演说：2027年要更加重视发展同中国的关系",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757663.shtml",
+        "publishedAt": "2026-12-31T08:44:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T08:47:39.134+08:00",
+    "fetchedAt": "2026-12-31T08:57:50.114+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T08:47:39.917+08:00",
+      "fetchedAt": "2026-12-31T08:57:50.869+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T08:47:39.921+08:00",
+      "fetchedAt": "2026-12-31T08:57:50.872+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T08:47:39.931+08:00",
+      "fetchedAt": "2026-12-31T08:57:50.881+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T08:47:39.932+08:00",
+      "fetchedAt": "2026-12-31T08:57:50.881+08:00",
       "error": "未启用",
       "disabled": true
     }
