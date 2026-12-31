@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T19:49:40.423+08:00",
+  "updatedAt": "2026-12-31T19:59:51.895+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T19:49:40.423+08:00",
+    "fetchedAt": "2026-12-31T19:59:51.895+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "国家主席习近平发表二〇二七年新年贺词",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215344.shtml",
+        "publishedAt": "2026-12-31T19:55:31.000+08:00"
+      },
+      {
+        "title": "十四届全国人大常委会第二十六次会议在京闭幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758110.shtml",
+        "publishedAt": "2026-12-31T19:46:27.000+08:00"
+      },
+      {
+        "title": "中国出台金融法 推动金融高质量发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758124.shtml",
+        "publishedAt": "2026-12-31T19:45:57.000+08:00"
+      },
+      {
+        "title": "受权发布丨中华人民共和国主席令（第九十四号）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758143.shtml",
+        "publishedAt": "2026-12-31T19:44:19.000+08:00"
+      },
+      {
         "title": "受权发布丨中华人民共和国主席令（第九十三号）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758142.shtml",
         "publishedAt": "2026-12-31T19:43:45.000+08:00"
-      },
-      {
-        "title": "受权发布丨中华人民共和国主席令（第九十二号）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758139.shtml",
-        "publishedAt": "2026-12-31T19:43:13.000+08:00"
-      },
-      {
-        "title": "直播：四海同迎崭新岁 接力共赴2027",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-31/10758137.shtml",
-        "publishedAt": "2026-12-31T19:29:40.000+08:00"
-      },
-      {
-        "title": "新冷空气影响广东 粤北市县将有5℃以下低温天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758126.shtml",
-        "publishedAt": "2026-12-31T19:29:12.000+08:00"
-      },
-      {
-        "title": "中国男足公布2027年第一期集训名单",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758123.shtml",
-        "publishedAt": "2026-12-31T19:28:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T19:49:37.959+08:00",
+    "fetchedAt": "2026-12-31T19:59:49.176+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T19:49:38.610+08:00",
+      "fetchedAt": "2026-12-31T19:59:49.902+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T19:49:38.613+08:00",
+      "fetchedAt": "2026-12-31T19:59:49.905+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T19:49:38.622+08:00",
+      "fetchedAt": "2026-12-31T19:59:49.913+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T19:49:38.623+08:00",
+      "fetchedAt": "2026-12-31T19:59:49.914+08:00",
       "error": "未启用",
       "disabled": true
     }
