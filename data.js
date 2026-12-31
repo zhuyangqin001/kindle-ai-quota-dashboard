@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T12:51:54.220+08:00",
+  "updatedAt": "2026-12-31T13:02:04.814+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.7,
-    "feelsLikeC": 9,
-    "humidity": 52,
-    "windKph": 6.2,
-    "windDir": "西北风",
+    "tempC": 11.8,
+    "feelsLikeC": 9.2,
+    "humidity": 51,
+    "windKph": 5.9,
+    "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T12:51:54.220+08:00",
+    "observedAt": "2026-12-31T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T13:02:04.814+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本宫崎县拟设外国人“监视员”？ 民众猛批：赤裸裸的歧视",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757832.shtml",
+        "publishedAt": "2026-12-31T12:48:51.000+08:00"
+      },
+      {
+        "title": "2026年12月中国制造业PMI升至49.5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757828.shtml",
+        "publishedAt": "2026-12-31T12:46:29.000+08:00"
+      },
       {
         "title": "寒潮登场！全国跨年夜穿衣指数地图出炉，外出该如何穿衣？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757830.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国造船业延续全球领跑态势 2026年中国船都有哪些“惊喜”？先睹为快↓",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757827.shtml",
         "publishedAt": "2026-12-31T12:20:27.000+08:00"
-      },
-      {
-        "title": "元旦假期全国水路预计发送旅客225万人次 城市游海岛游成热门之选",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757826.shtml",
-        "publishedAt": "2026-12-31T12:14:21.000+08:00"
-      },
-      {
-        "title": "医保钱包2.0共济近38亿元 代缴居民医保费超267万人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757825.shtml",
-        "publishedAt": "2026-12-31T12:09:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T12:51:51.578+08:00",
+    "fetchedAt": "2026-12-31T13:02:02.070+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T12:51:52.360+08:00",
+      "fetchedAt": "2026-12-31T13:02:02.846+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T12:51:52.363+08:00",
+      "fetchedAt": "2026-12-31T13:02:02.849+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T12:51:52.374+08:00",
+      "fetchedAt": "2026-12-31T13:02:02.860+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T12:51:52.374+08:00",
+      "fetchedAt": "2026-12-31T13:02:02.860+08:00",
       "error": "未启用",
       "disabled": true
     }
