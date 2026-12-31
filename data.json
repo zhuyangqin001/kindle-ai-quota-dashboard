@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:17:52.258+08:00",
+  "updatedAt": "2026-12-31T18:28:06.340+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T18:17:52.258+08:00",
+    "fetchedAt": "2026-12-31T18:28:06.340+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从闲置院落到产业车间 湖南安仁激活乡村产业新空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758072.shtml",
-        "publishedAt": "2026-12-31T18:12:54.000+08:00"
+        "title": "封关一年，越来越多港澳资源汇聚海南自贸港",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758088.shtml",
+        "publishedAt": "2026-12-31T18:22:58.000+08:00"
       },
       {
-        "title": "先进制造业凭何勇攀高峰 湖南奋斗者讲述自主创新路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758070.shtml",
-        "publishedAt": "2026-12-31T18:12:25.000+08:00"
+        "title": "述评：“中国味”如何圈粉“世界胃”",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-31/10758089.shtml",
+        "publishedAt": "2026-12-31T18:21:54.000+08:00"
       },
       {
-        "title": "“和你在北京” 300多场精彩活动将点亮京城新春",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758068.shtml",
-        "publishedAt": "2026-12-31T18:12:07.000+08:00"
+        "title": "长三角铁路2027年元旦假期运输启动 多地迎首波出行高峰",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758087.shtml",
+        "publishedAt": "2026-12-31T18:21:36.000+08:00"
       },
       {
-        "title": "川滇交界西昭高速2027年元旦零时通车试运行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758071.shtml",
-        "publishedAt": "2026-12-31T18:11:55.000+08:00"
+        "title": "证监会就证券公司衍生品交易业务管理规定公开征求意见",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758090.shtml",
+        "publishedAt": "2026-12-31T18:21:18.000+08:00"
       },
       {
-        "title": "广州北部供水能力提升30万立方米/日 增强民生用水保障",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758069.shtml",
-        "publishedAt": "2026-12-31T18:11:33.000+08:00"
+        "title": "中越边境云南老卡通道今年出入境人员突破11万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758091.shtml",
+        "publishedAt": "2026-12-31T18:21:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T18:17:49.367+08:00",
+    "fetchedAt": "2026-12-31T18:28:02.575+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T18:17:50.357+08:00",
+      "fetchedAt": "2026-12-31T18:28:03.733+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T18:17:50.358+08:00",
+      "fetchedAt": "2026-12-31T18:28:03.738+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T18:17:50.386+08:00",
+      "fetchedAt": "2026-12-31T18:28:03.748+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T18:17:50.386+08:00",
+      "fetchedAt": "2026-12-31T18:28:03.748+08:00",
       "error": "未启用",
       "disabled": true
     }
