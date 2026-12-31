@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T20:20:13.611+08:00",
+  "updatedAt": "2026-12-31T20:30:24.603+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.8,
-    "feelsLikeC": 4.5,
+    "feelsLikeC": 4.3,
     "humidity": 69,
-    "windKph": 10.8,
+    "windKph": 11.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T20:20:13.612+08:00",
+    "observedAt": "2026-12-31T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T20:30:24.603+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "好评中国｜2026步履铿锵，2027逐梦新程",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-31/10758171.shtml",
-        "publishedAt": "2026-12-31T20:07:53.000+08:00"
+        "title": "好评中国丨田埂上的2026：耕耘希望田野 厚植民生情怀",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-31/10758191.shtml",
+        "publishedAt": "2026-12-31T20:24:22.000+08:00"
       },
       {
-        "title": "受权发布丨中华人民共和国主席令（第九十五号）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758161.shtml",
-        "publishedAt": "2026-12-31T20:00:14.000+08:00"
+        "title": "“文艺赋美”在杭州：艺术贴近大众 文化温润生活",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10758120.shtml",
+        "publishedAt": "2026-12-31T20:23:38.000+08:00"
       },
       {
-        "title": "受权发布丨中华人民共和国主席令（第九十六号）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758162.shtml",
-        "publishedAt": "2026-12-31T19:59:44.000+08:00"
+        "title": "广州南沙：以规则衔接探路粤港澳制度融合",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758181.shtml",
+        "publishedAt": "2026-12-31T20:21:06.000+08:00"
       },
       {
-        "title": "李强主持召开国务院常务会议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758163.shtml",
-        "publishedAt": "2026-12-31T19:59:30.000+08:00"
+        "title": "（年终特稿）2026，中国以高质量立法护航“十五五”开局",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758180.shtml",
+        "publishedAt": "2026-12-31T20:21:00.000+08:00"
       },
       {
-        "title": "国家主席习近平发表二〇二七年新年贺词",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215344.shtml",
-        "publishedAt": "2026-12-31T19:55:31.000+08:00"
+        "title": "1-11月中国发行地方政府债券合计103865亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758177.shtml",
+        "publishedAt": "2026-12-31T20:19:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T20:20:10.537+08:00",
+    "fetchedAt": "2026-12-31T20:30:22.259+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T20:20:11.253+08:00",
+      "fetchedAt": "2026-12-31T20:30:22.921+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T20:20:11.255+08:00",
+      "fetchedAt": "2026-12-31T20:30:22.924+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T20:20:11.264+08:00",
+      "fetchedAt": "2026-12-31T20:30:22.932+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T20:20:11.264+08:00",
+      "fetchedAt": "2026-12-31T20:30:22.933+08:00",
       "error": "未启用",
       "disabled": true
     }
