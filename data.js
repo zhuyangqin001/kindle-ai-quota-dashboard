@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T14:13:24.979+08:00",
+  "updatedAt": "2026-12-31T14:23:36.183+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12,
-    "feelsLikeC": 9.2,
+    "tempC": 12.2,
+    "feelsLikeC": 9.3,
     "humidity": 51,
-    "windKph": 7.3,
+    "windKph": 7.7,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T14:13:24.980+08:00",
+    "observedAt": "2026-12-31T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T14:23:36.183+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml",
+        "publishedAt": "2026-12-31T14:14:00.000+08:00"
+      },
       {
         "title": "全国铁路元旦假期运输启动 预计发送旅客7800万人次",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215324.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "三亚开通首条连接吉尔吉斯斯坦客运航线",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757862.shtml",
         "publishedAt": "2026-12-31T14:07:32.000+08:00"
-      },
-      {
-        "title": "总投资6.2亿元 湖北嘉鱼簰洲湾堤整险加固提速",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757861.shtml",
-        "publishedAt": "2026-12-31T14:05:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T14:13:22.729+08:00",
+    "fetchedAt": "2026-12-31T14:23:33.532+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T14:13:23.494+08:00",
+      "fetchedAt": "2026-12-31T14:23:34.299+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T14:13:23.498+08:00",
+      "fetchedAt": "2026-12-31T14:23:34.303+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:13:23.508+08:00",
+      "fetchedAt": "2026-12-31T14:23:34.312+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:13:23.509+08:00",
+      "fetchedAt": "2026-12-31T14:23:34.313+08:00",
       "error": "未启用",
       "disabled": true
     }
