@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T00:45:36.502+08:00",
+  "updatedAt": "2027-01-01T00:55:48.504+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T00:45:00.000+08:00",
-    "fetchedAt": "2027-01-01T00:45:36.503+08:00",
+    "fetchedAt": "2027-01-01T00:55:48.504+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "直播外链：天安门广场举行2027年元旦升国旗仪式",
+        "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758286.shtml",
+        "publishedAt": "2027-01-01T00:44:36.000+08:00"
+      },
       {
         "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758281.shtml",
         "publishedAt": "2027-01-01T00:09:02.000+08:00"
-      },
-      {
-        "title": "全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758280.shtml",
-        "publishedAt": "2027-01-01T00:06:20.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T00:45:33.647+08:00",
+    "fetchedAt": "2027-01-01T00:55:46.100+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T00:45:34.367+08:00",
+      "fetchedAt": "2027-01-01T00:55:46.852+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T00:45:34.371+08:00",
+      "fetchedAt": "2027-01-01T00:55:46.856+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T00:45:34.379+08:00",
+      "fetchedAt": "2027-01-01T00:55:46.868+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T00:45:34.379+08:00",
+      "fetchedAt": "2027-01-01T00:55:46.868+08:00",
       "error": "未启用",
       "disabled": true
     }
