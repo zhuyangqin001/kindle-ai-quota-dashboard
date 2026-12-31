@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T05:30:37.202+08:00",
+  "updatedAt": "2027-01-01T05:40:47.037+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T05:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T05:30:37.202+08:00",
+    "fetchedAt": "2027-01-01T05:40:47.037+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "5个健康提醒转给家人 出现这些症状需警惕",
+        "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
+        "publishedAt": "2027-01-01T05:30:38.000+08:00"
+      },
       {
         "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
         "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
         "publishedAt": "2027-01-01T05:13:05.000+08:00"
-      },
-      {
-        "title": "2027年的第一篇推文，写给你",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml",
-        "publishedAt": "2027-01-01T00:54:17.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T05:30:34.713+08:00",
+    "fetchedAt": "2027-01-01T05:40:44.930+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T05:30:35.418+08:00",
+      "fetchedAt": "2027-01-01T05:40:45.629+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T05:30:35.422+08:00",
+      "fetchedAt": "2027-01-01T05:40:45.631+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T05:30:35.432+08:00",
+      "fetchedAt": "2027-01-01T05:40:45.639+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T05:30:35.433+08:00",
+      "fetchedAt": "2027-01-01T05:40:45.639+08:00",
       "error": "未启用",
       "disabled": true
     }
