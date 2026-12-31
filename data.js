@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T05:20:27.133+08:00",
+  "updatedAt": "2027-01-01T05:30:37.202+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.9,
-    "feelsLikeC": 0.2,
+    "tempC": 3.8,
+    "feelsLikeC": 0.1,
     "humidity": 80,
     "windKph": 11.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T05:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T05:20:27.133+08:00",
+    "observedAt": "2027-01-01T05:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T05:30:37.202+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+        "publishedAt": "2027-01-01T05:19:47.000+08:00"
+      },
+      {
+        "title": "特写：璀璨烟花映维港 香港跨年启新章",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758290.shtml",
+        "publishedAt": "2027-01-01T05:19:01.000+08:00"
+      },
+      {
+        "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
+        "publishedAt": "2027-01-01T05:18:01.000+08:00"
+      },
       {
         "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2027年的第一篇推文，写给你",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml",
         "publishedAt": "2027-01-01T00:54:17.000+08:00"
-      },
-      {
-        "title": "2027，幸会~",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758287.shtml",
-        "publishedAt": "2027-01-01T00:53:42.000+08:00"
-      },
-      {
-        "title": "直播外链：天安门广场举行2027年元旦升国旗仪式",
-        "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758286.shtml",
-        "publishedAt": "2027-01-01T00:44:36.000+08:00"
-      },
-      {
-        "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
-        "publishedAt": "2027-01-01T00:24:07.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T05:20:24.956+08:00",
+    "fetchedAt": "2027-01-01T05:30:34.713+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T05:20:25.673+08:00",
+      "fetchedAt": "2027-01-01T05:30:35.418+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T05:20:25.676+08:00",
+      "fetchedAt": "2027-01-01T05:30:35.422+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T05:20:25.686+08:00",
+      "fetchedAt": "2027-01-01T05:30:35.432+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T05:20:25.687+08:00",
+      "fetchedAt": "2027-01-01T05:30:35.433+08:00",
       "error": "未启用",
       "disabled": true
     }
