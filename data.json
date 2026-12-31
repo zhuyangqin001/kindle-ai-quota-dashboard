@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:40:40.598+08:00",
+  "updatedAt": "2026-12-31T11:50:50.818+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 11.4,
     "feelsLikeC": 8.3,
     "humidity": 54,
-    "windKph": 8.9,
+    "windKph": 8.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T11:40:40.598+08:00",
+    "observedAt": "2026-12-31T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T11:50:50.818+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "A股午评：小奇迹日，三大指数集体收涨，超4500只个股飘红",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757817.shtml",
+        "publishedAt": "2026-12-31T11:45:05.000+08:00"
+      },
+      {
+        "title": "2027年手机国补正式退出，华为Mate 90系列率先推出新年补贴",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757814.shtml",
+        "publishedAt": "2026-12-31T11:44:27.000+08:00"
+      },
+      {
+        "title": "从长征到运载火箭“长征”续写信仰华章 2026中国航天交出亮眼答卷",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757815.shtml",
+        "publishedAt": "2026-12-31T11:40:59.000+08:00"
+      },
       {
         "title": "阿联酋检方将迪拜航空行凶副驾驶移交法院",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757813.shtml",
@@ -28,24 +43,9 @@
         "title": "“明粤”盲明文互译智能体成果发布",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757808.shtml",
         "publishedAt": "2026-12-31T11:30:32.000+08:00"
-      },
-      {
-        "title": "CBA常规赛第20轮：北京队客场胜广州队 豪取十连胜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757805.shtml",
-        "publishedAt": "2026-12-31T11:29:54.000+08:00"
-      },
-      {
-        "title": "科学认识沐浴油 理性看待“以油养肤”",
-        "url": "https://www.chinanews.com.cn/life/2026/12-31/10757810.shtml",
-        "publishedAt": "2026-12-31T11:29:12.000+08:00"
-      },
-      {
-        "title": "特朗普称已就军事打击古巴致函美国会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757807.shtml",
-        "publishedAt": "2026-12-31T11:26:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T11:40:37.644+08:00",
+    "fetchedAt": "2026-12-31T11:50:48.391+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T11:40:38.355+08:00",
+      "fetchedAt": "2026-12-31T11:50:49.273+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T11:40:38.358+08:00",
+      "fetchedAt": "2026-12-31T11:50:49.277+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T11:40:38.369+08:00",
+      "fetchedAt": "2026-12-31T11:50:49.289+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T11:40:38.369+08:00",
+      "fetchedAt": "2026-12-31T11:50:49.290+08:00",
       "error": "未启用",
       "disabled": true
     }
