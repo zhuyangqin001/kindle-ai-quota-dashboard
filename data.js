@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T22:32:59.428+08:00",
+  "updatedAt": "2026-12-31T22:43:13.513+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T22:32:59.428+08:00",
+    "fetchedAt": "2026-12-31T22:43:13.513+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平：让我们带着热爱和期许，一起奔赴2027",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758218.shtml",
+        "publishedAt": "2026-12-31T22:31:14.000+08:00"
+      },
+      {
+        "title": "中柬合作共赢 湄公河流域茶胶省“借水而兴”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758250.shtml",
+        "publishedAt": "2026-12-31T22:31:12.000+08:00"
+      },
       {
         "title": "习言道｜中华儿女无论身在何方，血脉始终相连",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758219.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "习言道｜老百姓关切的事，总书记一直惦念着",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758217.shtml",
         "publishedAt": "2026-12-31T22:20:51.000+08:00"
-      },
-      {
-        "title": "1440名越南旅客乘动车赴云南跨年迎新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758255.shtml",
-        "publishedAt": "2026-12-31T22:20:29.000+08:00"
-      },
-      {
-        "title": "澳门特区行政长官岑浩辉发表元旦贺词：开创澳门更加广阔发展新天地",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758252.shtml",
-        "publishedAt": "2026-12-31T22:19:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T22:32:56.285+08:00",
+    "fetchedAt": "2026-12-31T22:43:11.043+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T22:32:57.622+08:00",
+      "fetchedAt": "2026-12-31T22:43:11.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T22:32:57.624+08:00",
+      "fetchedAt": "2026-12-31T22:43:11.472+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T22:32:57.663+08:00",
+      "fetchedAt": "2026-12-31T22:43:11.478+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T22:32:57.664+08:00",
+      "fetchedAt": "2026-12-31T22:43:11.479+08:00",
       "error": "未启用",
       "disabled": true
     }
