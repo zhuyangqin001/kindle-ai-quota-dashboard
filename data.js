@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T09:58:54.019+08:00",
+  "updatedAt": "2026-12-31T10:09:04.779+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.3,
-    "feelsLikeC": 7.7,
-    "humidity": 63,
-    "windKph": 7.1,
+    "tempC": 10.4,
+    "feelsLikeC": 7.9,
+    "humidity": 62,
+    "windKph": 6.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T09:58:54.020+08:00",
+    "observedAt": "2026-12-31T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T10:09:04.779+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "别随便买！“捏捏”等解压玩具暗藏风险",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757711.shtml",
+        "publishedAt": "2026-12-31T09:56:46.000+08:00"
+      },
       {
         "title": "铁路元旦假期运输预计发送旅客7800万人次",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757703.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "北方多地将在寒冷中跨年 东北局地降温将超过18℃",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757665.shtml",
         "publishedAt": "2026-12-31T09:42:58.000+08:00"
-      },
-      {
-        "title": "我国牵头修订的锰矿铁含量测定国际标准发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757698.shtml",
-        "publishedAt": "2026-12-31T09:42:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T09:58:51.731+08:00",
+    "fetchedAt": "2026-12-31T10:09:02.227+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T09:58:52.506+08:00",
+      "fetchedAt": "2026-12-31T10:09:02.977+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T09:58:52.510+08:00",
+      "fetchedAt": "2026-12-31T10:09:02.980+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T09:58:52.521+08:00",
+      "fetchedAt": "2026-12-31T10:09:02.990+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T09:58:52.521+08:00",
+      "fetchedAt": "2026-12-31T10:09:02.990+08:00",
       "error": "未启用",
       "disabled": true
     }
