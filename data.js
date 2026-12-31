@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T15:14:31.638+08:00",
+  "updatedAt": "2026-12-31T15:24:42.247+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.3,
-    "feelsLikeC": 9.1,
+    "tempC": 12.4,
+    "feelsLikeC": 9.2,
     "humidity": 51,
-    "windKph": 9.6,
+    "windKph": 9.9,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T15:14:31.638+08:00",
+    "observedAt": "2026-12-31T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T15:24:42.247+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家消防救援人员法2027年1月1日起施行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757933.shtml",
-        "publishedAt": "2026-12-31T15:11:10.000+08:00"
+        "title": "“中国太极拳之乡”古稀老人：“候鸟式”传拳让太极从古城“飞”向世界",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757927.shtml",
+        "publishedAt": "2026-12-31T15:22:05.000+08:00"
       },
       {
-        "title": "全国人大常委会会议表决通过金融法",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757930.shtml",
-        "publishedAt": "2026-12-31T15:09:10.000+08:00"
+        "title": "深化全民阅读 陕西省图书馆“三秦四季 阅启未羊”新春文化活动启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757926.shtml",
+        "publishedAt": "2026-12-31T15:21:05.000+08:00"
       },
       {
-        "title": "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757925.shtml",
-        "publishedAt": "2026-12-31T15:07:44.000+08:00"
+        "title": "三羊开泰迎新春 荆成义中国画展亮相中国（沈阳）工业博物馆",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757924.shtml",
+        "publishedAt": "2026-12-31T15:21:01.000+08:00"
       },
       {
-        "title": "新疆兵团边境牧场迎新年赛马节燃情开赛",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10757918.shtml",
-        "publishedAt": "2026-12-31T15:00:47.000+08:00"
+        "title": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757920.shtml",
+        "publishedAt": "2026-12-31T15:20:55.000+08:00"
       },
       {
-        "title": "中国知名侨乡——福建石狮纺织鞋服工业总产值超千亿",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10757916.shtml",
-        "publishedAt": "2026-12-31T14:59:51.000+08:00"
+        "title": "特朗普签署法案禁止中国汽车进入美国市场 中方坚决反对",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757946.shtml",
+        "publishedAt": "2026-12-31T15:20:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T15:14:29.353+08:00",
+    "fetchedAt": "2026-12-31T15:24:39.870+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T15:14:29.993+08:00",
+      "fetchedAt": "2026-12-31T15:24:40.335+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T15:14:29.996+08:00",
+      "fetchedAt": "2026-12-31T15:24:40.337+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T15:14:30.006+08:00",
+      "fetchedAt": "2026-12-31T15:24:40.342+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T15:14:30.006+08:00",
+      "fetchedAt": "2026-12-31T15:24:40.343+08:00",
       "error": "未启用",
       "disabled": true
     }
