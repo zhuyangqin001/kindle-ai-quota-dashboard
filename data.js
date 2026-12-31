@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T21:00:57.037+08:00",
+  "updatedAt": "2026-12-31T21:11:10.012+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T21:00:57.038+08:00",
+    "fetchedAt": "2026-12-31T21:11:10.012+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "十四届全国人大常委会第二十六次会议在北京闭幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215348.shtml",
-        "publishedAt": "2026-12-31T20:52:44.000+08:00"
+        "title": "云南昆明冬樱花绽放扮靓“春城”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10758214.shtml",
+        "publishedAt": "2026-12-31T21:08:52.000+08:00"
       },
       {
-        "title": "东西问丨郭红卫：中国古代马术运动何以映射东西方文明交流？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-31/10758200.shtml",
-        "publishedAt": "2026-12-31T20:52:34.000+08:00"
+        "title": "元旦假期运输启动 中国国家铁路预计发送旅客7800万人次",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10758213.shtml",
+        "publishedAt": "2026-12-31T21:08:12.000+08:00"
       },
       {
-        "title": "【有理有句】从职高到人民大会堂，职业教育也能立起天地",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758160.shtml",
-        "publishedAt": "2026-12-31T20:47:01.000+08:00"
+        "title": "南宁沃柑迎丰收 “甜蜜产业”铺就致富路",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10758211.shtml",
+        "publishedAt": "2026-12-31T21:04:12.000+08:00"
       },
       {
-        "title": "古鱼类学中国学派奠基人和开拓者张弥曼院士逝世",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758198.shtml",
-        "publishedAt": "2026-12-31T20:47:01.000+08:00"
+        "title": "2027年首月天幕添彩 流星雨领衔登场",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758202.shtml",
+        "publishedAt": "2026-12-31T21:04:10.000+08:00"
       },
       {
-        "title": "好戏暖人心 杭州启动2027“我们的中国梦——文化进万家”活动",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758156.shtml",
-        "publishedAt": "2026-12-31T20:46:57.000+08:00"
+        "title": "东西问丨冯时：长江文明对世界文明作出了哪些原创性贡献？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-31/10758201.shtml",
+        "publishedAt": "2026-12-31T21:04:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T21:00:54.384+08:00",
+    "fetchedAt": "2026-12-31T21:11:06.880+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T21:00:55.122+08:00",
+      "fetchedAt": "2026-12-31T21:11:07.579+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T21:00:55.126+08:00",
+      "fetchedAt": "2026-12-31T21:11:07.582+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T21:00:55.136+08:00",
+      "fetchedAt": "2026-12-31T21:11:07.589+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T21:00:55.137+08:00",
+      "fetchedAt": "2026-12-31T21:11:07.589+08:00",
       "error": "未启用",
       "disabled": true
     }
