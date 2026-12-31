@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T19:39:30.128+08:00",
+  "updatedAt": "2026-12-31T19:49:40.423+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.5,
-    "feelsLikeC": 5.4,
+    "tempC": 8.4,
+    "feelsLikeC": 5.1,
     "humidity": 66,
-    "windKph": 9.3,
+    "windKph": 10.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T19:39:30.128+08:00",
+    "observedAt": "2026-12-31T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T19:49:40.423+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "受权发布丨中华人民共和国主席令（第九十三号）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758142.shtml",
+        "publishedAt": "2026-12-31T19:43:45.000+08:00"
+      },
+      {
+        "title": "受权发布丨中华人民共和国主席令（第九十二号）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758139.shtml",
+        "publishedAt": "2026-12-31T19:43:13.000+08:00"
+      },
       {
         "title": "直播：四海同迎崭新岁 接力共赴2027",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-31/10758137.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国男足公布2027年第一期集训名单",
         "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758123.shtml",
         "publishedAt": "2026-12-31T19:28:20.000+08:00"
-      },
-      {
-        "title": "前11月中国国有企业利润总额同比增长1.4%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758122.shtml",
-        "publishedAt": "2026-12-31T19:28:18.000+08:00"
-      },
-      {
-        "title": "国家主席习近平发表二〇二七年新年贺词",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758129.shtml",
-        "publishedAt": "2026-12-31T19:23:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T19:39:27.423+08:00",
+    "fetchedAt": "2026-12-31T19:49:37.959+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T19:39:28.141+08:00",
+      "fetchedAt": "2026-12-31T19:49:38.610+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T19:39:28.144+08:00",
+      "fetchedAt": "2026-12-31T19:49:38.613+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T19:39:28.155+08:00",
+      "fetchedAt": "2026-12-31T19:49:38.622+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T19:39:28.155+08:00",
+      "fetchedAt": "2026-12-31T19:49:38.623+08:00",
       "error": "未启用",
       "disabled": true
     }
