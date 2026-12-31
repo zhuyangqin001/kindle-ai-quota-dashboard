@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T14:03:13.737+08:00",
+  "updatedAt": "2026-12-31T14:13:24.979+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T14:03:13.737+08:00",
+    "fetchedAt": "2026-12-31T14:13:24.980+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "甘肃省侨联工会举办“凝心聚力 快乐运动”迎新趣味运动会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757859.shtml",
-        "publishedAt": "2026-12-31T13:43:33.000+08:00"
+        "title": "全国铁路元旦假期运输启动 预计发送旅客7800万人次",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215324.shtml",
+        "publishedAt": "2026-12-31T14:10:54.000+08:00"
       },
       {
-        "title": "回望2026年搜索“中国AI”会看到什么？四个答案见证技术创新“加速度”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757857.shtml",
-        "publishedAt": "2026-12-31T13:41:12.000+08:00"
+        "title": "小蘑菇拓展大市场 湖南安仁山村做活特色产业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757866.shtml",
+        "publishedAt": "2026-12-31T14:09:56.000+08:00"
       },
       {
-        "title": "国务院批准推广自贸试验区第八批改革试点经验",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
-        "publishedAt": "2026-12-31T13:40:28.000+08:00"
+        "title": "湖北首条零碳公路运输通道建成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757864.shtml",
+        "publishedAt": "2026-12-31T14:08:18.000+08:00"
       },
       {
-        "title": "李家超发表新年寄语：三十而立 由治及兴启新程",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10757855.shtml",
-        "publishedAt": "2026-12-31T13:34:44.000+08:00"
+        "title": "三亚开通首条连接吉尔吉斯斯坦客运航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757862.shtml",
+        "publishedAt": "2026-12-31T14:07:32.000+08:00"
       },
       {
-        "title": "话剧《较量》探班：张歆艺、耿乐同台演绎人心深处的交锋",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757854.shtml",
-        "publishedAt": "2026-12-31T13:32:14.000+08:00"
+        "title": "总投资6.2亿元 湖北嘉鱼簰洲湾堤整险加固提速",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757861.shtml",
+        "publishedAt": "2026-12-31T14:05:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T14:03:11.185+08:00",
+    "fetchedAt": "2026-12-31T14:13:22.729+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T14:03:11.971+08:00",
+      "fetchedAt": "2026-12-31T14:13:23.494+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T14:03:11.975+08:00",
+      "fetchedAt": "2026-12-31T14:13:23.498+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:03:11.986+08:00",
+      "fetchedAt": "2026-12-31T14:13:23.508+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:03:11.986+08:00",
+      "fetchedAt": "2026-12-31T14:13:23.509+08:00",
       "error": "未启用",
       "disabled": true
     }
