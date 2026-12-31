@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T16:46:13.370+08:00",
+  "updatedAt": "2026-12-31T16:56:24.500+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T16:46:13.370+08:00",
+    "fetchedAt": "2026-12-31T16:56:24.500+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "四部门部署“两节”期间“菜篮子”产品稳产保供",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757985.shtml",
-        "publishedAt": "2026-12-31T16:42:00.000+08:00"
+        "title": "“NPC经济” 勃兴 大众解锁实景互动新体验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758022.shtml",
+        "publishedAt": "2026-12-31T16:52:15.000+08:00"
       },
       {
-        "title": "2026中国科技答卷：敢问、肯等、终有所得",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757981.shtml",
-        "publishedAt": "2026-12-31T16:40:32.000+08:00"
+        "title": "暖冬护桑榆，山东消防志愿服务暖冬行动守护农村老人消防安全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758020.shtml",
+        "publishedAt": "2026-12-31T16:51:22.000+08:00"
       },
       {
-        "title": "2026山东外事工作纪实：架桥、通商、连心",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758015.shtml",
-        "publishedAt": "2026-12-31T16:39:50.000+08:00"
+        "title": "WCBA常规赛：广东队胜四川队 结束两连败",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758019.shtml",
+        "publishedAt": "2026-12-31T16:50:50.000+08:00"
       },
       {
-        "title": "讲述平凡日常的美好 见证蒸蒸日上的中国",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757977.shtml",
-        "publishedAt": "2026-12-31T16:38:46.000+08:00"
+        "title": "2026年度陕西高校思政课教师“大练兵”省级现场展示举办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758018.shtml",
+        "publishedAt": "2026-12-31T16:48:26.000+08:00"
       },
       {
-        "title": "沙特拦截一枚弹道导弹 也门政府军对胡塞武装发动48次空袭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml",
-        "publishedAt": "2026-12-31T16:37:18.000+08:00"
+        "title": "中国交通建设集团原党委书记、董事长王彤宙被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758013.shtml",
+        "publishedAt": "2026-12-31T16:46:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T16:46:10.785+08:00",
+    "fetchedAt": "2026-12-31T16:56:22.138+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T16:46:11.541+08:00",
+      "fetchedAt": "2026-12-31T16:56:22.925+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T16:46:11.544+08:00",
+      "fetchedAt": "2026-12-31T16:56:22.928+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T16:46:11.554+08:00",
+      "fetchedAt": "2026-12-31T16:56:22.940+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T16:46:11.554+08:00",
+      "fetchedAt": "2026-12-31T16:56:22.940+08:00",
       "error": "未启用",
       "disabled": true
     }
