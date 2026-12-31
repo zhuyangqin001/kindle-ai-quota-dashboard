@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T14:33:47.444+08:00",
+  "updatedAt": "2026-12-31T14:43:58.989+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T14:33:47.444+08:00",
+    "fetchedAt": "2026-12-31T14:43:58.990+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "黑龙江元旦假期晴冷少雪 “赏冰乐雪”正当时",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml",
-        "publishedAt": "2026-12-31T14:30:54.000+08:00"
+        "title": "跨越山海的中国温度，哈啰国际爱心单车捐赠已覆盖六国",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757911.shtml",
+        "publishedAt": "2026-12-31T14:40:40.000+08:00"
       },
       {
-        "title": "2026中国汽车场地越野锦标赛总决赛排位赛在山东邹城举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757878.shtml",
-        "publishedAt": "2026-12-31T14:29:41.000+08:00"
+        "title": "2027年元旦假期西安机场预计运送旅客30.2万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757867.shtml",
+        "publishedAt": "2026-12-31T14:39:14.000+08:00"
       },
       {
-        "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
-        "publishedAt": "2026-12-31T14:28:29.000+08:00"
+        "title": "上海工业博物馆A馆主体钢结构全面完工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757868.shtml",
+        "publishedAt": "2026-12-31T14:38:42.000+08:00"
       },
       {
-        "title": "京广高铁、京广铁路新增火车票预约购票服务",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml",
-        "publishedAt": "2026-12-31T14:28:23.000+08:00"
+        "title": "“客娘·新韵”2027年河源市新年晚会奏响新年乐章",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757869.shtml",
+        "publishedAt": "2026-12-31T14:38:38.000+08:00"
       },
       {
-        "title": "铁路元旦假期运输启动 国铁郑州局增开临客列车124列",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757880.shtml",
-        "publishedAt": "2026-12-31T14:28:09.000+08:00"
+        "title": "从“冷资源”到“热体验” 海外华裔青少年辽宁寻根",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-31/10757871.shtml",
+        "publishedAt": "2026-12-31T14:37:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T14:33:44.792+08:00",
+    "fetchedAt": "2026-12-31T14:43:56.164+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T14:33:45.570+08:00",
+      "fetchedAt": "2026-12-31T14:43:56.919+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T14:33:45.574+08:00",
+      "fetchedAt": "2026-12-31T14:43:56.922+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:33:45.584+08:00",
+      "fetchedAt": "2026-12-31T14:43:56.934+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:33:45.585+08:00",
+      "fetchedAt": "2026-12-31T14:43:56.934+08:00",
       "error": "未启用",
       "disabled": true
     }
