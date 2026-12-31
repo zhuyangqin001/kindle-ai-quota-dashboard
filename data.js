@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T17:57:29.465+08:00",
+  "updatedAt": "2026-12-31T18:07:39.923+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.5,
-    "feelsLikeC": 7.1,
-    "humidity": 66,
-    "windKph": 6.1,
-    "windDir": "西风",
+    "tempC": 9.1,
+    "feelsLikeC": 6.6,
+    "humidity": 68,
+    "windKph": 6.5,
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T17:57:29.466+08:00",
+    "observedAt": "2026-12-31T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T18:07:39.923+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "受权发布丨习近平：在全国政协新年茶话会上的讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758062.shtml",
+        "publishedAt": "2026-12-31T17:51:02.000+08:00"
+      },
       {
         "title": "那些让你红了眼眶的热搜，都在这份2026年度报告里",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758056.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "受权发布丨中华人民共和国国务院令 第854号",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758060.shtml",
         "publishedAt": "2026-12-31T17:32:31.000+08:00"
-      },
-      {
-        "title": "受权发布丨国务院关于修改和废止部分行政法规的决定",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758058.shtml",
-        "publishedAt": "2026-12-31T17:25:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T17:57:27.091+08:00",
+    "fetchedAt": "2026-12-31T18:07:37.841+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T17:57:27.830+08:00",
+      "fetchedAt": "2026-12-31T18:07:38.398+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T17:57:27.834+08:00",
+      "fetchedAt": "2026-12-31T18:07:38.399+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T17:57:27.844+08:00",
+      "fetchedAt": "2026-12-31T18:07:38.408+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T17:57:27.845+08:00",
+      "fetchedAt": "2026-12-31T18:07:38.408+08:00",
       "error": "未启用",
       "disabled": true
     }
