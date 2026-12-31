@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T23:13:49.918+08:00",
+  "updatedAt": "2026-12-31T23:24:02.746+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
-    "feelsLikeC": 3,
+    "tempC": 7.1,
+    "feelsLikeC": 2.9,
     "humidity": 67,
-    "windKph": 15.2,
+    "windKph": 15.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T23:13:49.919+08:00",
+    "observedAt": "2026-12-31T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T23:24:02.746+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml",
+        "publishedAt": "2026-12-31T23:20:03.000+08:00"
+      },
+      {
+        "title": "受权发布丨全国人民代表大会常务委员会任免名单",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758271.shtml",
+        "publishedAt": "2026-12-31T23:19:03.000+08:00"
+      },
+      {
+        "title": "受权发布丨全国人民代表大会常务委员会免职名单",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758270.shtml",
+        "publishedAt": "2026-12-31T23:18:59.000+08:00"
+      },
+      {
+        "title": "受权发布丨全国人民代表大会常务委员会决定任命的名单",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758269.shtml",
+        "publishedAt": "2026-12-31T23:18:15.000+08:00"
+      },
+      {
         "title": "【外链】通栏图：学习贯彻党的二十届五中全会精神",
         "url": "https://www.chinanews.com.cn/iframe/2026/10-27/10721721.shtml",
         "publishedAt": "2026-12-31T23:09:28.000+08:00"
-      },
-      {
-        "title": "元旦临近 大江南北装扮一新喜迎新年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758266.shtml",
-        "publishedAt": "2026-12-31T23:01:14.000+08:00"
-      },
-      {
-        "title": "2027年全国民政工作会议召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758251.shtml",
-        "publishedAt": "2026-12-31T22:53:27.000+08:00"
-      },
-      {
-        "title": "专访 | 中非携手70载 合作底气从何来？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml",
-        "publishedAt": "2026-12-31T22:49:51.000+08:00"
-      },
-      {
-        "title": "南非兰特汇率跌破18关口 创2021年以来最大年度跌幅",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml",
-        "publishedAt": "2026-12-31T22:36:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T23:13:47.168+08:00",
+    "fetchedAt": "2026-12-31T23:23:59.660+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T23:13:47.925+08:00",
+      "fetchedAt": "2026-12-31T23:24:00.370+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T23:13:47.928+08:00",
+      "fetchedAt": "2026-12-31T23:24:00.373+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T23:13:47.938+08:00",
+      "fetchedAt": "2026-12-31T23:24:00.383+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T23:13:47.939+08:00",
+      "fetchedAt": "2026-12-31T23:24:00.384+08:00",
       "error": "未启用",
       "disabled": true
     }
