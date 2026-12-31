@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T20:10:02.806+08:00",
+  "updatedAt": "2026-12-31T20:20:13.611+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.8,
-    "feelsLikeC": 4.6,
+    "feelsLikeC": 4.5,
     "humidity": 69,
-    "windKph": 9.9,
+    "windKph": 10.8,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T20:10:02.806+08:00",
+    "observedAt": "2026-12-31T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T20:20:13.612+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-31T19:55:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T20:10:00.160+08:00",
+    "fetchedAt": "2026-12-31T20:20:10.537+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T20:10:00.858+08:00",
+      "fetchedAt": "2026-12-31T20:20:11.253+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 2,
-          "resetAt": "2027-01-06T17:58:51.000+08:00"
+          "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T20:10:00.859+08:00",
+      "fetchedAt": "2026-12-31T20:20:11.255+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T20:10:00.869+08:00",
+      "fetchedAt": "2026-12-31T20:20:11.264+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T20:10:00.869+08:00",
+      "fetchedAt": "2026-12-31T20:20:11.264+08:00",
       "error": "未启用",
       "disabled": true
     }
