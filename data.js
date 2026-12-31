@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T17:06:36.319+08:00",
+  "updatedAt": "2026-12-31T17:16:47.138+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.2,
-    "feelsLikeC": 8.9,
-    "humidity": 60,
-    "windKph": 5.4,
+    "tempC": 10.7,
+    "feelsLikeC": 8.4,
+    "humidity": 62,
+    "windKph": 5.2,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T17:06:36.319+08:00",
+    "observedAt": "2026-12-31T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T17:16:47.138+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "四川家政“组团”出川 从小家政做成大产业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758027.shtml",
-        "publishedAt": "2026-12-31T16:57:35.000+08:00"
+        "title": "浙江乡村成年轻人“创业梦工厂”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758042.shtml",
+        "publishedAt": "2026-12-31T17:13:14.000+08:00"
       },
       {
-        "title": "点“经”之笔丨中国经济之韧，写在普通人的奋斗里",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757959.shtml",
-        "publishedAt": "2026-12-31T16:56:25.000+08:00"
+        "title": "31日晚高峰，北京社会车辆可借用公交专用车道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758041.shtml",
+        "publishedAt": "2026-12-31T17:12:52.000+08:00"
       },
       {
-        "title": "中国交通建设集团原党委副书记、总经理王海怀被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758014.shtml",
-        "publishedAt": "2026-12-31T16:53:47.000+08:00"
+        "title": "银川车站元旦假期加开高峰线扩容运力保障旅客出行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758040.shtml",
+        "publishedAt": "2026-12-31T17:11:56.000+08:00"
       },
       {
-        "title": "《重庆市城市综合治理条例》于2027年1月1日施行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758024.shtml",
-        "publishedAt": "2026-12-31T16:52:47.000+08:00"
+        "title": "商务部：近年来我国电子商务呈现平稳发展态势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757984.shtml",
+        "publishedAt": "2026-12-31T17:11:46.000+08:00"
       },
       {
-        "title": "“NPC经济” 勃兴 大众解锁实景互动新体验",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758022.shtml",
-        "publishedAt": "2026-12-31T16:52:15.000+08:00"
+        "title": "再现抬棺西征史诗！ 《寸土不让——左宗棠收复新疆》出版",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758054.shtml",
+        "publishedAt": "2026-12-31T17:11:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T17:06:33.178+08:00",
+    "fetchedAt": "2026-12-31T17:16:44.638+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T17:06:33.893+08:00",
+      "fetchedAt": "2026-12-31T17:16:45.420+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T17:06:33.896+08:00",
+      "fetchedAt": "2026-12-31T17:16:45.423+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T17:06:33.906+08:00",
+      "fetchedAt": "2026-12-31T17:16:45.434+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T17:06:33.907+08:00",
+      "fetchedAt": "2026-12-31T17:16:45.434+08:00",
       "error": "未启用",
       "disabled": true
     }
