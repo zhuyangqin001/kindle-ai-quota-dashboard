@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T08:37:31.338+08:00",
+  "updatedAt": "2026-12-31T08:47:41.813+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.5,
+    "tempC": 10.6,
     "feelsLikeC": 8.1,
-    "humidity": 63,
-    "windKph": 6,
+    "humidity": 62,
+    "windKph": 6.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T08:37:31.338+08:00",
+    "observedAt": "2026-12-31T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T08:47:41.814+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗最高领袖穆杰塔巴罕见照片密集曝光；特朗普被曝正考虑重启对伊大规模军事打击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757662.shtml",
+        "publishedAt": "2026-12-31T08:42:58.000+08:00"
+      },
       {
         "title": "跨年寒潮发力！未来三天中东部迎明显降温 南方阴雨天气频繁",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757656.shtml",
@@ -38,14 +43,9 @@
         "title": "全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757653.shtml",
         "publishedAt": "2026-12-31T08:24:59.000+08:00"
-      },
-      {
-        "title": "外媒：特朗普召开内阁级会议 讨论是否重启对伊朗空袭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml",
-        "publishedAt": "2026-12-31T08:24:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T08:37:29.124+08:00",
+    "fetchedAt": "2026-12-31T08:47:39.134+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T08:37:29.903+08:00",
+      "fetchedAt": "2026-12-31T08:47:39.917+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T08:37:29.906+08:00",
+      "fetchedAt": "2026-12-31T08:47:39.921+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T08:37:29.917+08:00",
+      "fetchedAt": "2026-12-31T08:47:39.931+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T08:37:29.918+08:00",
+      "fetchedAt": "2026-12-31T08:47:39.932+08:00",
       "error": "未启用",
       "disabled": true
     }
