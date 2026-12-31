@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:48:32.906+08:00",
+  "updatedAt": "2026-12-31T18:58:45.803+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T18:48:32.906+08:00",
+    "fetchedAt": "2026-12-31T18:58:45.803+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家主席习近平即将发表二〇二七年新年贺词",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758109.shtml",
+        "publishedAt": "2026-12-31T18:47:32.000+08:00"
+      },
+      {
+        "title": "刚果（布）总统萨苏将访华",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758103.shtml",
+        "publishedAt": "2026-12-31T18:43:45.000+08:00"
+      },
       {
         "title": "国家发展改革委：深化广州南沙与粤港澳全面合作",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758106.shtml",
@@ -33,19 +43,9 @@
         "title": "2026年前11个月上海口岸进出口货值突破13万亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758101.shtml",
         "publishedAt": "2026-12-31T18:36:35.000+08:00"
-      },
-      {
-        "title": "海峡两岸（漳州）美食文化嘉年华启幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758102.shtml",
-        "publishedAt": "2026-12-31T18:36:27.000+08:00"
-      },
-      {
-        "title": "成都航空口岸2026年出入境人员突破706.3万人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758097.shtml",
-        "publishedAt": "2026-12-31T18:34:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T18:48:29.995+08:00",
+    "fetchedAt": "2026-12-31T18:58:43.153+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T18:48:30.905+08:00",
+      "fetchedAt": "2026-12-31T18:58:43.997+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T18:48:30.908+08:00",
+      "fetchedAt": "2026-12-31T18:58:43.998+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T18:48:30.925+08:00",
+      "fetchedAt": "2026-12-31T18:58:44.004+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T18:48:30.925+08:00",
+      "fetchedAt": "2026-12-31T18:58:44.004+08:00",
       "error": "未启用",
       "disabled": true
     }
