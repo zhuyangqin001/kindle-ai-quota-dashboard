@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T23:34:13.867+08:00",
+  "updatedAt": "2026-12-31T23:44:25.148+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2026-12-31T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T23:34:13.867+08:00",
+    "fetchedAt": "2026-12-31T23:44:25.149+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "回眸2026 中国人的文化生活蒸蒸日上",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758276.shtml",
+        "publishedAt": "2026-12-31T23:31:11.000+08:00"
+      },
       {
         "title": "中国人民解放军驻香港部队完成第二十八批军官轮换",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758275.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml",
         "publishedAt": "2026-12-31T23:20:03.000+08:00"
-      },
-      {
-        "title": "受权发布丨全国人民代表大会常务委员会任免名单",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758271.shtml",
-        "publishedAt": "2026-12-31T23:19:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T23:34:11.545+08:00",
+    "fetchedAt": "2026-12-31T23:44:22.417+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T23:34:12.251+08:00",
+      "fetchedAt": "2026-12-31T23:44:23.145+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T23:34:12.254+08:00",
+      "fetchedAt": "2026-12-31T23:44:23.148+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T23:34:12.264+08:00",
+      "fetchedAt": "2026-12-31T23:44:23.160+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T23:34:12.265+08:00",
+      "fetchedAt": "2026-12-31T23:44:23.161+08:00",
       "error": "未启用",
       "disabled": true
     }
