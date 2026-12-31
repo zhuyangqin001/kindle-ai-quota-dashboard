@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T14:23:36.183+08:00",
+  "updatedAt": "2026-12-31T14:33:47.444+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.2,
-    "feelsLikeC": 9.3,
-    "humidity": 51,
-    "windKph": 7.7,
+    "tempC": 12,
+    "feelsLikeC": 9,
+    "humidity": 52,
+    "windKph": 9,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T14:23:36.183+08:00",
+    "observedAt": "2026-12-31T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T14:33:47.444+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml",
-        "publishedAt": "2026-12-31T14:14:00.000+08:00"
+        "title": "黑龙江元旦假期晴冷少雪 “赏冰乐雪”正当时",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml",
+        "publishedAt": "2026-12-31T14:30:54.000+08:00"
       },
       {
-        "title": "全国铁路元旦假期运输启动 预计发送旅客7800万人次",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215324.shtml",
-        "publishedAt": "2026-12-31T14:10:54.000+08:00"
+        "title": "2026中国汽车场地越野锦标赛总决赛排位赛在山东邹城举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757878.shtml",
+        "publishedAt": "2026-12-31T14:29:41.000+08:00"
       },
       {
-        "title": "小蘑菇拓展大市场 湖南安仁山村做活特色产业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757866.shtml",
-        "publishedAt": "2026-12-31T14:09:56.000+08:00"
+        "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
+        "publishedAt": "2026-12-31T14:28:29.000+08:00"
       },
       {
-        "title": "湖北首条零碳公路运输通道建成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757864.shtml",
-        "publishedAt": "2026-12-31T14:08:18.000+08:00"
+        "title": "京广高铁、京广铁路新增火车票预约购票服务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml",
+        "publishedAt": "2026-12-31T14:28:23.000+08:00"
       },
       {
-        "title": "三亚开通首条连接吉尔吉斯斯坦客运航线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757862.shtml",
-        "publishedAt": "2026-12-31T14:07:32.000+08:00"
+        "title": "铁路元旦假期运输启动 国铁郑州局增开临客列车124列",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757880.shtml",
+        "publishedAt": "2026-12-31T14:28:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T14:23:33.532+08:00",
+    "fetchedAt": "2026-12-31T14:33:44.792+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T14:23:34.299+08:00",
+      "fetchedAt": "2026-12-31T14:33:45.570+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T14:23:34.303+08:00",
+      "fetchedAt": "2026-12-31T14:33:45.574+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:23:34.312+08:00",
+      "fetchedAt": "2026-12-31T14:33:45.584+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T14:23:34.313+08:00",
+      "fetchedAt": "2026-12-31T14:33:45.585+08:00",
       "error": "未启用",
       "disabled": true
     }
