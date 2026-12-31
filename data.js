@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T07:02:05.601+08:00",
+  "updatedAt": "2027-01-01T07:12:15.283+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T07:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T07:02:05.601+08:00",
+    "fetchedAt": "2027-01-01T07:12:15.283+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "1月1日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml",
+        "publishedAt": "2027-01-01T06:58:53.000+08:00"
+      },
       {
         "title": "5个健康提醒转给家人 出现这些症状需警惕",
         "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
         "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
         "publishedAt": "2027-01-01T05:18:01.000+08:00"
-      },
-      {
-        "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
-        "publishedAt": "2027-01-01T05:13:05.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T07:02:03.510+08:00",
+    "fetchedAt": "2027-01-01T07:12:12.994+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T07:02:04.176+08:00",
+      "fetchedAt": "2027-01-01T07:12:13.540+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T07:02:04.177+08:00",
+      "fetchedAt": "2027-01-01T07:12:13.541+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T07:02:04.183+08:00",
+      "fetchedAt": "2027-01-01T07:12:13.547+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T07:02:04.183+08:00",
+      "fetchedAt": "2027-01-01T07:12:13.547+08:00",
       "error": "未启用",
       "disabled": true
     }
