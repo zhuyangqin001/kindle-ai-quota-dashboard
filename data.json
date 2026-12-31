@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T11:20:18.727+08:00",
+  "updatedAt": "2026-12-31T11:30:29.212+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 11.4,
     "feelsLikeC": 8.3,
-    "humidity": 55,
+    "humidity": 54,
     "windKph": 8.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T11:20:18.727+08:00",
+    "observedAt": "2026-12-31T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T11:30:29.213+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南多措并举吸引航运保险资源集聚",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757792.shtml",
-        "publishedAt": "2026-12-31T11:14:09.000+08:00"
+        "title": "市场监管总局修订公布《强制性产品认证机构和实验室管理办法》",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757793.shtml",
+        "publishedAt": "2026-12-31T11:24:46.000+08:00"
       },
       {
-        "title": "浙江举办首届执业药师技能大赛",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757791.shtml",
-        "publishedAt": "2026-12-31T11:13:25.000+08:00"
+        "title": "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757787.shtml",
+        "publishedAt": "2026-12-31T11:24:32.000+08:00"
       },
       {
-        "title": "【学习贯彻党的二十届五中全会精神】多种形式宣讲 推动全会精神走深走实",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-31/10757756.shtml",
-        "publishedAt": "2026-12-31T11:12:53.000+08:00"
+        "title": "沐曦股份CTO杨建：国产算力的下一场竞争，在开发者生态",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757804.shtml",
+        "publishedAt": "2026-12-31T11:22:58.000+08:00"
       },
       {
-        "title": "2026中国经济回眸｜激活“大”的潜能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml",
-        "publishedAt": "2026-12-31T11:10:09.000+08:00"
+        "title": "台湾青年宓欣怡：让四川好物走向更广阔的市场",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757801.shtml",
+        "publishedAt": "2026-12-31T11:22:24.000+08:00"
       },
       {
-        "title": "家中霉菌或诱发肺炎 这些高发区域要重点防范",
-        "url": "https://www.chinanews.com.cn/life/2026/12-31/10757789.shtml",
-        "publishedAt": "2026-12-31T11:09:25.000+08:00"
+        "title": "习近平致中国国际电视台开播10周年的贺信",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757803.shtml",
+        "publishedAt": "2026-12-31T11:21:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T11:20:15.742+08:00",
+    "fetchedAt": "2026-12-31T11:30:26.733+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T11:20:16.401+08:00",
+      "fetchedAt": "2026-12-31T11:30:27.504+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T11:20:16.405+08:00",
+      "fetchedAt": "2026-12-31T11:30:27.508+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T11:20:16.415+08:00",
+      "fetchedAt": "2026-12-31T11:30:27.519+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T11:20:16.415+08:00",
+      "fetchedAt": "2026-12-31T11:30:27.519+08:00",
       "error": "未启用",
       "disabled": true
     }
