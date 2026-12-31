@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T21:52:02.497+08:00",
+  "updatedAt": "2026-12-31T22:02:16.697+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.3,
-    "feelsLikeC": 3.7,
+    "tempC": 7.2,
+    "feelsLikeC": 3.6,
     "humidity": 71,
-    "windKph": 12.7,
+    "windKph": 12.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2026-12-31T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T21:52:02.497+08:00",
+    "observedAt": "2026-12-31T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T22:02:16.697+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "毛宁发布多条帖文，转发国家主席习近平二〇二七年新年贺词",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758245.shtml",
-        "publishedAt": "2026-12-31T21:42:43.000+08:00"
+        "title": "北京：民众白塔寺聆听多元民族音乐辞旧迎新",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215355.shtml",
+        "publishedAt": "2026-12-31T21:58:33.000+08:00"
       },
       {
-        "title": "宁夏银川漫葡·看见贺兰“暖冬焰火季”启幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10758237.shtml",
-        "publishedAt": "2026-12-31T21:42:05.000+08:00"
+        "title": "一块屏幕，两地课堂：湖南高职把中药鉴别课送进老挝药厂",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758243.shtml",
+        "publishedAt": "2026-12-31T21:57:07.000+08:00"
       },
       {
-        "title": "两岸妈祖信众聚“妈祖故里”湄洲岛跨年祈福",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10758233.shtml",
-        "publishedAt": "2026-12-31T21:38:24.000+08:00"
+        "title": "北京海淀与海南儋州签署合作备忘录 推进价格认定跨区域业务合作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758241.shtml",
+        "publishedAt": "2026-12-31T21:56:57.000+08:00"
       },
       {
-        "title": "爱上“中式生活” 中国热梗刷屏海外社媒",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758244.shtml",
-        "publishedAt": "2026-12-31T21:38:18.000+08:00"
+        "title": "黑龙江多地迎新年：冰雪里的烟火与远方",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758239.shtml",
+        "publishedAt": "2026-12-31T21:56:49.000+08:00"
       },
       {
-        "title": "中国出台国家消防救援人员法 强化职业保障",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758234.shtml",
-        "publishedAt": "2026-12-31T21:37:06.000+08:00"
+        "title": "从秀场到工厂 山东机器人加速“打卡上班”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
+        "publishedAt": "2026-12-31T21:56:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T21:51:58.755+08:00",
+    "fetchedAt": "2026-12-31T22:02:12.901+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2026-12-31T21:51:59.911+08:00",
+      "fetchedAt": "2026-12-31T22:02:14.345+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T21:51:59.936+08:00",
+      "fetchedAt": "2026-12-31T22:02:14.346+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T21:51:59.943+08:00",
+      "fetchedAt": "2026-12-31T22:02:14.351+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-31T21:51:59.943+08:00",
+      "fetchedAt": "2026-12-31T22:02:14.351+08:00",
       "error": "未启用",
       "disabled": true
     }
