@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T10:35:36.444+08:00",
+  "updatedAt": "2027-01-01T10:45:46.278+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.7,
-    "feelsLikeC": 3.8,
-    "humidity": 46,
-    "windKph": 16.6,
+    "tempC": 8.9,
+    "feelsLikeC": 4.1,
+    "humidity": 45,
+    "windKph": 16.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T10:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T10:35:36.444+08:00",
+    "observedAt": "2027-01-01T10:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T10:45:46.278+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
-        "publishedAt": "2027-01-01T10:26:26.000+08:00"
+        "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
+        "publishedAt": "2027-01-01T10:39:45.000+08:00"
       },
       {
-        "title": "2027北京新年倒计时活动举办 钟鼓齐鸣上演“时间接力”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
-        "publishedAt": "2027-01-01T10:25:00.000+08:00"
+        "title": "外籍创业者逐梦海南自贸港",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+        "publishedAt": "2027-01-01T10:39:27.000+08:00"
       },
       {
-        "title": "第十一届全国医务人员摄影大展在湘启幕",
-        "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
-        "publishedAt": "2027-01-01T10:23:54.000+08:00"
+        "title": "谈及古美对话，古巴国家主席最新发声",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
+        "publishedAt": "2027-01-01T10:38:23.000+08:00"
       },
       {
-        "title": "四川西昌至云南昭通高速公路正式通车试运行",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758335.shtml",
-        "publishedAt": "2027-01-01T10:23:00.000+08:00"
+        "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
+        "publishedAt": "2027-01-01T10:37:33.000+08:00"
       },
       {
-        "title": "“新阶层建设力”何以在边疆基层回响",
-        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758354.shtml",
-        "publishedAt": "2027-01-01T10:22:20.000+08:00"
+        "title": "山东国风演艺“添彩”跨年夜 游客“入戏”启新岁",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758360.shtml",
+        "publishedAt": "2027-01-01T10:36:21.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T10:35:33.360+08:00",
+    "fetchedAt": "2027-01-01T10:45:44.196+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T10:35:34.043+08:00",
+      "fetchedAt": "2027-01-01T10:45:44.891+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T10:35:36.000+08:00"
+          "resetAt": "2027-01-08T10:45:46.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T10:35:34.046+08:00",
+      "fetchedAt": "2027-01-01T10:45:44.894+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T10:35:34.055+08:00",
+      "fetchedAt": "2027-01-01T10:45:44.900+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T10:35:34.056+08:00",
+      "fetchedAt": "2027-01-01T10:45:44.900+08:00",
       "error": "未启用",
       "disabled": true
     }
