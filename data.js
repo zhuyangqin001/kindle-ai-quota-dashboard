@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T07:48:00.340+08:00",
+  "updatedAt": "2027-01-02T07:58:10.064+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T07:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T07:48:00.341+08:00",
+    "fetchedAt": "2027-01-02T07:58:10.064+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多连发外链：伊朗战事最新进展",
+        "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758811.shtml",
+        "publishedAt": "2027-01-02T07:44:33.000+08:00"
+      },
+      {
+        "title": "以军证实与美军对伊朗发起联合军事打击",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758810.shtml",
+        "publishedAt": "2027-01-02T07:42:45.000+08:00"
+      },
       {
         "title": "特朗普证实对伊朗发动新一轮军事打击",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "伊朗武装部队已向敌方目标发射导弹",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
         "publishedAt": "2027-01-02T07:15:01.000+08:00"
-      },
-      {
-        "title": "1月2日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758806.shtml",
-        "publishedAt": "2027-01-02T07:13:21.000+08:00"
-      },
-      {
-        "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
-        "publishedAt": "2027-01-02T07:09:43.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T07:47:58.021+08:00",
+    "fetchedAt": "2027-01-02T07:58:07.950+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T07:47:58.749+08:00",
+      "fetchedAt": "2027-01-02T07:58:08.587+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T07:47:58.752+08:00",
+      "fetchedAt": "2027-01-02T07:58:08.589+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T07:47:58.763+08:00",
+      "fetchedAt": "2027-01-02T07:58:08.599+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T07:47:58.764+08:00",
+      "fetchedAt": "2027-01-02T07:58:08.599+08:00",
       "error": "未启用",
       "disabled": true
     }
