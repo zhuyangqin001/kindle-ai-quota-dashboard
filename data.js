@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T13:38:46.973+08:00",
+  "updatedAt": "2027-01-01T13:48:57.460+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.3,
+    "tempC": 10.4,
     "feelsLikeC": 5.9,
     "humidity": 38,
-    "windKph": 13.4,
+    "windKph": 13.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T13:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T13:38:46.974+08:00",
+    "observedAt": "2027-01-01T13:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T13:48:57.461+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家自然博物馆举办跨年活动",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215396.shtml",
-        "publishedAt": "2027-01-01T12:44:45.000+08:00"
+        "title": "文脉迎新年 郑州文博场所点亮跨年夜",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758440.shtml",
+        "publishedAt": "2027-01-01T13:45:45.000+08:00"
       },
       {
-        "title": "民生总关情",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758423.shtml",
-        "publishedAt": "2027-01-01T12:42:25.000+08:00"
+        "title": "新年首日 江西南昌升国旗仪式引各界观礼",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758438.shtml",
+        "publishedAt": "2027-01-01T13:44:25.000+08:00"
       },
       {
-        "title": "多连发：再见2026，你好2027！",
-        "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758419.shtml",
-        "publishedAt": "2027-01-01T12:41:39.000+08:00"
+        "title": "中国内地2026年电影总票房超341亿元 《给阿嬷的情书》成超级黑马",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758437.shtml",
+        "publishedAt": "2027-01-01T13:43:21.000+08:00"
       },
       {
-        "title": "（机遇香港）GDP增速预期升至4.8%，2027年香港经济能否续写高增长？",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758402.shtml",
-        "publishedAt": "2027-01-01T12:38:31.000+08:00"
+        "title": "中外游客欢聚内蒙古迎新年",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758436.shtml",
+        "publishedAt": "2027-01-01T13:41:03.000+08:00"
       },
       {
-        "title": "北京首列京内观光旅游列车正式开通",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758403.shtml",
-        "publishedAt": "2027-01-01T12:37:25.000+08:00"
+        "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758432.shtml",
+        "publishedAt": "2027-01-01T13:35:06.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T13:38:44.492+08:00",
+    "fetchedAt": "2027-01-01T13:48:55.046+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T13:38:45.227+08:00",
+      "fetchedAt": "2027-01-01T13:48:55.785+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T13:38:46.000+08:00"
+          "resetAt": "2027-01-08T13:48:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T13:38:45.228+08:00",
+      "fetchedAt": "2027-01-01T13:48:55.788+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T13:38:45.239+08:00",
+      "fetchedAt": "2027-01-01T13:48:55.799+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T13:38:45.239+08:00",
+      "fetchedAt": "2027-01-01T13:48:55.799+08:00",
       "error": "未启用",
       "disabled": true
     }
