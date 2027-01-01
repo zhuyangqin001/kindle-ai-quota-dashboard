@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T12:17:19.502+08:00",
+  "updatedAt": "2027-01-01T12:27:29.601+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T12:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T12:17:19.502+08:00",
+    "fetchedAt": "2027-01-01T12:27:29.601+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
+        "publishedAt": "2027-01-01T12:17:15.000+08:00"
+      },
       {
         "title": "2027第十一届粤澳杯男篮赛将开赛 粤澳两地相继开打",
         "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758398.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "第38届中国·哈尔滨国际冰雪雕比赛组合冰雕比赛颁奖仪式举行",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758394.shtml",
         "publishedAt": "2027-01-01T12:14:13.000+08:00"
-      },
-      {
-        "title": "厦门高崎国际机场最后一个跨年夜：厦航空乘不舍 闲暇时想拍飞机起降",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758389.shtml",
-        "publishedAt": "2027-01-01T12:14:13.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T12:17:17.341+08:00",
+    "fetchedAt": "2027-01-01T12:27:27.510+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T12:17:18.052+08:00",
+      "fetchedAt": "2027-01-01T12:27:28.149+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T12:17:19.000+08:00"
+          "resetAt": "2027-01-08T12:27:29.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T12:17:18.055+08:00",
+      "fetchedAt": "2027-01-01T12:27:28.152+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T12:17:18.064+08:00",
+      "fetchedAt": "2027-01-01T12:27:28.162+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T12:17:18.064+08:00",
+      "fetchedAt": "2027-01-01T12:27:28.163+08:00",
       "error": "未启用",
       "disabled": true
     }
