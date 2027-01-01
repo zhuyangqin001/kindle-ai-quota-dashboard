@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T17:53:21.021+08:00",
+  "updatedAt": "2027-01-01T18:03:30.878+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.7,
-    "feelsLikeC": 2.3,
-    "humidity": 47,
-    "windKph": 11.5,
+    "tempC": 6.3,
+    "feelsLikeC": 2,
+    "humidity": 48,
+    "windKph": 10.8,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T17:45:00.000+08:00",
-    "fetchedAt": "2027-01-01T17:53:21.021+08:00",
+    "observedAt": "2027-01-01T18:00:00.000+08:00",
+    "fetchedAt": "2027-01-01T18:03:30.878+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "多彩活动迎新年 河南各地喜迎2027年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758542.shtml",
-        "publishedAt": "2027-01-01T17:43:40.000+08:00"
+        "title": "“津旅时光号”升级再出发 双线串联京津冀三地",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758564.shtml",
+        "publishedAt": "2027-01-01T17:59:27.000+08:00"
       },
       {
-        "title": "“瑜”见新年 浙江杭州民众瑜伽健身迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758586.shtml",
-        "publishedAt": "2027-01-01T17:40:46.000+08:00"
+        "title": "2027拉萨新年服饰秀西藏博物馆启幕",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758567.shtml",
+        "publishedAt": "2027-01-01T17:58:09.000+08:00"
       },
       {
-        "title": "国务院安委办等三部门调度元旦假期安全防范工作",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758584.shtml",
-        "publishedAt": "2027-01-01T17:36:34.000+08:00"
+        "title": "双城接力 长春大冬会火炬完成传递",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758591.shtml",
+        "publishedAt": "2027-01-01T17:54:29.000+08:00"
       },
       {
-        "title": "浙江杭州：登六和塔迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758587.shtml",
-        "publishedAt": "2027-01-01T17:34:41.000+08:00"
+        "title": "中外跑者齐聚“华夏东极”黑龙江抚远 冰雪赛道开启新年首跑",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758590.shtml",
+        "publishedAt": "2027-01-01T17:53:05.000+08:00"
       },
       {
-        "title": "全国铁路迎来元旦假期客流最高峰",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215422.shtml",
-        "publishedAt": "2027-01-01T17:32:13.000+08:00"
+        "title": "元旦假期首日 海南离岛免税购物人气旺",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758578.shtml",
+        "publishedAt": "2027-01-01T17:52:25.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T17:53:18.885+08:00",
+    "fetchedAt": "2027-01-01T18:03:28.700+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T17:53:19.552+08:00",
+      "fetchedAt": "2027-01-01T18:03:29.416+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T17:53:19.555+08:00",
+      "fetchedAt": "2027-01-01T18:03:29.419+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:53:19.566+08:00",
+      "fetchedAt": "2027-01-01T18:03:29.427+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:53:19.566+08:00",
+      "fetchedAt": "2027-01-01T18:03:29.427+08:00",
       "error": "未启用",
       "disabled": true
     }
