@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T11:26:27.712+08:00",
+  "updatedAt": "2027-01-01T11:36:38.638+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.3,
-    "feelsLikeC": 4.7,
-    "humidity": 42,
-    "windKph": 15.3,
+    "tempC": 9.5,
+    "feelsLikeC": 4.9,
+    "humidity": 41,
+    "windKph": 15.1,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T11:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T11:26:27.712+08:00",
+    "observedAt": "2027-01-01T11:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T11:36:38.638+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
-        "publishedAt": "2027-01-01T11:08:33.000+08:00"
+        "title": "新年第一钟敲响 2027上海佘山元旦登高如约而至",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758368.shtml",
+        "publishedAt": "2027-01-01T11:30:22.000+08:00"
+      },
+      {
+        "title": "元旦假期第一天 全国铁路预计发送旅客1888万人次",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758374.shtml",
+        "publishedAt": "2027-01-01T11:29:14.000+08:00"
       },
       {
         "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
-        "publishedAt": "2027-01-01T10:48:04.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758366.shtml",
+        "publishedAt": "2027-01-01T11:25:08.000+08:00"
       },
       {
-        "title": "这一年，中国的航天答卷",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
-        "publishedAt": "2027-01-01T10:40:31.000+08:00"
+        "title": "多彩活动迎新年 各地喜迎2027年",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215372.shtml",
+        "publishedAt": "2027-01-01T11:22:58.000+08:00"
       },
       {
-        "title": "中国机遇清单",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
-        "publishedAt": "2027-01-01T10:40:15.000+08:00"
-      },
-      {
-        "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
-        "publishedAt": "2027-01-01T10:39:45.000+08:00"
+        "title": "习近平主席新年贺词里的数字",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758314.shtml",
+        "publishedAt": "2027-01-01T11:12:03.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T11:26:25.319+08:00",
+    "fetchedAt": "2027-01-01T11:36:35.937+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T11:26:26.051+08:00",
+      "fetchedAt": "2027-01-01T11:36:36.680+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T11:26:27.000+08:00"
+          "resetAt": "2027-01-08T11:36:38.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T11:26:26.054+08:00",
+      "fetchedAt": "2027-01-01T11:36:36.682+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T11:26:26.065+08:00",
+      "fetchedAt": "2027-01-01T11:36:36.689+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T11:26:26.065+08:00",
+      "fetchedAt": "2027-01-01T11:36:36.690+08:00",
       "error": "未启用",
       "disabled": true
     }
