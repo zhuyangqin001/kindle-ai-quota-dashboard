@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T00:00:02.635+08:00",
+  "updatedAt": "2027-01-02T00:10:14.176+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.7,
+    "tempC": 1.6,
     "feelsLikeC": -1.6,
     "humidity": 57,
-    "windKph": 2.7,
+    "windKph": 2.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T23:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T00:00:02.635+08:00",
+    "observedAt": "2027-01-02T00:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T00:10:14.177+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
+        "publishedAt": "2027-01-01T23:59:34.000+08:00"
+      },
       {
         "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
         "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习言道｜2027，一起出发",
         "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml",
         "publishedAt": "2027-01-01T22:47:18.000+08:00"
-      },
-      {
-        "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
-        "publishedAt": "2027-01-01T22:27:06.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T23:59:59.772+08:00",
+    "fetchedAt": "2027-01-02T00:10:11.135+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T00:00:00.684+08:00",
+      "fetchedAt": "2027-01-02T00:10:11.916+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T00:00:00.687+08:00",
+      "fetchedAt": "2027-01-02T00:10:11.920+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T00:00:00.693+08:00",
+      "fetchedAt": "2027-01-02T00:10:11.930+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T00:00:00.694+08:00",
+      "fetchedAt": "2027-01-02T00:10:11.931+08:00",
       "error": "未启用",
       "disabled": true
     }
