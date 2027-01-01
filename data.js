@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T19:55:31.322+08:00",
+  "updatedAt": "2027-01-01T20:05:42.523+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.7,
-    "feelsLikeC": 0.3,
-    "humidity": 51,
-    "windKph": 11.1,
+    "tempC": 4.5,
+    "feelsLikeC": 0,
+    "humidity": 49,
+    "windKph": 11.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T19:45:00.000+08:00",
-    "fetchedAt": "2027-01-01T19:55:31.322+08:00",
+    "observedAt": "2027-01-01T20:00:00.000+08:00",
+    "fetchedAt": "2027-01-01T20:05:42.523+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "剪纸里的“第二人生”：杭州七旬老人剪出生活新模样",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758692.shtml",
-        "publishedAt": "2027-01-01T19:50:28.000+08:00"
+        "title": "两部门发布2027年1月全国自然灾害风险形势",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758687.shtml",
+        "publishedAt": "2027-01-01T19:59:51.000+08:00"
       },
       {
-        "title": "评论：千百年来，中华民族为何始终追求“太平”？",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758689.shtml",
-        "publishedAt": "2027-01-01T19:50:00.000+08:00"
+        "title": "从毛乌素沙地到万里海疆 海警执法员的元旦值守",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758697.shtml",
+        "publishedAt": "2027-01-01T19:54:44.000+08:00"
       },
       {
-        "title": "两岸青年音乐人相聚福建南靖云水谣温暖跨年",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758694.shtml",
-        "publishedAt": "2027-01-01T19:46:40.000+08:00"
+        "title": "珠海两大口岸客流车流创历史新高",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758696.shtml",
+        "publishedAt": "2027-01-01T19:53:34.000+08:00"
       },
       {
-        "title": "新时代AI驿站联盟成立 专家建言实现“场景经济，AI找人”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758686.shtml",
-        "publishedAt": "2027-01-01T19:44:50.000+08:00"
+        "title": "“小投入”何以撬动“大保护” 浙江云和考古的新探索",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758695.shtml",
+        "publishedAt": "2027-01-01T19:52:32.000+08:00"
       },
       {
-        "title": "习言道｜反腐败斗争永远在路上，没有休止符",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758668.shtml",
-        "publishedAt": "2027-01-01T19:44:46.000+08:00"
+        "title": "一杯姜茶、一张贺卡 跨年夜浙江高速路上的暖光",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758693.shtml",
+        "publishedAt": "2027-01-01T19:51:28.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T19:55:28.573+08:00",
+    "fetchedAt": "2027-01-01T20:05:39.570+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T19:55:29.335+08:00",
+      "fetchedAt": "2027-01-01T20:05:40.332+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T19:55:29.338+08:00",
+      "fetchedAt": "2027-01-01T20:05:40.335+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T19:55:29.349+08:00",
+      "fetchedAt": "2027-01-01T20:05:40.346+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T19:55:29.350+08:00",
+      "fetchedAt": "2027-01-01T20:05:40.346+08:00",
       "error": "未启用",
       "disabled": true
     }
