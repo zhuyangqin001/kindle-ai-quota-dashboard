@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T18:44:12.044+08:00",
+  "updatedAt": "2027-01-01T18:54:23.117+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.7,
-    "feelsLikeC": 1.6,
-    "humidity": 52,
-    "windKph": 10,
+    "tempC": 5.4,
+    "feelsLikeC": 1.4,
+    "humidity": 54,
+    "windKph": 9.9,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T18:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T18:44:12.044+08:00",
+    "observedAt": "2027-01-01T18:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T18:54:23.117+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "百余醒狮金龙香港巡游迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758607.shtml",
-        "publishedAt": "2027-01-01T18:31:37.000+08:00"
+        "title": "新疆五家渠市第四届冰雪风情节启幕",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758605.shtml",
+        "publishedAt": "2027-01-01T18:49:36.000+08:00"
       },
       {
-        "title": "新年首日 浙江绍兴山阴城隍庙会吸引民众",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758599.shtml",
-        "publishedAt": "2027-01-01T18:17:36.000+08:00"
+        "title": "纽约时报广场中央屏幕用中文打出“新年快乐”",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215427.shtml",
+        "publishedAt": "2027-01-01T18:45:08.000+08:00"
       },
       {
-        "title": "日照万平口：迎日启新 海岸守曙光",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758600.shtml",
-        "publishedAt": "2027-01-01T18:16:38.000+08:00"
+        "title": "特写：共富路上，石榴花开",
+        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758604.shtml",
+        "publishedAt": "2027-01-01T18:40:02.000+08:00"
       },
       {
-        "title": "观日出 游客拉萨迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758415.shtml",
-        "publishedAt": "2027-01-01T18:15:24.000+08:00"
+        "title": "3500名“泳士”元旦横渡南宁邕江",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758609.shtml",
+        "publishedAt": "2027-01-01T18:39:34.000+08:00"
       },
       {
-        "title": "香港迪士尼跨年夜倒数 无人机烟火迎接2027",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758543.shtml",
-        "publishedAt": "2027-01-01T18:14:02.000+08:00"
+        "title": "从镇潮到祈福 杭州六和塔元旦迎新",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758603.shtml",
+        "publishedAt": "2027-01-01T18:39:16.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T18:44:09.697+08:00",
+    "fetchedAt": "2027-01-01T18:54:20.514+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T18:44:10.478+08:00",
+      "fetchedAt": "2027-01-01T18:54:21.296+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T18:44:10.481+08:00",
+      "fetchedAt": "2027-01-01T18:54:21.300+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T18:44:10.492+08:00",
+      "fetchedAt": "2027-01-01T18:54:21.311+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T18:44:10.492+08:00",
+      "fetchedAt": "2027-01-01T18:54:21.312+08:00",
       "error": "未启用",
       "disabled": true
     }
