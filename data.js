@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T09:34:33.365+08:00",
+  "updatedAt": "2027-01-01T09:44:43.701+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T09:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T09:34:33.365+08:00",
+    "fetchedAt": "2027-01-01T09:44:43.701+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "共赴冰雪之约！长春大冬会火种分发仪式举行",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758322.shtml",
+        "publishedAt": "2027-01-01T09:39:33.000+08:00"
+      },
+      {
+        "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
+        "publishedAt": "2027-01-01T09:35:25.000+08:00"
+      },
       {
         "title": "闽台乐韵共迎新年音乐会在福州举行",
         "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758312.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "北京白塔寺上演民族音乐会 民众在经典旋律中辞旧迎新",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758309.shtml",
         "publishedAt": "2027-01-01T09:17:22.000+08:00"
-      },
-      {
-        "title": "广州铁路警方多措并举护航元旦旅客平安出行",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758308.shtml",
-        "publishedAt": "2027-01-01T09:16:50.000+08:00"
-      },
-      {
-        "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
-        "publishedAt": "2027-01-01T08:56:27.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T09:34:31.068+08:00",
+    "fetchedAt": "2027-01-01T09:44:41.181+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T09:34:31.721+08:00",
+      "fetchedAt": "2027-01-01T09:44:41.881+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T09:34:33.000+08:00"
+          "resetAt": "2027-01-08T09:44:43.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T09:34:31.725+08:00",
+      "fetchedAt": "2027-01-01T09:44:41.885+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T09:34:31.738+08:00",
+      "fetchedAt": "2027-01-01T09:44:41.896+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T09:34:31.738+08:00",
+      "fetchedAt": "2027-01-01T09:44:41.896+08:00",
       "error": "未启用",
       "disabled": true
     }
