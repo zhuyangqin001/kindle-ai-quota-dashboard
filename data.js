@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T21:17:02.401+08:00",
+  "updatedAt": "2027-01-01T21:27:12.377+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T21:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T21:17:02.401+08:00",
+    "fetchedAt": "2027-01-01T21:27:12.377+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国卓越工程热物理学家徐建中院士逝世",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758739.shtml",
-        "publishedAt": "2027-01-01T21:01:37.000+08:00"
+        "title": "2026年杭州二手房网签约8.79万套",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758762.shtml",
+        "publishedAt": "2027-01-01T21:26:50.000+08:00"
       },
       {
-        "title": "【这一年·同心同行】侨务工作篇",
-        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758737.shtml",
-        "publishedAt": "2027-01-01T21:01:15.000+08:00"
+        "title": "拓宽成才路径 浙江综合高中改革试点走向“深水区”",
+        "url": "https://www.chinanews.com.cn/edu/2027/01-01/10758761.shtml",
+        "publishedAt": "2027-01-01T21:25:56.000+08:00"
       },
       {
-        "title": "【这一年·同心撷萃】巴彦淖尔市：“新阶层建设力”的生动回响",
-        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758736.shtml",
-        "publishedAt": "2027-01-01T21:00:30.000+08:00"
+        "title": "杭州：民众赏“古”登高迎新年",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758757.shtml",
+        "publishedAt": "2027-01-01T21:25:08.000+08:00"
       },
       {
-        "title": "金色沙舟画好“同心圆”——阿拉善右旗以驼为媒串起统战“连心链”",
-        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758734.shtml",
-        "publishedAt": "2027-01-01T20:59:52.000+08:00"
+        "title": "浙江杭州“家校医社”多维守护少年儿童健康成长",
+        "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758754.shtml",
+        "publishedAt": "2027-01-01T21:24:46.000+08:00"
       },
       {
-        "title": "第一届民主党派、无党派人士“四新”“三好”表彰 内蒙古受表彰对象事迹",
-        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758733.shtml",
-        "publishedAt": "2027-01-01T20:59:14.000+08:00"
+        "title": "探访浙江义乌市场：新年首日交易热",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758747.shtml",
+        "publishedAt": "2027-01-01T21:24:40.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T21:16:59.545+08:00",
+    "fetchedAt": "2027-01-01T21:27:10.190+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T21:17:00.294+08:00",
+      "fetchedAt": "2027-01-01T21:27:10.974+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T21:17:00.297+08:00",
+      "fetchedAt": "2027-01-01T21:27:10.978+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T21:17:00.307+08:00",
+      "fetchedAt": "2027-01-01T21:27:10.989+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T21:17:00.308+08:00",
+      "fetchedAt": "2027-01-01T21:27:10.989+08:00",
       "error": "未启用",
       "disabled": true
     }
