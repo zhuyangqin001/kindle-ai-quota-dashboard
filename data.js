@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T19:24:56.258+08:00",
+  "updatedAt": "2027-01-01T19:35:08.901+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5,
-    "feelsLikeC": 0.9,
-    "humidity": 54,
-    "windKph": 10.1,
+    "tempC": 4.8,
+    "feelsLikeC": 0.6,
+    "humidity": 52,
+    "windKph": 10.6,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T19:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T19:24:56.258+08:00",
+    "observedAt": "2027-01-01T19:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T19:35:08.901+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤见先进制造：一道微米级胶线 照见民企自主突围",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758649.shtml",
-        "publishedAt": "2027-01-01T19:20:00.000+08:00"
+        "title": "粤港澳大湾区女子半程马拉松在广州增城开跑",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758666.shtml",
+        "publishedAt": "2027-01-01T19:26:07.000+08:00"
       },
       {
-        "title": "从“咸的玩笑”到外卖路上的诗 人文社跨年盛典让文学回归日常",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758647.shtml",
-        "publishedAt": "2027-01-01T19:19:20.000+08:00"
+        "title": "年轻人社交新玩法催生“手帐经济” 拓展新型消费场景",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758664.shtml",
+        "publishedAt": "2027-01-01T19:25:47.000+08:00"
       },
       {
-        "title": "新中式童装走俏 “中国童装之都”织出产业新风尚",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758646.shtml",
-        "publishedAt": "2027-01-01T19:18:34.000+08:00"
+        "title": "悦己迎新！年轻人定义多元跨年“零点”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758662.shtml",
+        "publishedAt": "2027-01-01T19:25:12.000+08:00"
       },
       {
-        "title": "万名跑者齐聚F1赛道 2027蒸蒸日上迎新跑鸣笛开赛",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758645.shtml",
-        "publishedAt": "2027-01-01T19:17:20.000+08:00"
+        "title": "重庆：饶国模故居专题陈列焕新开展",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758659.shtml",
+        "publishedAt": "2027-01-01T19:24:42.000+08:00"
       },
       {
-        "title": "县域机器人产业喜迎“开门红” 浙江玉环新年向“新”发力",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758644.shtml",
-        "publishedAt": "2027-01-01T19:16:16.000+08:00"
+        "title": "全场景适配跨场景应变 国产超大直径盾构机装备形成“江河湖海”集群",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758658.shtml",
+        "publishedAt": "2027-01-01T19:24:20.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T19:24:53.626+08:00",
+    "fetchedAt": "2027-01-01T19:35:05.605+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T19:24:54.410+08:00",
+      "fetchedAt": "2027-01-01T19:35:06.363+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T19:24:54.414+08:00",
+      "fetchedAt": "2027-01-01T19:35:06.366+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T19:24:54.425+08:00",
+      "fetchedAt": "2027-01-01T19:35:06.376+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T19:24:54.426+08:00",
+      "fetchedAt": "2027-01-01T19:35:06.376+08:00",
       "error": "未启用",
       "disabled": true
     }
