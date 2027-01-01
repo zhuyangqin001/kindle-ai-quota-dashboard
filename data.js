@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T17:43:10.482+08:00",
+  "updatedAt": "2027-01-01T17:53:21.021+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 2.6,
-    "humidity": 44,
-    "windKph": 12.4,
+    "tempC": 6.7,
+    "feelsLikeC": 2.3,
+    "humidity": 47,
+    "windKph": 11.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T17:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T17:43:10.483+08:00",
+    "observedAt": "2027-01-01T17:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T17:53:21.021+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多彩活动迎新年 河南各地喜迎2027年",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758542.shtml",
+        "publishedAt": "2027-01-01T17:43:40.000+08:00"
+      },
+      {
+        "title": "“瑜”见新年 浙江杭州民众瑜伽健身迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758586.shtml",
+        "publishedAt": "2027-01-01T17:40:46.000+08:00"
+      },
       {
         "title": "国务院安委办等三部门调度元旦假期安全防范工作",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758584.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "全国铁路迎来元旦假期客流最高峰",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215422.shtml",
         "publishedAt": "2027-01-01T17:32:13.000+08:00"
-      },
-      {
-        "title": "北京城市更新最佳实践再发力 798艺术区慢街迎新市集",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758579.shtml",
-        "publishedAt": "2027-01-01T17:27:57.000+08:00"
-      },
-      {
-        "title": "云南发布高森林火险橙色预警",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758577.shtml",
-        "publishedAt": "2027-01-01T17:27:11.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T17:43:08.279+08:00",
+    "fetchedAt": "2027-01-01T17:53:18.885+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T17:43:08.915+08:00",
+      "fetchedAt": "2027-01-01T17:53:19.552+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T17:43:08.918+08:00",
+      "fetchedAt": "2027-01-01T17:53:19.555+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:43:08.928+08:00",
+      "fetchedAt": "2027-01-01T17:53:19.566+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:43:08.929+08:00",
+      "fetchedAt": "2027-01-01T17:53:19.566+08:00",
       "error": "未启用",
       "disabled": true
     }
