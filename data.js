@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T10:05:04.078+08:00",
+  "updatedAt": "2027-01-01T10:15:14.687+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.2,
-    "feelsLikeC": 3.3,
-    "humidity": 50,
-    "windKph": 17.1,
+    "tempC": 8.4,
+    "feelsLikeC": 3.5,
+    "humidity": 48,
+    "windKph": 17,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T10:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T10:05:04.078+08:00",
+    "observedAt": "2027-01-01T10:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T10:15:14.687+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "看中国经济三本账：读懂韧性与活力",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758341.shtml",
+        "publishedAt": "2027-01-01T10:02:41.000+08:00"
+      },
+      {
+        "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758336.shtml",
+        "publishedAt": "2027-01-01T09:57:05.000+08:00"
+      },
       {
         "title": "雪场脚下的马队圈粉了",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758328.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "特写：维港灯火迎新年",
         "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758327.shtml",
         "publishedAt": "2027-01-01T09:45:32.000+08:00"
-      },
-      {
-        "title": "一片茶叶背后的零关税机遇",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758324.shtml",
-        "publishedAt": "2027-01-01T09:43:04.000+08:00"
-      },
-      {
-        "title": "共赴冰雪之约！长春大冬会火种分发仪式举行",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758322.shtml",
-        "publishedAt": "2027-01-01T09:39:33.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T10:05:01.626+08:00",
+    "fetchedAt": "2027-01-01T10:15:12.514+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T10:05:02.362+08:00",
+      "fetchedAt": "2027-01-01T10:15:13.146+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T10:05:03.000+08:00"
+          "resetAt": "2027-01-08T10:15:14.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T10:05:02.365+08:00",
+      "fetchedAt": "2027-01-01T10:15:13.148+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T10:05:02.376+08:00",
+      "fetchedAt": "2027-01-01T10:15:13.156+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T10:05:02.376+08:00",
+      "fetchedAt": "2027-01-01T10:15:13.156+08:00",
       "error": "未启用",
       "disabled": true
     }
