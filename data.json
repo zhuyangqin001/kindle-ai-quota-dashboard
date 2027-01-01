@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:02:27.268+08:00",
+  "updatedAt": "2027-01-01T17:12:37.490+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T17:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T17:02:27.268+08:00",
+    "fetchedAt": "2027-01-01T17:12:37.490+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "10000架无人机点亮跨年夜 璀璨光影迎接重庆直辖三十周年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758417.shtml",
-        "publishedAt": "2027-01-01T16:57:07.000+08:00"
+        "title": "湖面晨光映新年 河北衡水湖候鸟翔集",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758556.shtml",
+        "publishedAt": "2027-01-01T17:08:56.000+08:00"
       },
       {
-        "title": "江苏扬州元旦迎新长跑鸣枪开跑 近万民众奔跑迎新年",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758553.shtml",
-        "publishedAt": "2027-01-01T16:49:57.000+08:00"
+        "title": "上海浦东2027迎新健康走 文旅消费活动接续登场",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758555.shtml",
+        "publishedAt": "2027-01-01T17:08:28.000+08:00"
       },
       {
-        "title": "2026年上海口岸人员和货物跨境流动更加活跃",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758552.shtml",
-        "publishedAt": "2027-01-01T16:48:39.000+08:00"
+        "title": "瘦西湖元旦游园会启幕 八方游客共赴新年之约",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758554.shtml",
+        "publishedAt": "2027-01-01T17:07:42.000+08:00"
       },
       {
-        "title": "西安铁警护航T2027次新年列车",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758421.shtml",
-        "publishedAt": "2027-01-01T16:48:33.000+08:00"
+        "title": "澳门金莲花广场举行新年升旗仪式",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758526.shtml",
+        "publishedAt": "2027-01-01T17:07:16.000+08:00"
       },
       {
-        "title": "福建漳州口岸开辟至坦桑尼亚新航线",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758549.shtml",
-        "publishedAt": "2027-01-01T16:48:03.000+08:00"
+        "title": "香港金紫荆广场举行元旦升旗仪式",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758522.shtml",
+        "publishedAt": "2027-01-01T17:07:06.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T17:02:24.981+08:00",
+    "fetchedAt": "2027-01-01T17:12:35.115+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T17:02:25.718+08:00",
+      "fetchedAt": "2027-01-01T17:12:35.909+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T17:02:25.721+08:00",
+      "fetchedAt": "2027-01-01T17:12:35.912+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:02:25.730+08:00",
+      "fetchedAt": "2027-01-01T17:12:35.923+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:02:25.730+08:00",
+      "fetchedAt": "2027-01-01T17:12:35.924+08:00",
       "error": "未启用",
       "disabled": true
     }
