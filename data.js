@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T17:12:37.490+08:00",
+  "updatedAt": "2027-01-01T17:22:48.084+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
-    "feelsLikeC": 3.2,
-    "humidity": 41,
-    "windKph": 14.2,
+    "tempC": 7.6,
+    "feelsLikeC": 2.9,
+    "humidity": 43,
+    "windKph": 13.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T17:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T17:12:37.490+08:00",
+    "observedAt": "2027-01-01T17:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T17:22:48.084+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "湖面晨光映新年 河北衡水湖候鸟翔集",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758556.shtml",
-        "publishedAt": "2027-01-01T17:08:56.000+08:00"
+        "title": "元旦假日首日 市民在上海大歌剧院感受新年文化氛围",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758569.shtml",
+        "publishedAt": "2027-01-01T17:17:30.000+08:00"
       },
       {
-        "title": "上海浦东2027迎新健康走 文旅消费活动接续登场",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758555.shtml",
-        "publishedAt": "2027-01-01T17:08:28.000+08:00"
+        "title": "圭亚那跨年饭里的中国医生心愿",
+        "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758574.shtml",
+        "publishedAt": "2027-01-01T17:17:16.000+08:00"
       },
       {
-        "title": "瘦西湖元旦游园会启幕 八方游客共赴新年之约",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758554.shtml",
-        "publishedAt": "2027-01-01T17:07:42.000+08:00"
+        "title": "从乌镇戏剧节到城西戏剧村：一名民进会员的年度戏剧故事",
+        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758573.shtml",
+        "publishedAt": "2027-01-01T17:15:38.000+08:00"
       },
       {
-        "title": "澳门金莲花广场举行新年升旗仪式",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758526.shtml",
-        "publishedAt": "2027-01-01T17:07:16.000+08:00"
+        "title": "中国平孟—越南近烟边民大联欢活动在中越边境举行",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758571.shtml",
+        "publishedAt": "2027-01-01T17:15:02.000+08:00"
       },
       {
-        "title": "香港金紫荆广场举行元旦升旗仪式",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758522.shtml",
-        "publishedAt": "2027-01-01T17:07:06.000+08:00"
+        "title": "2027“四海一家大巡游”绽放深圳",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758572.shtml",
+        "publishedAt": "2027-01-01T17:14:48.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T17:12:35.115+08:00",
+    "fetchedAt": "2027-01-01T17:22:45.742+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T17:12:35.909+08:00",
+      "fetchedAt": "2027-01-01T17:22:46.503+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T17:12:35.912+08:00",
+      "fetchedAt": "2027-01-01T17:22:46.507+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:12:35.923+08:00",
+      "fetchedAt": "2027-01-01T17:22:46.518+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T17:12:35.924+08:00",
+      "fetchedAt": "2027-01-01T17:22:46.518+08:00",
       "error": "未启用",
       "disabled": true
     }
