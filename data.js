@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T07:07:20.138+08:00",
+  "updatedAt": "2027-01-02T07:17:30.004+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.2,
-    "feelsLikeC": -2.9,
+    "tempC": 0.4,
+    "feelsLikeC": -2.7,
     "humidity": 70,
-    "windKph": 2.2,
+    "windKph": 2.8,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T07:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T07:07:20.138+08:00",
+    "observedAt": "2027-01-02T07:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T07:17:30.004+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "耶路撒冷响起防空警报",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
+        "publishedAt": "2027-01-02T07:05:59.000+08:00"
+      },
       {
         "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml",
         "publishedAt": "2027-01-02T06:58:56.000+08:00"
-      },
-      {
-        "title": "美媒称美以对伊朗境内多个目标发动了袭击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml",
-        "publishedAt": "2027-01-02T06:57:28.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T07:07:18.051+08:00",
+    "fetchedAt": "2027-01-02T07:17:27.904+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T07:07:18.770+08:00",
+      "fetchedAt": "2027-01-02T07:17:28.635+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T07:07:18.773+08:00",
+      "fetchedAt": "2027-01-02T07:17:28.638+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T07:07:18.785+08:00",
+      "fetchedAt": "2027-01-02T07:17:28.649+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T07:07:18.785+08:00",
+      "fetchedAt": "2027-01-02T07:17:28.649+08:00",
       "error": "未启用",
       "disabled": true
     }
