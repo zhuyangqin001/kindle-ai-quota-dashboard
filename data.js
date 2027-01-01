@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T22:18:10.236+08:00",
+  "updatedAt": "2027-01-01T22:28:21.455+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T22:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T22:18:10.236+08:00",
+    "fetchedAt": "2027-01-01T22:28:21.455+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml",
+        "publishedAt": "2027-01-01T22:19:01.000+08:00"
+      },
+      {
+        "title": "四十载灯火映长安 西安城墙新春灯会启幕",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758785.shtml",
+        "publishedAt": "2027-01-01T22:18:07.000+08:00"
+      },
       {
         "title": "两名中国游客在尼泊尔费瓦湖落水 一人遇难",
         "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "足迹·2026",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml",
         "publishedAt": "2027-01-01T21:59:14.000+08:00"
-      },
-      {
-        "title": "学习手记·聆听新年贺词｜“新新三样”擦亮中国名片",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758748.shtml",
-        "publishedAt": "2027-01-01T21:58:40.000+08:00"
-      },
-      {
-        "title": "广州元旦结婚登记量创历年单日新高",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758777.shtml",
-        "publishedAt": "2027-01-01T21:56:34.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T22:18:07.421+08:00",
+    "fetchedAt": "2027-01-01T22:28:18.690+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T22:18:08.155+08:00",
+      "fetchedAt": "2027-01-01T22:28:19.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T22:18:08.158+08:00",
+      "fetchedAt": "2027-01-01T22:28:19.474+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T22:18:08.169+08:00",
+      "fetchedAt": "2027-01-01T22:28:19.486+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T22:18:08.170+08:00",
+      "fetchedAt": "2027-01-01T22:28:19.486+08:00",
       "error": "未启用",
       "disabled": true
     }
