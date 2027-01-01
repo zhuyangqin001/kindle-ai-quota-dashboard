@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T11:06:06.347+08:00",
+  "updatedAt": "2027-01-01T11:16:17.383+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.1,
-    "feelsLikeC": 4.3,
-    "humidity": 43,
-    "windKph": 15.7,
+    "tempC": 9.3,
+    "feelsLikeC": 4.7,
+    "humidity": 42,
+    "windKph": 15.3,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T11:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T11:06:06.347+08:00",
+    "observedAt": "2027-01-01T11:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T11:16:17.383+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
+        "publishedAt": "2027-01-01T11:08:33.000+08:00"
+      },
       {
         "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
         "publishedAt": "2027-01-01T10:39:45.000+08:00"
-      },
-      {
-        "title": "外籍创业者逐梦海南自贸港",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
-        "publishedAt": "2027-01-01T10:39:27.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T11:06:03.927+08:00",
+    "fetchedAt": "2027-01-01T11:16:14.965+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T11:06:04.650+08:00",
+      "fetchedAt": "2027-01-01T11:16:15.575+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T11:06:05.000+08:00"
+          "resetAt": "2027-01-08T11:16:17.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T11:06:04.653+08:00",
+      "fetchedAt": "2027-01-01T11:16:15.578+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T11:06:04.665+08:00",
+      "fetchedAt": "2027-01-01T11:16:15.588+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T11:06:04.665+08:00",
+      "fetchedAt": "2027-01-01T11:16:15.589+08:00",
       "error": "未启用",
       "disabled": true
     }
