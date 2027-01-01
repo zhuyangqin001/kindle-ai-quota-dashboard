@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T18:34:01.677+08:00",
+  "updatedAt": "2027-01-01T18:44:12.044+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-01T18:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T18:34:01.677+08:00",
+    "fetchedAt": "2027-01-01T18:44:12.044+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "百余醒狮金龙香港巡游迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758607.shtml",
+        "publishedAt": "2027-01-01T18:31:37.000+08:00"
+      },
       {
         "title": "新年首日 浙江绍兴山阴城隍庙会吸引民众",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758599.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "香港迪士尼跨年夜倒数 无人机烟火迎接2027",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758543.shtml",
         "publishedAt": "2027-01-01T18:14:02.000+08:00"
-      },
-      {
-        "title": "山东荣成：民众观赏新年海上日出",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758596.shtml",
-        "publishedAt": "2027-01-01T18:12:34.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T18:33:59.468+08:00",
+    "fetchedAt": "2027-01-01T18:44:09.697+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T18:34:00.209+08:00",
+      "fetchedAt": "2027-01-01T18:44:10.478+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T18:34:00.213+08:00",
+      "fetchedAt": "2027-01-01T18:44:10.481+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T18:34:00.223+08:00",
+      "fetchedAt": "2027-01-01T18:44:10.492+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T18:34:00.223+08:00",
+      "fetchedAt": "2027-01-01T18:44:10.492+08:00",
       "error": "未启用",
       "disabled": true
     }
