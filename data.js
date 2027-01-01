@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T20:36:15.588+08:00",
+  "updatedAt": "2027-01-01T20:46:27.109+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.1,
-    "feelsLikeC": -0.4,
-    "humidity": 46,
-    "windKph": 10.9,
+    "tempC": 3.9,
+    "feelsLikeC": -0.6,
+    "humidity": 45,
+    "windKph": 10.4,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T20:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T20:36:15.588+08:00",
+    "observedAt": "2027-01-01T20:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T20:46:27.109+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "元旦假期首日 浙江绍兴鲁迅故里人气旺",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758728.shtml",
+        "publishedAt": "2027-01-01T20:40:43.000+08:00"
+      },
+      {
+        "title": "怀揣热爱和期许，奔赴更加美好的明天",
+        "url": "https://www.chinanews.com.cn/ll/2027/01-01/10758726.shtml",
+        "publishedAt": "2027-01-01T20:37:19.000+08:00"
+      },
+      {
+        "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758725.shtml",
+        "publishedAt": "2027-01-01T20:34:01.000+08:00"
+      },
+      {
+        "title": "拥抱时代 共创未来——告别2026，你好2027",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758724.shtml",
+        "publishedAt": "2027-01-01T20:32:15.000+08:00"
+      },
+      {
         "title": "雄安新区迎来新年第一缕曙光",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758713.shtml",
         "publishedAt": "2027-01-01T20:27:04.000+08:00"
-      },
-      {
-        "title": "民众走进南京大报恩寺遗址逛文博迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758718.shtml",
-        "publishedAt": "2027-01-01T20:26:06.000+08:00"
-      },
-      {
-        "title": "扩容提质——消费蓄能增长的焕新答卷",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758722.shtml",
-        "publishedAt": "2027-01-01T20:23:52.000+08:00"
-      },
-      {
-        "title": "“六张网”强基赋能 撑起高质量发展“骨架”",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758717.shtml",
-        "publishedAt": "2027-01-01T20:22:28.000+08:00"
-      },
-      {
-        "title": "共祝新年好、祖国好 2027年元旦升国旗仪式纪实",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758715.shtml",
-        "publishedAt": "2027-01-01T20:20:40.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T20:36:13.138+08:00",
+    "fetchedAt": "2027-01-01T20:46:24.454+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T20:36:13.807+08:00",
+      "fetchedAt": "2027-01-01T20:46:25.159+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T20:36:13.810+08:00",
+      "fetchedAt": "2027-01-01T20:46:25.163+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T20:36:13.820+08:00",
+      "fetchedAt": "2027-01-01T20:46:25.175+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T20:36:13.820+08:00",
+      "fetchedAt": "2027-01-01T20:46:25.176+08:00",
       "error": "未启用",
       "disabled": true
     }
