@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T08:43:43.264+08:00",
+  "updatedAt": "2027-01-01T08:53:53.264+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.7,
-    "feelsLikeC": 1.6,
-    "humidity": 70,
-    "windKph": 13.7,
+    "tempC": 6.4,
+    "feelsLikeC": 2.1,
+    "humidity": 65,
+    "windKph": 14.7,
     "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T08:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T08:43:43.265+08:00",
+    "observedAt": "2027-01-01T08:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T08:53:53.264+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+        "publishedAt": "2027-01-01T08:40:58.000+08:00"
+      },
       {
         "title": "轻体育带动“顺便消费”",
         "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "千亿消费补贴“续费”，如何释放更大效能？",
         "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
         "publishedAt": "2027-01-01T08:21:39.000+08:00"
-      },
-      {
-        "title": "AI，让养老更有“智”感",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml",
-        "publishedAt": "2027-01-01T08:18:18.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T08:43:40.978+08:00",
+    "fetchedAt": "2027-01-01T08:53:51.151+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T08:43:41.703+08:00",
+      "fetchedAt": "2027-01-01T08:53:51.882+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T08:43:41.707+08:00",
+      "fetchedAt": "2027-01-01T08:53:51.885+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T08:43:41.718+08:00",
+      "fetchedAt": "2027-01-01T08:53:51.897+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T08:43:41.718+08:00",
+      "fetchedAt": "2027-01-01T08:53:51.897+08:00",
       "error": "未启用",
       "disabled": true
     }
