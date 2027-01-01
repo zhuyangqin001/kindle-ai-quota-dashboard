@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T08:23:23.632+08:00",
+  "updatedAt": "2027-01-01T08:33:33.254+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 5,
-    "feelsLikeC": 1.2,
-    "humidity": 74,
-    "windKph": 12.7,
-    "windDir": "北风",
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 5.7,
+    "feelsLikeC": 1.6,
+    "humidity": 70,
+    "windKph": 13.7,
+    "windDir": "东北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T08:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T08:23:23.632+08:00",
+    "observedAt": "2027-01-01T08:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T08:33:33.254+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "送单路上突发车辆故障，谁来为骑手提供稳定应急救援？",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758299.shtml",
+        "publishedAt": "2027-01-01T08:26:45.000+08:00"
+      },
+      {
+        "title": "千亿消费补贴“续费”，如何释放更大效能？",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+        "publishedAt": "2027-01-01T08:21:39.000+08:00"
+      },
+      {
+        "title": "AI，让养老更有“智”感",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml",
+        "publishedAt": "2027-01-01T08:18:18.000+08:00"
+      },
       {
         "title": "在旅途中迎接新年",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758296.shtml",
@@ -28,24 +43,9 @@
         "title": "2026年小船偷渡抵英人数降至六年新低",
         "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
         "publishedAt": "2027-01-01T07:55:49.000+08:00"
-      },
-      {
-        "title": "1月1日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml",
-        "publishedAt": "2027-01-01T06:58:53.000+08:00"
-      },
-      {
-        "title": "5个健康提醒转给家人 出现这些症状需警惕",
-        "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
-        "publishedAt": "2027-01-01T05:30:38.000+08:00"
-      },
-      {
-        "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
-        "publishedAt": "2027-01-01T05:19:47.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T08:23:21.532+08:00",
+    "fetchedAt": "2027-01-01T08:33:31.162+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T08:23:22.261+08:00",
+      "fetchedAt": "2027-01-01T08:33:31.857+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-06T17:58:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T08:23:22.264+08:00",
+      "fetchedAt": "2027-01-01T08:33:31.860+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T08:23:22.274+08:00",
+      "fetchedAt": "2027-01-01T08:33:31.871+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T08:23:22.275+08:00",
+      "fetchedAt": "2027-01-01T08:33:31.871+08:00",
       "error": "未启用",
       "disabled": true
     }
