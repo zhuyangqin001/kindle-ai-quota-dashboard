@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T06:26:40.011+08:00",
+  "updatedAt": "2027-01-02T06:36:50.103+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.5,
-    "feelsLikeC": -2.5,
-    "humidity": 67,
-    "windKph": 1.5,
+    "tempC": 0.3,
+    "feelsLikeC": -2.7,
+    "humidity": 68,
+    "windKph": 1.7,
     "windDir": "西风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T06:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T06:26:40.011+08:00",
+    "observedAt": "2027-01-02T06:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T06:36:50.103+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml",
+        "publishedAt": "2027-01-02T06:32:51.000+08:00"
+      },
+      {
+        "title": "这些常见药千万别随便乱吃！严重时可能危及生命",
+        "url": "https://www.chinanews.com.cn/jk/2027/01-02/10758798.shtml",
+        "publishedAt": "2027-01-02T06:30:02.000+08:00"
+      },
       {
         "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
         "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "军属电子凭证让优待服务和实惠触手可及",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
         "publishedAt": "2027-01-01T23:39:40.000+08:00"
-      },
-      {
-        "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
-        "publishedAt": "2027-01-01T23:32:54.000+08:00"
-      },
-      {
-        "title": "习言道｜2027，一起出发",
-        "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml",
-        "publishedAt": "2027-01-01T22:47:18.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T06:26:37.707+08:00",
+    "fetchedAt": "2027-01-02T06:36:47.806+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T06:26:38.421+08:00",
+      "fetchedAt": "2027-01-02T06:36:48.431+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T06:26:38.424+08:00",
+      "fetchedAt": "2027-01-02T06:36:48.435+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T06:26:38.435+08:00",
+      "fetchedAt": "2027-01-02T06:36:48.444+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T06:26:38.435+08:00",
+      "fetchedAt": "2027-01-02T06:36:48.445+08:00",
       "error": "未启用",
       "disabled": true
     }
