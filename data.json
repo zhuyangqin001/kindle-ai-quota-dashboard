@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T14:29:43.919+08:00",
+  "updatedAt": "2027-01-01T14:39:54.638+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 10.4,
-    "feelsLikeC": 5.8,
-    "humidity": 39,
-    "windKph": 13.5,
+    "feelsLikeC": 6.2,
+    "humidity": 45,
+    "windKph": 12.5,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T14:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T14:29:43.919+08:00",
+    "observedAt": "2027-01-01T14:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T14:39:54.638+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2027-01-01T14:05:26.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T14:29:41.219+08:00",
+    "fetchedAt": "2027-01-01T14:39:52.116+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T14:29:41.979+08:00",
+      "fetchedAt": "2027-01-01T14:39:52.729+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T14:29:43.000+08:00"
+          "resetAt": "2027-01-08T14:39:54.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T14:29:41.982+08:00",
+      "fetchedAt": "2027-01-01T14:39:52.732+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T14:29:41.991+08:00",
+      "fetchedAt": "2027-01-01T14:39:52.739+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T14:29:41.992+08:00",
+      "fetchedAt": "2027-01-01T14:39:52.740+08:00",
       "error": "未启用",
       "disabled": true
     }
