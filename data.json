@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T19:14:45.494+08:00",
+  "updatedAt": "2027-01-01T19:24:56.258+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.2,
-    "feelsLikeC": 1.2,
+    "tempC": 5,
+    "feelsLikeC": 0.9,
     "humidity": 54,
-    "windKph": 9.8,
+    "windKph": 10.1,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T19:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T19:14:45.494+08:00",
+    "observedAt": "2027-01-01T19:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T19:24:56.258+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "青藏高原铁路2026年旅客发送量创20年最高",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758634.shtml",
-        "publishedAt": "2027-01-01T19:10:24.000+08:00"
+        "title": "粤见先进制造：一道微米级胶线 照见民企自主突围",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758649.shtml",
+        "publishedAt": "2027-01-01T19:20:00.000+08:00"
       },
       {
-        "title": "中国首个藏语大模型DeepZang完成升级",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758633.shtml",
-        "publishedAt": "2027-01-01T19:09:45.000+08:00"
+        "title": "从“咸的玩笑”到外卖路上的诗 人文社跨年盛典让文学回归日常",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758647.shtml",
+        "publishedAt": "2027-01-01T19:19:20.000+08:00"
       },
       {
-        "title": "浙江义乌市场新年首日忙开单",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758631.shtml",
-        "publishedAt": "2027-01-01T19:09:01.000+08:00"
+        "title": "新中式童装走俏 “中国童装之都”织出产业新风尚",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758646.shtml",
+        "publishedAt": "2027-01-01T19:18:34.000+08:00"
       },
       {
-        "title": "冷空气袭粤 粤北部分地区将出现5℃以下低温",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758629.shtml",
-        "publishedAt": "2027-01-01T19:07:43.000+08:00"
+        "title": "万名跑者齐聚F1赛道 2027蒸蒸日上迎新跑鸣笛开赛",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758645.shtml",
+        "publishedAt": "2027-01-01T19:17:20.000+08:00"
       },
       {
-        "title": "2026年中国百城新房价格累计涨1.69% 二手房价累计跌6.12%",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758628.shtml",
-        "publishedAt": "2027-01-01T19:07:15.000+08:00"
+        "title": "县域机器人产业喜迎“开门红” 浙江玉环新年向“新”发力",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758644.shtml",
+        "publishedAt": "2027-01-01T19:16:16.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T19:14:42.719+08:00",
+    "fetchedAt": "2027-01-01T19:24:53.626+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T19:14:43.375+08:00",
+      "fetchedAt": "2027-01-01T19:24:54.410+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T19:14:43.378+08:00",
+      "fetchedAt": "2027-01-01T19:24:54.414+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T19:14:43.388+08:00",
+      "fetchedAt": "2027-01-01T19:24:54.425+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T19:14:43.388+08:00",
+      "fetchedAt": "2027-01-01T19:24:54.426+08:00",
       "error": "未启用",
       "disabled": true
     }
