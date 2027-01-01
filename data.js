@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T18:13:40.931+08:00",
+  "updatedAt": "2027-01-01T18:23:51.285+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.3,
-    "feelsLikeC": 2,
-    "humidity": 48,
-    "windKph": 10.8,
+    "tempC": 6,
+    "feelsLikeC": 1.8,
+    "humidity": 50,
+    "windKph": 10.3,
     "windDir": "北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-01T18:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T18:13:40.932+08:00",
+    "observedAt": "2027-01-01T18:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T18:23:51.286+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "香港迪士尼跨年夜倒数 无人机烟火迎接2027",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758543.shtml",
+        "publishedAt": "2027-01-01T18:14:02.000+08:00"
+      },
+      {
+        "title": "山东荣成：民众观赏新年海上日出",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758596.shtml",
+        "publishedAt": "2027-01-01T18:12:34.000+08:00"
+      },
       {
         "title": "12月31日全社会跨区域人员流动量20170.5万人次",
         "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758593.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2027拉萨新年服饰秀西藏博物馆启幕",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758567.shtml",
         "publishedAt": "2027-01-01T17:58:09.000+08:00"
-      },
-      {
-        "title": "双城接力 长春大冬会火炬完成传递",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758591.shtml",
-        "publishedAt": "2027-01-01T17:54:29.000+08:00"
-      },
-      {
-        "title": "中外跑者齐聚“华夏东极”黑龙江抚远 冰雪赛道开启新年首跑",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758590.shtml",
-        "publishedAt": "2027-01-01T17:53:05.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T18:13:38.676+08:00",
+    "fetchedAt": "2027-01-01T18:23:48.688+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-01T18:13:39.374+08:00",
+      "fetchedAt": "2027-01-01T18:23:49.456+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T18:13:39.376+08:00",
+      "fetchedAt": "2027-01-01T18:23:49.460+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T18:13:39.386+08:00",
+      "fetchedAt": "2027-01-01T18:23:49.470+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-01T18:13:39.387+08:00",
+      "fetchedAt": "2027-01-01T18:23:49.471+08:00",
       "error": "未启用",
       "disabled": true
     }
