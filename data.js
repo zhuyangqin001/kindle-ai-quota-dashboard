@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T16:46:59.991+08:00",
+  "updatedAt": "2027-01-02T16:57:09.608+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T16:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T16:46:59.991+08:00",
+    "fetchedAt": "2027-01-02T16:57:09.608+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河南三门峡：元旦假期湿地公园迎来观鸟热",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758968.shtml",
-        "publishedAt": "2027-01-02T16:40:01.000+08:00"
+        "title": "斯巴达勇士24小时飓风赛举行 34人完成24小时挑战",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758994.shtml",
+        "publishedAt": "2027-01-02T16:54:44.000+08:00"
       },
       {
-        "title": "第39届哈尔滨太阳岛雪博会雪雕制作正酣",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758964.shtml",
-        "publishedAt": "2027-01-02T16:37:46.000+08:00"
+        "title": "2027海淀欢乐冰雪季启动 同步发放第二批免费冰雪体验券",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758990.shtml",
+        "publishedAt": "2027-01-02T16:53:07.000+08:00"
       },
       {
-        "title": "美军暂停在霍尔木兹海峡提供护航",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758986.shtml",
-        "publishedAt": "2027-01-02T16:31:58.000+08:00"
+        "title": "天津市智能医学会成立",
+        "url": "https://www.chinanews.com.cn/jk/2027/01-02/10758982.shtml",
+        "publishedAt": "2027-01-02T16:51:03.000+08:00"
       },
       {
-        "title": "中国多地博物馆“上新” 羊元素成观展新亮点",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758977.shtml",
-        "publishedAt": "2027-01-02T16:27:08.000+08:00"
+        "title": "沙特首都利雅得传出爆炸声",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758995.shtml",
+        "publishedAt": "2027-01-02T16:50:27.000+08:00"
       },
       {
-        "title": "辞旧迎新时 山河入水墨",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758960.shtml",
-        "publishedAt": "2027-01-02T16:26:44.000+08:00"
+        "title": "（机遇香港）去年吸金超4100亿港元居全球第二，2027年港股IPO将怎么“燃”？",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758989.shtml",
+        "publishedAt": "2027-01-02T16:49:09.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T16:46:58.130+08:00",
+    "fetchedAt": "2027-01-02T16:57:07.470+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T16:46:58.702+08:00",
+      "fetchedAt": "2027-01-02T16:57:08.198+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 2,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T16:46:58.705+08:00",
+      "fetchedAt": "2027-01-02T16:57:08.202+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T16:46:58.715+08:00",
+      "fetchedAt": "2027-01-02T16:57:08.212+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T16:46:58.715+08:00",
+      "fetchedAt": "2027-01-02T16:57:08.212+08:00",
       "error": "未启用",
       "disabled": true
     }
