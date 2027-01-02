@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T15:46:02.912+08:00",
+  "updatedAt": "2027-01-02T15:56:12.728+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T15:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T15:46:02.912+08:00",
+    "fetchedAt": "2027-01-02T15:56:12.729+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大湾区核心工程狮子洋大桥主缆开始架设",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758963.shtml",
+        "publishedAt": "2027-01-02T15:54:46.000+08:00"
+      },
+      {
+        "title": "1月1日，全社会跨区域人员流动量20508.3万人次",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758969.shtml",
+        "publishedAt": "2027-01-02T15:51:30.000+08:00"
+      },
       {
         "title": "好戏连台 成都青白江城厢古城沉浸式戏剧体验解锁新年韵味",
         "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758961.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "雪雕映新岁 哈尔滨太阳岛雪博会元旦迎客来",
         "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758951.shtml",
         "publishedAt": "2027-01-02T15:18:30.000+08:00"
-      },
-      {
-        "title": "琼州海峡单日运送车辆1.6万台次 新能源车需求持续攀升",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758957.shtml",
-        "publishedAt": "2027-01-02T15:17:47.000+08:00"
-      },
-      {
-        "title": "上海多区文商旅联动点亮“迎新季”",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758949.shtml",
-        "publishedAt": "2027-01-02T15:11:31.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T15:46:00.763+08:00",
+    "fetchedAt": "2027-01-02T15:56:10.726+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T15:46:01.441+08:00",
+      "fetchedAt": "2027-01-02T15:56:11.420+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 1,
-          "resetAt": "2027-01-08T17:00:39.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2027-01-08T17:00:38.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T15:46:01.444+08:00",
+      "fetchedAt": "2027-01-02T15:56:11.424+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:46:01.452+08:00",
+      "fetchedAt": "2027-01-02T15:56:11.434+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:46:01.452+08:00",
+      "fetchedAt": "2027-01-02T15:56:11.434+08:00",
       "error": "未启用",
       "disabled": true
     }
