@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T18:18:28.738+08:00",
+  "updatedAt": "2027-01-02T18:28:39.137+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T18:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T18:18:28.738+08:00",
+    "fetchedAt": "2027-01-02T18:28:39.137+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘南卓尼高原好物借“网”出海 藏族主播云端拓市场",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759018.shtml",
+        "publishedAt": "2027-01-02T18:20:51.000+08:00"
+      },
+      {
+        "title": "新年贺词中的这些创新突破，有你有我！",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759020.shtml",
+        "publishedAt": "2027-01-02T18:17:55.000+08:00"
+      },
       {
         "title": "“生肖经济”持续升温 融入中国民众日常消费",
         "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759010.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "学习时节｜习近平主席的新年贺词：温暖寄期许 奋进启新程",
         "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758980.shtml",
         "publishedAt": "2027-01-02T17:47:31.000+08:00"
-      },
-      {
-        "title": "视频丨立己达人美美与共 携手同行共创未来——国际人士高度评价习近平主席二〇二七年新年贺词",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758962.shtml",
-        "publishedAt": "2027-01-02T17:47:13.000+08:00"
-      },
-      {
-        "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758958.shtml",
-        "publishedAt": "2027-01-02T17:46:57.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T18:18:26.479+08:00",
+    "fetchedAt": "2027-01-02T18:28:36.661+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T18:18:27.139+08:00",
+      "fetchedAt": "2027-01-02T18:28:37.322+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 2,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T18:18:27.141+08:00",
+      "fetchedAt": "2027-01-02T18:28:37.325+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T18:18:27.146+08:00",
+      "fetchedAt": "2027-01-02T18:28:37.336+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T18:18:27.146+08:00",
+      "fetchedAt": "2027-01-02T18:28:37.336+08:00",
       "error": "未启用",
       "disabled": true
     }
