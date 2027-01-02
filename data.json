@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T21:01:11.347+08:00",
+  "updatedAt": "2027-01-02T21:11:21.041+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T21:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T21:01:11.347+08:00",
+    "fetchedAt": "2027-01-02T21:11:21.041+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙南山乡迎冬游热潮 文泰高速铺就生态富民通途",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759090.shtml",
-        "publishedAt": "2027-01-02T20:57:39.000+08:00"
+        "title": "意大利厂长扎根中国 牵起产业合作新纽带",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759094.shtml",
+        "publishedAt": "2027-01-02T21:00:11.000+08:00"
       },
       {
-        "title": "中国新修订商标法施行首日 新增动态标志商标收到注册申请35件",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759088.shtml",
-        "publishedAt": "2027-01-02T20:57:35.000+08:00"
+        "title": "元旦凌晨四点的杭州，他们为城市守护者送早餐",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759095.shtml",
+        "publishedAt": "2027-01-02T21:00:07.000+08:00"
       },
       {
-        "title": "开年提速 新建南通至宁波高速铁路苏州北站建设持续推进",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759087.shtml",
-        "publishedAt": "2027-01-02T20:53:55.000+08:00"
+        "title": "巴基斯坦军方在开伯尔-普什图省开展反恐行动",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759064.shtml",
+        "publishedAt": "2027-01-02T21:00:01.000+08:00"
       },
       {
-        "title": "从各自为战到抱团出海 湖南新能源企业把电站建进非洲矿山与村庄",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759085.shtml",
-        "publishedAt": "2027-01-02T20:52:03.000+08:00"
+        "title": "拉萨新年服饰秀激活文旅产业活力",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759093.shtml",
+        "publishedAt": "2027-01-02T20:58:47.000+08:00"
       },
       {
-        "title": "浙江濮院羊毛衫市场人气旺 消费者买新衣迎丁未羊年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759069.shtml",
-        "publishedAt": "2027-01-02T20:51:50.000+08:00"
+        "title": "从高原到大湾区：就业援藏巡回宣讲引导西藏籍青年多元择业",
+        "url": "https://www.chinanews.com.cn/mz/2027/01-02/10759091.shtml",
+        "publishedAt": "2027-01-02T20:58:13.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T21:01:09.134+08:00",
+    "fetchedAt": "2027-01-02T21:11:18.921+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T21:01:09.825+08:00",
+      "fetchedAt": "2027-01-02T21:11:19.565+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T21:01:09.827+08:00",
+      "fetchedAt": "2027-01-02T21:11:19.568+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T21:01:09.835+08:00",
+      "fetchedAt": "2027-01-02T21:11:19.576+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T21:01:09.836+08:00",
+      "fetchedAt": "2027-01-02T21:11:19.577+08:00",
       "error": "未启用",
       "disabled": true
     }
