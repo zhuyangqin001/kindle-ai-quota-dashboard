@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T20:51:00.962+08:00",
+  "updatedAt": "2027-01-02T21:01:11.347+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.6,
+    "tempC": 3.5,
     "feelsLikeC": 0.9,
     "humidity": 68,
-    "windKph": 1.8,
+    "windKph": 1.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T20:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T20:51:00.962+08:00",
+    "observedAt": "2027-01-02T21:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T21:01:11.347+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "伊朗军方：在最高领袖的领导下打击敌人",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759079.shtml",
-        "publishedAt": "2027-01-02T20:35:41.000+08:00"
+        "title": "浙南山乡迎冬游热潮 文泰高速铺就生态富民通途",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759090.shtml",
+        "publishedAt": "2027-01-02T20:57:39.000+08:00"
       },
       {
-        "title": "伊朗革命卫队总司令回应最高领袖遇害说法",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759078.shtml",
-        "publishedAt": "2027-01-02T20:27:07.000+08:00"
+        "title": "中国新修订商标法施行首日 新增动态标志商标收到注册申请35件",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759088.shtml",
+        "publishedAt": "2027-01-02T20:57:35.000+08:00"
       },
       {
-        "title": "美以袭击已致伊朗97人死亡、389人受伤",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215498.shtml",
-        "publishedAt": "2027-01-02T20:25:39.000+08:00"
+        "title": "开年提速 新建南通至宁波高速铁路苏州北站建设持续推进",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759087.shtml",
+        "publishedAt": "2027-01-02T20:53:55.000+08:00"
       },
       {
-        "title": "《星辰大海·冼星海》表演人才培训开班",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759075.shtml",
-        "publishedAt": "2027-01-02T20:23:23.000+08:00"
+        "title": "从各自为战到抱团出海 湖南新能源企业把电站建进非洲矿山与村庄",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759085.shtml",
+        "publishedAt": "2027-01-02T20:52:03.000+08:00"
       },
       {
-        "title": "广西千年六堡茶加速布局新茶饮市场 瞄准年轻消费群体",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759074.shtml",
-        "publishedAt": "2027-01-02T20:23:21.000+08:00"
+        "title": "浙江濮院羊毛衫市场人气旺 消费者买新衣迎丁未羊年",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759069.shtml",
+        "publishedAt": "2027-01-02T20:51:50.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T20:50:58.430+08:00",
+    "fetchedAt": "2027-01-02T21:01:09.134+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T20:50:59.027+08:00",
+      "fetchedAt": "2027-01-02T21:01:09.825+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@
       "windows": [
         {
           "name": "周",
-          "usedPct": 5,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "usedPct": 6,
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T20:50:59.030+08:00",
+      "fetchedAt": "2027-01-02T21:01:09.827+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T20:50:59.039+08:00",
+      "fetchedAt": "2027-01-02T21:01:09.835+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T20:50:59.039+08:00",
+      "fetchedAt": "2027-01-02T21:01:09.836+08:00",
       "error": "未启用",
       "disabled": true
     }
