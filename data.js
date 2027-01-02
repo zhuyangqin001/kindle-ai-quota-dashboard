@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T11:11:19.121+08:00",
+  "updatedAt": "2027-01-02T11:21:28.532+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.3,
-    "feelsLikeC": 3.6,
-    "humidity": 41,
-    "windKph": 6.1,
+    "tempC": 7.6,
+    "feelsLikeC": 3.9,
+    "humidity": 40,
+    "windKph": 6.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T11:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T11:11:19.121+08:00",
+    "observedAt": "2027-01-02T11:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T11:21:28.532+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗媒体称伊朗福尔多核设施遭美以袭击",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml",
+        "publishedAt": "2027-01-02T11:14:30.000+08:00"
+      },
+      {
+        "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml",
+        "publishedAt": "2027-01-02T11:07:30.000+08:00"
+      },
       {
         "title": "（经济观察）国际美妆品牌入华 海南试点辟新路",
         "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758876.shtml",
         "publishedAt": "2027-01-02T10:37:50.000+08:00"
-      },
-      {
-        "title": "宋涛致台湾同胞新年寄语：乘势而上 阔步向前",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml",
-        "publishedAt": "2027-01-02T10:37:06.000+08:00"
-      },
-      {
-        "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
-        "publishedAt": "2027-01-02T10:28:25.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T11:11:17.113+08:00",
+    "fetchedAt": "2027-01-02T11:21:26.609+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T11:11:17.818+08:00",
+      "fetchedAt": "2027-01-02T11:21:27.171+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T11:11:17.821+08:00",
+      "fetchedAt": "2027-01-02T11:21:27.173+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T11:11:17.830+08:00",
+      "fetchedAt": "2027-01-02T11:21:27.182+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T11:11:17.831+08:00",
+      "fetchedAt": "2027-01-02T11:21:27.183+08:00",
       "error": "未启用",
       "disabled": true
     }
