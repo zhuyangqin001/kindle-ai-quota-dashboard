@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T19:29:39.077+08:00",
+  "updatedAt": "2027-01-02T19:39:49.538+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.7,
-    "feelsLikeC": 1.2,
-    "humidity": 58,
-    "windKph": 6.3,
+    "tempC": 4.3,
+    "feelsLikeC": 1,
+    "humidity": 60,
+    "windKph": 5.7,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T19:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T19:29:39.078+08:00",
+    "observedAt": "2027-01-02T19:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T19:39:49.539+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普最新发图：伊朗27省159地点发生爆炸袭击；美以通报战况",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759056.shtml",
+        "publishedAt": "2027-01-02T19:35:08.000+08:00"
+      },
+      {
+        "title": "日美同盟建立在天价“保护费”下",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759017.shtml",
+        "publishedAt": "2027-01-02T19:30:43.000+08:00"
+      },
       {
         "title": "西藏改则投放饲草料助羌塘野生动物越冬",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759038.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "新年停火协议结束 俄军继续打击乌军目标",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759042.shtml",
         "publishedAt": "2027-01-02T19:07:30.000+08:00"
-      },
-      {
-        "title": "河南三门峡：“天鹅之城”新年上演芭蕾舞剧《天鹅湖》",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759026.shtml",
-        "publishedAt": "2027-01-02T19:00:09.000+08:00"
-      },
-      {
-        "title": "拉萨新年服饰秀亮相宗角禄康公园",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759021.shtml",
-        "publishedAt": "2027-01-02T18:56:03.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T19:29:37.093+08:00",
+    "fetchedAt": "2027-01-02T19:39:47.456+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T19:29:37.732+08:00",
+      "fetchedAt": "2027-01-02T19:39:48.121+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 3,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T19:29:37.734+08:00",
+      "fetchedAt": "2027-01-02T19:39:48.124+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T19:29:37.742+08:00",
+      "fetchedAt": "2027-01-02T19:39:48.131+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T19:29:37.742+08:00",
+      "fetchedAt": "2027-01-02T19:39:48.132+08:00",
       "error": "未启用",
       "disabled": true
     }
