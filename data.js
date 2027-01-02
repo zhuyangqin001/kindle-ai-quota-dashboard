@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T07:58:10.064+08:00",
+  "updatedAt": "2027-01-02T08:08:20.237+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.1,
-    "feelsLikeC": -2.2,
-    "humidity": 70,
+    "tempC": 1.9,
+    "feelsLikeC": -1.3,
+    "humidity": 69,
     "windKph": 4.5,
-    "windDir": "西风",
+    "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T07:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T07:58:10.064+08:00",
+    "observedAt": "2027-01-02T08:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T08:08:20.237+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2027-01-02T07:15:01.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T07:58:07.950+08:00",
+    "fetchedAt": "2027-01-02T08:08:17.681+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T07:58:08.587+08:00",
+      "fetchedAt": "2027-01-02T08:08:18.352+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -63,11 +63,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 0,
-          "resetAt": "2027-01-08T17:00:39.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2027-01-08T17:00:38.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T07:58:08.589+08:00",
+      "fetchedAt": "2027-01-02T08:08:18.355+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T07:58:08.599+08:00",
+      "fetchedAt": "2027-01-02T08:08:18.366+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T07:58:08.599+08:00",
+      "fetchedAt": "2027-01-02T08:08:18.366+08:00",
       "error": "未启用",
       "disabled": true
     }
