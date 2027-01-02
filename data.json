@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T15:35:53.215+08:00",
+  "updatedAt": "2027-01-02T15:46:02.912+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.7,
+    "tempC": 9.6,
     "feelsLikeC": 5.4,
     "humidity": 30,
-    "windKph": 8.7,
+    "windKph": 8.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T15:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T15:35:53.215+08:00",
+    "observedAt": "2027-01-02T15:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T15:46:02.912+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "好戏连台 成都青白江城厢古城沉浸式戏剧体验解锁新年韵味",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758961.shtml",
+        "publishedAt": "2027-01-02T15:34:41.000+08:00"
+      },
       {
         "title": "迎香港特区成立30周年 约2000人齐练八段锦挑战吉尼斯纪录",
         "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758954.shtml",
@@ -38,14 +43,9 @@
         "title": "上海多区文商旅联动点亮“迎新季”",
         "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758949.shtml",
         "publishedAt": "2027-01-02T15:11:31.000+08:00"
-      },
-      {
-        "title": "美国会民主党人：对伊军事行动“鲁莽且代价高昂”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758925.shtml",
-        "publishedAt": "2027-01-02T15:06:49.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T15:35:50.599+08:00",
+    "fetchedAt": "2027-01-02T15:46:00.763+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T15:35:51.373+08:00",
+      "fetchedAt": "2027-01-02T15:46:01.441+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T15:35:51.376+08:00",
+      "fetchedAt": "2027-01-02T15:46:01.444+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:35:51.386+08:00",
+      "fetchedAt": "2027-01-02T15:46:01.452+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:35:51.387+08:00",
+      "fetchedAt": "2027-01-02T15:46:01.452+08:00",
       "error": "未启用",
       "disabled": true
     }
