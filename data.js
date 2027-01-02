@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T12:02:10.248+08:00",
+  "updatedAt": "2027-01-02T12:12:21.083+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T12:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T12:02:10.248+08:00",
+    "fetchedAt": "2027-01-02T12:12:21.083+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗称打击中东多国美军基地",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml",
+        "publishedAt": "2027-01-02T12:06:03.000+08:00"
+      },
       {
         "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美以对伊朗发动新一轮军事打击",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
         "publishedAt": "2027-01-02T11:46:52.000+08:00"
-      },
-      {
-        "title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
-        "publishedAt": "2027-01-02T11:41:02.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T12:02:07.919+08:00",
+    "fetchedAt": "2027-01-02T12:12:18.735+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T12:02:08.633+08:00",
+      "fetchedAt": "2027-01-02T12:12:19.475+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T12:02:08.635+08:00",
+      "fetchedAt": "2027-01-02T12:12:19.479+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T12:02:08.644+08:00",
+      "fetchedAt": "2027-01-02T12:12:19.489+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T12:02:08.644+08:00",
+      "fetchedAt": "2027-01-02T12:12:19.489+08:00",
       "error": "未启用",
       "disabled": true
     }
