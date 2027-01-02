@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T16:06:21.680+08:00",
+  "updatedAt": "2027-01-02T16:16:31.771+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.4,
+    "tempC": 9.1,
     "feelsLikeC": 5.3,
-    "humidity": 31,
-    "windKph": 7.7,
+    "humidity": 36,
+    "windKph": 6.9,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T16:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T16:06:21.680+08:00",
+    "observedAt": "2027-01-02T16:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T16:16:31.771+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“跨海迎新”二十载 浙江洞头以“赛事热”点燃“文旅热”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758973.shtml",
+        "publishedAt": "2027-01-02T16:06:07.000+08:00"
+      },
       {
         "title": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758972.shtml",
@@ -38,14 +43,9 @@
         "title": "2027年黑龙江省茶艺师职业技能竞赛在哈尔滨开幕",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758970.shtml",
         "publishedAt": "2027-01-02T15:58:18.000+08:00"
-      },
-      {
-        "title": "深圳铁路元旦到发旅客超95万人次 创历史同期新高",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758967.shtml",
-        "publishedAt": "2027-01-02T15:57:52.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T16:06:19.390+08:00",
+    "fetchedAt": "2027-01-02T16:16:29.115+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T16:06:20.043+08:00",
+      "fetchedAt": "2027-01-02T16:16:29.874+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@
         {
           "name": "周",
           "usedPct": 2,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T16:06:20.047+08:00",
+      "fetchedAt": "2027-01-02T16:16:29.878+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T16:06:20.055+08:00",
+      "fetchedAt": "2027-01-02T16:16:29.888+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T16:06:20.055+08:00",
+      "fetchedAt": "2027-01-02T16:16:29.888+08:00",
       "error": "未启用",
       "disabled": true
     }
