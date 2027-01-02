@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T08:48:59.524+08:00",
+  "updatedAt": "2027-01-02T08:59:09.577+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T08:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T08:48:59.525+08:00",
+    "fetchedAt": "2027-01-02T08:59:09.577+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普宣布对伊朗发动新一轮打击",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
+        "publishedAt": "2027-01-02T08:48:59.000+08:00"
+      },
       {
         "title": "伊朗最高国家安全委员会秘书处就美以对伊袭击发表声明",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758818.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "据伊朗媒体2日报道，一名儿童在美以对伊朗的袭击中丧生，多名儿童受伤",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758815.shtml",
         "publishedAt": "2027-01-02T08:21:33.000+08:00"
-      },
-      {
-        "title": "美媒：美以对伊朗军事打击将持续数天",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml",
-        "publishedAt": "2027-01-02T08:15:37.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T08:48:57.313+08:00",
+    "fetchedAt": "2027-01-02T08:59:07.366+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T08:48:58.053+08:00",
+      "fetchedAt": "2027-01-02T08:59:08.093+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T08:48:58.057+08:00",
+      "fetchedAt": "2027-01-02T08:59:08.096+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T08:48:58.068+08:00",
+      "fetchedAt": "2027-01-02T08:59:08.106+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T08:48:58.068+08:00",
+      "fetchedAt": "2027-01-02T08:59:08.107+08:00",
       "error": "未启用",
       "disabled": true
     }
