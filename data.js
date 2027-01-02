@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T13:33:45.416+08:00",
+  "updatedAt": "2027-01-02T13:43:58.125+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T13:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T13:33:45.417+08:00",
+    "fetchedAt": "2027-01-02T13:43:58.125+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【好评中国·街巷新声】好风景“游”出好日子",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758929.shtml",
-        "publishedAt": "2027-01-02T13:25:48.000+08:00"
+        "title": "郭弘扬：见证台湾青年在川创业之变",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758909.shtml",
+        "publishedAt": "2027-01-02T13:38:45.000+08:00"
       },
       {
-        "title": "以军开始对伊朗军事设施发动新一轮打击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758917.shtml",
-        "publishedAt": "2027-01-02T13:10:07.000+08:00"
+        "title": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml",
+        "publishedAt": "2027-01-02T13:38:23.000+08:00"
       },
       {
-        "title": "跨年夜的合肥淮河路：多部门力量坚守岗位 平安有人托底",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215457.shtml",
-        "publishedAt": "2027-01-02T12:56:55.000+08:00"
+        "title": "青海湟源：非遗灯组扮靓丹噶尔古城",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758894.shtml",
+        "publishedAt": "2027-01-02T13:34:39.000+08:00"
       },
       {
-        "title": "习言道｜从习近平新年贺词里，世界读懂汉字的“人”",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758903.shtml",
-        "publishedAt": "2027-01-02T12:52:28.000+08:00"
+        "title": "（经济观察）福建古雷加快建设世界一流石化基地",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
+        "publishedAt": "2027-01-02T13:33:23.000+08:00"
       },
       {
-        "title": "WCBA常规赛：四川队客场胜广东队",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758906.shtml",
-        "publishedAt": "2027-01-02T12:50:14.000+08:00"
+        "title": "贵州省民族乐团2027新年音乐会上演",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758892.shtml",
+        "publishedAt": "2027-01-02T13:32:57.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T13:33:42.515+08:00",
+    "fetchedAt": "2027-01-02T13:43:55.497+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T13:33:43.251+08:00",
+      "fetchedAt": "2027-01-02T13:43:56.249+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T13:33:43.254+08:00",
+      "fetchedAt": "2027-01-02T13:43:56.252+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T13:33:43.264+08:00",
+      "fetchedAt": "2027-01-02T13:43:56.258+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T13:33:43.264+08:00",
+      "fetchedAt": "2027-01-02T13:43:56.258+08:00",
       "error": "未启用",
       "disabled": true
     }
