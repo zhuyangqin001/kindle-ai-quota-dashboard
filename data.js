@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T12:12:21.083+08:00",
+  "updatedAt": "2027-01-02T12:22:31.416+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.4,
-    "feelsLikeC": 4.8,
-    "humidity": 38,
-    "windKph": 6.9,
+    "tempC": 8.6,
+    "feelsLikeC": 5.1,
+    "humidity": 37,
+    "windKph": 7.2,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T12:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T12:12:21.083+08:00",
+    "observedAt": "2027-01-02T12:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T12:22:31.416+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "伊朗称打击中东多国美军基地",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml",
-        "publishedAt": "2027-01-02T12:06:03.000+08:00"
+        "title": "全球跨入2027 世界各地民众有什么新年愿望？",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758886.shtml",
+        "publishedAt": "2027-01-02T12:17:28.000+08:00"
       },
       {
-        "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
-        "publishedAt": "2027-01-02T11:49:28.000+08:00"
+        "title": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758901.shtml",
+        "publishedAt": "2027-01-02T12:15:44.000+08:00"
       },
       {
-        "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
-        "publishedAt": "2027-01-02T11:48:52.000+08:00"
+        "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
+        "publishedAt": "2027-01-02T12:11:56.000+08:00"
       },
       {
-        "title": "法国2026年新车销量增长6.55%",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758842.shtml",
-        "publishedAt": "2027-01-02T11:48:02.000+08:00"
+        "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml",
+        "publishedAt": "2027-01-02T12:09:30.000+08:00"
       },
       {
-        "title": "美以对伊朗发动新一轮军事打击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
-        "publishedAt": "2027-01-02T11:46:52.000+08:00"
+        "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml",
+        "publishedAt": "2027-01-02T12:09:06.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T12:12:18.735+08:00",
+    "fetchedAt": "2027-01-02T12:22:29.201+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T12:12:19.475+08:00",
+      "fetchedAt": "2027-01-02T12:22:29.855+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T12:12:19.479+08:00",
+      "fetchedAt": "2027-01-02T12:22:29.859+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T12:12:19.489+08:00",
+      "fetchedAt": "2027-01-02T12:22:29.867+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T12:12:19.489+08:00",
+      "fetchedAt": "2027-01-02T12:22:29.867+08:00",
       "error": "未启用",
       "disabled": true
     }
