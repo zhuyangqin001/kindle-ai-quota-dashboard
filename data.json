@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:05:20.820+08:00",
+  "updatedAt": "2027-01-02T15:15:31.082+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@
     "tempC": 9.8,
     "feelsLikeC": 5.4,
     "humidity": 30,
-    "windKph": 9.4,
+    "windKph": 9.1,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T15:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T15:05:20.820+08:00",
+    "observedAt": "2027-01-02T15:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T15:15:31.082+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国会民主党人：对伊军事行动“鲁莽且代价高昂”",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758925.shtml",
+        "publishedAt": "2027-01-02T15:06:49.000+08:00"
+      },
+      {
+        "title": "美军向伊朗一座岛屿投下一枚“炸弹之母”",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758916.shtml",
+        "publishedAt": "2027-01-02T15:05:55.000+08:00"
+      },
       {
         "title": "CBA常规赛第21轮：广州队险胜江苏队",
         "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758947.shtml",
@@ -33,19 +43,9 @@
         "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215477.shtml",
         "publishedAt": "2027-01-02T15:03:57.000+08:00"
-      },
-      {
-        "title": "俄罗斯首都莫斯科：新年第一天",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215470.shtml",
-        "publishedAt": "2027-01-02T14:55:56.000+08:00"
-      },
-      {
-        "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758943.shtml",
-        "publishedAt": "2027-01-02T14:46:32.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T15:05:18.584+08:00",
+    "fetchedAt": "2027-01-02T15:15:28.491+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T15:05:19.288+08:00",
+      "fetchedAt": "2027-01-02T15:15:29.211+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T15:05:19.291+08:00",
+      "fetchedAt": "2027-01-02T15:15:29.214+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:05:19.300+08:00",
+      "fetchedAt": "2027-01-02T15:15:29.225+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:05:19.301+08:00",
+      "fetchedAt": "2027-01-02T15:15:29.225+08:00",
       "error": "未启用",
       "disabled": true
     }
