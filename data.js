@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T09:39:49.191+08:00",
+  "updatedAt": "2027-01-02T09:49:58.342+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5,
-    "feelsLikeC": 1.6,
-    "humidity": 48,
-    "windKph": 4,
+    "tempC": 5.4,
+    "feelsLikeC": 2,
+    "humidity": 47,
+    "windKph": 4.3,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T09:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T09:39:49.191+08:00",
+    "observedAt": "2027-01-02T09:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T09:49:58.342+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "雄安新区：多彩活动迎元旦 游客乐享假期",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758828.shtml",
-        "publishedAt": "2027-01-02T09:32:28.000+08:00"
+        "title": "欢乐迎新 重庆沿江小镇元旦假期首日游人如织",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758838.shtml",
+        "publishedAt": "2027-01-02T09:43:50.000+08:00"
       },
       {
-        "title": "元旦假期首日 市民深圳美术馆（新馆）赏画",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758827.shtml",
-        "publishedAt": "2027-01-02T09:28:44.000+08:00"
+        "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758847.shtml",
+        "publishedAt": "2027-01-02T09:42:10.000+08:00"
       },
       {
-        "title": "美官员称美军对伊朗使用“炸弹之母”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758835.shtml",
-        "publishedAt": "2027-01-02T09:25:07.000+08:00"
+        "title": "江西首辆音乐主题巴士南昌发车 车厢成流动音乐客厅",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758836.shtml",
+        "publishedAt": "2027-01-02T09:40:20.000+08:00"
       },
       {
-        "title": "我国中东部多地晴朗干燥 气温将陆续回升",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758834.shtml",
-        "publishedAt": "2027-01-02T09:23:17.000+08:00"
+        "title": "烟花映城堡 上海迪士尼上演新年烟花秀",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758833.shtml",
+        "publishedAt": "2027-01-02T09:37:42.000+08:00"
       },
       {
-        "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
-        "publishedAt": "2027-01-02T09:19:39.000+08:00"
+        "title": "游客元旦假期游览哈尔滨兆麟公园冰灯游园会",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758832.shtml",
+        "publishedAt": "2027-01-02T09:35:28.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T09:39:47.058+08:00",
+    "fetchedAt": "2027-01-02T09:49:56.208+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T09:39:47.811+08:00",
+      "fetchedAt": "2027-01-02T09:49:56.932+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T09:39:47.814+08:00",
+      "fetchedAt": "2027-01-02T09:49:56.935+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T09:39:47.824+08:00",
+      "fetchedAt": "2027-01-02T09:49:56.946+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T09:39:47.825+08:00",
+      "fetchedAt": "2027-01-02T09:49:56.947+08:00",
       "error": "未启用",
       "disabled": true
     }
