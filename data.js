@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T08:08:20.237+08:00",
+  "updatedAt": "2027-01-02T08:18:30.119+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.9,
-    "feelsLikeC": -1.3,
-    "humidity": 69,
-    "windKph": 4.5,
+    "tempC": 2.4,
+    "feelsLikeC": -0.9,
+    "humidity": 66,
+    "windKph": 4.4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T08:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T08:08:20.237+08:00",
+    "observedAt": "2027-01-02T08:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T08:18:30.119+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758813.shtml",
+        "publishedAt": "2027-01-02T08:14:35.000+08:00"
+      },
+      {
+        "title": "伊拉克首都巴格达传出爆炸声",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758812.shtml",
+        "publishedAt": "2027-01-02T08:12:17.000+08:00"
+      },
       {
         "title": "多连发外链：伊朗战事最新进展",
         "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758811.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "特朗普证实对伊朗发动新一轮军事打击",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
         "publishedAt": "2027-01-02T07:30:26.000+08:00"
-      },
-      {
-        "title": "消息称以色列试图刺杀伊朗最高领袖",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
-        "publishedAt": "2027-01-02T07:26:12.000+08:00"
-      },
-      {
-        "title": "伊朗武装部队已向敌方目标发射导弹",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
-        "publishedAt": "2027-01-02T07:15:01.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T08:08:17.681+08:00",
+    "fetchedAt": "2027-01-02T08:18:27.688+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T08:08:18.352+08:00",
+      "fetchedAt": "2027-01-02T08:18:28.427+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T08:08:18.355+08:00",
+      "fetchedAt": "2027-01-02T08:18:28.431+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T08:08:18.366+08:00",
+      "fetchedAt": "2027-01-02T08:18:28.441+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T08:08:18.366+08:00",
+      "fetchedAt": "2027-01-02T08:18:28.441+08:00",
       "error": "未启用",
       "disabled": true
     }
