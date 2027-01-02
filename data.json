@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:15:31.082+08:00",
+  "updatedAt": "2027-01-02T15:25:41.847+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T15:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T15:15:31.082+08:00",
+    "fetchedAt": "2027-01-02T15:25:41.847+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "迎香港特区成立30周年 约2000人齐练八段锦挑战吉尼斯纪录",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758954.shtml",
+        "publishedAt": "2027-01-02T15:19:56.000+08:00"
+      },
+      {
+        "title": "雪雕映新岁 哈尔滨太阳岛雪博会元旦迎客来",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758951.shtml",
+        "publishedAt": "2027-01-02T15:18:30.000+08:00"
+      },
+      {
+        "title": "琼州海峡单日运送车辆1.6万台次 新能源车需求持续攀升",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758957.shtml",
+        "publishedAt": "2027-01-02T15:17:47.000+08:00"
+      },
+      {
+        "title": "上海多区文商旅联动点亮“迎新季”",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758949.shtml",
+        "publishedAt": "2027-01-02T15:11:31.000+08:00"
+      },
+      {
         "title": "美国会民主党人：对伊军事行动“鲁莽且代价高昂”",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758925.shtml",
         "publishedAt": "2027-01-02T15:06:49.000+08:00"
-      },
-      {
-        "title": "美军向伊朗一座岛屿投下一枚“炸弹之母”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758916.shtml",
-        "publishedAt": "2027-01-02T15:05:55.000+08:00"
-      },
-      {
-        "title": "CBA常规赛第21轮：广州队险胜江苏队",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758947.shtml",
-        "publishedAt": "2027-01-02T15:04:57.000+08:00"
-      },
-      {
-        "title": "2027新年音乐会奏响广州大剧院",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758946.shtml",
-        "publishedAt": "2027-01-02T15:04:53.000+08:00"
-      },
-      {
-        "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215477.shtml",
-        "publishedAt": "2027-01-02T15:03:57.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T15:15:28.491+08:00",
+    "fetchedAt": "2027-01-02T15:25:39.594+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T15:15:29.211+08:00",
+      "fetchedAt": "2027-01-02T15:25:40.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T15:15:29.214+08:00",
+      "fetchedAt": "2027-01-02T15:25:40.332+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:15:29.225+08:00",
+      "fetchedAt": "2027-01-02T15:25:40.342+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T15:15:29.225+08:00",
+      "fetchedAt": "2027-01-02T15:25:40.342+08:00",
       "error": "未启用",
       "disabled": true
     }
