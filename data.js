@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T08:59:09.577+08:00",
+  "updatedAt": "2027-01-02T09:09:19.506+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.5,
-    "feelsLikeC": 0.2,
-    "humidity": 56,
-    "windKph": 3.7,
+    "tempC": 4,
+    "feelsLikeC": 0.7,
+    "humidity": 53,
+    "windKph": 3.6,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T08:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T08:59:09.577+08:00",
+    "observedAt": "2027-01-02T09:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T09:09:19.506+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗首都德黑兰传出爆炸声",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215441.shtml",
+        "publishedAt": "2027-01-02T08:56:59.000+08:00"
+      },
       {
         "title": "特朗普宣布对伊朗发动新一轮打击",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美以袭击伊朗马什哈德造成2人死亡",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758816.shtml",
         "publishedAt": "2027-01-02T08:36:32.000+08:00"
-      },
-      {
-        "title": "据伊朗媒体2日报道，一名儿童在美以对伊朗的袭击中丧生，多名儿童受伤",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758815.shtml",
-        "publishedAt": "2027-01-02T08:21:33.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T08:59:07.366+08:00",
+    "fetchedAt": "2027-01-02T09:09:17.330+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T08:59:08.093+08:00",
+      "fetchedAt": "2027-01-02T09:09:18.081+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T08:59:08.096+08:00",
+      "fetchedAt": "2027-01-02T09:09:18.083+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T08:59:08.106+08:00",
+      "fetchedAt": "2027-01-02T09:09:18.089+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T08:59:08.107+08:00",
+      "fetchedAt": "2027-01-02T09:09:18.089+08:00",
       "error": "未启用",
       "disabled": true
     }
