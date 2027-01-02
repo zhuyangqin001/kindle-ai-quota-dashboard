@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T09:29:39.637+08:00",
+  "updatedAt": "2027-01-02T09:39:49.191+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.5,
-    "feelsLikeC": 1.1,
-    "humidity": 50,
-    "windKph": 3.7,
+    "tempC": 5,
+    "feelsLikeC": 1.6,
+    "humidity": 48,
+    "windKph": 4,
     "windDir": "西北风",
     "place": "江西鹰潭",
-    "observedAt": "2027-01-02T09:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T09:29:39.637+08:00",
+    "observedAt": "2027-01-02T09:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T09:39:49.191+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "雄安新区：多彩活动迎元旦 游客乐享假期",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758828.shtml",
+        "publishedAt": "2027-01-02T09:32:28.000+08:00"
+      },
+      {
+        "title": "元旦假期首日 市民深圳美术馆（新馆）赏画",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758827.shtml",
+        "publishedAt": "2027-01-02T09:28:44.000+08:00"
+      },
       {
         "title": "美官员称美军对伊朗使用“炸弹之母”",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758835.shtml",
@@ -33,19 +43,9 @@
         "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
         "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
         "publishedAt": "2027-01-02T09:19:39.000+08:00"
-      },
-      {
-        "title": "以色列总理发声明 警告“以色列的敌人不要重蹈覆辙”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758829.shtml",
-        "publishedAt": "2027-01-02T09:18:57.000+08:00"
-      },
-      {
-        "title": "外媒：美以袭击已致伊朗至少两人死亡，另有20人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758826.shtml",
-        "publishedAt": "2027-01-02T09:17:05.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T09:29:37.336+08:00",
+    "fetchedAt": "2027-01-02T09:39:47.058+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T09:29:38.039+08:00",
+      "fetchedAt": "2027-01-02T09:39:47.811+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T09:29:38.041+08:00",
+      "fetchedAt": "2027-01-02T09:39:47.814+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T09:29:38.050+08:00",
+      "fetchedAt": "2027-01-02T09:39:47.824+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T09:29:38.050+08:00",
+      "fetchedAt": "2027-01-02T09:39:47.825+08:00",
       "error": "未启用",
       "disabled": true
     }
