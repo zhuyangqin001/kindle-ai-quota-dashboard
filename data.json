@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T18:48:58.802+08:00",
+  "updatedAt": "2027-01-02T18:59:08.631+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T18:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T18:48:58.802+08:00",
+    "fetchedAt": "2027-01-02T18:59:08.631+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广州中心城区首条超大直径高铁隧道贯通",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759023.shtml",
-        "publishedAt": "2027-01-02T18:41:20.000+08:00"
+        "title": "中东媒体称伊朗最高领袖穆杰塔巴在袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759046.shtml",
+        "publishedAt": "2027-01-02T18:52:19.000+08:00"
       },
       {
-        "title": "元旦假期首日三亚水上出行超5万人次",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759022.shtml",
-        "publishedAt": "2027-01-02T18:40:56.000+08:00"
+        "title": "2027锡林郭勒千车万人冰雪大穿越汽车拉力赛启幕",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10759031.shtml",
+        "publishedAt": "2027-01-02T18:48:05.000+08:00"
       },
       {
-        "title": "以色列拦截伊朗导弹",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215485.shtml",
-        "publishedAt": "2027-01-02T18:39:27.000+08:00"
+        "title": "2027拉萨新年服饰秀走进公园展演",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759034.shtml",
+        "publishedAt": "2027-01-02T18:47:35.000+08:00"
       },
       {
-        "title": "【好评中国】假日消费花样上新，中国春潮激荡向上",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759030.shtml",
-        "publishedAt": "2027-01-02T18:34:52.000+08:00"
+        "title": "英国媒体称伊朗最高领袖未在袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
+        "publishedAt": "2027-01-02T18:46:07.000+08:00"
       },
       {
-        "title": "好评中国｜稳扎稳打，奋力书写中国式现代化优异答卷",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759028.shtml",
-        "publishedAt": "2027-01-02T18:32:04.000+08:00"
+        "title": "英媒称伊朗最高领袖未在袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759035.shtml",
+        "publishedAt": "2027-01-02T18:43:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T18:48:56.711+08:00",
+    "fetchedAt": "2027-01-02T18:59:06.308+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T18:48:57.458+08:00",
+      "fetchedAt": "2027-01-02T18:59:07.008+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -64,10 +64,10 @@
         {
           "name": "周",
           "usedPct": 2,
-          "resetAt": "2027-01-08T17:00:38.000+08:00"
+          "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T18:48:57.460+08:00",
+      "fetchedAt": "2027-01-02T18:59:07.011+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T18:48:57.468+08:00",
+      "fetchedAt": "2027-01-02T18:59:07.021+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T18:48:57.468+08:00",
+      "fetchedAt": "2027-01-02T18:59:07.021+08:00",
       "error": "未启用",
       "disabled": true
     }
