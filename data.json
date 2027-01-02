@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:19:29.608+08:00",
+  "updatedAt": "2027-01-02T09:29:39.637+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "江西鹰潭",
     "observedAt": "2027-01-02T09:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T09:19:29.608+08:00",
+    "fetchedAt": "2027-01-02T09:29:39.637+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "1月5日起国内航线燃油附加费将下调 买春运机票最多降低60元",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758824.shtml",
-        "publishedAt": "2027-01-02T09:09:08.000+08:00"
+        "title": "美官员称美军对伊朗使用“炸弹之母”",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758835.shtml",
+        "publishedAt": "2027-01-02T09:25:07.000+08:00"
       },
       {
-        "title": "伊斯兰革命卫队：对美以发动代号为“明确胜利”的首轮反击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758822.shtml",
-        "publishedAt": "2027-01-02T09:02:12.000+08:00"
+        "title": "我国中东部多地晴朗干燥 气温将陆续回升",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758834.shtml",
+        "publishedAt": "2027-01-02T09:23:17.000+08:00"
       },
       {
-        "title": "伊朗再遭军事打击 驻伊使馆提醒在伊中国公民加强安全防范",
-        "url": "https://www.chinanews.com.cn/hr/2027/01-02/10758821.shtml",
-        "publishedAt": "2027-01-02T09:00:44.000+08:00"
+        "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
+        "publishedAt": "2027-01-02T09:19:39.000+08:00"
       },
       {
-        "title": "伊朗首都德黑兰传出爆炸声",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215441.shtml",
-        "publishedAt": "2027-01-02T08:56:59.000+08:00"
+        "title": "以色列总理发声明 警告“以色列的敌人不要重蹈覆辙”",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758829.shtml",
+        "publishedAt": "2027-01-02T09:18:57.000+08:00"
       },
       {
-        "title": "特朗普宣布对伊朗发动新一轮打击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
-        "publishedAt": "2027-01-02T08:48:59.000+08:00"
+        "title": "外媒：美以袭击已致伊朗至少两人死亡，另有20人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758826.shtml",
+        "publishedAt": "2027-01-02T09:17:05.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T09:19:27.186+08:00",
+    "fetchedAt": "2027-01-02T09:29:37.336+08:00",
     "error": null
   },
   "sources": {
@@ -53,7 +53,7 @@
       "ok": false,
       "label": "GitHub Copilot",
       "windows": [],
-      "fetchedAt": "2027-01-02T09:19:27.926+08:00",
+      "fetchedAt": "2027-01-02T09:29:38.039+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,7 +67,7 @@
           "resetAt": "2027-01-08T17:00:39.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T09:19:27.929+08:00",
+      "fetchedAt": "2027-01-02T09:29:38.041+08:00",
       "error": null
     },
     "mimo": {
@@ -76,7 +76,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T09:19:27.939+08:00",
+      "fetchedAt": "2027-01-02T09:29:38.050+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -86,7 +86,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T09:19:27.940+08:00",
+      "fetchedAt": "2027-01-02T09:29:38.050+08:00",
       "error": "未启用",
       "disabled": true
     }
